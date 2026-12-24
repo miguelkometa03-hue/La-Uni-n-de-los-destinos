@@ -15,22 +15,24 @@ herramientas/       Scripts auxiliares (voces)
 
 - `cap-NN.html`: animatic completo con imágenes y música incluidas. Se abre en el navegador, sin instalar nada.
 - `guion-planes.json`: guion del capítulo plano por plano (quién habla, viñeta, diálogo, cámara y duración).
-- Los videos MP4 son pesados (50 a 135 MB cada uno) y GitHub bloquea archivos de más de 100 MB, por eso no van dentro del código. Se publican aparte en **Releases**.
+- Los videos MP4 son pesados (50 a 135 MB cada uno) y GitHub bloquea archivos de más de 100 MB, por eso no van dentro del código. Se guardan aparte, en **Releases** (cada archivo puede pesar hasta 2 GB).
 
 ## Estado de los capítulos
 
 | N.º | Título | HTML | Voces reales | Video MP4 |
 |----|--------|:----:|:------------:|:---------:|
-| Opening | ¿Quién escribió la primera ley? | ✅ | — | ✅ |
-| 01 | La muerte, un fallo biológico | ✅ | ✅ | ✅ |
-| 02 | El precio de la cura | ✅ | ✅ | ✅ |
-| 03 | Última vez: la muerte es a propósito | ✅ | ⏳ | ✅ (voz robótica) |
-| 04 | El miedo y la motivación | ✅ | ⏳ | ✅ (voz robótica) |
-| 05 | El fogón de Basalto y la química del miedo | ✅ | ⏳ | ✅ (voz robótica) |
-| 06 | El mapa de ácidos y la sutura viva | ✅ | ✅ | ✅ |
+| Opening | ¿Quién escribió la primera ley? | ✅ | — | pendiente |
+| 01 | La muerte, un fallo biológico | ✅ | ✅ | pendiente |
+| 02 | El precio de la cura | ✅ | ✅ | pendiente |
+| 03 | Última vez: la muerte es a propósito | ✅ | ⏳ | pendiente |
+| 04 | El miedo y la motivación | ✅ | ⏳ | pendiente |
+| 05 | El fogón de Basalto y la química del miedo | ✅ | ⏳ | pendiente |
+| 06 | El mapa de ácidos y la sutura viva | ✅ | ✅ | pendiente |
 | 07 a 200 | Por escribir | | | |
 
-✅ listo · ⏳ pendiente · Los videos están en Releases.
+✅ listo · ⏳ pendiente.
+
+**Videos MP4:** todavía no están subidos a Releases (pendiente). Cuando se suban, cada capítulo tendrá su release con el MP4.
 
 ## Cómo se hace un capítulo
 
