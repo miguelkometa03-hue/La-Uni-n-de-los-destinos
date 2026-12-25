@@ -117,6 +117,14 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 - JABÓN: lejía de ceniza (pH 12) + sebo. Shimaitín, obsesionado con limpiarse una mancha del brazo.
 - Miguel sueña una ciudad de bambú y cristal; ya no sueña con su madre.
 
+## Cap. Xi — Continuidad
+
+- MANSO: el hexápodo domado, montura de Miguel. Miguel ya va erguido, con lanza de obsidiana pegada con resina y neurotoxina azul, hacha de hueso al cinto.
+- TIGRE DE SABLE: felino de seis patas, pelaje atigrado violeta, dos colmillos de sable. Miguel lo mató con la lanza envenenada. Dilema: "soy un monstruo con herramientas" si mato por gusto o poder; rechaza el Superhombre de Nietzsche.
+- ZONA ROJA: recodo del río con hematita y arena de sílice, flores azules y mariposas gigantes. Miguel: la industria es violencia; "el parásito sabe que necesita al huésped vivo". Pide que valga la pena la destrucción.
+- Planes: alto horno, vidrio, ganadería con hexápodos (un pacto) y agricultura (maíz morado).
+- "La civilización es saber cuándo no usar las herramientas."
+
 ## Reglas De Dirección
 
 - Nunca todo plano y desde lejos: alternar primerísimo plano de manos/ objetos, primer plano de rostro, plano por encima del hombro, detalle, contrapicado, reacciones.

@@ -34,7 +34,8 @@ herramientas/       Scripts auxiliares (voces)
 | 08 | Cenizas y fantasmas | ✅ | ⏳ | pendiente |
 | 09 | El Arquitecto de Bambú y la Doma de la Bestia | ✅ | ⏳ | pendiente |
 | 10 | La Química del Pegante y las Paredes de Estiércol | ✅ | ⏳ | pendiente |
-| 11 a 200 | Por escribir | | | |
+| 11 | La Tiranía de la Herramienta | ✅ | ⏳ | pendiente |
+| 12 a 200 | Por escribir | | | |
 
 ✅ listo · ⏳ pendiente.
 
