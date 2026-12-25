@@ -174,7 +174,17 @@ herramientas/       Scripts auxiliares (voces)
 | 148 | Plan de Cenizas | ✅ | ⏳ | pendiente |
 | 149 | Lo que Shimaitín Eligió | ✅ | ⏳ | pendiente |
 | 150 | El Veredicto | ✅ | ⏳ | pendiente |
-| 151 a 200 | Por escribir | | | |
+| 151 | Seis Meses | ✅ | ⏳ | pendiente |
+| 152 | El Sello | ✅ | ⏳ | pendiente |
+| 153 | La Oferta del Hierro | ✅ | ⏳ | pendiente |
+| 154 | La Copia | ✅ | ⏳ | pendiente |
+| 155 | El Viaje al Hierro | ✅ | ⏳ | pendiente |
+| 156 | El Regente | ✅ | ⏳ | pendiente |
+| 157 | El Ingeniero | ✅ | ⏳ | pendiente |
+| 158 | El Registro Compartido | ✅ | ⏳ | pendiente |
+| 159 | La Última Lección | ✅ | ⏳ | pendiente |
+| 160 | El Primer Silencio | ✅ | ⏳ | pendiente |
+| 161 a 200 | Por escribir | | | |
 
 ✅ listo · ⏳ pendiente.
 
