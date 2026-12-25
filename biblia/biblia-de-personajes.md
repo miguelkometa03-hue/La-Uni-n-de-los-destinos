@@ -406,6 +406,10 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 
 - Mes 20, Senado: Miguel impone el METRO (Pt-Ir), el LITRO y el KILO; multa 50% por codos/pies. Grunk prueba pipeteo de boca con bilis de Drakma y declara huelga; Lina y el Viejo inventan la MICROPIPETA «La Varita» (latón, cuarzo rosa) con punta desechable. Siguiente: expedición de Topo por WOLFRAMIO (Rayos X), disfrazada de «Metales para Monedas».
 
+## Cap. Lxx — Continuidad
+
+- Mes 21: apagones; transformadores y aceite dieléctrico (PETRÓLEO). Detector de metales (inducción de equilibrio, Foucault; Grunk lo carga). Expedición al Desierto de Huesos con Topo y un tanque de Kael: crudo y WOLFRAMITA (Fe,Mn)WO4; incendio de metano apagado con arena. Red 2.0 con transformadores en aceite. Tulo quiere vender petróleo; Miguel amenaza con impuesto por «Aire Sucio». Siguiente: Tubo de Rayos X.
+
 ## Reglas De Dirección
 
 - Nunca todo plano y desde lejos: alternar primerísimo plano de manos/ objetos, primer plano de rostro, plano por encima del hombro, detalle, contrapicado, reacciones.
