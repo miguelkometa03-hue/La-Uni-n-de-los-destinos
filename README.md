@@ -102,7 +102,8 @@ herramientas/       Scripts auxiliares (voces)
 | 76 | El Viento Verde y la Orina de la Salvacion | ✅ | ⏳ | pendiente |
 | 77 | El Globo de Hidrogeno y el Ojo Infrarrojo | ✅ | ⏳ | pendiente |
 | 78 | El Ojo del Fantasma y el Globo Negro | ✅ | ⏳ | pendiente |
-| 79 a 200 | Por escribir | | | |
+| 79 | La Captura de Zarek | ✅ | ⏳ | pendiente |
+| 80 a 200 | Por escribir | | | |
 
 ✅ listo · ⏳ pendiente.
 

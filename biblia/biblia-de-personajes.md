@@ -458,6 +458,10 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 
 - Mes 31, semana 2: Hangar Secreto. Globo H2 con seda de arácnido tejedor y caucho vulcanizado (azufre S); paracaídas parafoil; visión nocturna Gen-0 (tubo 1P25, fotocátodo Ag-Cs, 20.000 V). Suri advierte contra capturar a Zarek («víbora en tu cama»); orden: captura con halotano C2HBrClF3. Despega el equipo: Miguel, Sombra, Piro y 4 Fantasmas en el globo «La Sombra».
 
+## Cap. Lxxix — Continuidad
+
+- Mes 31, día del asalto: Lina recae en el hospital y pide que Miguel traiga vivo a Zarek. Salto desde el globo «La Sombra», aterrizaje en el almacén norte, Kael lee las rondas de los guardias; N2 líquido en la cerradura, espuma de poliuretano bloquea una trampa de garrafas de nitroglicerina. Zarek amenaza con la palanca de un tanque de Cl2; Miguel lo distrae con una duda química (mentira) y Kael lo paraliza con dardo de pez globo. La fábrica queda sellada con espuma; Zarek es capturado vivo.
+
 ## Reglas De Dirección
 
 - Nunca todo plano y desde lejos: alternar primerísimo plano de manos/ objetos, primer plano de rostro, plano por encima del hombro, detalle, contrapicado, reacciones.
