@@ -1,0 +1,1201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>La Unión de los destinos — Cap. VII: El Carbón Mágico y los Vecinos del Humo</title>
+<style>
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0;background:#070a0d;color:#e8eef4;
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  body{padding:10px 10px 34px}
+  .wrap{max-width:860px;margin:0 auto}
+  header{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:8px;flex-wrap:wrap}
+  h1{font-size:14px;letter-spacing:.12em;text-transform:uppercase;margin:0;color:#7fd4c1;font-weight:800}
+  .sub{font-size:11px;color:#7d8c99;letter-spacing:.06em}
+
+  .stage{position:relative;width:100%;aspect-ratio:16/9;background:#000;border-radius:12px;
+    overflow:hidden;border:1px solid #1b2730;box-shadow:0 0 0 1px #0d1418 inset}
+  .stage svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+
+  .chip{position:absolute;font-size:11px;font-weight:800;letter-spacing:.08em;
+    padding:4px 8px;border-radius:6px;background:rgba(4,8,11,.72);border:1px solid rgba(120,170,190,.35);
+    color:#bfe8ff;text-transform:uppercase;backdrop-filter:blur(2px)}
+  #shotChip{top:8px;left:8px}
+  #whoChip{top:8px;right:8px;color:#ffd98a;border-color:rgba(255,200,110,.4)}
+  #whoChip.miguel{color:#8ec5ff;border-color:rgba(90,160,255,.5)}
+  #whoChip.shim{color:#7ff0b6;border-color:rgba(90,240,170,.5)}
+  #whoChip.narr{color:#c9b28a;border-color:rgba(200,170,120,.4)}
+
+  .subtitle{position:absolute;left:0;right:0;bottom:0;padding:10px 14px 14px;
+    background:linear-gradient(to top,rgba(0,0,0,.92),rgba(0,0,0,.55) 70%,transparent);
+    font-size:clamp(14px,4.1vw,21px);line-height:1.28;font-weight:700;text-align:center;
+    color:#fff;text-shadow:0 2px 6px #000;min-height:56px;display:flex;align-items:flex-end;justify-content:center}
+  .subtitle strong{color:#ffe89a}
+  .subtitle em{color:#9fd8ff;font-style:italic}
+
+  .metaline{margin-top:8px;font-size:11.5px;color:#7d8c99;line-height:1.45;word-break:break-word}
+  .metaline b{color:#a9d7e8;font-weight:700}
+  .promptline{margin-top:4px;font-size:11px;color:#5f7484;line-height:1.4;font-style:italic;word-break:break-word}
+
+  .controls{display:flex;gap:8px;margin-top:12px}
+  button{flex:1;padding:13px 8px;border-radius:10px;border:1px solid #22313c;background:#101a21;
+    color:#d8e8f2;font-size:13px;font-weight:800;letter-spacing:.04em;cursor:pointer;transition:.12s}
+  button:active{transform:scale(.97);background:#17252f}
+  #btnPlay{background:#12414a;border-color:#1d6b78;color:#9ff0ff;flex:1.4}
+  #btnPlay.on{background:#4a1f1f;border-color:#8a3a3a;color:#ffb3b3}
+  #btnVoz{margin-top:8px;width:100%;flex:none;background:#1b2a17;border-color:#3a6b34;color:#9df08a}
+  #btnVoz.on{background:#2f6b3a;border-color:#6fe08a;color:#eaffea}
+
+  .bar{height:5px;background:#12202a;border-radius:99px;margin-top:10px;overflow:hidden}
+  .bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#2f8f7a,#7fd4c1);transition:width .3s}
+
+  .biblia{margin-top:22px;border-top:1px solid #16232c;padding-top:14px}
+  .biblia h2{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#7fd4c1;margin:0 0 10px}
+  .refs{display:flex;gap:8px;margin-bottom:10px;flex-wrap:wrap}
+  .ref{flex:1 1 220px;background:#0c1419;border:1px solid #17242d;border-radius:8px;overflow:hidden}
+  .ref svg{display:block;width:100%;height:auto}
+  .ref span{display:block;font-size:10.5px;padding:6px 8px;color:#93a6b3;letter-spacing:.05em}
+  .card{background:#0c1419;border:1px solid #17242d;border-left:3px solid #2a4d86;
+    border-radius:8px;padding:10px 12px;margin-bottom:8px}
+  .card::after{content:"";display:block;clear:both}
+  .card.shim{border-left-color:#2f6b3a}
+  .card.clon{border-left-color:#6a6a6a}
+  .card.madre{border-left-color:#c98a1e}
+  .card.aud{border-left-color:#c0392b}
+  .card.drak{border-left-color:#7a5c3a}
+  .card h3{margin:0 0 5px;font-size:12.5px;letter-spacing:.05em;color:#dff0ff}
+  .card p{margin:0;font-size:11.5px;line-height:1.5;color:#93a6b3}
+  .card p b{color:#cfe3f0}
+  .thumb{float:left;margin:2px 10px 6px 0;border-radius:8px;border:1px solid #1b2730}
+  .nota{font-size:10.5px;color:#7d8c99;margin-top:6px;line-height:1.45;font-style:italic}
+
+  .pulso{animation:pulso 1s infinite}
+  @keyframes pulso{0%,100%{opacity:1}50%{opacity:.35}}
+  .temblor{animation:temblor .28s infinite}
+  @keyframes temblor{0%,100%{transform:translate(0,0)}25%{transform:translate(-1.5px,1px)}75%{transform:translate(1.5px,-1px)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <h1>La Unión de los destinos</h1>
+    <div class="sub">CAP. VII · EL CARBÓN MÁGICO Y LOS VECINOS DEL HUMO · ANIMATIC</div>
+  </header>
+
+  <div class="stage" id="stage">
+    <svg id="svg" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs>
+        <pattern id="rain" width="26" height="60" patternUnits="userSpaceOnUse">
+          <line x1="14" y1="0" x2="8" y2="46" stroke="#cfe3f0" stroke-width="1.6" opacity=".55"/>
+        </pattern>
+        <pattern id="stars" width="90" height="90" patternUnits="userSpaceOnUse">
+          <circle cx="10" cy="20" r="1.4" fill="#fff" opacity=".9"/>
+          <circle cx="55" cy="62" r="1.1" fill="#fff" opacity=".6"/>
+          <circle cx="76" cy="14" r="1.6" fill="#cfe0ff" opacity=".8"/>
+          <circle cx="32" cy="80" r="1" fill="#fff" opacity=".5"/>
+        </pattern>
+        <linearGradient id="irid" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#3fd0b0"/>
+          <stop offset=".5" stop-color="#c77dff"/>
+          <stop offset="1" stop-color="#ff9f1c"/>
+        </linearGradient>
+        <radialGradient id="halo">
+          <stop offset="0" stop-color="#ffe9a3" stop-opacity=".9"/>
+          <stop offset="1" stop-color="#ffe9a3" stop-opacity="0"/>
+        </radialGradient>
+        <radialGradient id="rojo">
+          <stop offset="0" stop-color="#ff2b2b" stop-opacity=".85"/>
+          <stop offset="1" stop-color="#ff2b2b" stop-opacity="0"/>
+        </radialGradient>
+        <radialGradient id="fuego">
+          <stop offset="0" stop-color="#fff0b0" stop-opacity="1"/>
+          <stop offset=".5" stop-color="#ffb84d" stop-opacity=".8"/>
+          <stop offset="1" stop-color="#ff6b1c" stop-opacity="0"/>
+        </radialGradient>
+        <linearGradient id="cieloAmanecer" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#c9b8d8"/>
+          <stop offset=".55" stop-color="#f2c6b0"/>
+          <stop offset="1" stop-color="#f7dca8"/>
+        </linearGradient>
+      </defs>
+      <g id="art"></g>
+    </svg>
+
+    <div class="chip" id="shotChip">PLANO 01</div>
+    <div class="chip" id="whoChip">NARRADOR</div>
+    <div class="subtitle" id="subtitle">Cargando…</div>
+  </div>
+
+  <div class="metaline" id="camline"></div>
+  <div class="promptline" id="promptline"></div>
+
+  <div class="controls">
+    <button id="btnPrev">◀ ANTERIOR</button>
+    <button id="btnPlay">▶ REPRODUCIR</button>
+    <button id="btnNext">SIGUIENTE ▶</button>
+  </div>
+  <button id="btnVoz">🔊 ACTIVAR VOCES</button>
+
+  <div class="bar"><i id="bar"></i></div>
+
+  <section class="biblia">
+    <h2>Biblia de personajes</h2>
+
+    <div class="refs">
+      <div class="ref">
+        <svg viewBox="0 0 320 180">
+          <rect width="320" height="180" fill="#3a2a1a"/>
+          <rect x="14" y="18" width="120" height="100" fill="#7e8e9c" stroke="#4a3a28" stroke-width="4"/>
+          <rect x="26" y="34" width="42" height="70" fill="#e6e2d8" opacity=".8"/>
+          <rect x="78" y="40" width="44" height="64" fill="#ece8de" opacity=".8"/>
+          <rect width="320" height="180" fill="url(#rain)" opacity=".6"/>
+          <circle cx="180" cy="26" r="5" fill="#ffcf7a"/><circle cx="215" cy="34" r="4" fill="#ffcf7a"/>
+          <rect x="130" y="118" width="170" height="12" rx="4" fill="#6b4a2e"/>
+          <rect x="160" y="130" width="8" height="50" fill="#4a3320"/><rect x="270" y="130" width="8" height="50" fill="#4a3320"/>
+          <circle cx="182" cy="78" r="15" fill="#d7a97c"/>
+          <path d="M167 74 q15 -20 30 0 q-6 -14 -15 -14 q-9 0 -15 14z" fill="#1c1713"/>
+          <rect x="164" y="94" width="36" height="34" rx="6" fill="#1e2a3a"/>
+          <rect x="204" y="104" width="22" height="12" rx="3" fill="#111"/><ellipse cx="215" cy="104" rx="11" ry="2.5" fill="#3a2a1a"/>
+          <rect x="250" y="40" width="42" height="120" rx="8" fill="#1b2420"/>
+          <circle cx="271" cy="46" r="13" fill="#d8b08c"/>
+          <path d="M258 42 q13 -18 26 0 q-6 -12 -13 -12 q-7 0 -13 12z" fill="#9a9a9a"/>
+          <path d="M264 58 l7 10 l7 -10 l-4 -3 l-6 0z" fill="#f0f0ec"/>
+          <path d="M266 62 l5 8 l5 -8 l-3 -2 l-4 0z" fill="#0c0c0c"/>
+          <rect x="254" y="146" width="14" height="30" rx="3" fill="#2f6b3a"/>
+          <rect x="272" y="146" width="14" height="30" rx="3" fill="#2f6b3a"/>
+          <ellipse cx="246" cy="122" rx="11" ry="4" fill="#5a4a38"/>
+        </svg>
+        <span>CAP. I — Cafetería de Cundinamarca. Miguel con buzo azul noche; Shimaitín empapado.</span>
+      </div>
+      <div class="ref">
+        <svg viewBox="0 0 320 180">
+          <rect width="320" height="180" fill="#dfe6ec"/>
+          <path d="M0 0 L150 0 L150 180 L0 180 Z" fill="#b9c6d0"/>
+          <path d="M22 30 Q90 20 128 46 L128 140 Q70 150 22 150 Z" fill="#0a1220"/>
+          <circle cx="70" cy="86" r="17" fill="#2f6bd8"/>
+          <path d="M54 78 q16 -9 32 0 q-4 8 -16 8 q-12 0 -16 -8z" fill="#4a9a5e" opacity=".85"/>
+          <path d="M40 40 Q100 34 140 60" stroke="#cfe3f0" stroke-width="3" fill="none" opacity=".7"/>
+          <path d="M120 180 L150 110 L220 110 L200 180 Z" fill="#cfd8df"/>
+          <rect x="160" y="130" width="40" height="18" rx="3" fill="#12303a"/>
+          <circle cx="178" cy="74" r="16" fill="#d7a97c"/>
+          <path d="M162 70 q16 -22 32 0 q-6 -15 -16 -15 q-10 0 -16 15z" fill="#1c1713"/>
+          <path d="M158 98 q20 8 40 0 l10 46 l-62 0z" fill="#1e2a3a"/>
+          <path d="M164 104 q14 -10 28 0" stroke="#33475e" stroke-width="4" fill="none"/>
+          <path d="M162 112 q-16 10 -22 28" stroke="#1e2a3a" stroke-width="10" fill="none" stroke-linecap="round"/>
+          <circle cx="238" cy="62" r="16" fill="#d8b08c"/>
+          <path d="M222 58 q16 -22 32 0 q-6 -15 -16 -15 q-10 0 -16 15z" fill="#9a9a9a"/>
+          <path d="M222 86 q20 8 40 0 l8 46 l-56 0z" fill="#16181a"/>
+          <path d="M226 84 l14 10 l14 -10 l-6 -5 l-16 0z" fill="#f0f0ec"/>
+          <path d="M234 92 l6 7 l6 -7 l-4 -3 l-4 0z" fill="#0c0c0c"/>
+          <path d="M220 104 q-14 14 -16 32" stroke="#16181a" stroke-width="10" fill="none" stroke-linecap="round"/>
+          <circle cx="201" cy="134" r="7" fill="#d8b08c"/>
+          <rect x="260" y="20" width="46" height="34" rx="4" fill="#12303a" stroke="#9fb2bd" stroke-width="2"/>
+          <rect x="264" y="90" width="40" height="26" rx="4" fill="#12303a" stroke="#9fb2bd" stroke-width="2"/>
+        </svg>
+        <span>CAP. II — Interior de la nave. Miguel ante el ventanal; Shimaitín con la mano en su hombro.</span>
+      </div>
+      <div class="ref">
+        <svg viewBox="0 0 320 180">
+          <rect width="320" height="180" fill="#0d1a14"/>
+          <path d="M0 140 Q80 112 160 140 T320 132 L320 180 L0 180 Z" fill="#10241a"/>
+          <g fill="#1c2a20">
+            <path d="M16 180 L10 0 L42 0 L36 180 Z"/>
+            <path d="M278 180 L270 0 L302 0 L296 180 Z"/>
+            <path d="M150 180 L146 0 L168 0 L164 180 Z"/>
+          </g>
+          <g stroke="#8b5cf6" stroke-width="1.8" fill="none" opacity=".7">
+            <path d="M26 158 q6 -20 -2 -40 q6 -20 0 -40"/>
+            <path d="M288 164 q-6 -24 2 -46 q-6 -22 0 -44"/>
+            <path d="M156 150 q4 -22 -2 -44 q4 -20 0 -42"/>
+          </g>
+          <g transform="translate(104,170) scale(0.2)">
+            <path d="M-22 -150 Q-120 -112 -172 -44 Q-132 -62 -62 -112 L-22 -122 Z" fill="#7c8c7c"/>
+            <path d="M-16 -172 L-8 -96 L14 -46 L44 -16 L50 -4 L24 0 L-4 -28 L-32 -88 L-38 -162 Z" fill="#8a9a8a"/>
+            <path d="M-46 -272 Q-12 -288 32 -272 Q54 -222 42 -160 Q22 -140 -10 -140 Q-42 -150 -48 -202 Z" fill="#8a9a8a"/>
+            <path d="M-8 -274 Q-2 -312 16 -322 Q44 -330 76 -320 Q90 -313 82 -302 Q62 -294 34 -292 Q16 -282 8 -262 Z" fill="#8a9a8a"/>
+            <ellipse cx="52" cy="-308" rx="7.5" ry="5" fill="#ffd166"/>
+            <path d="M-14 -286 l10 -26 l10 26 l10 -28 l10 26 l10 -24 l10 22 l8 -14" fill="none" stroke="#c8d0c0" stroke-width="7" stroke-linejoin="round"/>
+          </g>
+          <g transform="translate(214,170) scale(0.19)">
+            <path d="M-22 -150 Q-120 -112 -172 -44 Q-132 -62 -62 -112 L-22 -122 Z" fill="#8a9a8a"/>
+            <path d="M-16 -172 L-8 -96 L14 -46 L44 -16 L50 -4 L24 0 L-4 -28 L-32 -88 L-38 -162 Z" fill="#909f90"/>
+            <path d="M-46 -272 Q-12 -288 32 -272 Q54 -222 42 -160 Q22 -140 -10 -140 Q-42 -150 -48 -202 Z" fill="#909f90"/>
+            <path d="M-8 -274 Q-2 -312 16 -322 Q44 -330 76 -320 Q90 -313 82 -302 Q62 -294 34 -292 Q16 -282 8 -262 Z" fill="#909f90"/>
+            <ellipse cx="52" cy="-308" rx="7.5" ry="5" fill="#ffd166"/>
+            <path d="M-14 -286 l8 -18 l10 18 l8 -20 l10 18 l8 -18 l10 16 l8 -12" fill="none" stroke="#d0d8c8" stroke-width="7" stroke-linejoin="round"/>
+          </g>
+          <g opacity=".8">
+            <ellipse cx="160" cy="122" rx="9" ry="7" fill="#0d1a14"/>
+            <circle cx="156" cy="120" r="2.2" fill="#ffd166"/>
+            <circle cx="164" cy="120" r="2.2" fill="#ffd166"/>
+          </g>
+        </svg>
+        <span>CAP. III–VI — Cuerpos Drake en la selva de Draco. Crestas, ojos laterales amarillos, garras; felino de ojos amarillos acechando.</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>MIGUEL ÁNGEL · azul → Drake gris-verdoso</h3>
+      <svg class="thumb" viewBox="0 0 120 120" width="86" height="86">
+        <rect width="120" height="120" rx="10" fill="#101a22"/>
+        <circle cx="60" cy="52" r="30" fill="#d7a97c"/>
+        <path d="M30 46 q30 -42 60 0 q-10 -26 -30 -26 q-20 0 -30 26z" fill="#1c1713"/>
+        <ellipse cx="48" cy="54" rx="5" ry="3.4" fill="#fff"/><circle cx="49" cy="54.4" r="1.8" fill="#1f2a30"/>
+        <ellipse cx="72" cy="54" rx="5" ry="3.4" fill="#fff"/><circle cx="71" cy="54.4" r="1.8" fill="#1f2a30"/>
+        <path d="M52 70 q8 4 16 0" stroke="#6d4a35" stroke-width="2.2" fill="none"/>
+        <path d="M28 120 q6 -32 32 -36 l0 0 q26 4 32 36z" fill="#1e2a3a"/>
+        <path d="M44 96 q16 10 32 0" stroke="#33475e" stroke-width="4" fill="none"/>
+      </svg>
+      <p><b>14 años</b>, campesino de Cundinamarca. <b>Cabello corto oscuro y desordenado, piel trigueña, ojos oscuros.</b> Buzo con capucha azul noche / gris azulado, jeans azul oscuro, mochila, manos ásperas con tierra bajo las uñas, cicatriz en la barba. Sereno, idealista; busca justicia tras la muerte de su padre. Cámara fija y serena. Voz juvenil, pausada. <b>Nunca sexualizarlo ni romantizarlo.</b> Relación con Shimaitín: estrictamente mentor–discípulo.</p>
+      <p class="nota">Cap. VI: cuerpo Drake gris-verdoso (<b>#7f8f7f</b>), más fornido, con escamas dorsales y crestas cortas hueso (<b>#c8d0c0</b>), ojos laterales amarillos (<b>#ffd166</b>), garras negras, cola contrapeso. Sostiene un cuenco de corteza con bayas moradas; tiene hormigas soldado rojas prendidas en el muslo y sangre azul cobalto. Dibuja el primer mapa en una tablilla de corteza con carbón. Sus crestas bajan al concentrarse y se erizan con ansiedad.</p>
+    </div>
+
+    <div class="card shim">
+      <h3>SHIMAITÍN · verde oscuro / negro · iridiscente → Drake gris claro</h3>
+      <svg class="thumb" viewBox="0 0 120 120" width="86" height="86">
+        <rect width="120" height="120" rx="10" fill="#0f1412"/>
+        <circle cx="60" cy="50" r="29" fill="#d8b08c"/>
+        <path d="M28 46 q14 -34 32 -34 q18 0 32 34 q-8 -14 -16 -18 q-16 8 -32 0 q-8 4 -16 18z" fill="#9a9a9a"/>
+        <path d="M38 62 q22 16 44 0 q-6 12 -22 12 q-16 0 -22 -12z" fill="#8f8f8f" opacity=".55"/>
+        <ellipse cx="49" cy="52" rx="4.6" ry="3" fill="#fff"/><circle cx="49.5" cy="52.3" r="1.7" fill="#1c2226"/>
+        <ellipse cx="71" cy="52" rx="4.6" ry="3" fill="#fff"/><circle cx="70.5" cy="52.3" r="1.7" fill="#1c2226"/>
+        <path d="M53 70 q7 4 14 0" stroke="#5c4030" stroke-width="2" fill="none"/>
+        <path d="M26 120 q8 -30 34 -34 q26 4 34 34z" fill="#16181a"/>
+        <path d="M44 86 l16 12 l16 -12 l-8 -6 l-16 0z" fill="#f0f0ec"/>
+        <path d="M52 88 l8 7 l8 -7 l-4 -4 l-8 0z" fill="#0c0c0c"/>
+      </svg>
+      <p><b>NO es humano.</b> Baltalawiano, clase cefalópoda superior. Forma verdadera: cilindro de carne iridiscente, húmedo y musculoso, corona de tentáculos finos y ágiles, sin ojos, bandas fotosensibles, piel que cambia de color (cromatóforos). Collar traductor → voz sintética plana. <b>No tiene cuerdas vocales.</b><br>
+      Forma terrestre adoptada: científico tipo Einstein, hombre mayor aparente, cabello grisáceo alborotado, barba corta grisácea, traje negro, camisa clara, corbatín negro, gabardina larga oscura, botas pantaneras verdes con barro, sombrero en la mano. Robot biológico manejado desde adentro, como títere: torpe con objetos humanos, rompe sobres de azúcar y tropieza. <b>Su torpeza NO es vejez, es interfaz con un cuerpo ajeno.</b> Voz humana: grave, acelerada en lo técnico. Voz verdadera: sintética, precisa, sin respiración.</p>
+      <p class="nota">Cap. VI: Drake gris claro (<b>#909f90</b>), más delgado y espigado, con <b>crestas más largas y puntiagudas</b> como cuernos hacia atrás, cola muy larga. Se agacha a dibujar el mapa con un palo; resbala al calcular mal los saltos y se abre el muslo contra una roca de sílice. Sus crestas vibran con curiosidad y se aplanan de miedo. Sutura biológica con cuatro cabezas de hormiga soldado.</p>
+    </div>
+
+    <div class="card drak">
+      <h3>LOS DRAKEN · especie dominante de Draco (K-204, Sector Sigma-9)</h3>
+      <p><b>Bípedos de casi dos metros, humanoides escamosos de aspecto dracónico.</b> Piel gris-verdosa correosa tipo rinoceronte, escamas dorsales, <b>crestas de queratina espinosas</b> desde la nuca hasta la cola, hocico alargado, ojos laterales amarillos, <b>manos con tres dedos y dos pulgares</b>, piernas digitígradas potentes para el salto, cola larga como contrapeso. Sangre cobriza y espesa. Sus crestas son su órgano expresivo (planas = concentración o miedo; erizadas = ansiedad o respeto; vibrando = anticipación).</p>
+      <p class="nota"><b>Elementos del valle (Cap. VI):</b> refugio de piedra con techo de paja, árbol colosal de tronco retorcido, flores y follaje púrpura, cordillera de basalto al fondo. <b>Montones de referencia:</b> tierra blanca caliza con cristales verde-azulados (base) y tierra roja de hormiguero con cristales rojos (ácido). <b>Hormigas soldado gigantes</b> rojas con mandíbulas enormes, usadas como grapas quirúrgicas.</p>
+    </div>
+
+    <div class="card clon">
+      <h3>EL CLON DE MIGUEL</h3>
+      <p>Clonación acelerada con transferencia de memoria sináptica hasta cinco minutos antes de la partida. Se queda en la Tierra, cena con la madre y vive la vida de Miguel. <b>PIENSA QUE ES EL ORIGINAL.</b> La historia no vuelve a tratarlo. Nunca presentarlo como copia consciente.</p>
+    </div>
+
+    <div class="card madre">
+      <h3>LA MADRE</h3>
+      <p>Viuda, ya perdió al padre de Miguel. No aparece en escena todavía; es la razón moral de la renuncia.</p>
+    </div>
+
+    <div class="card aud">
+      <h3>LOS AUDITORES</h3>
+      <p>Policía sanitaria de Baltalaw. Sin rostro. Símbolo geométrico dentro de un hexágono perfecto, luz roja y alarma silenciosa. Emitieron la orden de esterilización del universo de Miguel.</p>
+    </div>
+  </section>
+
+</div>
+
+<script>
+/* ============================================================
+   CAP. VII — EL CARBÓN MÁGICO Y LOS VECINOS DEL HUMO
+   ARREGLO EDITABLE DE PLANOS:
+   [quién habla, viñeta, diálogo exacto, tipo de plano/cámara, duración s]
+   ============================================================ */
+const planes = [
+["NARRADOR","sutura_hormigas",`La sutura de hormigas en la pierna de Shimaitín aguantaba bien, aunque el científico se quejaba de que el exoesqueleto de los insectos le picaba. Pero el dolor era irrelevante frente a la necesidad.`,"PLANO DETALLE — muslo de Shimaitín con las cuatro cabezas de hormiga, 100 mm",12],
+["SHIMAITÍN","shim_fogata_boyscout",`Tenemos un fogón eficiente, Miguel. Pero sigue siendo una fogata de boy scout. —Shimaitín trazó una curva de temperatura en el suelo—. La madera arde a unos 600 o 700 grados Celsius. Eso cocina carne, pero no funda piedras.`,"PLANO MEDIO CORTO — Shimaitín dibujando la curva en el suelo, 50 mm",14],
+["SHIMAITÍN","grafica_temperaturas",`El cobre necesita 1085°C. El hierro, más de 1500°C. Con leña, jamás saldremos de la Edad de Piedra.`,"PLANO DETALLE — curva de temperatura trazada en la tierra, 85 mm",7],
+["MIGUEL","miguel_madera_magica",`¿Entonces? —preguntó Miguel, limpiando las cenizas del desayuno—. ¿Buscamos madera mágica?`,"PRIMER PLANO — Miguel con ceniza en las garras, 85 mm",5],
+["SHIMAITÍN","shim_ingenieria_quimica",`No. Hacemos Ingeniería Química. Transformamos la madera en Carbono Puro. —Shimaitín señaló el bosque—. Hoy vamos a fabricar carbón vegetal. Y mientras eso se cocina, vamos a usar tu mapa para ver quién más vive en este barrio.`,"PLANO MEDIO — Shimaitín señalando el bosque, 35 mm",14],
+["NARRADOR","titulo_pirolisis",`Termodinámica Química: La Pirólisis`,"PLANO DETALLE — brasas y carbón sobre fondo oscuro, 100 mm",3],
+["NARRADOR","miguel_cree_ceniza",`Miguel pensaba que hacer carbón era simplemente quemar leña y echarle agua. Shimaitín le corrigió con vehemencia (sus crestas vibraron en un patrón de negación rápida).`,"PLANO MEDIO — Miguel junto a las cenizas, Shimaitín negando con las crestas, 35 mm",10],
+["SHIMAITÍN","shim_sin_oxigeno",`Si quemas la madera al aire libre, se convierte en ceniza blanca. Eso es desperdicio. El carbón se hace cocinando la madera *sin* oxígeno.`,"PRIMER PLANO — rostro de Shimaitín con las crestas vibrando, 85 mm",9],
+["NARRADOR","leccion_pirolisis_a",`**Lección Real:** *La Pirólisis es la descomposición térmica de material orgánico en ausencia de oxígeno. Al calentar la madera sin dejarla arder con llama viva, se expulsan el agua y los gases volátiles (humo),*`,"PLANO DETALLE — tronco calentándose, el vapor escapa, 100 mm",12],
+["NARRADOR","leccion_pirolisis_b",`*dejando atrás el esqueleto de carbono puro: el carbón vegetal. Este combustible arde con mucho más calor y sin humo.*`,"PLANO DETALLE — trozo de carbón negro, 100 mm",8],
+["NARRADOR","hoyo_madera",`Bajo la dirección del científico, Miguel cavó un hoyo profundo en la tierra arcillosa. Llenaron el hoyo con trozos de madera dura y seca.`,"PLANO MEDIO — Miguel cavando, corte del hoyo con la leña, 35 mm",9],
+["NARRADOR","miguel_iba_a_encender",`Miguel iba a encenderlo, pero Shimaitín lo detuvo.`,"PLANO DETALLE — la garra de Shimaitín frena la antorcha, 85 mm",4],
+["SHIMAITÍN","fuego_pequeno_centro",`Solo un fuego pequeño en el centro.`,"PRIMER PLANO — Shimaitín señalando el centro del hoyo, 85 mm",4],
+["NARRADOR","cubren_con_tierra",`Cubrieron todo el montón de madera con hojas verdes y luego con una capa gruesa de tierra húmeda, dejando solo una pequeña chimenea arriba y un agujero abajo.`,"PLANO GENERAL — el montículo cubierto de tierra, con chimenea y agujero, 24 mm",10],
+["MIGUEL","miguel_horno_barro",`Parece un horno de barro —dijo Miguel.`,"PLANO MEDIO CORTO — Miguel frente al montículo, 50 mm",4],
+["SHIMAITÍN","shim_reactor_anaerobico",`Es un reactor anaeróbico —corrigió Shimaitín—. Ahora, encendemos el centro y tapamos casi todo. La madera se «sudará» a sí misma. Mañana, esa pila de tierra será oro negro energético.`,"PLANO MEDIO — Shimaitín junto al montículo humeante, 35 mm",11],
+["NARRADOR","titulo_malaquita",`Geología: La Piedra Verde (Malaquita)`,"PLANO DETALLE — vetas verde turquesa en el basalto, 100 mm",3],
+["NARRADOR","explorar_acantilado",`Mientras el montículo de tierra humeaba lentamente (el proceso de carbonización), aprovecharon para explorar la base del acantilado de basalto, guiados por el mapa que Miguel había iniciado.`,"PLANO GENERAL — los dos Drakes al pie del acantilado de basalto, 24 mm",10],
+["NARRADOR","shim_cojea_busca",`Shimaitín, cojeando pero entusiasta, buscaba colores específicos.`,"PLANO MEDIO — Shimaitín cojeando entre las rocas, 35 mm",4],
+["SHIMAITÍN","codigo_de_colores",`El universo tiene un código de colores, Miguel. El hierro es rojo (óxido). El azufre es amarillo. Pero nosotros buscamos el verde.`,"PLANO DETALLE — tres piedras: roja, amarilla y verde, 85 mm",8],
+["NARRADOR","derrumbe_verde",`Caminaron río arriba hasta una zona de derrumbe. Allí, entre el gris del basalto, brillaban unas piedras con vetas de un verde turquesa intenso.`,"PLANO GENERAL — zona de derrumbe junto al río, piedras verdes brillando, 24 mm",9],
+["SHIMAITÍN","shim_bingo_malaquita",`¡Bingo! —Shimaitín intentó saltar de emoción, pero tropezó y cayó de rodillas—. Malaquita. Carbonato de cobre. Si cocinamos esto con tu carbón, el oxígeno se irá con el carbono y nos dejará cobre metálico líquido.`,"PLANO MEDIO — Shimaitín de rodillas con la piedra verde en alto, 35 mm",13],
+["MIGUEL","miguel_cobre_blando",`¿Cobre? —Miguel recogió una piedra. Era pesada—. Es blando. Mi abuelo tenía cables de cobre. No sirve para lanzas. Se doblan.`,"PRIMER PLANO — Miguel sopesando la piedra de malaquita, 85 mm",8],
+["SHIMAITÍN","shim_padre_del_bronce",`Paciencia, filósofo. El cobre es el padre del bronce. Y el bronce cambió la historia de tu especie. Es el primer paso.`,"PRIMER PLANO — Shimaitín con media sonrisa, 85 mm",8],
+["NARRADOR","titulo_humo_distante",`Antropología: El Humo Distante`,"PLANO DETALLE — columna de humo fina sobre el horizonte, 100 mm",3],
+["NARRADOR","mirador_actualiza_mapa",`Subieron nuevamente a un mirador natural para actualizar el mapa. Miguel estaba dibujando la ubicación de la mina de cobre cuando se detuvo. Entornó sus ojos alienígenas, que captaban mejor el contraste que los humanos.`,"PLANO MEDIO — Miguel dibujando el mapa en la corteza, se detiene, 35 mm",13],
+["MIGUEL","miguel_mira_al_este",`Shimaitín. Mira al Este. Cerca del valle del río grande.`,"PRIMER PLANO — ojo lateral amarillo de Miguel mirando al Este, 100 mm",5],
+["NARRADOR","columnas_de_humo",`A unos diez kilómetros de distancia, finas columnas de humo se alzaban sobre la copa de los árboles. No era humo de incendio forestal (que es gris y extenso). Eran columnas delgadas, rítmicas.`,"GRAN PLANO GENERAL — valle del río con columnas de humo a lo lejos, 18 mm",12],
+["NARRADOR","shim_ajusta_vision",`Shimaitín ajustó su visión.`,"PLANO DETALLE — ojo de Shimaitín enfocando, 100 mm",3],
+["SHIMAITÍN","shim_es_civilizacion",`Combustión controlada. Patrón equidistante. —Sus crestas se pegaron a la espalda—. No son animales. Es una civilización.`,"PRIMER PLANO — Shimaitín con las crestas planas, 85 mm",7],
+["MIGUEL","miguel_auditores",`¿Los Auditores? —preguntó Miguel, sintiendo un nudo en el estómago.`,"PRIMER PLANO — Miguel tenso, 85 mm",5],
+["SHIMAITÍN","shim_son_nativos",`No. Los Auditores no hacen fogatas; usan energía de punto cero. Eso... eso son nativos. Una tribu.`,"PLANO MEDIO CORTO — Shimaitín mirando el humo, 50 mm",7],
+["NARRADOR","clase_sociologia",`Shimaitín aprovechó el momento para dar una clase que Miguel no esperaba. No de física, sino de **Sociología**.`,"PLANO MEDIO — Shimaitín frente a Miguel, el humo al fondo, 35 mm",7],
+["SHIMAITÍN","shim_cuatro_columnas",`Mira el humo, Miguel. Son cuatro columnas separadas. Eso indica una estructura social fragmentada o familiar. No es una gran ciudad. —El científico trazó líneas en el aire—.`,"PLANO MEDIO CORTO — Shimaitín trazando líneas en el aire, 50 mm",10],
+["SHIMAITÍN","numero_de_dunbar",`Número de Dunbar. Los primates humanos solo pueden mantener relaciones estables con unas 150 personas. Si esa tribu sigue la biología estándar, son un clan pequeño. Cazadores-recolectores, probablemente iniciando agricultura básica.`,"PLANO DETALLE — esquema de círculos y personas en el aire, 85 mm",11],
+["MIGUEL","miguel_peligrosos",`¿Son peligrosos? —preguntó Miguel.`,"PRIMER PLANO — Miguel con las crestas erizadas, 85 mm",3],
+["SHIMAITÍN","shim_inteligencia_peligrosa",`Toda especie inteligente es peligrosa, Miguel. La inteligencia es la capacidad de usar herramientas para imponer tu voluntad. Si nos ven, verán a dos extraños con tecnología que no entienden (fuego eficiente, puntas endurecidas).`,"PLANO MEDIO — Shimaitín serio, la lanza de Miguel en primer término, 35 mm",12],
+["MIGUEL","miguel_aliados",`Podrían ser aliados —dijo Miguel, con su idealismo asomando—. Podríamos comerciar. Enseñarles.`,"PRIMER PLANO — Miguel esperanzado, 85 mm",5],
+["SHIMAITÍN","shim_adorar_sacrificar",`O podrían comernos. O adorarnos como dioses y luego sacrificarnos cuando no llueva. —Shimaitín miró a Miguel seriamente—.`,"PRIMER PLANO — Shimaitín mirando fijamente a Miguel, 85 mm",7],
+["SHIMAITÍN","shim_somos_raros",`La Antropología dicta que el choque entre dos culturas de diferente nivel tecnológico casi siempre termina mal para la menos avanzada. Y ahora mismo... nosotros somos los dos tipos raros en el bosque. Ellos son el ejército.`,"PLANO MEDIO — los dos Drakes pequeños frente al humo lejano, 35 mm",13],
+["NARRADOR","leccion_asentamientos_a",`**Lección Real:** *El análisis de asentamientos a distancia (humo, claros en el bosque) permite deducir el nivel tecnológico.*`,"PLANO DETALLE — tres columnas de humo en el horizonte, 85 mm",7],
+["NARRADOR","leccion_asentamientos_b",`*Humo disperso = Nómadas/Cazadores. Humo concentrado y permanente = Agricultura/Sedentarismo. Grandes claros geométricos = Sociedad compleja.*`,"PLANO DETALLE — tres paneles: humo disperso, humo concentrado, claros geométricos, 50 mm",7],
+["NARRADOR","titulo_decision",`La Decisión Estratégica`,"PLANO DETALLE — horizonte con humo al atardecer, 85 mm",3],
+["NARRADOR","miguel_piensa_familia",`Miguel miró el humo lejano. Pensó en su familia en la Tierra. Pensó en la comunidad.`,"PRIMER PLANO — Miguel con la mirada perdida, 85 mm",7],
+["MIGUEL","miguel_decide",`No vamos a ir todavía —decidió Miguel—. No hasta que tengamos algo que ofrecer... o algo con qué defendernos.`,"PLANO MEDIO CORTO — Miguel firme, 50 mm",8],
+["SHIMAITÍN","shim_pragmatismo",`Pragmatismo —aprobó Shimaitín—. Me gusta. Primero el Cobre. Luego, la Diplomacia.`,"PLANO MEDIO CORTO — Shimaitín asintiendo, 50 mm",5],
+["NARRADOR","regreso_cueva_atardecer",`Regresaron a la cueva al atardecer. El montículo de tierra seguía humeando suavemente, cocinando el carbón en su interior. Tenían las piedras verdes de cobre en la mochila. Y tenían una nueva variable en la ecuación: **Vecinos.**`,"GRAN PLANO GENERAL — atardecer, montículo humeante frente a la cueva, 24 mm",13],
+["NARRADOR","miguel_afila_lanza",`Miguel se sentó a afilar su lanza.`,"PLANO DETALLE — Miguel afilando la punta de la lanza junto al fuego, 85 mm",4],
+["MIGUEL","miguel_responsables",`Shimaitín —dijo Miguel—. Si ellos son primitivos y nosotros tenemos tu conocimiento... ¿eso nos hace responsables de ellos? ¿O sus dueños?`,"PRIMER PLANO — Miguel, luz del fogón en el rostro, 85 mm",8],
+["NARRADOR","shim_limpia_garras",`Shimaitín, que estaba limpiando sus garras, se detuvo.`,"PLANO DETALLE — garras de Shimaitín quietas, 100 mm",4],
+["SHIMAITÍN","shim_guia_o_tirano",`Esa es la pregunta que destruyó mi mundo original, Miguel. La línea entre «Guía» y «Tirano» es más delgada que un átomo. Por eso te traje a ti. Para que cuando tengamos el poder sobre todo, tú decidas dónde trazar esa línea, confío en ti.`,"PRIMER PLANO — Shimaitín grave, 85 mm",16],
+["NARRADOR","miguel_juez_fuego",`Miguel miró el fuego. La carga de ser el «Juez» del universo empezaba a pesar más que las piedras de basalto. Pero por ahora, solo importaba una cosa: mañana abrirían el horno de tierra y, si la química no fallaba, entrarían en la Edad de los Metales.`,"PLANO MEDIO — Miguel frente al fuego, la cueva a oscuras, 35 mm",17],
+["NARRADOR","negro",`Continuará...`,"PLANO GENERAL — fundido a negro, 24 mm",3]
+];
+
+/* ============================================================
+   HELPERS DE ARTE — Drakes v2 (estilo imagen Cap. VI), valle, hormigas
+   ============================================================ */
+function drakeV2(x, y, s, flip, fill, crest, eye, mode, longCrest){
+  const tr = flip
+    ? "translate(" + x + "," + y + ") scale(-" + s + "," + s + ")"
+    : "translate(" + x + "," + y + ") scale(" + s + "," + s + ")";
+  const lc = longCrest ? 1.55 : 1.0;
+  let cPath;
+  if (mode === "flat"){
+    cPath = "M-16 -284 l10 -8 l12 6 l10 -8 l12 6 l10 -6 l10 4 l10 -4";
+  } else if (mode === "erect"){
+    cPath = "M-16 -284 l14 -34 l12 34 l14 -38 l12 36 l12 -34 l12 30 l10 -20";
+  } else {
+    cPath = "M-16 -284 l10 -22 l12 22 l10 -24 l12 22 l10 -22 l10 20 l10 -14";
+  }
+  const cop = mode === "flat" ? ".55" : "1";
+  const cw = (mode === "flat" ? 6 : 8) * lc;
+
+  return '<g transform="' + tr + '">' +
+    /* cola larga */
+    '<path d="M-18 -150 Q-140 -110 -210 -30 Q-160 -56 -70 -108 L-24 -124 Z" fill="' + fill + '" opacity=".92"/>' +
+    '<path d="M-18 -160 L-10 -88 L14 -42 L44 -14 L52 -2 L24 4 L-6 -26 L-36 -84 L-42 -156 Z" fill="' + fill + '"/>' +
+    /* torso */
+    '<path d="M-50 -270 Q-16 -292 36 -274 Q62 -220 48 -156 Q26 -132 -12 -134 Q-48 -146 -54 -204 Z" fill="' + fill + '"/>' +
+    /* escamas dorsales */
+    '<g fill="' + fill + '" opacity=".65"><ellipse cx="8" cy="-236" rx="10" ry="7"/><ellipse cx="20" cy="-206" rx="9" ry="6"/><ellipse cx="24" cy="-176" rx="8" ry="6"/></g>' +
+    /* brazo con garras */
+    '<path d="M28 -232 Q64 -206 74 -166 Q60 -152 46 -164 Q30 -194 18 -212 Z" fill="' + fill + '" opacity=".92"/>' +
+    '<path d="M74 -166 l18 -14 l6 9 l-14 14 z M67 -180 l16 -15 l6 9 l-14 15 z" fill="#dcdcc8"/>' +
+    /* cuello y cabeza alargada tipo dragón */
+    '<path d="M-12 -276 Q-4 -318 20 -330 Q54 -340 88 -328 Q108 -320 98 -308 Q78 -298 46 -296 Q22 -284 12 -262 Z" fill="' + fill + '"/>' +
+    '<path d="M88 -328 Q112 -330 128 -320 Q118 -308 96 -308 Z" fill="' + fill + '" opacity=".9"/>' +
+    '<ellipse cx="70" cy="-316" rx="8" ry="5.5" fill="' + eye + '"/>' +
+    '<circle cx="70" cy="-316" r="2.5" fill="#14140f"/>' +
+    '<path d="M112 -320 l8 4 l-8 5" stroke="#f0f0e0" stroke-width="2" fill="none"/>' +
+    /* cresta de la cabeza (larga en Shimaitín) */
+    '<path d="M-6 -296 l' + (-16*lc) + ' -' + (48*lc) + ' l' + (12*lc) + ' ' + (40*lc) + ' l' + (14*lc) + ' -' + (46*lc) + ' l' + (10*lc) + ' ' + (42*lc) + '" fill="none" stroke="' + crest + '" stroke-width="' + (9*lc) + '" stroke-linejoin="round" stroke-linecap="round"/>' +
+    /* cresta dorsal */
+    '<path d="' + cPath + '" fill="none" stroke="' + crest + '" stroke-width="' + cw + '" stroke-linejoin="round" stroke-linecap="round" opacity="' + cop + '"/>' +
+    /* pierna digitígrada */
+    '<path d="M-22 -88 L-12 -36 L16 -14 L42 -4 L48 6 L20 10 L-10 -14 L-42 -60 L-46 -88 Z" fill="' + fill + '" opacity=".92"/>' +
+    '<g fill="#dcdcc8"><path d="M20 10 l18 4 l-2 7 l-18 -4 z"/><path d="M40 8 l18 2 l-2 7 l-18 -2 z"/></g>' +
+    '</g>';
+}
+
+function caraDrakeV2(fill, crest, eyes, shout, longCrest){
+  const lc = longCrest ? 1.5 : 1.0;
+  const mouth = shout
+    ? '<path d="M-56 66 q56 44 112 0 q-56 20 -112 0z" fill="#3a1a1a"/>'
+    : '<path d="M-46 62 q46 18 92 0" stroke="#4a5a4a" stroke-width="8" fill="none"/>';
+  return '<g transform="translate(400,250)">' +
+    '<circle r="160" fill="' + fill + '"/>' +
+    '<path d="M-150 -50 q150 -120 300 0 q-40 -64 -150 -64 q-110 0 -150 64z" fill="' + fill + '" opacity=".6"/>' +
+    '<g fill="' + fill + '" opacity=".5"><ellipse cx="-70" cy="-100" rx="22" ry="14"/><ellipse cx="0" cy="-116" rx="24" ry="14"/><ellipse cx="72" cy="-98" rx="22" ry="14"/></g>' +
+    '<ellipse cx="-66" cy="-18" rx="24" ry="15" fill="' + eyes + '"/><circle cx="-66" cy="-18" r="7" fill="#14140f"/>' +
+    '<ellipse cx="66" cy="-18" rx="24" ry="15" fill="' + eyes + '"/><circle cx="66" cy="-18" r="7" fill="#14140f"/>' +
+    mouth +
+    '<g stroke="' + crest + '" stroke-width="' + (10*lc) + '" fill="none" stroke-linecap="round">' +
+      '<path d="M-96 -120 l-' + (18*lc) + ' -' + (56*lc) + '"/><path d="M-48 -138 l-' + (8*lc) + ' -' + (60*lc) + '"/>' +
+      '<path d="M0 -144 l0 -' + (62*lc) + '"/>' +
+      '<path d="M48 -138 l' + (8*lc) + ' -' + (60*lc) + '"/><path d="M96 -120 l' + (18*lc) + ' -' + (56*lc) + '"/>' +
+    '</g>' +
+    '</g>';
+}
+
+function valleBase(noche){
+  const cielo = noche
+    ? '<rect width="800" height="450" fill="#04070d"/><rect width="800" height="450" fill="url(#stars)"/>'
+    : '<rect width="800" height="230" fill="url(#cieloAmanecer)"/>';
+  let s = cielo +
+    /* montañas lejanas */
+    '<g fill="#6b7a8a" opacity=".75">' +
+      '<polygon points="0,230 120,90 200,160 280,60 360,170 440,80 540,190 640,70 740,160 800,110 800,230"/>' +
+    '</g>' +
+    '<g fill="#46566a" opacity=".85">' +
+      '<polygon points="0,230 90,140 180,200 260,120 340,210 460,130 580,220 700,140 800,200 800,230"/>' +
+    '</g>' +
+    /* piso de valle */
+    '<rect y="220" width="800" height="230" fill="#3d5a3a"/>' +
+    '<path d="M0 300 Q200 270 400 300 T800 286 L800 450 L0 450 Z" fill="#324d30"/>' +
+    '<path d="M0 370 Q200 344 400 370 T800 356 L800 450 L0 450 Z" fill="#284026"/>' +
+    /* árbol colosal */
+    '<g fill="#3a3328">' +
+      '<path d="M600 320 Q590 200 610 120 L650 120 Q670 200 660 320 Z"/>' +
+      '<path d="M610 120 Q570 90 520 96 Q580 110 604 136 Z"/>' +
+      '<path d="M650 120 Q690 88 742 96 Q684 110 656 136 Z"/>' +
+    '</g>' +
+    '<g fill="#2f5a34" opacity=".9">' +
+      '<ellipse cx="560" cy="86" rx="70" ry="34"/><ellipse cx="640" cy="60" rx="90" ry="40"/><ellipse cx="720" cy="92" rx="66" ry="30"/>' +
+    '</g>' +
+    /* refugio de piedra con techo de paja */
+    '<g>' +
+      '<path d="M40 330 L40 250 Q100 220 160 250 L160 330 Z" fill="#5a5f66"/>' +
+      '<path d="M28 252 Q100 190 172 252 Q100 230 28 252 Z" fill="#c9a35a"/>' +
+      '<path d="M38 252 l16 24 M62 240 l14 30 M90 232 l12 34 M118 234 l12 32 M144 242 l12 28" stroke="#9a7a3a" stroke-width="4"/>' +
+      '<path d="M84 330 L84 282 Q100 268 116 282 L116 330 Z" fill="#1a1a1a"/>' +
+      '<circle cx="100" cy="308" r="10" fill="#ffb84d" opacity=".75"/>' +
+    '</g>' +
+    /* flores púrpuras */
+    '<g fill="#8b5cf6" opacity=".8">' +
+      '<ellipse cx="210" cy="352" rx="16" ry="8"/><ellipse cx="250" cy="372" rx="14" ry="7"/>' +
+      '<ellipse cx="470" cy="346" rx="18" ry="9"/><ellipse cx="520" cy="376" rx="14" ry="7"/>' +
+      '<ellipse cx="700" cy="356" rx="16" ry="8"/>' +
+    '</g>' +
+    '<g fill="#5a8a4a" opacity=".8">' +
+      '<path d="M200 360 q10 -26 22 -30 q4 22 -8 34 z"/><path d="M460 354 q10 -26 22 -30 q4 22 -8 34 z"/>' +
+      '<path d="M690 364 q10 -26 22 -30 q4 22 -8 34 z"/>' +
+    '</g>';
+  return s;
+}
+
+function montonPolvo(x, y, tipo){
+  const base = tipo === "azul" ? "#e8eef2" : "#c26a4a";
+  const cristal = tipo === "azul" ? "#2f9a8a" : "#e02020";
+  const cristal2 = tipo === "azul" ? "#5ae0c8" : "#ff6b6b";
+  return '<g transform="translate(' + x + ',' + y + ')">' +
+    '<path d="M-70 20 Q-50 -46 0 -56 Q50 -46 70 20 Q30 34 -30 34 Z" fill="' + base + '"/>' +
+    '<g fill="' + cristal + '">' +
+      '<circle cx="-34" cy="-14" r="8"/><circle cx="-8" cy="-30" r="7"/><circle cx="22" cy="-22" r="8"/>' +
+      '<circle cx="44" cy="-6" r="6"/><circle cx="-48" cy="2" r="6"/><circle cx="4" cy="-2" r="7"/>' +
+    '</g>' +
+    '<g fill="' + cristal2 + '" opacity=".8">' +
+      '<circle cx="-36" cy="-18" r="3"/><circle cx="-10" cy="-34" r="3"/><circle cx="20" cy="-26" r="3"/>' +
+    '</g>' +
+    '</g>';
+}
+
+function hormiga(x, y, s, flip){
+  const tr = flip
+    ? "translate(" + x + "," + y + ") scale(-" + s + "," + s + ")"
+    : "translate(" + x + "," + y + ") scale(" + s + "," + s + ")";
+  return '<g transform="' + tr + '">' +
+    /* tórax y abdomen */
+    '<ellipse cx="0" cy="0" rx="26" ry="15" fill="#8a2a1a"/>' +
+    '<ellipse cx="42" cy="2" rx="34" ry="19" fill="#6e1f12"/>' +
+    '<path d="M28 -12 q14 -8 28 0" stroke="#b03a22" stroke-width="4" fill="none"/>' +
+    /* cabeza enorme con mandíbulas */
+    '<circle cx="-30" cy="-4" r="20" fill="#a33320"/>' +
+    '<path d="M-46 -12 Q-86 -32 -102 -14 Q-78 -8 -48 0 Z" fill="#3a120c"/>' +
+    '<path d="M-46 6 Q-86 26 -102 10 Q-78 2 -48 -4 Z" fill="#3a120c"/>' +
+    '<circle cx="-38" cy="-14" r="4" fill="#ffd166"/>' +
+    /* patas */
+    '<g stroke="#5a1a10" stroke-width="5" stroke-linecap="round" fill="none">' +
+      '<path d="M-10 10 L-24 34"/><path d="M6 12 L2 38"/><path d="M24 10 L34 34"/>' +
+      '<path d="M-8 -10 L-22 -30"/><path d="M10 -12 L14 -34"/><path d="M26 -8 L38 -26"/>' +
+    '</g>' +
+    '</g>';
+}
+
+function cortezaMapa(x, y, s){
+  return '<g transform="translate(' + x + ',' + y + ') scale(' + s + ')">' +
+    '<path d="M-150 40 Q-160 -30 -120 -50 Q-40 -70 60 -56 Q150 -44 160 10 Q164 50 120 60 Q40 78 -60 68 Q-140 62 -150 40 Z" fill="#b08a5a" stroke="#7a5c38" stroke-width="4"/>' +
+    '<g stroke="#3a2a18" stroke-width="4" fill="none" opacity=".85">' +
+      '<path d="M-100 30 Q-30 10 40 24"/><path d="M-70 -10 Q0 -30 70 -14"/>' +
+      '<path d="M-90 44 L-40 4 L-10 36 L30 -8 L80 20"/>' +
+      '<circle cx="-40" cy="4" r="5"/><circle cx="-10" cy="36" r="5"/><circle cx="30" cy="-8" r="5"/>' +
+      '<path d="M60 34 L100 14"/><path d="M-110 -24 L-80 -34"/>' +
+    '</g>' +
+    '<text x="0" y="-64" font-size="16" text-anchor="middle" fill="#f0e0c0" font-family="monospace">MAPA · RÍO E · HONGOS S · BASALTO N</text>' +
+    '</g>';
+}
+
+function fogonAdobe(fuego){
+  let s = '<g stroke="#4a3a28" stroke-width="2" fill="#6b5a44">' +
+    '<path d="M280 430 L280 340 L320 340 L320 430 Z"/>' +
+    '<path d="M280 410 L420 410 L420 430 L280 430 Z"/>' +
+    '<path d="M420 430 L420 370 L460 370 L460 430 Z"/>' +
+    '<path d="M320 340 L460 340 L460 360 L320 360 Z"/>' +
+    '<rect x="300" y="310" width="140" height="26" rx="6" fill="#8a7558"/>' +
+    '<path d="M340 310 L400 250 L450 310 Z" fill="#7a6648" opacity=".85"/>' +
+    '</g>' +
+    /* capa de adobe con pajitas */
+    '<g stroke="#c9a35a" stroke-width="2.4" fill="none" opacity=".85">' +
+      '<path d="M286 344 l10 -12 M296 360 l12 -14 M306 380 l10 -14 M316 400 l10 -12"/>' +
+      '<path d="M428 376 l10 -12 M438 396 l10 -12 M448 416 l8 -12"/>' +
+    '</g>' +
+    '<path d="M278 342 Q340 316 462 342" stroke="#a98a5a" stroke-width="6" fill="none" opacity=".8"/>';
+  if (fuego){
+    s += '<g class="pulso">' +
+      '<circle cx="370" cy="380" r="110" fill="url(#fuego)" opacity=".55"/>' +
+      '<path d="M350 400 q-18 -46 10 -80 q26 34 10 80 z" fill="#ffb84d"/>' +
+      '<path d="M386 400 q-14 -38 8 -66 q22 28 8 66 z" fill="#fff0b0" opacity=".9"/>' +
+      '</g>';
+  }
+  return s;
+}
+
+function cuevaBase(){
+  return '<rect width="800" height="450" fill="#14181d"/>' +
+    '<path d="M0 450 L0 90 Q140 30 400 60 Q660 30 800 90 L800 450 Z" fill="#1c2229"/>' +
+    '<path d="M60 450 L60 120 Q220 70 400 96 Q580 70 740 120 L740 450 Z" fill="#12161b"/>' +
+    '<g stroke="#2a3038" stroke-width="2" fill="none" opacity=".6">' +
+      '<path d="M120 200 L240 240 L360 210"/><path d="M440 210 L560 240 L680 200"/>' +
+    '</g>' +
+    '<path d="M0 450 L800 450 L800 410 Q400 380 0 410 Z" fill="#22282e"/>';
+}
+
+/* ============================================================
+   ARTE — viñetas pobres a propósito (SVG / emojis grandes)
+   ============================================================ */
+/* ============================================================
+   HELPERS NUEVOS — Cap. VII (carbón, malaquita, humo lejano)
+   ============================================================ */
+const MG = (x,y,s,f,m) => drakeV2(x,y,s,f,"#7f8f7f","#c8d0c0","#ffd166",m||"flat",false);
+const SH = (x,y,s,f,m) => drakeV2(x,y,s,f,"#909f90","#d0d8c8","#ffd166",m||"flat",true);
+const cM = shout => caraDrakeV2("#7f8f7f","#c8d0c0","#ffd166",shout,false);
+const cS = shout => caraDrakeV2("#909f90","#d0d8c8","#ffd166",shout,true);
+const cap = (t,y,c) => '<text x="400" y="'+(y||48)+'" font-size="18" text-anchor="middle" fill="'+(c||"#2a1a12")+'">'+t+'</text>';
+const fondo = c => '<rect width="800" height="450" fill="'+c+'"/>';
+const tituloEscena = (t,bg) => fondo(bg||"#10161c") + '<text x="400" y="236" font-size="28" text-anchor="middle" fill="#cfe3f0" font-family="monospace" letter-spacing="2">'+t+'</text>';
+
+function columnasHumo(xs, y0, alto, col){
+  let s = '';
+  xs.forEach((x,i) => {
+    const h = alto + (i%2)*14;
+    s += '<path d="M'+x+' '+y0+' q-10 -'+(h*0.3)+' 4 -'+(h*0.55)+' q14 -'+(h*0.25)+' -2 -'+(h*0.45)+'" stroke="'+(col||"#d8d4cc")+'" stroke-width="'+(6+i%2*2)+'" fill="none" stroke-linecap="round" opacity=".7"/>';
+  });
+  return s;
+}
+
+function hoyoCorte(est, llama){
+  let s = fondo("#6a5a46") +
+    '<rect width="800" height="170" fill="url(#cieloAmanecer)"/>' +
+    '<rect y="170" width="800" height="280" fill="#7a6248"/>' +
+    '<path d="M0 170 L800 170 L800 190 L0 190 Z" fill="#4a3a28"/>' +
+    '<path d="M180 180 L620 180 L560 400 L240 400 Z" fill="#3a2c1e"/>';
+  if (est >= 1){
+    const logs = [[250,350,-8],[340,372,6],[430,350,-4],[520,372,8],[290,310,10],[390,326,-10],[480,310,6],[350,280,-6],[440,270,8]];
+    logs.forEach(l => { s += '<rect x="'+(l[0]-44)+'" y="'+l[1]+'" width="96" height="22" rx="8" fill="#8a6a42" stroke="#4a3320" stroke-width="3" transform="rotate('+l[2]+' '+l[0]+' '+(l[1]+11)+')"/>'; });
+  }
+  if (est === 2){
+    s += '<path d="M160 190 Q400 60 640 190 L620 210 L180 210 Z" fill="#6a5238"/>' +
+         '<path d="M200 190 Q400 90 600 190" stroke="#3f7a3a" stroke-width="14" fill="none" opacity=".85"/>' +
+         '<rect x="384" y="84" width="32" height="40" rx="6" fill="#4a3a28"/>' +
+         '<ellipse cx="400" cy="206" rx="30" ry="12" fill="#14100c"/>' +
+         '<path d="M400 80 q-14 -30 8 -52 q22 -22 0 -50" stroke="#cfcfc8" stroke-width="8" fill="none" opacity=".55"/>';
+  }
+  if (llama) s += '<g class="pulso"><circle cx="400" cy="330" r="56" fill="url(#fuego)" opacity=".8"/><path d="M386 350 q-12 -32 6 -56 q20 24 6 56z" fill="#ffb84d"/></g>';
+  return s;
+}
+
+function monticulo(humo){
+  let s = valleBase(false) +
+    '<path d="M250 400 Q270 290 400 270 Q530 290 550 400 Z" fill="#6a5238"/>' +
+    '<path d="M280 380 Q400 300 520 380" stroke="#3f7a3a" stroke-width="12" fill="none" opacity=".8"/>' +
+    '<rect x="386" y="256" width="28" height="26" rx="5" fill="#4a3a28"/>' +
+    '<ellipse cx="300" cy="396" rx="16" ry="9" fill="#14100c"/>';
+  if (humo) s += '<g class="pulso"><path d="M400 252 q-16 -34 8 -60 q24 -26 0 -60 q-14 -22 6 -50" stroke="#e6e2da" stroke-width="10" fill="none" opacity=".6"/></g>';
+  return s;
+}
+
+function malaq(x, y, s){
+  return '<g transform="translate('+x+','+y+') scale('+s+')">' +
+    '<path d="M-90 0 L-70 -60 L-10 -90 L60 -70 L96 -10 L70 40 L-40 50 Z" fill="#4a5058" stroke="#2a2f35" stroke-width="4"/>' +
+    '<path d="M-60 -10 Q-20 -40 20 -20 Q50 -4 70 -30" stroke="#2fe0b8" stroke-width="12" fill="none" stroke-linecap="round"/>' +
+    '<path d="M-50 20 Q-10 4 30 24" stroke="#1fb897" stroke-width="9" fill="none" stroke-linecap="round"/>' +
+    '<path d="M-20 -60 Q10 -50 30 -66" stroke="#7ff5d6" stroke-width="6" fill="none" stroke-linecap="round" opacity=".9"/>' +
+    '</g>';
+}
+
+function acantilado(){
+  return '<rect width="800" height="450" fill="#2a323a"/>' +
+    '<rect width="800" height="190" fill="url(#cieloAmanecer)" opacity=".85"/>' +
+    '<g fill="#4a525c" stroke="#2a2f35" stroke-width="3">' +
+      '<path d="M0 450 L0 90 L90 70 L90 450 Z"/><path d="M90 450 L90 70 L180 96 L180 450 Z"/>' +
+      '<path d="M180 450 L180 96 L270 60 L270 450 Z"/><path d="M270 450 L270 60 L360 84 L360 450 Z"/>' +
+      '<path d="M360 450 L360 84 L450 56 L450 450 Z"/><path d="M450 450 L450 56 L540 80 L540 450 Z"/>' +
+    '</g>' +
+    '<path d="M0 410 Q200 380 400 410 T800 400 L800 450 L0 450 Z" fill="#324d30"/>';
+}
+
+function figurasTribu(){
+  return '<g fill="#1a1410" opacity=".9">' +
+    '<circle cx="210" cy="300" r="10"/><path d="M198 312 h24 l6 50 h-36 z"/>' +
+    '<circle cx="260" cy="306" r="9"/><path d="M249 316 h22 l5 46 h-32 z"/>' +
+    '<circle cx="300" cy="298" r="10"/><path d="M288 310 h24 l6 52 h-36 z"/>' +
+    '</g>';
+}
+
+const ART = {
+
+sutura_hormigas: cuevaBase() + fogonAdobe(true) +
+  SH(560, 440, 0.9, false, "flat") +
+  '<g fill="#8a2a1a" stroke="#3a120c" stroke-width="2"><circle cx="520" cy="352" r="9"/><circle cx="538" cy="364" r="9"/><circle cx="552" cy="378" r="9"/><circle cx="564" cy="392" r="9"/></g>' +
+  cap("la sutura de hormigas aguanta · pica, pero aguanta", 44, "#cfe3f0"),
+
+shim_fogata_boyscout: fondo("#2a2218") + fogonAdobe(true) +
+  SH(560, 440, 0.8, true, "erect") +
+  '<path d="M90 400 Q180 330 300 300" stroke="#e6d8b0" stroke-width="5" fill="none" stroke-dasharray="10 8"/>' +
+  cap("“una fogata de boy scout”", 46, "#ffe9a3"),
+
+grafica_temperaturas: fondo("#1a2028") +
+  '<g stroke="#8fa8bb" stroke-width="3"><path d="M120 380 H700"/><path d="M120 380 V80"/></g>' +
+  '<rect x="170" y="260" width="90" height="120" fill="#8a6a42"/><text x="215" y="250" font-size="16" text-anchor="middle" fill="#ffe9a3">madera 650°C</text>' +
+  '<rect x="340" y="190" width="90" height="190" fill="#d98a3a"/><text x="385" y="180" font-size="16" text-anchor="middle" fill="#ffe9a3">cobre 1085°C</text>' +
+  '<rect x="510" y="110" width="90" height="270" fill="#c0392b"/><text x="555" y="100" font-size="16" text-anchor="middle" fill="#ffe9a3">hierro 1500°C</text>' +
+  cap("con leña, jamás saldremos de la Edad de Piedra", 62, "#9fd8ff"),
+
+miguel_madera_magica: fondo("#2a3a2e") + cM(false) +
+  '<g fill="#cfcfc8" opacity=".6"><ellipse cx="120" cy="380" rx="40" ry="14"/><ellipse cx="680" cy="390" rx="46" ry="14"/></g>' +
+  cap("“¿Buscamos madera mágica?”", 62, "#9fd8ff"),
+
+shim_ingenieria_quimica: valleBase(false) +
+  SH(430, 440, 0.86, false, "erect") +
+  '<path d="M520 250 L640 210" stroke="#e6d8b0" stroke-width="5"/>' +
+  cap("ingeniería química: la madera se vuelve carbono puro", 46),
+
+titulo_pirolisis: tituloEscena("TERMODINÁMICA QUÍMICA: LA PIRÓLISIS", "#1a1210") +
+  '<g fill="#ff8a3a" opacity=".8"><circle cx="140" cy="360" r="8"/><circle cx="200" cy="380" r="6"/><circle cx="640" cy="372" r="7"/></g>',
+
+miguel_cree_ceniza: valleBase(false) + fogonAdobe(false) +
+  MG(200, 440, 0.7, false, "flat") + SH(640, 440, 0.7, true, "erect") +
+  '<ellipse cx="370" cy="420" rx="60" ry="10" fill="#e8e4dc" opacity=".8"/>' +
+  cap("quemar leña y echarle agua... no", 44),
+
+shim_sin_oxigeno: fondo("#1c1614") + cS(true) +
+  cap("“cocinando la madera sin oxígeno”", 62, "#9fd8ff"),
+
+leccion_pirolisis_a: fondo("#1a1612") +
+  '<rect x="260" y="230" width="280" height="64" rx="14" fill="#8a6a42" stroke="#4a3320" stroke-width="4"/>' +
+  '<g stroke="#e8e4dc" stroke-width="7" fill="none" opacity=".7" stroke-linecap="round"><path d="M320 220 q-14 -36 8 -64"/><path d="M400 220 q-14 -36 8 -64"/><path d="M480 220 q-14 -36 8 -64"/></g>' +
+  '<path d="M220 340 H580" stroke="#ff8a3a" stroke-width="10" stroke-dasharray="14 8"/>' +
+  cap("agua y gases volátiles escapan · sin llama viva", 60, "#ffe9a3"),
+
+leccion_pirolisis_b: fondo("#12100e") +
+  '<rect x="260" y="230" width="280" height="64" rx="14" fill="#1a1a1c" stroke="#3a3a40" stroke-width="4"/>' +
+  '<g fill="#2e2e34"><circle cx="330" cy="262" r="9"/><circle cx="400" cy="256" r="8"/><circle cx="470" cy="264" r="9"/></g>' +
+  '<path d="M240 330 H560" stroke="#ff8a3a" stroke-width="6" opacity=".7"/>' +
+  cap("el esqueleto de carbono: carbón vegetal", 60, "#ffe9a3"),
+
+hoyo_madera: hoyoCorte(1,false) +
+  MG(140, 190, 0.5, false, "flat") +
+  cap("un hoyo profundo, lleno de madera dura y seca", 62, "#2a1a12"),
+
+miguel_iba_a_encender: fondo("#2a2218") +
+  '<g transform="translate(260,240) rotate(-20)"><rect x="0" y="0" width="200" height="16" rx="6" fill="#6a4a2a"/><path d="M200 8 q24 -30 6 -56 q-26 22 -6 56z" fill="#ffb84d" class="pulso"/></g>' +
+  '<path d="M520 200 l60 30 l-8 12 l-70 -20 z" fill="#909f90"/><path d="M572 232 l26 8 l-4 10 l-28 -4 z" fill="#14140f"/>' +
+  cap("“alto ahí”: la garra de Shimaitín frena la antorcha", 62, "#9fd8ff"),
+
+fuego_pequeno_centro: hoyoCorte(1,true) +
+  SH(690, 440, 0.6, true, "erect") +
+  cap("“solo un fuego pequeño en el centro”", 62, "#2a1a12"),
+
+cubren_con_tierra: monticulo(false) + MG(150, 440, 0.55, false, "flat") + SH(670, 440, 0.55, true, "flat") +
+  cap("chimenea arriba · agujero abajo", 46),
+
+miguel_horno_barro: monticulo(false) + MG(180, 440, 0.8, false, "flat") +
+  cap("“parece un horno de barro”", 46),
+
+shim_reactor_anaerobico: monticulo(true) + SH(190, 440, 0.8, false, "erect") +
+  cap("reactor anaeróbico · mañana: oro negro energético", 46),
+
+titulo_malaquita: tituloEscena("GEOLOGÍA: LA PIEDRA VERDE (MALAQUITA)", "#101a18") + malaq(400, 340, 0.8),
+
+explorar_acantilado: acantilado() +
+  MG(250, 440, 0.55, false, "flat") + SH(340, 440, 0.5, false, "flat") +
+  cap("el mapa guía hacia la base del acantilado de basalto", 44, "#cfe3f0"),
+
+shim_cojea_busca: acantilado() + '<g class="temblor">' + SH(440, 440, 0.9, false, "erect") + '</g>' +
+  cap("cojeando pero entusiasta: busca colores", 44, "#cfe3f0"),
+
+codigo_de_colores: fondo("#1a2028") +
+  '<circle cx="230" cy="230" r="70" fill="#b0402a"/><text x="230" y="350" font-size="18" text-anchor="middle" fill="#ffe9a3">hierro = rojo</text>' +
+  '<circle cx="400" cy="230" r="70" fill="#d8c030"/><text x="400" y="350" font-size="18" text-anchor="middle" fill="#ffe9a3">azufre = amarillo</text>' +
+  '<circle cx="570" cy="230" r="70" fill="#2fe0b8"/><text x="570" y="350" font-size="18" text-anchor="middle" fill="#ffe9a3">nosotros: el verde</text>' +
+  cap("el universo tiene un código de colores", 60, "#9fd8ff"),
+
+derrumbe_verde: acantilado() +
+  '<path d="M0 450 L0 330 Q200 300 400 340 T800 320 L800 450 Z" fill="#3a4048"/>' +
+  malaq(220, 380, 0.5) + malaq(420, 400, 0.7) + malaq(600, 372, 0.45) +
+  '<path d="M0 420 Q200 400 400 420 T800 414" stroke="#5aa8ff" stroke-width="10" fill="none" opacity=".6"/>' +
+  cap("zona de derrumbe río arriba · vetas verde turquesa", 44, "#cfe3f0"),
+
+shim_bingo_malaquita: acantilado() +
+  '<g transform="translate(400,440) rotate(-8)">' + SH(0, 0, 0.8, false, "erect") + '</g>' +
+  malaq(560, 250, 0.7) +
+  cap("“¡Bingo! Malaquita: carbonato de cobre”", 44, "#ffe9a3"),
+
+miguel_cobre_blando: fondo("#2a3a2e") + cM(false) + malaq(640, 360, 0.5) +
+  cap("“es blando... no sirve para lanzas”", 62, "#9fd8ff"),
+
+shim_padre_del_bronce: fondo("#1c1614") + cS(false) +
+  cap("“el cobre es el padre del bronce”", 62, "#9fd8ff"),
+
+titulo_humo_distante: tituloEscena("ANTROPOLOGÍA: EL HUMO DISTANTE", "#1a1a22") +
+  columnasHumo([300,400,500], 400, 120, "#8a8a92"),
+
+mirador_actualiza_mapa: valleBase(false) +
+  '<polygon points="0,450 120,330 260,450" fill="#2a323a"/>' +
+  cortezaMapa(330, 290, 0.9) + MG(130, 440, 0.62, false, "flat") +
+  cap("actualizando el mapa: la mina de cobre", 46),
+
+miguel_mira_al_este: fondo("#1f2e24") +
+  '<ellipse cx="400" cy="230" rx="170" ry="120" fill="#7f8f7f"/>' +
+  '<ellipse cx="470" cy="226" rx="46" ry="30" fill="#ffd166"/><circle cx="470" cy="226" r="14" fill="#14140f"/>' +
+  '<path d="M560 226 L760 226" stroke="#ffe9a3" stroke-width="3" stroke-dasharray="8 8"/>' +
+  cap("“mira al Este”", 62, "#9fd8ff"),
+
+columnas_de_humo: valleBase(false) +
+  '<path d="M0 260 Q200 230 400 260 T800 250 L800 300 L0 300 Z" fill="#2f5a34" opacity=".9"/>' +
+  columnasHumo([300,360,440,500], 262, 120, "#e0dcd2") +
+  cap("cuatro columnas delgadas y rítmicas · diez kilómetros", 46),
+
+shim_ajusta_vision: fondo("#14181d") +
+  '<ellipse cx="400" cy="225" rx="170" ry="100" fill="#909f90"/>' +
+  '<ellipse cx="400" cy="225" rx="52" ry="34" fill="#ffd166"/><circle cx="400" cy="225" r="18" fill="#14140f"/>' +
+  '<g stroke="#4fe0c0" stroke-width="2" fill="none" opacity=".7"><circle cx="400" cy="225" r="70"/><circle cx="400" cy="225" r="92"/></g>' +
+  cap("ajustando la visión", 62, "#9fd8ff"),
+
+shim_es_civilizacion: fondo("#1c1614") + caraDrakeV2("#909f90","#d0d8c8","#ffd166",false,true).replace(/stroke-width="9"/g,'stroke-width="9"') +
+  cap("“no son animales: es una civilización”", 62, "#9fd8ff"),
+
+miguel_auditores: fondo("#1a1620") + cM(false) +
+  '<polygon points="400,40 440,62 440,108 400,130 360,108 360,62" fill="none" stroke="#c0392b" stroke-width="4" opacity=".6"/>' +
+  cap("“¿Los Auditores?”", 62, "#9fd8ff"),
+
+shim_son_nativos: valleBase(false) + SH(300, 440, 0.8, false, "flat") +
+  columnasHumo([560,620,680], 250, 100, "#e0dcd2") +
+  cap("“eso son nativos. Una tribu.”", 46),
+
+clase_sociologia: valleBase(false) + SH(220, 440, 0.8, false, "erect") + MG(560, 440, 0.7, true, "flat") +
+  columnasHumo([400,440], 240, 80, "#e0dcd2") +
+  cap("clase inesperada: sociología", 46),
+
+shim_cuatro_columnas: fondo("#1c2430") +
+  columnasHumo([260,340,420,500], 380, 200, "#cfcfc8") +
+  SH(660, 440, 0.7, true, "erect") +
+  '<g stroke="#4fe0c0" stroke-width="3" fill="none" opacity=".8"><path d="M230 120 L520 140"/><path d="M230 160 L520 110"/></g>' +
+  cap("cuatro columnas separadas · estructura familiar", 46, "#cfe3f0"),
+
+numero_de_dunbar: fondo("#141c26") +
+  '<circle cx="400" cy="230" r="150" fill="none" stroke="#4fe0c0" stroke-width="3" opacity=".7"/>' +
+  '<g fill="#cfe3f0" opacity=".85">' + (function(){ let s=''; for(let i=0;i<60;i++){ const a=i*2.4, r=18+Math.sqrt(i)*17; s+='<circle cx="'+(400+r*Math.cos(a)).toFixed(1)+'" cy="'+(230+r*Math.sin(a)).toFixed(1)+'" r="5"/>'; } return s; })() + '</g>' +
+  '<text x="400" y="52" font-size="30" text-anchor="middle" fill="#ffe9a3" font-family="monospace">≈ 150</text>' +
+  cap("número de Dunbar", 62, "#9fd8ff"),
+
+miguel_peligrosos: fondo("#2a3a2e") + caraDrakeV2("#7f8f7f","#c8d0c0","#ffd166",false,false) +
+  cap("“¿Son peligrosos?”", 62, "#9fd8ff"),
+
+shim_inteligencia_peligrosa: fondo("#1a1e24") + SH(250, 440, 0.78, false, "flat") +
+  '<path d="M520 420 L640 120" stroke="#8a6a42" stroke-width="8"/><polygon points="640,120 628,160 652,156" fill="#c8d0c0"/>' +
+  figurasTribu().replace(/translate/g,'translate') +
+  cap("toda especie inteligente es peligrosa", 46, "#cfe3f0"),
+
+miguel_aliados: fondo("#2a3a2e") + caraDrakeV2("#7f8f7f","#c8d0c0","#ffd166",false,false) +
+  '<circle cx="640" cy="90" r="40" fill="url(#halo)"/>' +
+  cap("“podrían ser aliados... podríamos comerciar”", 62, "#9fd8ff"),
+
+shim_adorar_sacrificar: fondo("#1c1614") + cS(false) +
+  '<g fill="#8b1a1a" opacity=".5"><circle cx="120" cy="90" r="40"/><circle cx="690" cy="110" r="30"/></g>' +
+  cap("“o adorarnos como dioses y luego sacrificarnos”", 62, "#9fd8ff"),
+
+shim_somos_raros: valleBase(false) + MG(150, 440, 0.4, false, "flat") + SH(220, 440, 0.38, false, "flat") +
+  columnasHumo([480,540,600,660], 250, 110, "#e0dcd2") + figurasTribu() +
+  cap("dos tipos raros en el bosque · ellos son el ejército", 46),
+
+leccion_asentamientos_a: valleBase(false) + columnasHumo([260,400,540], 262, 110, "#e0dcd2") +
+  cap("humo, claros en el bosque: el nivel tecnológico", 46),
+
+leccion_asentamientos_b: fondo("#141c26") +
+  '<g stroke="#cfe3f0" stroke-width="2" fill="none"><rect x="50" y="90" width="210" height="260"/><rect x="295" y="90" width="210" height="260"/><rect x="540" y="90" width="210" height="260"/></g>' +
+  columnasHumo([110,160,210], 330, 90, "#8a8a92") +
+  '<path d="M400 340 q-10 -60 6 -120 q16 -50 -4 -100" stroke="#e0dcd2" stroke-width="14" fill="none" opacity=".75"/>' +
+  '<g fill="#3d6a46" stroke="#cfe3f0" stroke-width="2"><rect x="570" y="130" width="70" height="70"/><rect x="650" y="130" width="70" height="70"/><rect x="570" y="215" width="70" height="70"/><rect x="650" y="215" width="70" height="70"/></g>' +
+  '<g font-size="15" text-anchor="middle" fill="#ffe9a3"><text x="155" y="378">nómadas</text><text x="400" y="378">agricultura</text><text x="645" y="378">sociedad compleja</text></g>',
+
+titulo_decision: tituloEscena("LA DECISIÓN ESTRATÉGICA", "#1a1418") +
+  columnasHumo([300,400,500], 400, 100, "#6a6a72"),
+
+miguel_piensa_familia: fondo("#1a2234") + caraDrakeV2("#7f8f7f","#c8d0c0","#ffd166",false,false) +
+  '<circle cx="680" cy="80" r="26" fill="#3a7bd8"/><circle cx="672" cy="74" r="10" fill="#4aa85a" opacity=".8"/>' +
+  cap("pensó en su familia en la Tierra", 62, "#9fd8ff"),
+
+miguel_decide: fondo("#2a3a2e") + caraDrakeV2("#7f8f7f","#c8d0c0","#ffd166",false,false) +
+  cap("“no vamos a ir todavía”", 62, "#9fd8ff"),
+
+shim_pragmatismo: fondo("#1c1614") + cS(false) +
+  cap("“primero el cobre. Luego, la diplomacia”", 62, "#9fd8ff"),
+
+regreso_cueva_atardecer: '<rect width="800" height="230" fill="#e08a50"/>' +
+  '<rect y="150" width="800" height="100" fill="#f2b07a" opacity=".6"/>' +
+  '<polygon points="0,230 110,120 220,200 340,110 460,210 580,130 700,200 800,150 800,230" fill="#46566a" opacity=".9"/>' +
+  '<rect y="220" width="800" height="230" fill="#3d5a3a"/>' +
+  '<path d="M20 380 L20 270 Q120 220 220 270 L220 380 Z" fill="#14181d"/>' +
+  '<path d="M440 400 Q460 330 540 320 Q620 330 640 400 Z" fill="#6a5238"/>' +
+  '<path d="M540 318 q-12 -30 8 -52 q20 -22 0 -50" stroke="#cfcfc8" stroke-width="8" fill="none" opacity=".55"/>' +
+  MG(330, 440, 0.4, false, "flat") + SH(380, 440, 0.38, false, "flat") +
+  cap("al atardecer: el carbón se cocina · y hay vecinos", 46, "#2a1a12"),
+
+miguel_afila_lanza: cuevaBase() + fogonAdobe(true) + MG(600, 440, 0.8, true, "flat") +
+  '<path d="M440 360 L610 330" stroke="#8a6a42" stroke-width="8"/><polygon points="610,330 650,320 618,346" fill="#c8d0c0"/>' +
+  cap("Miguel afila su lanza junto al fuego", 44, "#cfe3f0"),
+
+miguel_responsables: fondo("#1a1612") + caraDrakeV2("#7f8f7f","#c8d0c0","#ffd166",false,false) +
+  '<ellipse cx="120" cy="300" rx="90" ry="140" fill="url(#fuego)" opacity=".35"/>' +
+  cap("“¿responsables de ellos? ¿O sus dueños?”", 62, "#9fd8ff"),
+
+shim_limpia_garras: fondo("#14181d") +
+  '<path d="M240 340 Q330 200 420 240 L450 300 Q380 360 240 340 Z" fill="#909f90"/>' +
+  '<g fill="#14140f"><path d="M420 240 l60 -34 l8 14 l-52 40z"/><path d="M432 266 l66 -18 l6 14 l-62 28z"/><path d="M432 292 l62 4 l-2 14 l-60 -2z"/></g>' +
+  cap("se detiene: sus garras quietas", 62, "#9fd8ff"),
+
+shim_guia_o_tirano: fondo("#1c1614") + cS(false) +
+  '<ellipse cx="680" cy="300" rx="90" ry="130" fill="url(#fuego)" opacity=".3"/>' +
+  cap("“entre Guía y Tirano hay menos que un átomo”", 62, "#9fd8ff"),
+
+miguel_juez_fuego: cuevaBase() + fogonAdobe(true) + MG(620, 440, 0.8, true, "flat") +
+  '<g fill="#3a4048" opacity=".7"><polygon points="60,450 120,340 190,450"/><polygon points="150,450 220,370 280,450"/></g>' +
+  cap("mañana abrirán el horno de tierra · Edad de los Metales", 44, "#cfe3f0"),
+
+negro: '<rect width="800" height="450" fill="#000"/>' +
+  '<text x="400" y="240" font-size="46" text-anchor="middle" fill="#8fa8bb" letter-spacing="6">CONTINUARÁ...</text>'
+};
+
+/* ============================================================
+   MOTOR DEL ANIMATIC
+   ============================================================ */
+/* ============================================================
+   MOTOR DEL ANIMATIC
+   ============================================================ */
+const $ = id => document.getElementById(id);
+const artG = $("art"), shotChip = $("shotChip"), whoChip = $("whoChip"),
+      subtitle = $("subtitle"), camline = $("camline"), promptline = $("promptline"),
+      bar = $("bar"), btnPlay = $("btnPlay"), btnVoz = $("btnVoz");
+
+let idx = 0, playing = false, voicesOn = false, timer = null, timer2 = null,
+    speakingNow = false, pendingAdvance = false;
+
+/* --- limpieza de caracteres matemáticos para TTS --- */
+function deUnicode(s){
+  let out = "";
+  for (const ch of s){
+    const cp = ch.codePointAt(0);
+    if (cp >= 0x1D5D4 && cp <= 0x1D5ED) out += String.fromCharCode(65 + cp - 0x1D5D4);
+    else if (cp >= 0x1D5EE && cp <= 0x1D607) out += String.fromCharCode(97 + cp - 0x1D5EE);
+    else if (cp >= 0x1D608 && cp <= 0x1D621) out += String.fromCharCode(65 + cp - 0x1D608);
+    else if (cp >= 0x1D622 && cp <= 0x1D63B) out += String.fromCharCode(97 + cp - 0x1D622);
+    else if (cp >= 0x1D63C && cp <= 0x1D655) out += String.fromCharCode(65 + cp - 0x1D63C);
+    else if (cp >= 0x1D656 && cp <= 0x1D66F) out += String.fromCharCode(97 + cp - 0x1D656);
+    else if (cp >= 0x1D7CE && cp <= 0x1D7D7) out += String.fromCharCode(48 + cp - 0x1D7CE);
+    else if (cp >= 0x1D7EC && cp <= 0x1D7F5) out += String.fromCharCode(48 + cp - 0x1D7EC);
+    else out += ch;
+  }
+  return out;
+}
+
+function fmt(t){
+  return t.replace(/\*\*(.+?)\*\*/g,"<strong>$1</strong>")
+          .replace(/\*(.+?)\*/g,"<em>$1</em>");
+}
+function limpio(t){
+  return deUnicode(t).replace(/\*\*/g,"").replace(/\*/g,"")
+          .replace(/[«»]/g,"").trim();
+}
+
+function paletaPara(q){
+  if (q === "MIGUEL") return "Drake gris-verdoso (#7f8f7f), escamas dorsales, crestas cortas hueso (#c8d0c0), ojos laterales amarillos (#ffd166), garras negras; sangre azul cobalto";
+  if (q === "SHIMAITÍN") return "Drake gris más claro (#909f90), complexión delgada, crestas largas y puntiagudas hueso, ojos amarillos; sangre cobriza";
+  return "valle de selva violeta y verde al amanecer, montañas grises, cueva de basalto con fogón ámbar, montículo de carbonización, malaquita verde turquesa, columnas de humo lejanas";
+}
+
+function promptIA(p){
+  const [quien, vin, , plano, dur] = p;
+  return "Prompt IA futuro: " + plano + ". Personaje: " + quien +
+         ". Acción/viñeta: " + vin + ". Paleta: " + paletaPara(quien) +
+         ". Estilo animatic 2D, líneas simples, sin texto en pantalla. Duración " + dur + "s.";
+}
+
+function render(){
+  const p = planes[idx];
+  const [quien, vin, dialogo, plano, dur] = p;
+
+  artG.innerHTML = ART[vin] || ART.negro;
+
+  shotChip.textContent = "PLANO " + String(idx + 1).padStart(2, "0") + " · " + vin;
+  whoChip.textContent = quien;
+  whoChip.className = "chip " + (quien === "MIGUEL" ? "miguel" : quien === "SHIMAITÍN" ? "shim" : "narr");
+
+  subtitle.innerHTML = '<span>' + fmt(dialogo) + '</span>';
+
+  camline.innerHTML = "<b>Cámara/lente:</b> " + plano + " &nbsp;·&nbsp; <b>Duración:</b> " + dur + "s";
+  promptline.textContent = promptIA(p);
+
+  bar.style.width = ((idx) / (planes.length - 1) * 100) + "%";
+}
+
+/* --- voces --- */
+let vozES = null;
+function cargarVoces(){
+  if (!("speechSynthesis" in window)) return;
+  const vs = speechSynthesis.getVoices() || [];
+  const es = vs.filter(v => /^es/i.test(v.lang || ""));
+  vozES = es.find(v => /es-(ES|MX|CO|US|AR)/i.test(v.lang)) || es[0] || null;
+}
+if ("speechSynthesis" in window){
+  cargarVoces();
+  speechSynthesis.onvoiceschanged = cargarVoces;
+}
+
+function hablar(texto, quien){
+  if (!("speechSynthesis" in window)) return;
+  try { speechSynthesis.cancel(); } catch(e){}
+  const u = new SpeechSynthesisUtterance(limpio(texto));
+  u.lang = vozES ? vozES.lang : "es-ES";
+  if (vozES) u.voice = vozES;
+  if (quien === "MIGUEL"){ u.rate = 0.92; u.pitch = 0.82; }
+  else if (quien === "SHIMAITÍN"){ u.rate = 1.1; u.pitch = 0.55; }
+  else { u.rate = 0.96; u.pitch = 0.9; }
+  speakingNow = true;
+  u.onend = () => {
+    speakingNow = false;
+    if (pendingAdvance){ pendingAdvance = false; clearTimeout(timer2); siguiente(); }
+  };
+  u.onerror = () => { speakingNow = false; };
+  try { speechSynthesis.speak(u); } catch(e){ speakingNow = false; }
+}
+
+/* --- reproducción --- */
+function programar(){
+  clearTimeout(timer); clearTimeout(timer2);
+  const dur = planes[idx][4];
+  timer = setTimeout(() => {
+    if (!playing) return;
+    if (speakingNow){
+      pendingAdvance = true;
+      timer2 = setTimeout(() => {
+        if (pendingAdvance){
+          pendingAdvance = false; speakingNow = false;
+          try { speechSynthesis.cancel(); } catch(e){}
+          siguiente();
+        }
+      }, 9000);
+    } else {
+      siguiente();
+    }
+  }, dur * 1000);
+}
+
+function lanzarPlano(){
+  render();
+  clearTimeout(timer); clearTimeout(timer2);
+  pendingAdvance = false;
+  if (voicesOn) hablar(planes[idx][2], planes[idx][0]);
+  else speakingNow = false;
+  if (playing) programar();
+}
+
+function siguiente(){
+  idx = (idx + 1) % planes.length;
+  lanzarPlano();
+}
+function anterior(){
+  idx = (idx - 1 + planes.length) % planes.length;
+  lanzarPlano();
+}
+
+btnPlay.addEventListener("click", () => {
+  playing = !playing;
+  btnPlay.textContent = playing ? "⏸ PAUSAR" : "▶ REPRODUCIR";
+  btnPlay.classList.toggle("on", playing);
+  if (playing){
+    if (voicesOn) hablar(planes[idx][2], planes[idx][0]);
+    programar();
+  } else {
+    clearTimeout(timer); clearTimeout(timer2);
+    pendingAdvance = false; speakingNow = false;
+    try { speechSynthesis.cancel(); } catch(e){}
+  }
+});
+
+btnVoz.addEventListener("click", () => {
+  voicesOn = !voicesOn;
+  btnVoz.classList.toggle("on", voicesOn);
+  btnVoz.textContent = voicesOn ? "🔊 VOCES ACTIVADAS" : "🔇 ACTIVAR VOCES";
+  if (!voicesOn){
+    try { speechSynthesis.cancel(); } catch(e){}
+    speakingNow = false; pendingAdvance = false;
+    if (playing) programar();
+  } else {
+    cargarVoces();
+    hablar(planes[idx][2], planes[idx][0]);
+    if (playing) programar();
+  }
+});
+
+$("btnPrev").addEventListener("click", anterior);
+$("btnNext").addEventListener("click", siguiente);
+
+document.addEventListener("keydown", e => {
+  if (e.code === "Space"){ e.preventDefault(); btnPlay.click(); }
+  if (e.code === "ArrowRight") siguiente();
+  if (e.code === "ArrowLeft") anterior();
+});
+
+/* arranque */
+lanzarPlano();
+
+/* ============================================================
+   LISTA DE VERIFICACIÓN DE CONSISTENCIA — NO CAMBIAR NUNCA
+
+   MIGUEL ÁNGEL
+   - 14 años, SIEMPRE. Campesino de Cundinamarca, Colombia.
+   - Forma humana: cabello corto oscuro y desordenado, piel trigueña,
+     ojos oscuros, buzo con capucha azul noche / gris azulado, jeans
+     azul oscuro, mochila, manos ásperas con tierra bajo las uñas,
+     cicatriz en la barba.
+   - Sereno, idealista. Cámara fija y serena.
+   - Color de identidad: AZUL.
+   - Voz guía: juvenil, pausada (en cuerpo Drake: gutural, profunda).
+   - NUNCA sexualizarlo ni romantizarlo.
+   - Relación con Shimaitín: estrictamente MENTOR–DISCÍPULO.
+   - Cap. III–VI: cuerpo Drake gris-verdoso (#7f8f7f), más fornido,
+     escamas dorsales, crestas cortas hueso (#c8d0c0), ojos laterales
+     amarillos (#ffd166), garras negras, cola contrapeso,
+     branquias laterales. Sangre azul cobalto en las hormigas del muslo.
+   - Cap. VI: sostiene cuenco de corteza con bayas moradas; dibuja el
+     primer mapa en corteza con carbón; usa hormigas soldado como
+     sutura biológica. “Ojo y paso”, sabiduría de campo.
+
+   SHIMAITÍN
+   - NO es humano. Baltalawiano, clase cefalópoda superior.
+   - Forma verdadera: cilindro de carne iridiscente, húmedo, musculoso.
+   - Corona de tentáculos finos y ágiles. SIN ojos: bandas fotosensibles.
+   - Piel que cambia de color (cromatóforos) para comunicarse.
+   - Collar traductor: convierte color en VOZ SINTÉTICA PLANA.
+   - NO tiene cuerdas vocales. Nunca mover la boca al hablar en forma real.
+   - Forma terrestre: científico tipo Einstein, hombre mayor aparente,
+     cabello grisáceo alborotado (húmedo en Cap. I), barba corta grisácea,
+     traje negro, camisa blanca, corbatín negro,
+     gabardina larga oscura (mojada en la cafetería, Cap. I),
+     sin gabardina en la nave (Cap. II),
+     botas pantaneras verdes con barro, sombrero marrón oscuro en la mano.
+   - Robot biológico manejado desde adentro, como títere: torpe con
+     objetos humanos, rompe sobres de azúcar, tropieza.
+   - SU TORPEZA NO ES VEJEZ: es interfaz con un cuerpo ajeno.
+   - Color de identidad: VERDE OSCURO / NEGRO (e iridiscente).
+   - Voz humana: grave, acelerada en lo técnico.
+   - Voz verdadera: sintética, precisa, SIN respiración.
+   - Forma humana: leve temblor nervioso. Forma real: movimiento fluido.
+   - Cap. VI: Drake gris claro (#909f90), delgado, crestas largas y
+     puntiagudas como cuernos hacia atrás, cola muy larga.
+     Sangre cobriza. Resbala al calcular mal los saltos; se abre el muslo
+     contra roca de sílice; queda “pálido (o gris claro)”; su pierna es
+     suturada con cuatro cabezas de hormiga soldado.
+
+   LOS DRAKEN
+   - Especie dominante de Draco (K-204, Sector Sigma-9).
+   - Bípedos humanoides escamosos de casi dos metros, aspecto dracónico:
+     hocico alargado, escamas dorsales, crestas de queratina espinosas
+     de la nuca a la cola, ojos laterales amarillos, garras negras,
+     piernas digitígradas, cola larga contrapeso, sangre cobriza.
+   - Crestas: planas = concentración o miedo; erizadas = ansiedad o
+     respeto; vibrando = curiosidad / anticipación.
+   - Cap. VI añade: refugio de piedra con techo de paja; árbol colosal;
+     flores y follaje púrpura; montones de tierra blanca caliza con
+     cristales verde-azulados (base) y tierra roja de hormiguero con
+     cristales rojos (ácido); hormigas soldado gigantes rojas.
+
+   EL CLON DE MIGUEL
+   - Clonación acelerada + transferencia de memoria sináptica hasta 5 min antes.
+   - Se queda en la Tierra, cena con la madre, vive la vida de Miguel.
+   - PIENSA QUE ES EL ORIGINAL.
+   - La historia NO vuelve a tratarlo.
+   - NUNCA presentarlo como copia consciente ni como "otro Miguel".
+
+   LA MADRE
+   - Viuda, ya perdió al padre de Miguel.
+   - NO aparece en escena todavía; es la razón moral de la renuncia.
+
+   LOS AUDITORES
+   - Policía sanitaria de Baltalaw. SIN rostro.
+   - Símbolo geométrico dentro de un HEXÁGONO PERFECTO, luz roja,
+     alarma silenciosa.
+   - Emitieron la orden de esterilización del universo de Miguel.
+
+   MUNDO
+   - Cafetería de pueblo en Cundinamarca: ventana grande con lluvia, bombillos
+     cálidos, madera, chimenea. El libro "Reflexiones sobre la vida y la muerte"
+     queda abandonado sobre la mesa al final del capítulo I.
+   - Nave invisible por metamateriales que curvan la luz (refracción negativa).
+   - Interior caótico: cables sueltos, pizarras con fórmulas.
+   - Propulsión: no mueve la nave a través del espacio, mueve el espacio
+     alrededor. Pozo de gravedad al frente, caída libre perpetua, sin fuerza G.
+   - Planeta Tesoro = Sucursal 42 = "El pequeño Baltalaw": Esfera de Dyson
+     incompleta, anillos concéntricos de metal y luz alrededor de una estrella
+     enana blanca, paneles tamaño continente, ciudades flotantes.
+   - Baltalaw: entropía derrotada, sin hambre, todo se sintetiza, crean átomos
+     a voluntad. Sin arte ni lucha. Tampoco hay sufrimiento.
+   - Origen del universo: Máquina BRIAT, fusión de quarks energéticos,
+     error de una décima de decimal en la expansión del plasma → "derrame
+     químico" = Big Bang. Creó los protones, no programó el dolor ni el amor.
+     La biología es un efecto secundario no deseado.
+   - Frase semilla: "Usted hizo la casa, pero alguien más la habitó.
+     Usted es el albañil. Dios es el habitante."
+   - Misión: esconderse en un planeta virgen fuera de los mapas, crear una
+     civilización desde cero que combine química perfecta con resistencia
+     biológica, y llevarla al Nivel 1 de la Escala Kardashov sin autodestruirse,
+     para que los Auditores perdonen el experimento y no borren el universo.
+   - Meta filosófica: demostrar que la biología puede alcanzar la
+     "Libertad Absoluta".
+   - Final del capítulo II: Miguel entra en una cápsula para transferir su
+     mente a un cuerpo alienígena. "Trata de no vomitar; la primera vez
+     marea un poco."
+   - Draco (Cap. III–VI): selva de Categoría 5, dos lunas; acantilados de
+     basalto columnar; cueva seca; pino de hidrocarburo; hongos azules
+     paralizantes (bloqueadores de canales de sodio); río rápido; valle
+     de flores púrpuras; roca de sílice; hormigas soldado gigantes;
+     cordillera de basalto para triangular posición.
+
+   PALETA GLOBAL
+   - Miguel: azul noche; en Drake, gris-verdoso.
+   - Shimaitín: negro/verde oscuro e iridiscente; en Drake, gris claro.
+   - Cafetería: ámbar/madera. Exterior: gris azulado de lluvia.
+   - Espacio: negro. Alarma: roja. Cueva: basalto gris oscuro + fogón ámbar.
+   - Veneno/sangre de reptiles: azul cobalto (#3a7bd8 / #5aa8ff).
+   - Valle Cap. VI: cielo amanecer rosado-lila, selva violeta y verde,
+     montañas grises, polvos blanco/rojo con cristales verde-azul y rojo.
+
+   CAP. VII — CONTINUIDAD
+   - Shimaitín (Drake gris claro) cojea: muslo suturado con 4 cabezas de
+     hormiga soldado. Miguel (Drake gris-verdoso) afila su lanza.
+   - Carbón vegetal por pirólisis: hoyo con madera dura, fuego pequeño
+     al centro, hojas verdes + tierra húmeda, chimenea arriba, agujero abajo.
+   - Malaquita (carbonato de cobre): vetas verde turquesa en basalto
+     río arriba; la mina se anota en el mapa de corteza.
+   - Humo lejano al Este (10 km): cuatro columnas delgadas y rítmicas =
+     tribu nativa (clan pequeño). Los Auditores NO usan fogatas.
+   - Decisión de Miguel: no contactar todavía. Primero cobre, luego
+     diplomacia. Pregunta final: ¿Guía o Tirano?
+
+   REGLAS DE DIRECCIÓN
+   - Nunca todo plano y desde lejos: alternar primerísimo plano de manos/
+     objetos, primer plano de rostro, plano por encima del hombro, detalle,
+     contrapicado, reacciones.
+   - Gran plano general SOLO para revelar escala (nave, Dyson, Big Bang,
+     cordillera, cima con océano de selva, noche en la cueva).
+   - Diálogos largos: divididos en dos planos, NUNCA recortados.
+   ============================================================ */
+</script>
+</body>
+</html>

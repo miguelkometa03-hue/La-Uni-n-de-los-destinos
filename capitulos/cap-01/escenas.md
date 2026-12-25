@@ -1,0 +1,44 @@
+# Capítulo 1: La muerte, un fallo biológico
+
+Descripción de escenas, plano por plano. 38 planos · duración estimada 3 min 41 s (la real depende de las voces).
+
+| Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
+|---:|---|---|---|---:|---|
+| 01 | NARRADOR | `lluvia_calle` | GRAN PLANO GENERAL — exterior lluvioso, 24 mm | 6 | La lluvia en Cundinamarca no perdona; cala a través de la ruana y se mete en los huesos. En la pequeña cafetería del pueblo, el olor a café recién colado era el único refugio contra el gris del exterior. |
+| 02 | NARRADOR | `miguel_leyendo` | PLANO MEDIO — mesa de rincón, 35 mm | 7 | Miguel Ángel, de catorce años, estaba sentado en una mesa de rincón. Sus manos, ásperas por el trabajo en el campo y con tierra negra aún bajo las uñas, sostenían con delicadeza un libro viejo y manoseado: “Reflexiones sobre la vida y la muerte”*. |
+| 03 | NARRADOR | `libro_manos` | PRIMERÍSIMO PLANO — manos y libro, 100 mm | 7 | No leía rápido. Saboreaba cada frase, buscando en ellas una respuesta que el azadón y la tierra no le habían dado tras la muerte de su padre. Buscaba justicia. Buscaba entender por qué la gente buena se puede igual que la mala. |
+| 04 | NARRADOR | `campanilla` | PLANO DETALLE — campanilla sobre la puerta, 85 mm | 3 | La campanilla de la puerta sonó con un repiqueteo nervioso. |
+| 05 | NARRADOR | `shim_entra` | PLANO MEDIO — entrada de Shimaitín, 35 mm | 8 | Entro un hombre. Era una visión discordante, {como sin sentido}. Llevaba un traje de etiqueta que parecía robado de una ópera, empapado, combinado con unas botas pantaneras llenas de barro fresco, tenía el cabello alborotado, como si acabara de medir los dedos en un enchufe, y miraba el menú de la pared con la intensidad de quien descifra un código nuclear. |
+| 06 | NARRADOR | `shim_paralizado` | PLANO MEDIO CORTO — Shimaitín paralizado, 50 mm | 5 | Luego miró a todos lados con movimientos espasmódicos, como un pájaro atrapado en una habitación, sin saber cómo pedir, cómo sentarse o cómo existir en ese espacio. |
+| 07 | NARRADOR | `gente_desconfia` | PLANO GENERAL — reacciones de secundarios, 35 mm | 4 | La gente lo miraba con desconfianza, Miguel, en cambio, vio soledad. |
+| 08 | NARRADOR | `shim_gotea` | PLANO DETALLE — gotas en el piso, 85 mm | 4 | El hombre quedó paralizado en el medio del local, goteando agua sobre el piso de baldosa. |
+| 09 | NARRADOR | `miguel_cierra_libro` | PLANO MEDIO CORTO — Miguel cierra el libro, 50 mm | 4 | Miguel cerró su libro, susspiró y alzó la voz, tranquila y serena. |
+| 10 | MIGUEL | `miguel_invita` | PRIMER PLANO — rostro de Miguel, 85 mm | 5 | Siéntase, señor. Tómese un tinto para el frío. Yo invito. |
+| 11 | NARRADOR | `shim_gira` | PLANO MEDIO — Shimaitín se sienta, 35 mm | 6 | El extraño giró la cabeza bruscamente hacia él. Sus ojos tenían una intensidad eléctrica, casi maníaca. Se acercó a la mesa de Miguel y se dejó caer en la silla de madera con la gracia de un saco de papas. |
+| 12 | SHIMAITÍN | `shim_sentado` | PLANO MEDIO CORTO — 50 mm, leve temblor | 7 | Gracias —dijo el extraño, su voz acelerada—. Mi termorregulacion esta fallando. La humedad relativa de este valle es ineficiente. Soy Shimaitin. |
+| 13 | MIGUEL | `miguel_ofrece` | PLANO MEDIO — Miguel empuja la taza, 35 mm | 5 | Miguel —respondió el chico, empujando su propia taza intacta hacia el extraño—. Beba. Le calentará. |
+| 14 | NARRADOR | `shim_bebe` | PLANO MEDIO CORTO — Shimaitín bebe, 50 mm | 5 | Shimaitín tomó la taza con ambas manos, temblando, y bebió un sorbo ruidoso. Sus ojos se clavaron inmediatamente en el libro sobre la mesa. |
+| 15 | SHIMAITÍN | `shim_mira_libro` | PLANO MEDIO CORTO — 50 mm, mirada al libro | 8 | "Reflexiones sobre la vida y la muerte" —leyó Shimaitín con un tono que oscilaba entre la curiosidad y el desdén—. ¿Por que pierdes tiempo procesando datos subjetivos sobre el cese de funciones biologicas? |
+| 16 | MIGUEL | `miguel_explica` | PRIMER PLANO — rostro de Miguel, 85 mm | 9 | Porque busca la verdad, señor. Mi papá trabajó toda su vida, fue honesto y murió gritando de dolor. Si no hay un sentido, una justicia detrás de eso... entonces solo somos carne que sufre. Este libro busca la razón. |
+| 17 | SHIMAITÍN | `shim_azucar` | PLANO DETALLE — sobre de azúcar estalla, 100 mm | 8 | La razon... —Shimaitín soltó una risa seca y nerviosa. Intentó tomar un sobre de azúcar de la mesa. Sus dedos aplicaron demasiada fuerza y el sobre estalló, esparciendo el polvo blanco sobre la madera—. ¡Maldicion! La fisica de estos envases es absurda. |
+| 18 | NARRADOR | `miguel_limpia` | PLANO MEDIO — Miguel limpia, 35 mm | 4 | Miguel miró el derrame de azúcar, luego a Shimaitín, y con calma limpió la mesa con una servilleta. |
+| 19 | MIGUEL | `miguel_maña` | PRIMER PLANO — 85 mm | 3 | Tiene fuerza, pero no tiene maña —dijo Miguel suavemente. |
+| 20 | NARRADOR | `shim_mira_servilleta` | PLANO DETALLE — ojos de Shimaitín, 85 mm | 3 | Shimaitín se quedó mirando la servilleta. |
+| 21 | SHIMAITÍN | `shim_justicia` | PLANO MEDIO CORTO — 50 mm | 7 | Tu buscas justicia, Miguel. Buscas ideales. Valores. —Shimaitín se inclinó hacia adelante, manchando sus codos de azúcar—. Pero ese libro solo te da consuelo. No te da herramientas. |
+| 22 | SHIMAITÍN | `shim_herramientas` | PLANO MEDIO CORTO — 50 mm | 5 | La filosofia te dice *por que* la muerte es triste. Yo te digo *como* detenerla. |
+| 23 | MIGUEL | `miguel_ciencia_ricos` | PRIMER PLANO — rostro de Miguel, 85 mm | 7 | La ciencia es para los ricos, señor. O para los que hacen bombas —respondió Miguel, volviendo a abrir su libro—. Nosotros solo tenemos la dignidad. |
+| 24 | SHIMAITÍN | `shim_exclama` | PLANO MEDIO CORTO — 50 mm, temblor | 8 | ¡La ciencia es la unica dignidad real! —exclamó Shimaitín, llamando la atención de la mesera—. Escucha. Yo no necesito otro cientifico que sepa recitar la tabla periodica. De donde vengo, eso lo hacen las maquinas. |
+| 25 | SHIMAITÍN | `shim_sucesor` | PLANO MEDIO CORTO — 50 mm | 6 | Yo necesito a alguien que entienda el valor de la vida *antes* de aprender a manipularla. |
+| 26 | NARRADOR | `shim_señala_libro` | PLANO DETALLE — dedo tembloroso señala, 100 mm | 3 | Shimaitín señaló el libro de Miguel con un dedo tembloroso. |
+| 27 | SHIMAITÍN | `shim_software` | PLANO MEDIO CORTO — 50 mm | 7 | Tu tienes el *software*: {Shimaitín se refiere a un sistema de análisis de datos automáticamente, cómo en la computación} la etica, la busqueda de la verdad, la resistencia del que ha sufrido. |
+| 28 | SHIMAITÍN | `shim_hardware` | PLANO MEDIO CORTO — 50 mm | 8 | Yo tengo el *hardware*: {Shimaitín esta vez vuelve a usar la metáfora computacional, hardware es la máquinaria, cables, CPU, disco duro, etc, que es inútil sin una programacion adecuada.} el conocimiento para doblar el universo, crear materia y curar la muerte. |
+| 29 | SHIMAITÍN | `shim_union` | PLANO MEDIO CORTO — 50 mm | 6 | Pero sin tu etica, mi ciencia es peligrosa. Y sin mi ciencia, tu filosofia es impotente. |
+| 30 | NARRADOR | `miguel_ojos` | PRIMER PLANO — ojos de Miguel, 85 mm | 4 | Miguel miró al extraño a los ojos. Vio locura, sí, pero también vio una oferta genuina. |
+| 31 | MIGUEL | `miguel_pregunta` | PRIMER PLANO — rostro de Miguel, 85 mm | 6 | ¿Está diciendo que puede enseñarme a cambiar las cosas? ¿No solo a pensarlas, sino a cambiarlas? |
+| 32 | SHIMAITÍN | `shim_sucesor_baja` | PLANO MEDIO CORTO — 50 mm | 8 | Estoy diciendo que busco un sucesor —dijo Shimaitín, bajando la voz—. Alguien que no usa el poder para enriquecerse, sino para esa "Justicia" de la que hablas. Busco un idealista con las manos sucias de tierra. |
+| 33 | NARRADOR | `miguel_ventana` | PLANO MEDIO — Miguel mira la ventana, 35 mm | 6 | Miguel miró por la ventana, hacia la lluvia que caía sobre los campos donde su padre había muerto. Cerró el libro *Reflexiones sobre la vida y la muerte*. |
+| 34 | MIGUEL | `miguel_acepta` | PLANO MEDIO — Miguel se levanta, 35 mm | 7 | Si lo que dice es verdad... —Miguel se levantó y dejó unas monedas en la mesa para pagar los tintos—. Entonces enséñeme. Enséñeme a que la muerte no sea el final. |
+| 35 | NARRADOR | `shim_sonrisa` | PLANO MEDIO CORTO — Shimaitín se levanta, tropiezo, 50 mm | 5 | Shimaitín soltó, una sonrisa torpe pero brillante. Se levantó, tropezando con la pata de la silla. |
+| 36 | SHIMAITÍN | `shim_vamos` | PLANO MEDIO CORTO — 50 mm, sonrisa torpe | 6 | Vamos. Tengo mucho que mostrarte. Y vamos rapido, que el azucar se me esta pegando en el traje. |
+| 37 | NARRADOR | `miguel_sale` | GRAN PLANO GENERAL — salida a la lluvia, 24 mm | 8 | Miguel salió de la cafetería, siguiendo al hombre extraño hacia la lluvia, dejando atrás el libro sobre la mesa. Ya no necesitaba reflexionar sobre la vida. Iba a aprender a construirla. |
+| 38 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |

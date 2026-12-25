@@ -8,12 +8,14 @@ Serie de ciencia ficción de **200 capítulos**, creada como animatics en HTML (
 
 ```
 opening/            Opening de la serie (HTML con imágenes)
-capitulos/cap-NN/   Un capítulo por carpeta: cap-NN.html + guion-planes.json
+biblia/             Biblia de personajes y mundo (consistencia de la serie)
+capitulos/cap-NN/   Un capítulo por carpeta: cap-NN.html + guion-planes.json + escenas.md
 musica/             Música de fondo
 herramientas/       Scripts auxiliares (voces)
 ```
 
 - `cap-NN.html`: animatic completo con imágenes y música incluidas. Se abre en el navegador, sin instalar nada.
+- `escenas.md`: descripción de escenas plano por plano (quién habla, viñeta, cámara, duración y texto).
 - `guion-planes.json`: guion del capítulo plano por plano (quién habla, viñeta, diálogo, cámara y duración).
 - Los videos MP4 son pesados (50 a 135 MB cada uno) y GitHub bloquea archivos de más de 100 MB, por eso no van dentro del código. Se guardan aparte, en **Releases** (cada archivo puede pesar hasta 2 GB).
 
@@ -28,11 +30,17 @@ herramientas/       Scripts auxiliares (voces)
 | 04 | El miedo y la motivación | ✅ | ⏳ | pendiente |
 | 05 | El fogón de Basalto y la química del miedo | ✅ | ⏳ | pendiente |
 | 06 | El mapa de ácidos y la sutura viva | ✅ | ✅ | pendiente |
-| 07 a 200 | Por escribir | | | |
+| 07 | El carbón mágico y los vecinos del humo | ✅ | ⏳ | pendiente |
+| 08 | Cenizas y fantasmas | ✅ | ⏳ | pendiente |
+| 09 a 200 | Por escribir | | | |
 
 ✅ listo · ⏳ pendiente.
 
 **Videos MP4:** todavía no están subidos a Releases (pendiente). Cuando se suban, cada capítulo tendrá su release con el MP4.
+
+Los capítulos 7 y 8 tienen todavía viñetas provisionales y voces robóticas del navegador: falta incrustar sus imágenes y voces.
+
+La **biblia de personajes** está en [`biblia/biblia-de-personajes.md`](biblia/biblia-de-personajes.md).
 
 ## Cómo se hace un capítulo
 

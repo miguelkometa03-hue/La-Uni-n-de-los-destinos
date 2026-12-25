@@ -1,0 +1,107 @@
+# Biblia de personajes y mundo — La Unión de los destinos
+
+Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capítulos. Actualizada hasta el Cap. 8.
+
+
+## Miguel Ángel
+
+- 14 años, SIEMPRE. Campesino de Cundinamarca, Colombia.
+- Forma humana: cabello corto oscuro y desordenado, piel trigueña, ojos oscuros, buzo con capucha azul noche / gris azulado, jeans azul oscuro, mochila, manos ásperas con tierra bajo las uñas, cicatriz en la barba.
+- Sereno, idealista. Cámara fija y serena.
+- Color de identidad: AZUL.
+- Voz guía: juvenil, pausada (en cuerpo Drake: gutural, profunda).
+- NUNCA sexualizarlo ni romantizarlo.
+- Relación con Shimaitín: estrictamente MENTOR–DISCÍPULO.
+- Cap. III–VI: cuerpo Drake gris-verdoso (#7f8f7f), más fornido, escamas dorsales, crestas cortas hueso (#c8d0c0), ojos laterales amarillos (#ffd166), garras negras, cola contrapeso, branquias laterales. Sangre azul cobalto en las hormigas del muslo.
+- Cap. VI: sostiene cuenco de corteza con bayas moradas; dibuja el primer mapa en corteza con carbón; usa hormigas soldado como sutura biológica. “Ojo y paso”, sabiduría de campo.
+
+## Shimaitín
+
+- NO es humano. Baltalawiano, clase cefalópoda superior.
+- Forma verdadera: cilindro de carne iridiscente, húmedo, musculoso.
+- Corona de tentáculos finos y ágiles. SIN ojos: bandas fotosensibles.
+- Piel que cambia de color (cromatóforos) para comunicarse.
+- Collar traductor: convierte color en VOZ SINTÉTICA PLANA.
+- NO tiene cuerdas vocales. Nunca mover la boca al hablar en forma real.
+- Forma terrestre: científico tipo Einstein, hombre mayor aparente, cabello grisáceo alborotado (húmedo en Cap. I), barba corta grisácea, traje negro, camisa blanca, corbatín negro, gabardina larga oscura (mojada en la cafetería, Cap. I), sin gabardina en la nave (Cap. II), botas pantaneras verdes con barro, sombrero marrón oscuro en la mano.
+- Robot biológico manejado desde adentro, como títere: torpe con objetos humanos, rompe sobres de azúcar, tropieza.
+- SU TORPEZA NO ES VEJEZ: es interfaz con un cuerpo ajeno.
+- Color de identidad: VERDE OSCURO / NEGRO (e iridiscente).
+- Voz humana: grave, acelerada en lo técnico.
+- Voz verdadera: sintética, precisa, SIN respiración.
+- Forma humana: leve temblor nervioso. Forma real: movimiento fluido.
+- Cap. VI: Drake gris claro (#909f90), delgado, crestas largas y puntiagudas como cuernos hacia atrás, cola muy larga. Sangre cobriza. Resbala al calcular mal los saltos; se abre el muslo contra roca de sílice; queda “pálido (o gris claro)”; su pierna es suturada con cuatro cabezas de hormiga soldado.
+
+## Los Draken
+
+- Especie dominante de Draco (K-204, Sector Sigma-9).
+- Bípedos humanoides escamosos de casi dos metros, aspecto dracónico: hocico alargado, escamas dorsales, crestas de queratina espinosas de la nuca a la cola, ojos laterales amarillos, garras negras, piernas digitígradas, cola larga contrapeso, sangre cobriza.
+- Crestas: planas = concentración o miedo; erizadas = ansiedad o respeto; vibrando = curiosidad / anticipación.
+- Cap. VI añade: refugio de piedra con techo de paja; árbol colosal; flores y follaje púrpura; montones de tierra blanca caliza con cristales verde-azulados (base) y tierra roja de hormiguero con cristales rojos (ácido); hormigas soldado gigantes rojas.
+
+## El Clon De Miguel
+
+- Clonación acelerada + transferencia de memoria sináptica hasta 5 min antes.
+- Se queda en la Tierra, cena con la madre, vive la vida de Miguel.
+- PIENSA QUE ES EL ORIGINAL.
+- La historia NO vuelve a tratarlo.
+- NUNCA presentarlo como copia consciente ni como "otro Miguel".
+
+## La Madre
+
+- Viuda, ya perdió al padre de Miguel.
+- Cap. VIII: aparece SOLO en el sueño de Miguel (finca de Cundinamarca, lluvia sobre zinc, aguapanela, tos seca, tres cobijas). En la pesadilla grita "¡Monstruo!" al ver la garra. Es la razón moral de la renuncia.
+- Sigue sin aparecer en la vida real de la serie.
+
+## Los Auditores
+
+- Policía sanitaria de Baltalaw. SIN rostro.
+- Símbolo geométrico dentro de un HEXÁGONO PERFECTO, luz roja, alarma silenciosa.
+- Emitieron la orden de esterilización del universo de Miguel.
+
+## Mundo
+
+- Cafetería de pueblo en Cundinamarca: ventana grande con lluvia, bombillos cálidos, madera, chimenea. El libro "Reflexiones sobre la vida y la muerte" queda abandonado sobre la mesa al final del capítulo I.
+- Nave invisible por metamateriales que curvan la luz (refracción negativa).
+- Interior caótico: cables sueltos, pizarras con fórmulas.
+- Propulsión: no mueve la nave a través del espacio, mueve el espacio alrededor. Pozo de gravedad al frente, caída libre perpetua, sin fuerza G.
+- Planeta Tesoro = Sucursal 42 = "El pequeño Baltalaw": Esfera de Dyson incompleta, anillos concéntricos de metal y luz alrededor de una estrella enana blanca, paneles tamaño continente, ciudades flotantes.
+- Baltalaw: entropía derrotada, sin hambre, todo se sintetiza, crean átomos a voluntad. Sin arte ni lucha. Tampoco hay sufrimiento.
+- Origen del universo: Máquina BRIAT, fusión de quarks energéticos, error de una décima de decimal en la expansión del plasma → "derrame químico" = Big Bang. Creó los protones, no programó el dolor ni el amor. La biología es un efecto secundario no deseado.
+- Frase semilla: "Usted hizo la casa, pero alguien más la habitó. Usted es el albañil. Dios es el habitante."
+- Misión: esconderse en un planeta virgen fuera de los mapas, crear una civilización desde cero que combine química perfecta con resistencia biológica, y llevarla al Nivel 1 de la Escala Kardashov sin autodestruirse, para que los Auditores perdonen el experimento y no borren el universo.
+- Meta filosófica: demostrar que la biología puede alcanzar la "Libertad Absoluta".
+- Final del capítulo II: Miguel entra en una cápsula para transferir su mente a un cuerpo alienígena. "Trata de no vomitar; la primera vez marea un poco."
+- Draco (Cap. III–VI): selva de Categoría 5, dos lunas; acantilados de basalto columnar; cueva seca; pino de hidrocarburo; hongos azules paralizantes (bloqueadores de canales de sodio); río rápido; valle de flores púrpuras; roca de sílice; hormigas soldado gigantes; cordillera de basalto para triangular posición.
+
+## Paleta Global
+
+- Miguel: azul noche; en Drake, gris-verdoso.
+- Shimaitín: negro/verde oscuro e iridiscente; en Drake, gris claro.
+- Cafetería: ámbar/madera. Exterior: gris azulado de lluvia.
+- Espacio: negro. Alarma: roja. Cueva: basalto gris oscuro + fogón ámbar.
+- Veneno/sangre de reptiles: azul cobalto (#3a7bd8 / #5aa8ff).
+- Valle Cap. VI: cielo amanecer rosado-lila, selva violeta y verde, montañas grises, polvos blanco/rojo con cristales verde-azul y rojo.
+
+## Cap. Vii — Continuidad
+
+- Shimaitín (Drake gris claro) cojea: muslo suturado con 4 cabezas de hormiga soldado. Miguel (Drake gris-verdoso) afila su lanza.
+- Carbón vegetal por pirólisis: hoyo con madera dura, fuego pequeño al centro, hojas verdes + tierra húmeda, chimenea arriba, agujero abajo.
+- Malaquita (carbonato de cobre): vetas verde turquesa en basalto río arriba; la mina se anota en el mapa de corteza.
+- Humo lejano al Este (10 km): cuatro columnas delgadas y rítmicas = tribu nativa (clan pequeño). Los Auditores NO usan fogatas.
+- Decisión de Miguel: no contactar todavía. Primero cobre, luego diplomacia. Pregunta final: ¿Guía o Tirano?
+
+## Cap. Viii — Continuidad
+
+- Sueño: Miguel en forma HUMANA (campesino); al levantar la mano ve garra gris escamosa. Al despertar: sin lágrimas (los Draken no lloran agua).
+- El horno de carbón FALLÓ: madera verde (>40% humedad), animales escarbaron túneles, entró oxígeno, humo blanco espeso. Lección: leña seca.
+- NATIVOS (5 Draken): piel gris pintada con ocre rojo y amarillo, collares de huesos y plumas brillantes, lanzas con punta de piedra tallada y propulsor atlatl. El JEFE: el más grande, cicatrices en el hocico.
+- Saquearon la cueva: pieles de Miguel, malaquita y carne ahumada. Siguen un rastro falso hacia el río.
+- Nueva base: cornisa alta oculta por enredaderas en las columnas hexagonales de basalto, con vista a la cueva abandonada.
+- Plan: recuperar la cueva con química. Falta: azufre y "un poco de teatro".
+
+## Reglas De Dirección
+
+- Nunca todo plano y desde lejos: alternar primerísimo plano de manos/ objetos, primer plano de rostro, plano por encima del hombro, detalle, contrapicado, reacciones.
+- Gran plano general SOLO para revelar escala (nave, Dyson, Big Bang, cordillera, cima con océano de selva, noche en la cueva).
+- Diálogos largos: divididos en dos planos, NUNCA recortados.
