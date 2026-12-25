@@ -183,6 +183,13 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 - Flashback: arco voltaico de carbón, filamento de bambú carbonizado, Trompa de Agua (Bernoulli) para el vacío, Dientes-Chuecos sella la bombilla; primera bombilla de 40 horas. Hoy usan tungsteno y argón.
 - Shimaitín llama a Miguel cachorro y conduce con gafas de aviador.
 
+## Cap. Xx — Continuidad
+
+- COSTA: manglares, estuario con sulfuro de hidrógeno, cangrejos acorazados, aves en picada; océano turquesa violento y rocas negras. Sal, laminarias (yodo) y conchas (carbonato de calcio).
+- Hallazgo: tablón azul con marcas de sierra (corte industrial) = naufragio; pista de otros seres.
+- Megafauna: Titán hexápodo apodado El Gordo; leviatán de cuatro aletas (800 t).
+- Noche en la playa: la lámpara atrae criaturas (fototaxia positiva). Regla de oro: en la costa nadie es el rey.
+
 ## Reglas De Dirección
 
 - Nunca todo plano y desde lejos: alternar primerísimo plano de manos/ objetos, primer plano de rostro, plano por encima del hombro, detalle, contrapicado, reacciones.

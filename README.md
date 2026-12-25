@@ -43,7 +43,8 @@ herramientas/       Scripts auxiliares (voces)
 | 17 | El Juez de la Piedra y el Test de los Oficios | ✅ | ⏳ | pendiente |
 | 18 | El Ala Delta de Bambu | ✅ | ⏳ | pendiente |
 | 19 | El Relampago en la Botella | ✅ | ⏳ | pendiente |
-| 20 a 200 | Por escribir | | | |
+| 20 | El Leviatan de Cuatro Corazones y el Mamut que Odiaba la Fisica | ✅ | ⏳ | pendiente |
+| 21 a 200 | Por escribir | | | |
 
 ✅ listo · ⏳ pendiente.
 
