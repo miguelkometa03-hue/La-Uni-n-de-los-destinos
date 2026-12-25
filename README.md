@@ -107,7 +107,8 @@ herramientas/       Scripts auxiliares (voces)
 | 81 | La Rana del Sabotaje y el Punto Verde | ✅ | ⏳ | pendiente |
 | 82 | La Ley de Patentes y los Telefonos Espia | ✅ | ⏳ | pendiente |
 | 83 | El Telegrafono y la Nova Atlantida | ✅ | ⏳ | pendiente |
-| 84 a 200 | Por escribir | | | |
+| 84 | El Fuego Azul de Cherenkov | ✅ | ⏳ | pendiente |
+| 85 a 200 | Por escribir | | | |
 
 ✅ listo · ⏳ pendiente.
 

@@ -478,6 +478,10 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 
 - Mes 34: Tulo presume los teléfonos (50 terminales) que Miguel intercepta con un telegráfono de hilo de acero; capta a Tulo vendiendo nitrocelulosa y Taq-polimerasa al Reino de Hierro (muelle 4). Miguel renuncia como Cónsul, reproduce la grabación en el Senado y obliga a Tulo a firmar el Tratado de la Torre: Nova Atlántida, territorio soberano neutral con bandera de prisma. Siguiente: Proyecto Lázaro (transferir su mente).
 
+## Cap. Lxxxiv — Continuidad
+
+- Mes 35-36, Torre Soberana, Subnivel -5: pechblenda traída; Zarek procesa el mineral y Miguel rechaza armar una bomba («somos Fermi»). Centrífugas en cascada (Suri salva el sector de una falla) y reactor de piscina con barras de cadmio: luz azul de Cherenkov, hasta 10 MW. Miguel pide a Suri sepultar el reactor si el Reino de Hierro toma la Torre. El Almirante de Hierro ve el resplandor a 50 km. Falta el láser y el escáner.
+
 ## Reglas De Dirección
 
 - Nunca todo plano y desde lejos: alternar primerísimo plano de manos/ objetos, primer plano de rostro, plano por encima del hombro, detalle, contrapicado, reacciones.
