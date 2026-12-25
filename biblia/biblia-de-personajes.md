@@ -164,6 +164,19 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 - ASPIRINA: corteza de sauce alienígena (salicina) más anhídrido acético de vinagre de frutas: cristales de ácido acetilsalicílico.
 - Shimaitín: la motricidad fina de este cuerpo es un error de diseño.
 
+## Cap. Xvii — Continuidad
+
+- JUSTICIA: Tribunal del Árbol; Miguel juez con manta roja; Dientes-Chuecos paga el robo del hacha con el doble de trabajo (Ley de la Deuda). Código Civil en piedras: Ley del Pan, del Respeto y del Silencio.
+- Olimpiadas del Trabajo (fuerza, destreza, paciencia): gremios marcados con pintura de color (rojo minería, verde agricultura, amarillo artesanía, azul músico). Abuela polinizadora de vainilla.
+- Moneda: discos de cobre con un punto central (Patrón Cobre); Miguel solo acepta cobre por el Aceite Rojo. Capitalismo Paleolítico.
+
+## Cap. Xviii — Continuidad
+
+- El Alfa y los nativos imitan a Shimaitín con aros de bejuco (gafas): Analizando, Ineficiente, Fallo de sustentación.
+- Planeador Rogallo: bambú templado, uniones de tendón y brea, seda con látex. Miguel vuela, un ave rasga el ala, aterriza en un árbol frutal.
+- Desde el aire Miguel descubre que están en una ISLA grande; el río gira al Este hacia montañas grises y detrás hay mar.
+- Consejo de la Balanza: anciana, Dientes-Chuecos y un artesano; Balanza de Cobre; el Alfa solo caza y defiende. Próximo: expedición a la costa con máscaras de gas.
+
 ## Reglas De Dirección
 
 - Nunca todo plano y desde lejos: alternar primerísimo plano de manos/ objetos, primer plano de rostro, plano por encima del hombro, detalle, contrapicado, reacciones.

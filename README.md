@@ -40,7 +40,9 @@ herramientas/       Scripts auxiliares (voces)
 | 14 | Los Profetas Silenciosos del Vidrio | ✅ | ⏳ | pendiente |
 | 15 | El Ojo de Vidrio y la Peste Roja | ✅ | ⏳ | pendiente |
 | 16 | El Puente, la Aspirina y el Gran Sharmu | ✅ | ⏳ | pendiente |
-| 17 a 200 | Por escribir | | | |
+| 17 | El Juez de la Piedra y el Test de los Oficios | ✅ | ⏳ | pendiente |
+| 18 | El Ala Delta de Bambu | ✅ | ⏳ | pendiente |
+| 19 a 200 | Por escribir | | | |
 
 ✅ listo · ⏳ pendiente.
 
