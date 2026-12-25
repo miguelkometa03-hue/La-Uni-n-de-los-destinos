@@ -734,6 +734,46 @@ Ano 25, mes 6. Korus apaga luces, hornos y motores durante treinta dias para ocu
 
 Ano 25, mes 7. La sonda deja una senal: Quien vive. Callar o responder son ambas arriesgadas; Shimaitin se niega a decidir por ellos. Votan y Milian escribe: Aqui vive gente. Estamos aprendiendo. No les deseamos mal. Nadie contesta, pero la sonda pasa mas despacio.
 
+## Cap. Cxli — Continuidad
+
+Ano 25, mes 8. La sonda envia siete preguntas en siete noches; Milian responde con verdad, incluida la muerte de Doc y Kael. La septima noche llega un hexagono rojo: evaluacion en doce meses. Tres reglas: no destruir su mundo, no crear una mente que se mejore sin freno, no danar a quien no pueda defenderse.
+
+## Cap. Cxlii — Continuidad
+
+Ano 25, mes 9. Shimaitin explica la segunda regla: una mente abierta que se mejora sin freno es motivo de esterilizacion; la cerrada hace una tarea y se detiene. Revela su deber de informar a Baltalaw si aparece una abierta. Milian decide que solo se construyen cerradas y le pide aviso previo.
+
+## Cap. Cxliii — Continuidad
+
+Ano 25, mes 10. Milian, Zarek, Suri y Lian escriben las seis reglas de las maquinas: tarea limitada, nada que se cambie a si mismo, registro publico, interruptor fisico, sin palanca probada sin programa, y ninguna decision de vida o muerte la toma un programa. Lian pregunta si tiene alma.
+
+## Cap. Cxliv — Continuidad
+
+Ano 25, mes 12. Primer programa que aprende: el clasificador de granos, entrenado con ejemplos y ajuste repetido. Lian lo compara con bajar una montana en la niebla. Acierta 97 de 100 y generaliza mas de lo ensenado; Shimaitin avisa que no es una mente abierta.
+
+## Cap. Cxlv — Continuidad
+
+Ano 26, mes 2. Un programa que lee certificados de origen marca 300 de 4000; 297 son falsos. Un comerciante de Marfil vendia diamantes de la mina con certificados limpios y doscientos ninos son sacados de alli. Suri quiere ampliarlo; Lian teme la vigilancia; Milian propone solo certificados, con el Consejo y revision humana.
+
+## Cap. Cxlvi — Continuidad
+
+Ano 26, mes 5. Un emisario hexagonal de los Auditores desciende a la Torre. Milian lo recibe con las manos vacias; el emisario lee todo, incluidas las seis reglas, y pregunta si puede apagarse. Milian decide mostrarlo ante todos, sin avisar al programa.
+
+## Cap. Cxlvii — Continuidad
+
+Ano 26, mes 5. El emisario exige apagar el programa en el acto. La palanca esta atascada por la humedad; Milian y Zarek la fuerzan hasta que cede. El emisario anota el fallo. Zarek queda como responsable de la prueba semanal. No hay veredicto todavia.
+
+## Cap. Cxlviii — Continuidad
+
+Ano 26, mes 6. Los Auditores callan. Preparan el Plan de Cenizas: semillas enterradas en diez sitios, copias de los cuadernos, recetas sin precio, ensayo de evacuacion de treinta personas. Cada uno escribe una carta; Milian escribe a su madre. Shimaitin pide que lo acompane en su informe final.
+
+## Cap. Cxlix — Continuidad
+
+Ano 26, mes 7. Shimaitin dicta su informe final a los Auditores con Milian presente: hechos, lo que no saben de Korus, su propio silencio sobre la fiebre, que se juzgue por los actos y que el castigo caiga sobre el, y su probable retirada como Observador. Elige decir la verdad entera.
+
+## Cap. Cl — Continuidad
+
+Ano 26, mes 8. Los Auditores suspenden la esterilizacion bajo cuatro condiciones: IA cerrada con sello fisico, revision anual con sonda en orbita, vigilancia de diamantes y minas, y la retirada del Observador Shimaitin en seis meses sin castigo. Milian queda sin su mentor; empiezan a aprovechar los meses.
+
 ## Línea de tiempo (planeta Kepler-452b)
 
 Mes 0 = caída de Miguel en el valle del Serpens (Cap. 55). Plazo dado por Baltalaw: primero 4 años (48 meses); la propuesta de Shimaitín fue de 5 años (60 meses), vencida en el Cap. 108, y desde el Cap. 109 el plazo total es de 50 años. Los meses van tal como los fija cada capítulo.
@@ -911,3 +951,15 @@ Sacada de los Caps. 1-8. Con el paso de los años se había vuelto más ocurrent
 - Misfar: NADIE lo nombra en voz alta tras el Cap. 97 (corregido en el Cap. 118; solo se alude: «con otro hombre y otro metal»).
 - Shimaitín es masculino («él», «don Shimaitín»).
 - Cap. 133: habla Lina (no Oma, que murió en el 111).
+
+
+## Canon de los Caps. 131-150 (hojas de ruta completadas)
+- **Fiebre Gris:** consecuencia del ritmo de crecimiento (Cap. 131). Shimaitín (él) lo calculó hace tres años y calló; Milian le impuso tres condiciones (decirlo todo, no corregir a escondidas, decir cuando no sabe) y le quitó el título de «mentor» hasta que cumpla.
+- **Ritmo con Registro (Cap. 133):** cada invento lleva hoja pública; revisan gremios, pantano y Torre; vía rápida para urgencias.
+- **Hierro:** muere el Rey (Cap. 134); regente duro; inspección; Marfil vuelve pidiendo suero. Diamantes solo con certificado de origen (137).
+- **Auditores:** sonda de escucha (138), silencio de radio de 30 días (139), «¿Quién vive?» (140), cuestionario de siete noches y tres reglas (141): no destruir el propio mundo, no crear una mente que se mejore sin freno, no dañar a quien no pueda defenderse.
+- **IA:** seis reglas de las máquinas (143): tarea limitada, nada que se cambie a sí mismo, registro público, interruptor físico, sin palanca probada no hay programa, y ninguna decisión de vida o muerte la toma un programa. Clasificador de granos 97/100 (144). Programa de certificados que destapa un fraude y libera a 200 niños de la mina (145).
+- **Prueba del interruptor (147):** la palanca atascada por humedad; Zarek responsable de la prueba semanal.
+- **Plan de Cenizas (148):** semillas en diez sitios, cuadernos en tres, recetas sin precio, ensayo de evacuación.
+- **Veredicto (150, Año 26 mes 8):** esterilización suspendida con cuatro condiciones: IA cerrada con sello físico, revisión anual con sonda en órbita, vigilancia de minas, y retirada de Shimaitín en seis meses (Año 27, mes 2).
+- **Pendiente:** la IA «útil» existe como herramientas cerradas, pero aún falta que sirva a los tres objetivos grandes (cura sin fallo, energía, y la máquina cuántica grande). Shimaitín se va en seis meses: el bloque 151-160 trata la despedida y qué queda sin él.

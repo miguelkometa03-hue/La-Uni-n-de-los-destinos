@@ -164,7 +164,17 @@ herramientas/       Scripts auxiliares (voces)
 | 138 | La Sombra en el Cielo | ✅ | ⏳ | pendiente |
 | 139 | Silencio de Radio | ✅ | ⏳ | pendiente |
 | 140 | La Pregunta del Visitante | ✅ | ⏳ | pendiente |
-| 141 a 200 | Por escribir | | | |
+| 141 | La Respuesta del Visitante | ✅ | ⏳ | pendiente |
+| 142 | La Línea Roja | ✅ | ⏳ | pendiente |
+| 143 | Qué es Útil | ✅ | ⏳ | pendiente |
+| 144 | Aprender de Ejemplos | ✅ | ⏳ | pendiente |
+| 145 | El Programa que Encontró un Fraude | ✅ | ⏳ | pendiente |
+| 146 | La Sonda Baja | ✅ | ⏳ | pendiente |
+| 147 | El Interruptor | ✅ | ⏳ | pendiente |
+| 148 | Plan de Cenizas | ✅ | ⏳ | pendiente |
+| 149 | Lo que Shimaitín Eligió | ✅ | ⏳ | pendiente |
+| 150 | El Veredicto | ✅ | ⏳ | pendiente |
+| 151 a 200 | Por escribir | | | |
 
 ✅ listo · ⏳ pendiente.
 
