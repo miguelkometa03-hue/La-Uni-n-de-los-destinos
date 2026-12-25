@@ -272,6 +272,11 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 
 - Flashback: en una cala volcánica fabrican el espejo desde cero (vidrio de sílice, ceniza de barrilla y cal; plata por tostación y copelación; espejado con reactivo de Tollens). Brea trasera; será su moneda de cambio para comprar la entrada a la civilización.
 
+## Cap. Xxxvi — Continuidad
+
+- Trato con Grak-Tul en Puerto Seguro: acero, penicilina y espejos por guías a las Islas Muertas (bauxita) y a las Rocas Sangrantes (petróleo). Miguel tiene 17 años.
+- Revelación: no llamar a la Prometeo (ancho de banda y sigilo; la señal sería un faro para los Auditores). Plan: Sneakernet, un cohete taxi orbital de 400 km que se acople y conecte un cable. Tapadera: Estación de Investigación Submarina (Operación Ícaro Submarino).
+
 ## Reglas De Dirección
 
 - Nunca todo plano y desde lejos: alternar primerísimo plano de manos/ objetos, primer plano de rostro, plano por encima del hombro, detalle, contrapicado, reacciones.
