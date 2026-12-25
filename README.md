@@ -120,7 +120,7 @@ herramientas/       Scripts auxiliares (voces)
 | 94 | La Cinta Infinita | ✅ | ⏳ | pendiente |
 | 95 | El Programa Almacenado | ✅ | ⏳ | pendiente |
 | 96 | El Primer Algoritmo | ✅ | ⏳ | pendiente |
-| 97 | La Maquina que Esperara a Miguel | ⏳ | — | arco de computación |
+| 97 | La Maquina que Esperara a Miguel | ✅ | ⏳ | pendiente |
 | 98 | El Oraculo de los SQUID y el Muro de Fuego | — | — | lo escribe el autor |
 | 99 a 200 | Por escribir | | | |
 
