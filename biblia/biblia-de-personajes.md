@@ -434,6 +434,10 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 
 - Mes 31: Lian (9 años) se niega a dar sangre. Marfil ataca con pólvora sin humo desde el Bosque Profundo (5 km) y proyectiles de cloro; Miguel manda neutralizarlo con trapos con orina (amoníaco); segunda ola con vidrio y sangre de Sudor Rojo. Lian ofrece su sangre y pide aprender química. Zarek observa desde una colina.
 
+## Cap. Lxxv — Continuidad
+
+- Catacumbas del Palacio de Marfil: ZAREK (ex limpiador/escriba de la Torre, memoria eidética, robó tres libros) es Gran Visir del Rey THOS. Demuestra el gas cloro con prisioneros, presenta la nitrocelulosa (pólvora sin humo) y cultiva sangre de Sudor Rojo para proyectiles con vidrio. Envía a Miguel un halcón con la fórmula de la nitroglicerina C3H5N3O9: comienza la Guerra Química.
+
 ## Reglas De Dirección
 
 - Nunca todo plano y desde lejos: alternar primerísimo plano de manos/ objetos, primer plano de rostro, plano por encima del hombro, detalle, contrapicado, reacciones.
