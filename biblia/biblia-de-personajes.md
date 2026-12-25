@@ -157,6 +157,13 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 - CALDO BORDELÉS: sulfato de cobre + cal muerta, aplicado con mochilas de fumigar (vejigas y cañas). FERTILIZANTE NPK: guano + ceniza volcánica + huesos molidos.
 - Las células Draken tienen dos núcleos. Miguel decide estudiar biología (cuaderno de papel de corteza): su papá murió de infección pulmonar por pobreza.
 
+## Cap. Xvi — Continuidad
+
+- RÍO RÁPIDO crecido; un PUENTE COLGANTE de lianas y madera que usan los nativos. Shimaitín queda con un nenúfar en la cabeza.
+- SHARMU: palabra nativa que significa idiota (el que tiene el cerebro de un gusano). Miguel la usó como saludo. Chiste fijo: Shimaitín llama a Miguel Sharmu.
+- ASPIRINA: corteza de sauce alienígena (salicina) más anhídrido acético de vinagre de frutas: cristales de ácido acetilsalicílico.
+- Shimaitín: la motricidad fina de este cuerpo es un error de diseño.
+
 ## Reglas De Dirección
 
 - Nunca todo plano y desde lejos: alternar primerísimo plano de manos/ objetos, primer plano de rostro, plano por encima del hombro, detalle, contrapicado, reacciones.
