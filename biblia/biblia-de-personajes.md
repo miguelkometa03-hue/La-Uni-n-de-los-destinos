@@ -569,6 +569,10 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 
 Miguel despierta en el cuerpo nuevo (genoma de Lian). Shimaitin le habla por intercomunicador neural. Una parte del cerebro no se copio y se perdio para siempre. Mes 40, quedan 20 meses del plazo de 60. Objetivos: IA util, cura que no mate, energia limpia. El nombre Milian nace por un lapsus de Suri.
 
+## Cap. C — Continuidad
+
+El nombre Milian (Miguel + Lian) se adopta oficialmente; Zarek lo anota. Lian (10 anos) descubre que usaron su genoma sin preguntarle; no esta furioso todavia, exige una respuesta y una disculpa. Deuda abierta sin fecha. Shimaitin lo anota como acreedor.
+
 ## Línea de tiempo (planeta Kepler-452b)
 
 Mes 0 = caída de Miguel en el valle del Serpens (Cap. 55). Plazo dado por Baltalaw: 4 años (48 meses). Los meses van tal como los fija cada capítulo.

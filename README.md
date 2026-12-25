@@ -123,7 +123,8 @@ herramientas/       Scripts auxiliares (voces)
 | 97 | La Maquina que Esperara a Miguel | ✅ | ⏳ | pendiente |
 | 98 | El Oraculo de los SQUID y el Muro de Fuego | ✅ | ⏳ | pendiente |
 | 99 | Despertar sin un Pedazo | ✅ | ⏳ | pendiente |
-| 100 a 200 | Por escribir | | | |
+| 100 | Milian | ✅ | ⏳ | pendiente |
+| 101 a 200 | Por escribir | | | |
 
 ✅ listo · ⏳ pendiente.
 
