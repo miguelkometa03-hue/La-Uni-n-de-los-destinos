@@ -107,9 +107,10 @@ herramientas/       Scripts auxiliares (voces)
 | 81 | La Rana del Sabotaje y el Punto Verde | ✅ | ⏳ | pendiente |
 | 82 | La Ley de Patentes y los Teléfonos Espía | ✅ | ⏳ | pendiente |
 | 83 | El Telegráfono y la Nova Atlántida | ✅ | ⏳ | pendiente |
-| 84 | El Fuego Azul de Cherenkov | ✅ | ⏳ | pendiente |
+| 84 | La Piedra que Grita | ✅ | ⏳ | pendiente |
 | 85 | El Tigre Químico y la Nube de Vapor | ✅ | ⏳ | pendiente |
-| 86 a 200 | Por escribir | | | |
+| 86 | La Suspensión Magnética y el Espejo de Molibdeno | ✅ | ⏳ | pendiente |
+| 87 a 200 | Por escribir | | | |
 
 ✅ listo · ⏳ pendiente.
 

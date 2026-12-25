@@ -1,6 +1,6 @@
 # Biblia de personajes y mundo — La Unión de los destinos
 
-Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capítulos. Actualizada hasta el Cap. 85.
+Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capítulos. Actualizada hasta el Cap. 86.
 
 
 ## Miguel Ángel
@@ -84,6 +84,12 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 - Lleva un vial de veneno de pez globo (se lo da a Miguel en el Cap. 77; en el Cap. 84 lleva otro). La llaman «pequeña del pantano».
 - En el Cap. 85 sigue teniendo 9 años.
 - REGLA: Suri es la niña intelectual; sangre inmune, genoma y células madre son de LIAN.
+
+## Hijos del Lodo
+- Gente del pantano (Delta del Río Serpens), el sector de donde vienen Lian y Suri. Patriarca: Oma, abuelo de Lian. Fuertes, pescadores de cangrejos, resistentes a tóxicos. Ciudadanos de Honor desde el Mes 30.
+- Desde el Mes 35, ADULTOS del clan trabajan en el búnker de flúor.
+- REGLA: los niños pueden visitar el edificio, pero NUNCA entrar al búnker.
+- CONFLICTO EN MARCHA (nace en el Cap. 85): un operario del pantano que alimentaba a Suri se quema el brazo; ella le dice a Miguel que su gente «se quema igual que tú». Miguel no sabe responder. Sin resolver.
 
 ## Zarek
 - Contratado como LIMPIADOR de la Torre de Miguel (no era escriba por contrato); copió en secreto el contenido científico con memoria eidética, por eso se le llama «escriba». Robó tres libros. Fue Gran Visir del Rey THOS de Marfil y antagonista de la Guerra Química (Cap. 75, Mes 30). Capturado en el Cap. 79 (Mes 31); desde el Mes 32 trabaja prisionero en la Torre y es tutor no oficial de Suri.
@@ -482,11 +488,15 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 
 ## Cap. Lxxxiv — Continuidad
 
-- Mes 35-36, Torre Soberana, Subnivel -5: pechblenda traída; Zarek procesa el mineral (UF6) y Miguel rechaza la bomba («No somos Oppenheimer. Somos Fermi»). Centrífugas en cascada (Suri detecta la resonancia y salva el sector) y reactor de piscina: luz azul de Cherenkov hasta 10 MW. Miguel pide a Suri sepultar el reactor si el Reino de Hierro toma la Torre; ella jura que Korus brillará en la oscuridad durante mil años. El Almirante de Hierro ve el resplandor a 50 km. Falta el láser (puño) y el escáner (cerebro).
+- Mes 35, Torre Soberana, Subnivel -5: llega la pechblenda; Zarek procesa el mineral (UF6) y Miguel rechaza la bomba («No somos Oppenheimer. Somos Fermi»). Primer ensayo de las centrífugas, todavía sin gas: Suri detecta la resonancia y salva el sector. La piscina está lista pero APAGADA (sin combustible); el reactor se enciende solo en el Cap. 86. Miguel pide a Suri sepultarlo si el Reino de Hierro toma la Torre; ella jura que Korus brillará en la oscuridad durante mil años. El Almirante vigila a 50 km.
 
 ## Cap. Lxxxv — Continuidad
 
-- Mes 35, semanas ANTES de la luz azul del Cap. 84 (retroceso): crisis industrial. Humo amarillo, lluvia de vapor y río caliente; Korus teme y odia a la Torre. Zarek dirige el búnker de flúor con los Hijos del Lodo; un operario se quema. Grunk se intoxica; los pescadores protestan y Miguel compra su silencio con pan. La primera cascada falla: el flúor devora la grasa. Suri: «Aquí parece barro, veneno y fuego». Miguel: «Hemos aprendido mil formas de no hacerlo».
+- Mes 35: crisis industrial. Humo amarillo, lluvia de vapor y río caliente; Korus teme a la Torre. Zarek dirige el búnker de flúor con adultos de los Hijos del Lodo; un operario se quema el brazo. Grunk se intoxica: Miguel receta leche y Zarek lo corrige («remedio de abuela»); lo examina Doc. La primera cascada falla porque el flúor devora la grasa. El cojinete de aire está en el hospital y Miguel no lo quita. Suri: «Se quema igual que tú, Miguel»: empieza el conflicto.
+
+## Cap. Lxxxvi — Continuidad
+
+- Mes 36: el rotor debe levitar sin tocar nada; Suri construye el control. Zarek, con escolta armada, entrega el combustible. Lina pule el espejo de molibdeno del láser. Mes 36, día final: se enciende el reactor, luz azul de Cherenkov (única vez); la Gorda Berta se detiene para siempre. Kael avisa: cinco acorazados del Reino de Hierro a 10 km, llegan al amanecer. Suri: «Es mejor explotar intentándolo que morir de rodillas».
 
 ## Línea de tiempo (planeta Kepler-452b)
 
@@ -524,16 +534,15 @@ Mes 0 = caída de Miguel en el valle del Serpens (Cap. 55). Plazo dado por Balta
 | 81 | 32 (semana 2) | Tubo de vacío, rana del sabotaje, punto verde |
 | 82 | 33 | Ley de Patentes Estratégicas, estigmatadores, primera imagen nítida |
 | 83 | 34 | Teléfonos espía, Tratado de la Torre, Nova Atlántida |
-| 84 | 35-36 | Reactor, luz de Cherenkov, flota del Reino de Hierro |
-| 85 | 35 (semanas antes de la luz azul) | Retroceso: crisis industrial, flúor, fracaso de la primera cascada |
+| 84 | 35 | Pechblenda, primer ensayo de centrífugas sin gas, piscina lista pero apagada |
+| 85 | 35 | Crisis industrial, flúor, fracaso de la primera cascada; Suri reprocha a Miguel (inicia el conflicto) |
+| 86 | 36 | ENCENDIDO DEL REACTOR (único en la serie), espejo de molibdeno, flota a 10 km |
 
 **Edades:** Miguel 14 al inicio de la serie. Suri 8 en el Mes 28, 9 en el Mes 33. Lian 8 en el Mes 28, 9 en el Mes 31.
 
 **Resuelto el 25-12-2026:** meses de los Caps. 55, 57, 59 y 75; orden 80 → 81 (prototipo, luego tubo definitivo) → 82 (imagen nítida); gravedad 2 G también en el Cap. 54; plazo de 48 meses (en el Mes 32 quedan 16); Tulo asciende de Voz del Senado a Cónsul Mercader en el Mes 20.
 
-**Pendientes (decide el autor):**
-- El Cap. 85 (Mes 35) ocurre antes del final del Cap. 84 (Mes 36); se marcó como retroceso. El borrador del Cap. 86 vuelve a contar el encendido del reactor.
-- El cojinete de aire ya existe desde el Cap. 67; el Cap. 85 debería decir por qué no se usa.
+**Decidido por el autor el 25-12-2026:** el reactor se enciende SOLO en el Cap. 86; el cojinete de aire no se usa en el Cap. 85 porque el único compresor capaz mueve la centrífuga de sangre del hospital; la leche para Grunk es un error de Miguel que Zarek corrige.
 
 ### Antes de Kepler (Caps. 1-53, sin meses fijados en el texto)
 
