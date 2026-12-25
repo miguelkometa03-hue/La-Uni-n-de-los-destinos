@@ -603,6 +603,14 @@ Mes 0 = caída de Miguel en el valle del Serpens (Cap. 55). Plazo dado por Balta
 | 87 | 36 (día del asedio) | El láser invisible hunde dos acorazados; SCRAM y envenenamiento por xenón; culpa de Miguel |
 | 88 | 38 | Arritmia de Miguel; el clon del tanque; YBCO, levitación y «El Cartógrafo» (200 SQUID) |
 | 89 | 39 (días antes del asedio) | Bioimpresión: los órganos del tanque se necrosan; se imprimen e implantan, con hormonas para madurarlos |
+| 90 | 39 (sem. 1) | Llega Misfar como auditor; el decimal se abandona por el binario; primer relé que cuenta |
+| 91 | 39 (sem. 2) | Compuertas Y, O y NO con relés y tubos; primera sumadora de un bit; el apagón borra el biestable |
+| 92 | 39 (sem. 3) | Acarreo encadenado (8 bits); la regla de cálculo de Lina (multiplicar = sumar logaritmos); carrera de las mil multiplicaciones |
+| 93 | 39 (sem. 4) | Línea de retardo de mercurio (falla con el calor) y ANILLOS DE FERRITA; el 42 sobrevive a la noche; Misfar toca el mercurio sin guantes |
+| 94 | 39 (sem. 5) | La máquina universal de Turing; «computador» era un oficio humano; el bucle de Grunk; Miguel admite que una cinta se puede COPIAR |
+| 95 | 39 (sem. 6) | Programa almacenado (las órdenes son números); primer programa útil: el impuesto del grano, de Misfar; nacen los «bichos»; problema de la parada |
+| 96 | 39 (sem. 7) | Búsqueda por mitades (logaritmo), «Método de Misfar» para ordenar y compresión sin pérdida; aun así el cerebro NO cabe |
+| 97 | 39 (sem. 8) | Prueba final (9.000 operaciones en 4 min 20 s); once números que nadie programó, sin explicación elegida; MUERE MISFAR; la máquina se llama EL ÁBACO y el lenguaje MISFAR; humo del Reino de Hierro en el horizonte |
 
 **Edades:** Miguel 14 al inicio de la serie. Suri 8 en el Mes 28, 9 en el Mes 33. Lian 8 en el Mes 28, 9 en el Mes 31.
 
