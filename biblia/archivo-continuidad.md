@@ -853,3 +853,83 @@ Penumbra, mes 17. Los Kimati registran la expedicion y su error. Los Contratista
 ## Cap. Cc — Continuidad
 
 Penumbra, mes 18. La Escuela toma el nombre La Union de los Destinos. Suri responde desde Kepler. Shimaitin da su ultima clase. Un joven Kimati escribe su primera ecuacion y la corrige solo. Fin de la serie.
+
+## Cap. Cci — Continuidad
+
+Penumbra, mes 20, Ano 29 de Kepler (Tierra: 2054). El Ojo de Cronos usa la estrella como lente gravitacional (Einstein 1915, Eddington 1919). La Tierra esta a 40 anos luz: Miguel ve Zipaquirá de 2014. Los Auditores permiten mirar, no tocar. Ve una ambulancia frente a la casa de sus tios.
+
+## Cap. Ccii — Continuidad
+
+Penumbra, mes 20. Shimaitin explica que una imagen no es una persona y cita el teorema de no clonacion (1982). Los Auditores: observar si, reconstruir no, preguntar en el ultimo instante con consentimiento y una sola vez. Eso ultimo es ficcion rotulada.
+
+## Cap. Cciii — Continuidad
+
+Penumbra, mes 20. La familia: Arturo, Esperanza (murio en 2051), Jorge (16) y Emilio (15). Se pregunta en el ultimo instante, una sola vez, con consentimiento. Arturo, Jorge y Emilio aceptan. Recurso narrativo rotulado.
+
+## Cap. Cciv — Continuidad
+
+Penumbra, mes 21. Sala 104, recreacion del cuarto de Zipaquira como aterrizaje suave. Miguel decide no mentirles y les dice la verdad: pasaron 40 anos, estan en otro mundo. Jorge recibe una carta de su madre. Arturo pide un cafe.
+
+## Cap. Ccv — Continuidad
+
+Penumbra, mes 21. Esperanza murio a los 77, en 2051, con el muchacho que se quedo a su lado. Le dice a Miguel que no es ningun monstruo y acepta con una condicion: que su otro hijo lo sepa algun dia. Miguel lo promete.
+
+## Cap. Ccvi — Continuidad
+
+Penumbra, mes 22. Primer ensayo de salto de un minuto hacia atras con el perro Orion. Las ecuaciones de Einstein lo permiten pero no se sabe si el universo lo realiza (recurso narrativo). El ensayo falla. Los Kimati piden perdon y guardan el recuerdo.
+
+## Cap. Ccvii — Continuidad
+
+Penumbra, mes 22. Segundo ensayo con el gato Felix: cuatro minutos hacia atras, Miguel como observador constante. Exito: durante cuatro minutos hay dos gatos. Autoconsistencia de Novikov como hipotesis. La estrella se oscurece un poco.
+
+## Cap. Ccviii — Continuidad
+
+Penumbra, mes 22. Cifras: 50 kg equivalen a 4,5 por 10 a la 18 julios, menos de un segundo de luz de TRAPPIST-1. La ficcion supone un sobrecosto de un millon de veces, rotulado como supuesto. Hace falta otra bateria: una estrella de neutrones.
+
+## Cap. Ccix — Continuidad
+
+Espacio profundo, Ano 29 de Kepler. La nave Peregrino llega a una estrella de neutrones: 20 km, mas de 1,4 masas solares, hasta 716 vueltas por segundo. La materia extrana (Witten, 1984) es una hipotesis no detectada. Se enviara la sonda Icaro con una cuchara magnetica.
+
+## Cap. Ccx — Continuidad
+
+Espacio profundo. La sonda Icaro recoge un fragmento cerca de la estrella de neutrones. Cero lo analiza: es materia degenerada comun, no materia extrana; la hipotesis no se confirma. Un resultado negativo tambien se guarda.
+
+## Cap. Ccxi — Continuidad
+
+Penumbra, mes 24. La bateria es la rotacion de la estrella de neutrones (del orden de 10 a la 45 julios). El salto cuesta 5 por 10 a la 24 con el supuesto de la ficcion. Cinco reglas del salto. Hawking 1992: conjetura de proteccion de la cronologia. Shimaitin sera el observador constante.
+
+## Cap. Ccxii — Continuidad
+
+Penumbra, mes 24. Jorge pide ir en lugar de Miguel; se niega. Los Auditores ofrecen un cuerpo vacio de 14 anos; Miguel lo rechaza: un cuerpo sin nadie es una persona a la que nunca se le va a preguntar. Va el mismo, con consentimiento firmado. Vuelvo para la cena.
+
+## Cap. Ccxiii — Continuidad
+
+Espacio profundo, Peregrino. Cinco, cuatro, tres. Miguel viaja a un martes de marzo de 2014 en Zipaquira con un cuaderno y una hora. Shimaitin, solo voz, vigila y recuerda que es ficcion. Llega a la calle de tierra y al perro Capitan. Quedan 57 minutos.
+
+## Cap. Ccxiv — Continuidad
+
+Zipaquira, marzo de 2014. Miguel observa a distancia al muchacho de 14 anos y a Lisset, que le pide una carta si algun dia se va muy lejos. El promete. Nunca la mando. Miguel solo deja una piedra pequena de Penumbra junto a la cerca.
+
+## Cap. Ccxv — Continuidad
+
+Espacio profundo, Peregrino. Miguel vuelve del salto. Nada cambio en el pasado: autoconsistencia. Recuerda al hombre alto junto a la cerca: bucle causal, hipotesis. La piedra violeta que guardo toda la vida es la que dejo. Escribe su primera carta en cuarenta anos.
+
+## Cap. Ccxvi — Continuidad
+
+Penumbra, mes 25. El salto desgasto el anillo y no puede repetirse. La Escuela anota lo aprendido del costo. Miguel: no era necesario, era importante. Queda la promesa a su madre: que su otro hijo lo sepa. Se aprueba la ruta de regreso a la Tierra.
+
+## Cap. Ccxvii — Continuidad
+
+Penumbra, mes 26. Los Auditores archivan la orden de esterilizacion de la Tierra con cuatro criterios: ensenar sin construir, saber decir no, responder con nombre, guardar lo que duele. La Tierra no sera esterilizada. Su unica frase: que quien ha aprendido a preguntar siga preguntando.
+
+## Cap. Ccxviii — Continuidad
+
+Camino a la Tierra, 2056. Viaje de tres semanas (ficcion rotulada). Lisset tiene 56 anos, es maestra rural en Zipaquira y nunca se caso. Un cuaderno de 2014: si algun dia vuelve, que me encuentre en el mismo lugar. Miguel decide llegar a pie.
+
+## Cap. Ccxix — Continuidad
+
+Zipaquira, 2056. Miguel cumple la promesa a su madre y habla con el hombre que se quedo y la acompano. Esperanza habia dicho que su hermano volveria y que habia que recibirlo con cafe. Arturo le agradece haberla cuidado. Le da la direccion de la escuela.
+
+## Cap. Ccxx — Continuidad
+
+Zipaquira, 2056. Miguel encuentra a Lisset, maestra de 56 anos. Te demoraste. El cuaderno azul y la piedra violeta de 2014. Shimaitin se despide como voz. Cena familiar. Nuevo salon con tabla de tres columnas: Comprobado, Hipotesis, Ficcion. Fin de la serie.

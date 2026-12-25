@@ -224,7 +224,26 @@ herramientas/       Scripts auxiliares (voces)
 | 198 | Apagado con Nombre | ✅ | ⏳ | pendiente |
 | 199 | Lo que Guardan los que no Olvidan | ✅ | ⏳ | pendiente |
 | 200 | La Unión de los Destinos | ✅ | ⏳ | pendiente |
-| 201 en adelante | Por definir: arco final (familia, tiempo, Kardashev II) | | | |
+| 201 | El Ojo de Cronos | ✅ | ⏳ | pendiente |
+| 202 | Lo que la Luz no Guarda | ✅ | ⏳ | pendiente |
+| 203 | Las Cuatro Preguntas | ✅ | ⏳ | pendiente |
+| 204 | La Sala 104 | ✅ | ⏳ | pendiente |
+| 205 | La Madre y el que se Quedó | ✅ | ⏳ | pendiente |
+| 206 | Orión | ✅ | ⏳ | pendiente |
+| 207 | Félix | ✅ | ⏳ | pendiente |
+| 208 | La Factura | ✅ | ⏳ | pendiente |
+| 209 | El Cadáver que Gira | ✅ | ⏳ | pendiente |
+| 210 | La Cuchara | ✅ | ⏳ | pendiente |
+| 211 | El Observador | ✅ | ⏳ | pendiente |
+| 212 | Quién Sube a la Cápsula | ✅ | ⏳ | pendiente |
+| 213 | El Salto | ✅ | ⏳ | pendiente |
+| 214 | Zipaquirá, 2014 | ✅ | ⏳ | pendiente |
+| 215 | Lo que no se Cambia | ✅ | ⏳ | pendiente |
+| 216 | La Cuenta Final | ✅ | ⏳ | pendiente |
+| 217 | El Veredicto de los Auditores | ✅ | ⏳ | pendiente |
+| 218 | Lisset | ✅ | ⏳ | pendiente |
+| 219 | El Camino a Zipaquirá | ✅ | ⏳ | pendiente |
+| 220 | La Unión de los Destinos | ✅ | ⏳ | pendiente |
 
 ✅ listo · ⏳ pendiente.
 
