@@ -1,131 +1,116 @@
-# Capítulo 204: El Becario de Dios y la Placa de Petri
+# Capítulo 204: El Traje de Carne Adolescente y el Ocaso de la Estrella
 
-Descripción de escenas, plano por plano. 125 planos · duración estimada 9 min 44 s (la real depende de las voces).
+Descripción de escenas, plano por plano. 110 planos · duración estimada 9 min 27 s (la real depende de las voces).
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
-| 01 | NARRADOR | `c204_0` | PLANO MEDIO — c204·0, 35 mm | 8 | Ubicación: El "Afuera" (Espacio Nulo Hexa-Dimensional). Fase: Tránsito hacia la Corte de Baltalaw. Personajes: Miguel Ángel, Lisset N., Shimaitín (Forma Original). |
-| 02 | NARRADOR | `c204_0` | PLANO MEDIO — c204·0, 35 mm | 5 | No hubo túnel de luces. No hubo agujero de gusano. |
-| 03 | NARRADOR | `c204_0` | PLANO MEDIO — c204·0, 35 mm | 4 | Shimaitín simplemente abrió una puerta que no estaba allí. |
-| 04 | NARRADOR | `c204_0` | PLANO MEDIO — c204·0, 35 mm | 6 | Al cruzar el umbral, Miguel y Lisset sintieron que sus cuerpos físicos se disolvían. |
-| 05 | NARRADOR | `c204_0` | PLANO MEDIO — c204·0, 35 mm | 11 | La Computación Húmeda y el entrenamiento de sueños se activaron al instante. Sus mentes, entrenadas para imponer orden al caos, construyeron una "balsa" de realidad para no volverse locos. |
-| 06 | NARRADOR | `c204_0` | PLANO MEDIO — c204·0, 35 mm | 5 | Visualizaron una plataforma de cristal flotando en un blanco infinito. |
-| 07 | NARRADOR | `c204_0` | PLANO MEDIO — c204·0, 35 mm | 8 | No había estrellas. No había negro. Solo una luz blanca, estéril, que no venía de ningún lado y estaba en todas partes. |
-| 08 | NARRADOR | `c204_0` | PLANO MEDIO — c204·0, 35 mm | 8 | Frente a ellos, la geometría era imposible. Cubos que eran esferas, líneas paralelas que se cruzaban. Era una Civilización Tipo 5. |
-| 09 | SHIMAITÍN | `c204_0` | PLANO MEDIO — c204·0, 35 mm | 3 | No miren a las esquinas |
-| 10 | SHIMAITÍN | `c204_0` | PLANO MEDIO — c204·0, 35 mm | 8 | Sus cerebros tridimensionales no pueden procesar la sexta dimensión. Si intentan entender la arquitectura, sufrirán un derrame cerebral. Miren al frente. |
-| 11 | NARRADOR | `c204_1` | PLANO MEDIO — La Pregunta del Elegido, 35 mm | 6 | Caminaban hacia una estructura colosal en la distancia que parecía un palacio hecho de matemáticas. |
-| 12 | NARRADOR | `c204_1` | PLANO MEDIO — La Pregunta del Elegido, 35 mm | 5 | Miguel rompió el silencio. La acústica era perfecta, sin eco. |
-| 13 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Shimaitín |
-| 14 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Antes de que me juzguen, necesito saberlo. |
-| 15 | SHIMAITÍN | `c204_1` | PLANO MEDIO — La Pregunta del Elegido, 35 mm | 7 | He visto millones de líneas temporales. He visto genios en Kepler, guerreros en Draken, calculistas en Kymati. |
-| 16 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | ¿Por qué yo? |
-| 17 | SHIMAITÍN | `c204_1` | PLANO MEDIO — La Pregunta del Elegido, 35 mm | 10 | ¿Por qué fuiste a la Tierra en 2014, a un pueblo olvidado en las montañas, a buscar a un niño campesino que no sabía dividir por dos cifras? |
-| 18 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | ¿Fue azar? ¿Fue destino? |
-| 19 | NARRADOR | `c204_1` | PLANO MEDIO — La Pregunta del Elegido, 35 mm | 5 | Shimaitín se detuvo. La silueta de luz se volvió más densa. |
-| 20 | SHIMAITÍN | `c204_1` | PLANO MEDIO — La Pregunta del Elegido, 35 mm | 7 | El azar es un dato que no sabes medir. Y el destino es una excusa para no trabajar. |
-| 21 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | No fue ninguno de los dos. |
-| 22 | SHIMAITÍN | `c204_1` | PLANO MEDIO — La Pregunta del Elegido, 35 mm | 3 | Fue Análisis de Espectro de Conciencia. |
-| 23 | NARRADOR | `c204_1` | PLANO MEDIO — La Pregunta del Elegido, 35 mm | 6 | Shimaitín proyectó un holograma en el vacío. Mostraba la Tierra como una red de luces. |
-| 24 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Escaneé el siglo XXI. Buscaba una firma específica: Inconformidad. |
-| 25 | SHIMAITÍN | `c204_1` | PLANO MEDIO — La Pregunta del Elegido, 35 mm | 6 | La mayoría de los seres inteligentes aceptan la realidad. Nacen, sufren, mueren. Aceptan la Entropía. |
-| 26 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Tú eras diferente. |
-| 27 | SHIMAITÍN | `c204_1` | PLANO MEDIO — La Pregunta del Elegido, 35 mm | 7 | Incluso a los 14 años, tu firma neural gritaba. Odiabas la pobreza no por dolor, sino por ineficiencia. |
-| 28 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Mirabas las estrellas no con admiración, sino con hambre. |
-| 29 | SHIMAITÍN | `c204_1` | PLANO MEDIO — La Pregunta del Elegido, 35 mm | 5 | Corrí mil millones de simulaciones. En el 99.9% de ellas, morías anónimo. |
-| 30 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 9 | Pero en esa única posibilidad donde te daba las herramientas... tú eras el único capaz de mirar a Baltalaw a los ojos y no parpadear. |
-| 31 | SHIMAITÍN | `c204_1` | PLANO MEDIO — La Pregunta del Elegido, 35 mm | 5 | Te elegí porque eras el único que quería matar a la muerte. |
-| 32 | NARRADOR | `c204_1` | PLANO MEDIO — La Pregunta del Elegido, 35 mm | 3 | Lisset apretó la mano de Miguel. |
-| 33 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Entonces no fue un regalo |
-| 34 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Fue una inversión. |
-| 35 | SHIMAITÍN | `c204_1` | PLANO MEDIO — La Pregunta del Elegido, 35 mm | 3 | Exacto |
-| 36 | SHIMAITÍN | `c204_1` | PLANO MEDIO — La Pregunta del Elegido, 35 mm | 6 | Y ahora, para que entiendan ante quién van a hablar, debo contarles mi propia verdad. |
-| 37 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Deben saber qué es el Universo. |
-| 38 | NARRADOR | `c204_2` | PLANO MEDIO — FLASHBACK: El Laboratorio de los Elementos, 35 mm | 3 | El escenario blanco cambió. |
-| 39 | NARRADOR | `c204_2` | PLANO MEDIO — FLASHBACK: El Laboratorio de los Elementos, 35 mm | 7 | Miguel y Lisset fueron arrastrados a un recuerdo de Shimaitín, millones de eones atrás, en una dimensión superior. |
-| 40 | NARRADOR | `c204_2` | PLANO MEDIO — FLASHBACK: El Laboratorio de los Elementos, 35 mm | 3 | Vieron un Laboratorio. |
-| 41 | NARRADOR | `c204_2` | PLANO MEDIO — FLASHBACK: El Laboratorio de los Elementos, 35 mm | 5 | Pero no era un laboratorio humano. Era del tamaño de una galaxia. |
-| 42 | NARRADOR | `c204_2` | PLANO MEDIO — FLASHBACK: El Laboratorio de los Elementos, 35 mm | 3 | Mesas de trabajo infinitas. |
-| 43 | NARRADOR | `c204_2` | PLANO MEDIO — FLASHBACK: El Laboratorio de los Elementos, 35 mm | 5 | Y allí estaba Shimaitín. No era un dios. No era un maestro. |
-| 44 | NARRADOR | `c204_2` | PLANO MEDIO — FLASHBACK: El Laboratorio de los Elementos, 35 mm | 4 | Llevaba un "uniforme" gris. Tenía prisa. Se veía cansado. |
-| 45 | NARRADOR | `c204_2` | PLANO MEDIO — FLASHBACK: El Laboratorio de los Elementos, 35 mm | 5 | Era un Empleado. Un técnico de nivel medio en la Corporación Baltalaw. |
-| 46 | SHIMAITÍN | `c204_2` | PLANO MEDIO — FLASHBACK: El Laboratorio de los Elementos, 35 mm | 3 | Mi trabajo no era crear vida |
-| 47 | SHIMAITÍN | `c204_2` | PLANO MEDIO — FLASHBACK: El Laboratorio de los Elementos, 35 mm | 3 | Mi trabajo era Diseño de Materiales*.* |
-| 48 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 6 | La Corporación necesitaba nuevos elementos estables para sus construcciones en la Dimensión 6. |
-| 49 | NARRADOR | `c204_2` | PLANO MEDIO — FLASHBACK: El Laboratorio de los Elementos, 35 mm | 5 | En el recuerdo, Shimaitín estaba sentado frente a una consola. |
-| 50 | NARRADOR | `c204_2` | PLANO MEDIO — FLASHBACK: El Laboratorio de los Elementos, 35 mm | 3 | Tenía cubos de materia prima: |
-| 51 | NARRADOR | `c204_2` | PLANO MEDIO — FLASHBACK: El Laboratorio de los Elementos, 35 mm | 4 | - Protones (Rojo). - Neutrones (Azul). - Electrones (Amarillo). |
-| 52 | NARRADOR | `c204_2` | PLANO MEDIO — FLASHBACK: El Laboratorio de los Elementos, 35 mm | 4 | Era como un niño jugando con Legos subatómicos. |
-| 53 | NARRADOR | `c204_2` | PLANO MEDIO — FLASHBACK: El Laboratorio de los Elementos, 35 mm | 4 | Shimaitín tomaba un protón, le pegaba un electrón. |
-| 54 | SHIMAITÍN | `c204_2` | PLANO MEDIO — FLASHBACK: El Laboratorio de los Elementos, 35 mm | 3 | Hidrógeno |
-| 55 | NARRADOR | `c204_2` | PLANO MEDIO — FLASHBACK: El Laboratorio de los Elementos, 35 mm | 7 | Luego tomó dos protones, dos neutrones. Usó una "Pistola de Gluones" (Fuerza Nuclear Fuerte) para pegarlos. |
-| 56 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Helio. Gas noble. Aburrido. |
-| 57 | NARRADOR | `c204_2` | PLANO MEDIO — FLASHBACK: El Laboratorio de los Elementos, 35 mm | 3 | Siguió trabajando. Litio. Berilio. Carbono. |
-| 58 | NARRADOR | `c204_2` | PLANO MEDIO — FLASHBACK: El Laboratorio de los Elementos, 35 mm | 4 | Lo hacía manualmente. Imprimiendo átomo por átomo. |
-| 59 | SHIMAITÍN | `c204_2` | PLANO MEDIO — FLASHBACK: El Laboratorio de los Elementos, 35 mm | 8 | Estaba buscando materiales exóticos. Elementos transuránicos estables. Buscaba el Unbihexio, el Unbiseptio... materiales que pudieran resistir la entropía de mi mundo. |
-| 60 | NARRADOR | `c204_3` | PLANO MEDIO — El Accidente (El Big Bang), 35 mm | 3 | Pero el trabajo manual era lento. |
-| 61 | NARRADOR | `c204_3` | PLANO MEDIO — El Accidente (El Big Bang), 35 mm | 8 | El Shimaitín del pasado suspiró. Miró su reloj. Se acercaba la hora del descanso y no había cumplido la cuota de producción. |
-| 62 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Necesitaba acelerar el proceso |
-| 63 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Necesitaba energía para fusionar los átomos más pesados. |
-| 64 | NARRADOR | `c204_3` | PLANO MEDIO — El Accidente (El Big Bang), 35 mm | 4 | El Shimaitín del recuerdo hizo algo imprudente. |
-| 65 | NARRADOR | `c204_3` | PLANO MEDIO — El Accidente (El Big Bang), 35 mm | 9 | Tomó un puñado de materia densa (toda la masa de lo que sería nuestro universo comprimida en una pelota del tamaño de una canica). |
-| 66 | NARRADOR | `c204_3` | PLANO MEDIO — El Accidente (El Big Bang), 35 mm | 4 | La metió en el Acelerador de Partículas de Vacío. |
-| 67 | NARRADOR | `c204_3` | PLANO MEDIO — El Accidente (El Big Bang), 35 mm | 3 | Y subió la potencia al máximo. |
-| 68 | SHIMAITÍN | `c204_3` | PLANO MEDIO — El Accidente (El Big Bang), 35 mm | 5 | Solo quería calentar la sopa para que los elementos se mezclaran solos. |
-| 69 | NARRADOR | `c204_3` | PLANO MEDIO — El Accidente (El Big Bang), 35 mm | 3 | ¡BOOM! |
-| 70 | NARRADOR | `c204_3` | PLANO MEDIO — El Accidente (El Big Bang), 35 mm | 3 | No hubo sonido, pero hubo luz. |
-| 71 | NARRADOR | `c204_3` | PLANO MEDIO — El Accidente (El Big Bang), 35 mm | 3 | La canica explotó. |
-| 72 | NARRADOR | `c204_3` | PLANO MEDIO — El Accidente (El Big Bang), 35 mm | 5 | Se expandió violentamente dentro de la Cámara de Contención (nuestro universo observable). |
-| 73 | NARRADOR | `c204_3` | PLANO MEDIO — El Accidente (El Big Bang), 35 mm | 4 | El plasma salió disparado a velocidades superlumínicas. |
-| 74 | NARRADOR | `c204_3` | PLANO MEDIO — El Accidente (El Big Bang), 35 mm | 5 | Los quarks se enfriaron y formaron protones. Los protones capturaron electrones. |
-| 75 | NARRADOR | `c204_3` | PLANO MEDIO — El Accidente (El Big Bang), 35 mm | 9 | Se formaron nubes de Hidrógeno. La gravedad (un efecto secundario del contenedor) hizo que las nubes colapsaran y se encendieran las primeras estrellas. |
-| 76 | NARRADOR | `c204_3` | PLANO MEDIO — El Accidente (El Big Bang), 35 mm | 3 | Shimaitín miró el desastre. |
-| 77 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Ups |
-| 78 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Se me pasó la mano con la temperatura. |
-| 79 | NARRADOR | `c204_4` | PLANO MEDIO — La Hora del Café (La Evolución), 35 mm | 7 | El Shimaitín del pasado vio que la mezcla estaba muy caliente. No podía trabajar con ella. |
-| 80 | SHIMAITÍN | `c204_4` | PLANO MEDIO — La Hora del Café (La Evolución), 35 mm | 3 | Dejaré que se enfríe |
-| 81 | NARRADOR | `c204_4` | PLANO MEDIO — La Hora del Café (La Evolución), 35 mm | 4 | Salió del laboratorio para tomar su descanso. |
-| 82 | NARRADOR | `c204_4` | PLANO MEDIO — La Hora del Café (La Evolución), 35 mm | 4 | Se fue por una "hora" de tiempo Baltalaw. |
-| 83 | NARRADOR | `c204_4` | PLANO MEDIO — La Hora del Café (La Evolución), 35 mm | 5 | Pero dentro de la Cámara de Contención, el tiempo corría diferente. |
-| 84 | NARRADOR | `c204_4` | PLANO MEDIO — La Hora del Café (La Evolución), 35 mm | 3 | Para Shimaitín fue una hora. |
-| 85 | NARRADOR | `c204_4` | PLANO MEDIO — La Hora del Café (La Evolución), 35 mm | 5 | Para el universo en la caja, pasaron 13.800 millones de años. |
-| 86 | NARRADOR | `c204_4` | PLANO MEDIO — La Hora del Café (La Evolución), 35 mm | 3 | En ese lapso acelerado: |
-| 87 | NARRADOR | `c204_4` | PLANO MEDIO — La Hora del Café (La Evolución), 35 mm | 5 | Las estrellas forjaron el carbono y el hierro que Shimaitín necesitaba. |
-| 88 | NARRADOR | `c204_4` | PLANO MEDIO — La Hora del Café (La Evolución), 35 mm | 4 | Las estrellas explotaron (supernovas), esparciendo el material. |
-| 89 | NARRADOR | `c204_4` | PLANO MEDIO — La Hora del Café (La Evolución), 35 mm | 6 | En un rincón insignificante, alrededor de una estrella amarilla, el carbono se organizó. |
-| 90 | NARRADOR | `c204_4` | PLANO MEDIO — La Hora del Café (La Evolución), 35 mm | 6 | Se hizo orgánico. Se hizo célula. Se hizo pez. Se hizo mono. Se hizo Hombre. |
-| 91 | NARRADOR | `c204_4` | PLANO MEDIO — La Hora del Café (La Evolución), 35 mm | 3 | Se hizo Miguel Ángel. |
-| 92 | NARRADOR | `c204_4` | PLANO MEDIO — La Hora del Café (La Evolución), 35 mm | 7 | Cuando Shimaitín regresó de su café y miró por el microscopio, no vio solo elementos químicos. |
-| 93 | NARRADOR | `c204_4` | PLANO MEDIO — La Hora del Café (La Evolución), 35 mm | 3 | Vio Civilizaciones. |
-| 94 | NARRADOR | `c204_4` | PLANO MEDIO — La Hora del Café (La Evolución), 35 mm | 5 | Vio a seres diminutos que amaban, odiaban y construían naves espaciales. |
-| 95 | NARRADOR | `c204_4` | PLANO MEDIO — La Hora del Café (La Evolución), 35 mm | 5 | Vio que, por puro accidente, su experimento de química había desarrollado Conciencia. |
-| 96 | SHIMAITÍN | `c204_4` | PLANO MEDIO — La Hora del Café (La Evolución), 35 mm | 3 | Podría haber limpiado la placa |
-| 97 | SHIMAITÍN | `c204_4` | PLANO MEDIO — La Hora del Café (La Evolución), 35 mm | 5 | Podría haber esterilizado la muestra con alcohol cuántico para recuperar mis elementos. |
-| 98 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Pero los vi. |
-| 99 | SHIMAITÍN | `c204_4` | PLANO MEDIO — La Hora del Café (La Evolución), 35 mm | 3 | Vi cómo luchaban contra el frío. |
-| 100 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Y me enamoré de mi error. |
-| 101 | SHIMAITÍN | `c204_4` | PLANO MEDIO — La Hora del Café (La Evolución), 35 mm | 11 | Por eso bajé. Por eso tomé la forma de un pulpo en Tesoro. Para guiarlos. Para que cuando mis Jefes (los Auditores) miraran el microscopio, no vieran moho... vieran Arte. |
-| 102 | NARRADOR | `c204_5` | PLANO MEDIO — La Llegada a la Sala de Juntas, 35 mm | 3 | El recuerdo se desvaneció. |
-| 103 | NARRADOR | `c204_5` | PLANO MEDIO — La Llegada a la Sala de Juntas, 35 mm | 3 | Volvieron al blanco infinito. |
-| 104 | NARRADOR | `c204_5` | PLANO MEDIO — La Llegada a la Sala de Juntas, 35 mm | 6 | Estaban frente a una puerta de proporciones bíblicas. No tenía manija. Se abría con teoremas. |
-| 105 | NARRADOR | `c204_5` | PLANO MEDIO — La Llegada a la Sala de Juntas, 35 mm | 3 | Miguel estaba pálido. Lisset estaba temblando. |
-| 106 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Somos... |
-| 107 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | ¿Somos moho en tu sándwich olvidado? |
-| 108 | SHIMAITÍN | `c204_5` | PLANO MEDIO — La Llegada a la Sala de Juntas, 35 mm | 7 | ¿Todo mi dolor, toda mi lucha, es solo el resultado de que dejaste el horno prendido mucho tiempo? |
-| 109 | NARRADOR | `c204_5` | PLANO MEDIO — La Llegada a la Sala de Juntas, 35 mm | 4 | Shimaitín se giró. Su luz brillaba con orgullo. |
-| 110 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Al principio, sí. |
-| 111 | SHIMAITÍN | `c204_5` | PLANO MEDIO — La Llegada a la Sala de Juntas, 35 mm | 7 | Pero el moho no inventa la Novena Sinfonía. El moho no crea la Esfera de Dyson. |
-| 112 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | Dejaron de ser un error el día que decidieron no morir. |
-| 113 | SHIMAITÍN | `c204_5` | PLANO MEDIO — La Llegada a la Sala de Juntas, 35 mm | 3 | Ahora son una Variable Independiente. |
-| 114 | NARRADOR | `c204_5` | PLANO MEDIO — La Llegada a la Sala de Juntas, 35 mm | 3 | La puerta empezó a abrirse. |
-| 115 | NARRADOR | `c204_5` | PLANO MEDIO — La Llegada a la Sala de Juntas, 35 mm | 5 | Una luz que no era luz, sino Información Pura, salió de adentro. |
-| 116 | NARRADOR | `c204_5` | PLANO MEDIO — La Llegada a la Sala de Juntas, 35 mm | 7 | Se escuchó un zumbido que hizo vibrar los dientes de Miguel. Eran los Administradores de Baltalaw. |
-| 117 | SHIMAITÍN | `c204_5` | PLANO MEDIO — La Llegada a la Sala de Juntas, 35 mm | 3 | Entren |
-| 118 | SHIMAITÍN | `c204_5` | PLANO MEDIO — La Llegada a la Sala de Juntas, 35 mm | 3 | Y no pidan perdón por existir. |
-| 119 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | Demuestren que son más valiosos vivos que como materia prima. |
-| 120 | NARRADOR | `c204_5` | PLANO MEDIO — La Llegada a la Sala de Juntas, 35 mm | 5 | Miguel tomó la mano de Lisset. Respiró hondo (aunque no había aire). |
-| 121 | NARRADOR | `c204_5` | PLANO MEDIO — La Llegada a la Sala de Juntas, 35 mm | 3 | Ajustó su corbata imaginaria. |
-| 122 | SHIMAITÍN | `c204_5` | PLANO MEDIO — La Llegada a la Sala de Juntas, 35 mm | 3 | Cero. Isótopo. Amplitud. Activen los protocolos. |
-| 123 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | Vamos a darle una lección a los dueños del laboratorio. |
-| 124 | NARRADOR | `c204_5` | PLANO MEDIO — La Llegada a la Sala de Juntas, 35 mm | 8 | Miguel Ángel, el niño de Zipaquirá, dio un paso al frente para debatir contra los arquitectos de la realidad. |
-| 125 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |
+| 01 | NARRADOR | `p204_0` | PLANO MEDIO — p204·0, 35 mm | 13 | Ubicación: Laboratorio de Biogénesis Rápida / Sala de Control del Ojo de Cronos. Objetivo: Creación del Avatar de Infiltración y Prueba de Estabilidad Temporal STB-2. Sujeto de Prueba: Felino Doméstico "Félix" (Copia Genética Terrestre). Estado Energético: Crítico. |
+| 02 | NARRADOR | `p204_0` | PLANO MEDIO — p204·0, 35 mm | 6 | Miguel, o la entidad que alguna vez fue Miguel, observaba el tanque de cultivo. |
+| 03 | NARRADOR | `p204_0` | PLANO MEDIO — p204·0, 35 mm | 4 | Dentro del líquido amniótico sintético flotaba un cuerpo. |
+| 04 | NARRADOR | `p204_0` | PLANO MEDIO — p204·0, 35 mm | 9 | Era pequeño, delgado, con el cabello negro y revuelto. Tenía las rodillas raspadas (una imperfección añadida a propósito) y una cicatriz pequeña en la barbilla. |
+| 05 | NARRADOR | `p204_0` | PLANO MEDIO — p204·0, 35 mm | 4 | Era Miguel Ángel a los 14 años. |
+| 06 | NARRADOR | `p204_0` | PLANO MEDIO — p204·0, 35 mm | 6 | Una réplica biológica perfecta, átomo por átomo, de aquel niño campesino de Zipaquirá en 2014. |
+| 07 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 3 | Es... perturbador |
+| 08 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 6 | Ver a mi hijo viejo mirando a mi hijo joven en un frasco. |
+| 09 | NARRADOR | `p204_0` | PLANO MEDIO — p204·0, 35 mm | 8 | Miguel giró su rostro inexpresivo hacia su padre. Sus ojos, con el destello violeta de Cero, analizaron la incomodidad de Arturo. |
+| 10 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | La perturbación es una respuesta emocional ante la duplicidad de la existencia |
+| 11 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Pero es necesaria. |
+| 12 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 9 | Mi forma actual, este cuerpo mejorado de 115 años, emana radiación Cherenkov y posee una densidad muscular que alertaría a cualquier habitante del siglo XXI. |
+| 13 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 7 | Si me presento ante Lisset con mi rostro actual, vería a un dios o a un monstruo. Huiría. |
+| 14 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 6 | Para interactuar con la variable "Lisset", debo usar una máscara. Un Avatar Somático. |
+| 15 | NARRADOR | `p204_0` | PLANO MEDIO — p204·0, 35 mm | 3 | Miguel tocó el cristal del tanque. |
+| 16 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | Este cuerpo no tiene conciencia. Es una cáscara vacía. Un receptor. |
+| 17 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 9 | Yo permaneceré aquí, en el futuro, conectado a la Máquina. Mi conciencia cuántica se proyectará a través del tiempo y "habitará" este cuerpo joven remotamente. |
+| 18 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Seré un titán mental vistiendo un traje de niño. |
+| 19 | CERO | `p204_1` | PLANO MEDIO — El Segundo Sacrificio: La Prueba de Félix, 35 mm | 6 | Pero antes de habitarlo, debemos confirmar que la transmisión de materia es segura |
+| 20 | CERO | `p204_1` | PLANO MEDIO — El Segundo Sacrificio: La Prueba de Félix, 35 mm | 4 | El fallo con el canino Orión fue inaceptable. |
+| 21 | NARRADOR | `p204_1` | PLANO MEDIO — El Segundo Sacrificio: La Prueba de Félix, 35 mm | 5 | Jorge trajo una jaula. Dentro había un gato negro, Félix. |
+| 22 | NARRADOR | `p204_1` | PLANO MEDIO — El Segundo Sacrificio: La Prueba de Félix, 35 mm | 5 | El gato maullaba, molesto por el ambiente cargado de estática. |
+| 23 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | La teoría es sólida esta vez |
+| 24 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 8 | Cero y yo actuaremos como el Observador Constante. Mantendremos la función de onda del gato colapsada en "Vivo" durante el tránsito. |
+| 25 | CERO | `p204_1` | PLANO MEDIO — El Segundo Sacrificio: La Prueba de Félix, 35 mm | 3 | Coordenadas: Este mismo laboratorio. |
+| 26 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Tiempo: T-minus 4 minutos. |
+| 27 | NARRADOR | `p204_1` | PLANO MEDIO — El Segundo Sacrificio: La Prueba de Félix, 35 mm | 4 | Metieron a Félix en la cápsula de Unbihexio. |
+| 28 | NARRADOR | `p204_1` | PLANO MEDIO — El Segundo Sacrificio: La Prueba de Félix, 35 mm | 7 | Esta vez, Miguel conectó un cable desde su propio cráneo (el implante) hacia la consola de la cápsula. |
+| 29 | NARRADOR | `p204_1` | PLANO MEDIO — El Segundo Sacrificio: La Prueba de Félix, 35 mm | 3 | Cerró los ojos. |
+| 30 | NARRADOR | `p204_1` | PLANO MEDIO — El Segundo Sacrificio: La Prueba de Félix, 35 mm | 7 | Su mente se expandió. Visualizó cada átomo del gato. Carbono, Hidrógeno, Oxígeno. Los "agarró" con su voluntad digital. |
+| 31 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Iniciando Salto STB-2 |
+| 32 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Extrayendo energía de la fotosfera estelar. |
+| 33 | NARRADOR | `p204_2` | PLANO MEDIO — La Oscuridad al Mediodía, 35 mm | 5 | Afuera, en el espacio, el Anillo de Cronos se encendió. |
+| 34 | NARRADOR | `p204_2` | PLANO MEDIO — La Oscuridad al Mediodía, 35 mm | 4 | Pero esta vez, el efecto fue aterrador. |
+| 35 | NARRADOR | `p204_2` | PLANO MEDIO — La Oscuridad al Mediodía, 35 mm | 6 | La estrella enana roja, Trappist-1, que normalmente brillaba con un rojo rubí constante, parpadeó. |
+| 36 | NARRADOR | `p204_2` | PLANO MEDIO — La Oscuridad al Mediodía, 35 mm | 7 | Su luz se atenuó violentamente, como una bombilla cuando se enciende una sierra eléctrica en la misma habitación. |
+| 37 | NARRADOR | `p204_2` | PLANO MEDIO — La Oscuridad al Mediodía, 35 mm | 8 | Las luces de la Estación Esculapio bajaron de intensidad. Los sistemas de soporte vital pasaron a modo de emergencia. |
+| 38 | LYRA | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 3 | ¡Alerta! |
+| 39 | LYRA | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 3 | ¡El consumo es exponencial! |
+| 40 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | ¡Estamos drenando la cromosfera! ¡La estrella está perdiendo masa! |
+| 41 | NARRADOR | `p204_2` | PLANO MEDIO — La Oscuridad al Mediodía, 35 mm | 3 | En el laboratorio, la cápsula desapareció. |
+| 42 | NARRADOR | `p204_2` | PLANO MEDIO — La Oscuridad al Mediodía, 35 mm | 9 | Miguel no soltó el vínculo mental. Mantuvo la "imagen" del gato firme en el caos del vórtice temporal. Tú eres Félix. Estás vivo. Estás aquí. |
+| 43 | NARRADOR | `p204_3` | PLANO MEDIO — La Paradoja de los Dos Gatos, 35 mm | 4 | Miguel abrió los ojos y desconectó el cable. |
+| 44 | LYRA | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 3 | Hecho. |
+| 45 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Revisen el registro de hace cuatro minutos. |
+| 46 | NARRADOR | `p204_3` | PLANO MEDIO — La Paradoja de los Dos Gatos, 35 mm | 4 | Jorge rebobinó el video de seguridad del laboratorio. |
+| 47 | NARRADOR | `p204_3` | PLANO MEDIO — La Paradoja de los Dos Gatos, 35 mm | 8 | En la pantalla, vieron lo que ocurrió hace 4 minutos, antes de que metieran al gato en la máquina. |
+| 48 | NARRADOR | `p204_3` | PLANO MEDIO — La Paradoja de los Dos Gatos, 35 mm | 5 | En el video, de la nada, apareció la cápsula (la versión futura). |
+| 49 | NARRADOR | `p204_3` | PLANO MEDIO — La Paradoja de los Dos Gatos, 35 mm | 3 | La puerta se abrió. |
+| 50 | NARRADOR | `p204_3` | PLANO MEDIO — La Paradoja de los Dos Gatos, 35 mm | 5 | Félix (el gato del futuro) salió caminando, sacudiéndose la cola, totalmente ileso. |
+| 51 | NARRADOR | `p204_3` | PLANO MEDIO — La Paradoja de los Dos Gatos, 35 mm | 10 | Durante cuatro minutos, en el laboratorio hubo dos gatos: el que estaba en la jaula esperando su turno, y el que acababa de llegar del futuro. |
+| 52 | NARRADOR | `p204_3` | PLANO MEDIO — La Paradoja de los Dos Gatos, 35 mm | 8 | El gato del futuro miró al gato de la jaula, le bufó, y se fue a esconder debajo de una mesa. |
+| 53 | JORGE | `cara_zarek` | PRIMER PLANO — Zarek, 85 mm | 3 | Éxito total |
+| 54 | JORGE | `cara_zarek` | PRIMER PLANO — Zarek, 85 mm | 4 | El gato sobrevivió. La biología se mantuvo estable. |
+| 55 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | El Anclaje del Observador funciona, tío. Eres el ancla. |
+| 56 | NARRADOR | `p204_4` | PLANO MEDIO — La Factura Termodinámica, 35 mm | 3 | Pero no hubo aplausos. |
+| 57 | NARRADOR | `p204_4` | PLANO MEDIO — La Factura Termodinámica, 35 mm | 4 | Las luces rojas de emergencia bañaban la sala. |
+| 58 | NARRADOR | `p204_4` | PLANO MEDIO — La Factura Termodinámica, 35 mm | 3 | Lyra entró corriendo con una tablet. |
+| 59 | JORGE | `cara_zarek` | PRIMER PLANO — Zarek, 85 mm | 3 | ¡Miguel! ¡Tenemos que abortar! |
+| 60 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Mira esto. |
+| 61 | NARRADOR | `p204_4` | PLANO MEDIO — La Factura Termodinámica, 35 mm | 3 | Mostró la telemetría de la estrella. |
+| 62 | JORGE | `cara_zarek` | PRIMER PLANO — Zarek, 85 mm | 10 | Para enviar 5 kilos de materia orgánica (el gato) solo 4 minutos atrás, consumimos el 0.04% de la producción total de la estrella de un año. |
+| 63 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | La estrella se ha enfriado 5 grados Kelvin en un segundo. |
+| 64 | JORGE | `cara_zarek` | PRIMER PLANO — Zarek, 85 mm | 7 | Miguel, si intentas enviar tu cuerpo clonado (que pesa 50 kilos) a 110 años en el pasado... |
+| 65 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Apagarás el sol. |
+| 66 | JORGE | `cara_zarek` | PRIMER PLANO — Zarek, 85 mm | 5 | Matarás a Penumbra. Congelarás a los Draken, a los Keplerianos, a todos. |
+| 67 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 6 | No hay suficiente energía en este sistema solar para el viaje que quieres hacer. |
+| 68 | NARRADOR | `p204_4` | PLANO MEDIO — La Factura Termodinámica, 35 mm | 3 | Arturo miró a su hijo. |
+| 69 | JORGE | `cara_zarek` | PRIMER PLANO — Zarek, 85 mm | 4 | ¿Lo oyes, Miguel? Se acabó la gasolina. |
+| 70 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | No puedes quemar la casa para encender un fósforo. |
+| 71 | NARRADOR | `p204_5` | PLANO MEDIO — El Hambre del Genio, 35 mm | 3 | Miguel caminó hacia el ventanal. |
+| 72 | NARRADOR | `p204_5` | PLANO MEDIO — El Hambre del Genio, 35 mm | 5 | Miró a su estrella, Trappist-1. Se veía visiblemente más tenue, más oscura. |
+| 73 | NARRADOR | `p204_5` | PLANO MEDIO — El Hambre del Genio, 35 mm | 8 | Había gastado una fortuna cósmica en enviar un gato. El costo de enviar a un humano al siglo pasado era astronómico. |
+| 74 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | La ecuación es simple |
+| 75 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | La energía local es insuficiente. |
+| 76 | JORGE | `cara_zarek` | PRIMER PLANO — Zarek, 85 mm | 4 | Por lo tanto, debemos buscar una fuente no-local. |
+| 77 | LYRA | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 3 | ¿De qué hablas? |
+| 78 | LYRA | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 5 | ¿Fusión de antimateria? ¿Energía de vacío? Ya usamos eso y no alcanza. |
+| 79 | NARRADOR | `p204_5` | PLANO MEDIO — El Hambre del Genio, 35 mm | 5 | Miguel se giró. Sus ojos violetas brillaron con una intensidad depredadora. |
+| 80 | JORGE | `cara_zarek` | PRIMER PLANO — Zarek, 85 mm | 3 | Hablo de Cosecha Galáctica. |
+| 81 | LYRA | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 5 | Si una estrella no basta... tomaremos prestada la energía de otras. |
+| 82 | JORGE | `cara_zarek` | PRIMER PLANO — Zarek, 85 mm | 3 | No necesito conquistar estrellas. Necesito Catalizadores. |
+| 83 | LYRA | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 8 | Existen civilizaciones Tipo 2 avanzadas que usan Esferas de Dyson completas. O púlsares que giran a velocidades de milisegundo. |
+| 84 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | O... |
+| 85 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 6 | Miguel hizo una pausa, accediendo a los archivos prohibidos que Shimaitín le había dejado implícitamente |
+| 86 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | O podemos usar la Materia Extraña. |
+| 87 | JORGE | `cara_zarek` | PRIMER PLANO — Zarek, 85 mm | 3 | ¿Materia Extraña? |
+| 88 | JORGE | `cara_zarek` | PRIMER PLANO — Zarek, 85 mm | 4 | ¿Te refieres a Strangelets? ¡Eso es teóricamente explosivo! |
+| 89 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Es la única forma |
+| 90 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Necesito condensar energía infinita en una batería finita. |
+| 91 | JORGE | `cara_zarek` | PRIMER PLANO — Zarek, 85 mm | 3 | Lyra, prepara la nave. |
+| 92 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 6 | Cero ha calculado la ubicación de una Estrella de Neutrones en el borde del sector. |
+| 93 | JORGE | `cara_zarek` | PRIMER PLANO — Zarek, 85 mm | 3 | Vamos a ir allí. |
+| 94 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 7 | Y vamos a convertir su rotación y su gravedad en la batería que necesito para llegar a 2014. |
+| 95 | NARRADOR | `p204_5` | PLANO MEDIO — El Hambre del Genio, 35 mm | 5 | Arturo negó con la cabeza, asustado por la ambición de su hijo. |
+| 96 | JORGE | `cara_zarek` | PRIMER PLANO — Zarek, 85 mm | 6 | Vas a exprimir el universo hasta dejarlo seco, solo por ver a esa muchacha. |
+| 97 | NARRADOR | `p204_5` | PLANO MEDIO — El Hambre del Genio, 35 mm | 5 | Miguel miró el tanque donde su "yo" adolescente flotaba, esperando ser habitado. |
+| 98 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | El universo se regenera, padre. El tiempo perdido, no. |
+| 99 | JORGE | `cara_zarek` | PRIMER PLANO — Zarek, 85 mm | 5 | Quemaré mil estrellas si es necesario para iluminar ese martes en Zipaquirá. |
+| 100 | NARRADOR | `p204_5` | PLANO MEDIO — El Hambre del Genio, 35 mm | 3 | Análisis Científico y Narrativo: |
+| 101 | NARRADOR | `p204_5` | PLANO MEDIO — El Hambre del Genio, 35 mm | 13 | 1. Avatar Biológico: Soluciona el problema de la interacción. Un cuerpo de 14 años sin mente propia, controlado por la mente de 115 años vía entrelazamiento cuántico, es una solución Cyberpunk clásica y efectiva. 2. |
+| 102 | NARRADOR | `p204_5` | PLANO MEDIO — El Hambre del Genio, 35 mm | 15 | Coste Energético Realista: Viajar al pasado viola la entropía, por lo que el coste energético debe ser absurdo. Enviar un gato 4 minutos casi colapsa la red. Esto crea el conflicto: ¿Cómo conseguir energía para el viaje real (110 años)? 3. |
+| 103 | NARRADOR | `p204_5` | PLANO MEDIO — El Hambre del Genio, 35 mm | 12 | Materia Extraña (Strange Matter): Introduce un nuevo elemento de Hard Sci-Fi. La materia extraña es una forma hipotética de materia de quarks que es más estable y densa que la materia normal. |
+| 104 | NARRADOR | `p204_5` | PLANO MEDIO — El Hambre del Genio, 35 mm | 7 | Cosecharla de una estrella de neutrones es una misión suicida digna de una Civilización Tipo 2. |
+| 105 | NARRADOR | `p204_5` | PLANO MEDIO — El Hambre del Genio, 35 mm | 3 | Siguiente Paso: |
+| 106 | NARRADOR | `p204_5` | PLANO MEDIO — El Hambre del Genio, 35 mm | 3 | Misión a la Estrella de Neutrones. |
+| 107 | NARRADOR | `p204_5` | PLANO MEDIO — El Hambre del Genio, 35 mm | 8 | Miguel debe acercarse a un objeto estelar que gira 700 veces por segundo y tiene una gravedad que aplasta átomos. |
+| 108 | NARRADOR | `p204_5` | PLANO MEDIO — El Hambre del Genio, 35 mm | 6 | Debe "robar" un fragmento de su núcleo (Materia Extraña) para usarlo como superbatería. |
+| 109 | NARRADOR | `p204_5` | PLANO MEDIO — El Hambre del Genio, 35 mm | 9 | Es una operación de minería extrema. Si fallan, la nave será espaguetizada por la gravedad. Si tienen éxito, tendrán la energía para el Gran Salto. |
+| 110 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |

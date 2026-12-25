@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>La Unión de los destinos — Cap. CLXXXVIII: La Factura</title>
+<title>La Unión de los destinos — Cap. CLXXXVIII: Grietas en el Cielo y un Ciborg Pegado</title>
 <style>
   *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
   html,body{margin:0;padding:0;background:#070a0d;color:#e8eef4;
@@ -94,7 +94,7 @@
 
   <header>
     <h1>La Unión de los destinos</h1>
-    <div class="sub">CAP. CLXXXVIII · LA FACTURA · ANIMATIC</div>
+    <div class="sub">CAP. CLXXXVIII · GRIETAS EN EL CIELO Y UN CIBORG PEGADO · ANIMATIC</div>
   </header>
 
   <div class="stage" id="stage">
@@ -146,8 +146,7 @@
 
   <section class="biblia">
     <h2>Biblia de personajes</h2>
-    <div class="card"><h3>LA FACTURA</h3><p>Cifras: E = mc², para 50 kg ≈ 4,5×10^18 J; TRAPPIST-1 emite ≈ 2×10^23 W, así que esa energía es menos de un segundo de su luz. En la realidad conocida el costo sería diminuto; la ficción SUPONE un costo un millón de veces mayor (supuesto rotulado, no ley). Solución: otra batería, una estrella de neutrones. Los padres piden que Miguel vuelva.</p></div>
-
+    <div class="card shim"><h3>FUENTE ORIGINAL</h3><p>Ubicación: Órbita Baja de Penumbra (Sitio de Construcción Mega-Cronos) / Hospital Simulado. Estado: Accidente Industrial Menor y Catástrofe de Relaciones Públicas.</p></div>
   </section>
 
 </div>
@@ -155,45 +154,133 @@
 <script>
 /* ============================================================
    LA UNIÓN DE LOS DESTINOS — CAP. CLXXXVIII
-   "La Factura"
+   "Grietas en el Cielo y un Ciborg Pegado"
    ARREGLO EDITABLE DE PLANOS:
    [quién habla, viñeta, diálogo exacto, tipo de plano/cámara, duración s]
    ============================================================ */
 const planes = [
-["NARRADOR","titulo",`Penumbra, mes 22. En la Escuela de la Franja, Amplitud nunca aceptaba un éxito sin ver la factura. La trajo esa misma tarde.`,"PLANO MEDIO — Amplitud nunca acepta un éxito sin ver la factura, 35 mm",9],
-["NARRADOR","tabla",`Amplitud dibujó una tabla con los números de la estrella. Brenn los tradujo a la lengua de los humanos. La estrella había perdido, por unos segundos, una parte visible de su luz.`,"PLANO MEDIO — los números de la estrella, 35 mm",12],
-["LIAN","cara_lian",`Amplitud dice: «Para mandar cinco kilos de gato cuatro minutos atrás, la estrella se enfrió cinco grados en un segundo».`,"PRIMER PLANO — Lian, 85 mm",8],
-["MIGUEL","cara_miguel",`Eso no puede ser.`,"PRIMER PLANO — Miguel, 85 mm",3],
-["SHIMAITÍN","shim_voz",`Y tiene razón en dudarlo. Voy a poner las cifras sobre la mesa, porque aquí la ficción choca con la física.`,"PRIMER PLANO — ondas verdes, 85 mm",8],
-["NARRADOR","emc2",`Según la relación de Einstein, la energía asociada a una masa es su masa por la velocidad de la luz al cuadrado. Para cincuenta kilos, unos cuatro y medio por diez a la dieciocho julios. Es mucho para un laboratorio.`,"PLANO MEDIO — la relación de Einstein, 35 mm",14],
-["NARRADOR","estrella",`Pero TRAPPIST-1 emite unos dos por diez a la veintitrés vatios. Esa energía equivale a menos de un segundo de su luz. La estrella ni lo notaría.`,"PLANO MEDIO — la brecha entre física y ficción, 35 mm",10],
-["MIGUEL","cara_miguel",`Entonces, en la realidad, el costo sería diminuto.`,"PRIMER PLANO — Miguel, 85 mm",4],
-["SHIMAITÍN","shim_voz",`En la realidad conocida, sí. En esta historia, no. La historia le dice que doblar la causalidad cuesta mucho más que la masa. Es un supuesto, no una ley. Y lo rotulamos como supuesto.`,"PRIMER PLANO — ondas verdes, 85 mm",12],
-["NARRADOR","supuesto",`La tabla de la pared quedó con una línea nueva: «Supuesto de la ficción: el costo de un salto es un millón de veces mayor que su equivalente en masa».`,"PLANO MEDIO — rotulado como supuesto, 35 mm",11],
-["ARTURO","cara_capataz",`¿Y qué quiere decir eso, en cristiano?`,"PRIMER PLANO — Capataz, 85 mm",4],
-["MIGUEL","cara_miguel",`Que no podemos mandar a un hombre al pasado sin gastar lo que gasta la estrella en un año.`,"PRIMER PLANO — Miguel, 85 mm",8],
-["ARTURO","cara_capataz",`Entonces no se puede. No se puede quemar la casa para encender un fósforo.`,"PRIMER PLANO — Capataz, 85 mm",6],
-["NARRADOR","reflexion",`Hubo un silencio. A veces, un padre campesino entiende mejor la termodinámica que un ingeniero.`,"PLANO MEDIO — un padre campesino entiende la termodinámica, 35 mm",6],
-["NARRADOR","opcion",`Amplitud trazó una última línea en la arena. No había que gastar más energía del lugar. Había que buscar otra batería.`,"PLANO MEDIO — otra batería, 35 mm",8],
-["LIAN","cara_lian",`Dice: «En el borde del sector hay un cadáver de estrella que gira muy rápido».`,"PRIMER PLANO — Lian, 85 mm",6],
-["SHIMAITÍN","shim_voz",`Una estrella de neutrones. Hay datos reales sobre ellas. Y hay una hipótesis arriesgada que usted va a querer considerar.`,"PRIMER PLANO — ondas verdes, 85 mm",8],
-["NARRADOR","lyra",`Lyra se quedó trabajando hasta tarde. Rehizo la cuenta tres veces, y las tres le dio un número que no le gustó.`,"PLANO MEDIO — lyra, 35 mm",8],
-["LYRA","cara_suri",`Abuelo, la cuenta no cierra.`,"PRIMER PLANO — Suri, 85 mm",3],
-["MIGUEL","cara_miguel",`¿Cuál es el problema?`,"PRIMER PLANO — Miguel, 85 mm",3],
-["LYRA","cara_suri",`Que la energía de cinco kilos de gato, por E igual a m c cuadrado, son unos cuatro quintillones de julios. Una fracción de segundo de lo que emite la estrella. Pero el salto que hicimos costó un millón de veces más.`,"PRIMER PLANO — Suri, 85 mm",15],
-["SHIMAITÍN","shim_voz",`Aquí hay que ser honestos. La cuenta de la física dice una cosa, y la ficción supone un sobrecosto de un millón de veces. Está rotulado como supuesto, no como medición.`,"PRIMER PLANO — ondas verdes, 85 mm",11],
-["NARRADOR","tabla",`Amplitud dibujó una tabla con los números de la estrella. Brenn los tradujo para los humanos. La estrella había perdido, por unos segundos, una parte visible de su luz.`,"PLANO MEDIO — los números de la estrella, 35 mm",11],
-["LIAN","cara_lian",`Amplitud dice: «La estrella se enfrió un poco. Se recupera. Pero los espejos se ennegrecieron».`,"PRIMER PLANO — Lian, 85 mm",6],
-["BOREK","cara_tulo",`Entonces mis espejos pagaron la factura.`,"PRIMER PLANO — Tulo, 85 mm",3],
-["MIGUEL","cara_miguel",`Y yo la firmo.`,"PRIMER PLANO — Miguel, 85 mm",3],
-["NARRADOR","auditores",`La sonda de los Auditores anotó la cifra en una columna del registro. No comentó nada, pero la luz roja parpadeó dos veces, como cuando se subraya algo.`,"PLANO MEDIO — auditores, 35 mm",10],
-["NARRADOR","debate",`Esa noche, el equipo discutió largo. Las Gemelas propusieron suspender los ensayos. Jax propuso seguir, con más cuidado. Lyra, con la voz firme, propuso lo que nadie esperaba.`,"PLANO MEDIO — debate, 35 mm",10],
-["LYRA","cara_suri",`Que antes de cualquier otro salto, se decida quién puede pedir que se detenga. Y que esa persona no sea el que quiere saltar.`,"PRIMER PLANO — Suri, 85 mm",9],
-["MIGUEL","cara_miguel",`Tiene razón. Que sea Resonancia-Profunda, la custodia.`,"PRIMER PLANO — Miguel, 85 mm",4],
-["JAX","cara_capataz",`¿Y quién paga la diferencia?`,"PRIMER PLANO — Capataz, 85 mm",3],
-["MIGUEL","cara_miguel",`La estrella. Y nosotros, con lo que tardemos en reparar el anillo.`,"PRIMER PLANO — Miguel, 85 mm",5],
-["BOREK","cara_tulo",`Mis espejos no son baratos, patrón.`,"PRIMER PLANO — Tulo, 85 mm",3],
-["MIGUEL","cara_miguel",`Lo sé, don Borek. Por eso pregunto antes de usarlos.`,"PRIMER PLANO — Miguel, 85 mm",5],
+["NARRADOR","p188_0",`Ubicación: Órbita Baja de Penumbra (Sitio de Construcción Mega-Cronos) / Hospital Simulado. Estado: Accidente Industrial Menor y Catástrofe de Relaciones Públicas.`,"PLANO MEDIO — p188·0, 35 mm",8],
+["NARRADOR","p188_0",`El universo es un lugar solemne, pero la ingeniería a veces es un chiste mal contado.`,"PLANO MEDIO — p188·0, 35 mm",7],
+["NARRADOR","p188_0",`Arriba, en la negrura del espacio, Borek estaba teniendo un mal día.`,"PLANO MEDIO — p188·0, 35 mm",5],
+["NARRADOR","p188_0",`El ingeniero jefe supervisaba la instalación del Lente Gravitacional 4, un anillo de neutronio de cinco kilómetros de diámetro. Era una pieza clave para el nuevo sistema de defensa.`,"PLANO MEDIO — p188·0, 35 mm",11],
+["BOREK","cara_tulo",`Alineación al 99.8%`,"PRIMER PLANO — Tulo, 85 mm",3],
+["BOREK","cara_tulo",`Solo necesito ajustar este perno magnético.`,"PRIMER PLANO — Tulo, 85 mm",3],
+["NARRADOR","p188_0",`Borek, olvidando que sus nuevas manos protésicas (diseñadas por Miguel) tenían una aleación ferromagnética de alto rendimiento, se acercó demasiado al generador de campo.`,"PLANO MEDIO — p188·0, 35 mm",9],
+["NARRADOR","p188_0",`¡CLANG!`,"PLANO MEDIO — p188·0, 35 mm",3],
+["NARRADOR","p188_0",`No fue un accidente mortal. Fue un accidente ridículo.`,"PLANO MEDIO — p188·0, 35 mm",4],
+["NARRADOR","p188_0",`Borek quedó pegado de cara contra el casco de la estación espacial.`,"PLANO MEDIO — p188·0, 35 mm",5],
+["NARRADOR","p188_0",`Sus brazos y pecho metálicos se adhirieron al electroimán industrial con la fuerza de diez toneladas.`,"PLANO MEDIO — p188·0, 35 mm",7],
+["BOREK","cara_tulo",`¿Jefe?`,"PRIMER PLANO — Tulo, 85 mm",3],
+["BOREK","cara_tulo",`Tenemos un problema técnico.`,"PRIMER PLANO — Tulo, 85 mm",3],
+["BOREK","cara_tulo",`Define problema`,"PRIMER PLANO — Tulo, 85 mm",3],
+["BOREK","cara_tulo",`Soy yo. Yo soy el problema. Estoy pegado como un imán de nevera en el Lente 4.`,"PRIMER PLANO — Tulo, 85 mm",7],
+["BOREK","cara_tulo",`Y me pica la nariz.`,"PRIMER PLANO — Tulo, 85 mm",3],
+["BOREK","cara_tulo",`Mandad a un dron a despegarme, pero que no se enteren las Gemelas o no dejarán de burlarse en cien años.`,"PRIMER PLANO — Tulo, 85 mm",8],
+["NARRADOR","p188_1",`Mientras Borek pataleaba en el espacio, abajo en la Ciudadela, las Gemelas Alfa y Beta estaban ocupadas con urbanismo agresivo.`,"PLANO MEDIO — Las Vecinas Ruidosas (El Error de las Gemelas), 35 mm",8],
+["NARRADOR","p188_1",`Tenían que demoler un viejo almacén de Space-dark para hacer espacio para el nuevo "Generador de Escudos Planetarios".`,"PLANO MEDIO — Las Vecinas Ruidosas (El Error de las Gemelas), 35 mm",7],
+["NARRADOR","p188_1",`El almacén estaba justo al lado del Hospital Simulado donde vivía la familia de Miguel.`,"PLANO MEDIO — Las Vecinas Ruidosas (El Error de las Gemelas), 35 mm",6],
+["BOREK","cara_tulo",`Según mis cálculos`,"PRIMER PLANO — Tulo, 85 mm",3],
+["BOREK","cara_tulo",`si usamos una implosión sónica dirigida, el edificio caerá sobre sí mismo sin afectar el entorno.`,"PRIMER PLANO — Tulo, 85 mm",7],
+["BOREK","cara_tulo",`¿Revisaste los cimientos compartidos con la cúpula de simulación de los humanos?`,"PRIMER PLANO — Tulo, 85 mm",5],
+["BOREK","cara_tulo",`Eh... se supone que la CTE lo hizo. Además, son humanos. Aguantan terremotos todo el tiempo en Chile y esas partes, ¿no? Un temblorcito no los matará.`,"PRIMER PLANO — Tulo, 85 mm",10],
+["BOREK","cara_tulo",`Dale al botón.`,"PRIMER PLANO — Tulo, 85 mm",3],
+["NARRADOR","p188_1",`Alfa presionó el detonador sónico.`,"PLANO MEDIO — Las Vecinas Ruidosas (El Error de las Gemelas), 35 mm",3],
+["NARRADOR","p188_1",`VROOOOOM.`,"PLANO MEDIO — Las Vecinas Ruidosas (El Error de las Gemelas), 35 mm",3],
+["NARRADOR","p188_1",`El edificio viejo implosionó perfectamente.`,"PLANO MEDIO — Las Vecinas Ruidosas (El Error de las Gemelas), 35 mm",3],
+["NARRADOR","p188_1",`El problema fue que la onda de choque rebotó en el suelo de basalto, viajó lateralmente y golpeó la base de la "Habitación 104" del Hospital Simulado.`,"PLANO MEDIO — Las Vecinas Ruidosas (El Error de las Gemelas), 35 mm",10],
+["NARRADOR","p188_2",`Dentro de la habitación, Arturo estaba a punto de interrogar a Miguel (Dr. Milian) sobre el tomate irrompible.`,"PLANO MEDIO — La Caída del Telón, 35 mm",7],
+["BOREK","cara_tulo",`Doctor, le juro que este tomate es de caucho. Y el cielo... ese cielo no se mueve. Las nubes llevan tres días en la misma posición.`,"PRIMER PLANO — Tulo, 85 mm",10],
+["MIGUEL","cara_miguel",`Es un fenómeno atmosférico conocido como... "Estancamiento Barométrico Andino"`,"PRIMER PLANO — Miguel, 85 mm",4],
+["MIGUEL","cara_miguel",`Muy común en...`,"PRIMER PLANO — Miguel, 85 mm",3],
+["NARRADOR","p188_2",`¡CRAAAAAACK!`,"PLANO MEDIO — La Caída del Telón, 35 mm",3],
+["NARRADOR","p188_2",`El suelo saltó medio metro hacia arriba.`,"PLANO MEDIO — La Caída del Telón, 35 mm",4],
+["NARRADOR","p188_2",`Esperanza soltó su tejido.`,"PLANO MEDIO — La Caída del Telón, 35 mm",3],
+["BOREK","cara_tulo",`¡Temblor!`,"PRIMER PLANO — Tulo, 85 mm",3],
+["NARRADOR","p188_2",`Pero no fue un temblor normal.`,"PLANO MEDIO — La Caída del Telón, 35 mm",3],
+["NARRADOR","p188_2",`La pared del fondo —la que mostraba una ventana con vistas a las montañas de Zipaquirá— se partió por la mitad.`,"PLANO MEDIO — La Caída del Telón, 35 mm",8],
+["NARRADOR","p188_2",`No cayeron ladrillos. Cayó una Pantalla Holográfica.`,"PLANO MEDIO — La Caída del Telón, 35 mm",4],
+["NARRADOR","p188_2",`El panel de realidad virtual parpadeó, soltó chispas azules y se desplomó hacia adelante con un ruido sordo de cristal roto.`,"PLANO MEDIO — La Caída del Telón, 35 mm",8],
+["NARRADOR","p188_2",`Donde antes había montañas verdes y vacas, ahora había un agujero enorme.`,"PLANO MEDIO — La Caída del Telón, 35 mm",5],
+["NARRADOR","p188_2",`Y a través del agujero, se veía la verdad.`,"PLANO MEDIO — La Caída del Telón, 35 mm",4],
+["NARRADOR","p188_3",`Arturo, Esperanza y Miguel se quedaron congelados.`,"PLANO MEDIO — La Vista desde la Habitación 104, 35 mm",4],
+["NARRADOR","p188_3",`A través del boquete en la pared, no se veía la calle 8 de Zipaquirá.`,"PLANO MEDIO — La Vista desde la Habitación 104, 35 mm",6],
+["NARRADOR","p188_3",`Se veía la Zona Industrial de la Ciudadela.`,"PLANO MEDIO — La Vista desde la Habitación 104, 35 mm",4],
+["NARRADOR","p188_3",`Vieron:`,"PLANO MEDIO — La Vista desde la Habitación 104, 35 mm",3],
+["NARRADOR","p188_3",`1. Torres de metal negro que subían hasta perderse en la bruma. 2. Drones de carga del tamaño de autobuses volando en enjambre. 3. Dos soles en el cielo (la estrella roja y un reflejo de los espejos orbitales). 4.`,"PLANO MEDIO — La Vista desde la Habitación 104, 35 mm",14],
+["NARRADOR","p188_3",`Y lo peor: Un equipo de demolición Kymati (alienígenas de cinco patas) que miraban hacia el agujero, sorprendidos, sosteniendo herramientas láser.`,"PLANO MEDIO — La Vista desde la Habitación 104, 35 mm",8],
+["NARRADOR","p188_3",`Uno de los Kymati, al ver a los humanos expuestos, vibró tan fuerte que el traductor automático de los primos (que lo llevaban puesto) lo captó a volumen máximo:`,"PLANO MEDIO — La Vista desde la Habitación 104, 35 mm",11],
+["MIGUEL","cara_miguel",`¡Uy, rompimos la jaula de los mascotas del Jefe! ¡Alfa nos va a matar!`,"PRIMER PLANO — Miguel, 85 mm",6],
+["ARTURO","cara_viejo",`¡Virgen del Agarradero!`,"PRIMER PLANO — Viejo, 85 mm",3],
+["ARTURO","cara_viejo",`¿Qué es eso? ¿Qué son esos bichos? ¿Dónde estamos?`,"PRIMER PLANO — Viejo, 85 mm",4],
+["NARRADOR","p188_4",`Esperanza se persignó tres veces en un segundo.`,"PLANO MEDIO — El Pánico y la Indiferencia, 35 mm",4],
+["MIGUEL","cara_miguel",`¡Demonios! ¡Son demonios con cascos de obra!`,"PRIMER PLANO — Miguel, 85 mm",4],
+["NARRADOR","p188_4",`Miguel (Dr. Milian) se puso delante de ellos, con los brazos abiertos, buscando desesperadamente una mentira que pudiera cubrir esto.`,"PLANO MEDIO — El Pánico y la Indiferencia, 35 mm",8],
+["ARTURO","cara_viejo",`¡Calma! ¡No son demonios! ¡Es... es...!`,"PRIMER PLANO — Viejo, 85 mm",3],
+["NARRADOR","p188_4",`En la esquina de la habitación, Jorge y Emilio ni siquiera se levantaron de las sillas.`,"PLANO MEDIO — El Pánico y la Indiferencia, 35 mm",7],
+["NARRADOR","p188_4",`Emilio estaba comiendo unas papas fritas (sintéticas). Miró por el agujero y señaló con la boca llena.`,"PLANO MEDIO — El Pánico y la Indiferencia, 35 mm",7],
+["MIGUEL","cara_miguel",`Mira, Jorge. Esos son los drones de carga Clase-Titan que vimos en la facu.`,"PRIMER PLANO — Miguel, 85 mm",6],
+["JORGE","cara_zarek",`Sí`,"PRIMER PLANO — Zarek, 85 mm",3],
+["JORGE","cara_zarek",`Y esos bichos son el equipo de demolición del Sector 7. Seguro las Gemelas calcularon mal la carga. Típico de Beta.`,"PRIMER PLANO — Zarek, 85 mm",8],
+["NARRADOR","p188_4",`Arturo se giró hacia sus sobrinos, con los ojos desorbitados.`,"PLANO MEDIO — El Pánico y la Indiferencia, 35 mm",5],
+["MIGUEL","cara_miguel",`¿Ustedes sabían esto?`,"PRIMER PLANO — Miguel, 85 mm",3],
+["JORGE","cara_zarek",`¿"Típico de Beta"? ¿Quién carajos es Beta?`,"PRIMER PLANO — Zarek, 85 mm",4],
+["NARRADOR","p188_4",`Jorge se encogió de hombros.`,"PLANO MEDIO — El Pánico y la Indiferencia, 35 mm",3],
+["MIGUEL","cara_miguel",`Es la jefa de biología. Una mandona. Tío, relájate. Es solo una ciudad alienígena. Te acostumbras a los dos días.`,"PRIMER PLANO — Miguel, 85 mm",8],
+["NARRADOR","p188_5",`Miguel quería estrangular a sus primos, pero tenía que salvar la situación. Arturo estaba a punto de agarrar una lámpara para atacar a los "demonios".`,"PLANO MEDIO — La Improvisación del Doctor Milian, 35 mm",9],
+["MIGUEL","cara_miguel",`¡Escúchenme!`,"PRIMER PLANO — Miguel, 85 mm",3],
+["JORGE","cara_zarek",`¡No estamos en el infierno! ¡Y no son demonios!`,"PRIMER PLANO — Zarek, 85 mm",4],
+["MIGUEL","cara_miguel",`¡Son... Contratistas!`,"PRIMER PLANO — Miguel, 85 mm",3],
+["ESPERANZA","cara_oma",`¿Contratistas?`,"PRIMER PLANO — Oma, 85 mm",3],
+["ESPERANZA","cara_oma",`¿Son albañiles? ¿Por qué tienen cinco patas?`,"PRIMER PLANO — Oma, 85 mm",4],
+["MIGUEL","cara_miguel",`Porque... porque estamos en una Zona Experimental Internacional.`,"PRIMER PLANO — Miguel, 85 mm",4],
+["ESPERANZA","cara_oma",`Se llama... "Proyecto Futuro".`,"PRIMER PLANO — Oma, 85 mm",3],
+["MIGUEL","cara_miguel",`Es una ciudad secreta. Construida por la ONU, la NASA y... y Japón.`,"PRIMER PLANO — Miguel, 85 mm",6],
+["ESPERANZA","cara_oma",`Esos seres son... Trajes Robóticos. Sí. Son obreros japoneses usando exoesqueletos de última generación para cargar peso.`,"PRIMER PLANO — Oma, 85 mm",7],
+["NARRADOR","p188_5",`Arturo miró a los Kymati a través del hueco. Uno de los alienígenas saludó con un tentáculo.`,"PLANO MEDIO — La Improvisación del Doctor Milian, 35 mm",7],
+["ARTURO","cara_viejo",`¿Japoneses?`,"PRIMER PLANO — Viejo, 85 mm",3],
+["ARTURO","cara_viejo",`Se ven muy feos para ser japoneses.`,"PRIMER PLANO — Viejo, 85 mm",4],
+["MIGUEL","cara_miguel",`Es el diseño industrial`,"PRIMER PLANO — Miguel, 85 mm",3],
+["MIGUEL","cara_miguel",`Es aerodinámico.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["ARTURO","cara_viejo",`Miren, les dije que su hijo Miguelito era importante.`,"PRIMER PLANO — Viejo, 85 mm",4],
+["MIGUEL","cara_miguel",`Él consiguió que los trajeran a la ciudad más avanzada del universo para curarlos.`,"PRIMER PLANO — Miguel, 85 mm",6],
+["ARTURO","cara_viejo",`Todo esto... las naves, los robots, las luces... es tecnología secreta. Por eso no podíamos decirles nada.`,"PRIMER PLANO — Viejo, 85 mm",7],
+["NARRADOR","p188_5",`Emilio, el primo, decidió "ayudar".`,"PLANO MEDIO — La Improvisación del Doctor Milian, 35 mm",3],
+["MIGUEL","cara_miguel",`Sí, tío. Es como... Wakanda. Pero en el espacio.`,"PRIMER PLANO — Miguel, 85 mm",4],
+["ARTURO","cara_viejo",`¿Verdad, Doctor?`,"PRIMER PLANO — Viejo, 85 mm",3],
+["NARRADOR","p188_5",`Miguel le lanzó una mirada fulminante a Emilio.`,"PLANO MEDIO — La Improvisación del Doctor Milian, 35 mm",4],
+["MIGUEL","cara_miguel",`Exacto. Es una ciudad oculta para proteger la ciencia.`,"PRIMER PLANO — Miguel, 85 mm",4],
+["NARRADOR","p188_6",`Arturo caminó hasta el borde del agujero. Miró hacia abajo.`,"PLANO MEDIO — El Colapso Final de la Mentira (Casi), 35 mm",5],
+["NARRADOR","p188_6",`Vio un abismo de trescientos pisos. Vio vehículos voladores. Sintió el viento frío y seco de un planeta que no era la Tierra.`,"PLANO MEDIO — El Colapso Final de la Mentira (Casi), 35 mm",9],
+["NARRADOR","p188_6",`Se giró hacia Miguel.`,"PLANO MEDIO — El Colapso Final de la Mentira (Casi), 35 mm",3],
+["NARRADOR","p188_6",`Su cara ya no tenía miedo. Tenía una seriedad absoluta.`,"PLANO MEDIO — El Colapso Final de la Mentira (Casi), 35 mm",5],
+["ARTURO","cara_viejo",`Doctor Milian.`,"PRIMER PLANO — Viejo, 85 mm",3],
+["MIGUEL","cara_miguel",`Usted dice que son japoneses. Usted dice que esto es la NASA.`,"PRIMER PLANO — Miguel, 85 mm",5],
+["ARTURO","cara_viejo",`Pero mi sobrino Jorge acaba de decir que "se acostumbra uno a los dos días".`,"PRIMER PLANO — Viejo, 85 mm",6],
+["MIGUEL","cara_miguel",`Y mi esposa dice que el tomate rebota.`,"PRIMER PLANO — Miguel, 85 mm",4],
+["NARRADOR","p188_6",`Arturo se acercó a Miguel y le puso un dedo en el pecho.`,"PLANO MEDIO — El Colapso Final de la Mentira (Casi), 35 mm",6],
+["ARTURO","cara_viejo",`Yo no sé dónde estamos. No sé si estamos en la Luna o en el infierno.`,"PRIMER PLANO — Viejo, 85 mm",7],
+["MIGUEL","cara_miguel",`Pero sé una cosa: Usted no es un simple doctor.`,"PRIMER PLANO — Miguel, 85 mm",5],
+["ARTURO","cara_viejo",`Nadie suda tanto cuando miente a menos que esté protegiendo a alguien.`,"PRIMER PLANO — Viejo, 85 mm",5],
+["MIGUEL","cara_miguel",`¿Dónde está mi hijo?`,"PRIMER PLANO — Miguel, 85 mm",3],
+["ARTURO","cara_viejo",`Porque si esta ciudad es tan peligrosa que hay monstruos albañiles... quiero saber si mi muchacho está a salvo.`,"PRIMER PLANO — Viejo, 85 mm",8],
+["NARRADOR","p188_6",`Justo en ese momento, el comunicador de Miguel sonó.`,"PLANO MEDIO — El Colapso Final de la Mentira (Casi), 35 mm",4],
+["NARRADOR","p188_6",`Era Borek. Y como el sistema de la habitación se había dañado con el golpe, el audio salió por los altavoces generales en lugar del auricular.`,"PLANO MEDIO — El Colapso Final de la Mentira (Casi), 35 mm",10],
+["MIGUEL","cara_miguel",`¡JEFE! ¡JEFEEE! ¡Me despegaron! Pero se me cayó el destornillador sónico hacia la atmósfera. Si cae en la cabeza de tu tía Esperanza, avísame para pedir perdón. Cambio.`,"PRIMER PLANO — Miguel, 85 mm",10],
+["NARRADOR","p188_6",`Hubo un silencio sepulcral en la habitación.`,"PLANO MEDIO — El Colapso Final de la Mentira (Casi), 35 mm",4],
+["NARRADOR","p188_6",`Todos miraron a Miguel.`,"PLANO MEDIO — El Colapso Final de la Mentira (Casi), 35 mm",3],
+["ARTURO","cara_viejo",`¿"Jefe"?`,"PRIMER PLANO — Viejo, 85 mm",3],
+["ARTURO","cara_viejo",`¿Ese era el de la radio? ¿Dijo "tu tía Esperanza"?`,"PRIMER PLANO — Viejo, 85 mm",5],
+["NARRADOR","p188_6",`Miguel cerró los ojos.`,"PLANO MEDIO — El Colapso Final de la Mentira (Casi), 35 mm",3],
+["NARRADOR","p188_6",`Borek, el ingeniero más brillante de la galaxia, acababa de hundir el Titanic con un comentario.`,"PLANO MEDIO — El Colapso Final de la Mentira (Casi), 35 mm",7],
+["NARRADOR","p188_6",`El Doctor Milian estaba acabado.`,"PLANO MEDIO — El Colapso Final de la Mentira (Casi), 35 mm",3],
+["NARRADOR","p188_6",`Jorge se metió otro puñado de papas a la boca.`,"PLANO MEDIO — El Colapso Final de la Mentira (Casi), 35 mm",5],
+["MIGUEL","cara_miguel",`Bueno, primo. Creo que ya te toca soltar la sopa.`,"PRIMER PLANO — Miguel, 85 mm",5],
+["ARTURO","cara_viejo",`Diles que eres el Rey del Espacio y acabemos con el drama.`,"PRIMER PLANO — Viejo, 85 mm",5],
+["NARRADOR","p188_6",`Miguel abrió los ojos. Se quitó las gafas falsas. Se enderezó, dejando de encorvarse para parecer mayor.`,"PLANO MEDIO — El Colapso Final de la Mentira (Casi), 35 mm",7],
+["NARRADOR","p188_6",`Su postura cambió. Su aura cambió.`,"PLANO MEDIO — El Colapso Final de la Mentira (Casi), 35 mm",3],
+["NARRADOR","p188_6",`Miró a sus padres.`,"PLANO MEDIO — El Colapso Final de la Mentira (Casi), 35 mm",3],
+["MIGUEL","cara_miguel",`Siéntense`,"PRIMER PLANO — Miguel, 85 mm",3],
+["MIGUEL","cara_miguel",`La historia es larga. Y Arturo... vas a necesitar un trago fuerte.`,"PRIMER PLANO — Miguel, 85 mm",5],
 ["NARRADOR","debate2",`Jax pidió la palabra. Habló despacio, con el brazo apoyado en la mesa.`,"PLANO MEDIO — debate2, 35 mm",6],
 ["JAX","cara_capataz",`En el Hierro aprendí una regla: cuando una cuenta no te gusta, la revisas dos veces. Si sigue sin gustarte, la aceptas.`,"PRIMER PLANO — Capataz, 85 mm",8],
 ["MIGUEL","cara_miguel",`¿Y si no se puede aceptar?`,"PRIMER PLANO — Miguel, 85 mm",3],
@@ -201,7 +288,6 @@ const planes = [
 ["NARRADOR","plan",`Esa noche, el equipo cambió el plan: el siguiente salto, si lo había, no sería de materia, sino de una persona sola y de menos de una hora.`,"PLANO MEDIO — plan, 35 mm",10],
 ["LYRA","cara_suri",`Eso baja la cuenta mil veces.`,"PRIMER PLANO — Suri, 85 mm",3],
 ["SHIMAITÍN","shim_voz",`Sigue siendo ficción rotulada. Pero es una ficción más honesta.`,"PRIMER PLANO — ondas verdes, 85 mm",5],
-["NARRADOR","cierre",`Esa noche, Miguel fue a ver a sus padres. Les preguntó, sin dar rodeos, si querían que siguiera. No quiso decidir por ellos. Ellos dijeron que sí, pero con una condición: que volviera.`,"PLANO MEDIO — les pregunta antes de seguir, 35 mm",12],
 ["NARRADOR","negro",`Continuará...`,"PLANO GENERAL — fundido a negro, 24 mm",3]
 ];
 
@@ -855,25 +941,23 @@ function notaFig(lines,bg){
 }
 
 const ART = {
-"titulo": '<rect width="800" height="450" fill="#1a0a0c"/><circle cx="620" cy="120" r="70" fill="#a8301a" opacity=".85"/><rect y="320" width="800" height="130" fill="#20161a"/><g transform="translate(400,270) scale(1.5)"><polygon points="0,-60 45,-20 30,35 -30,35 -45,-20" fill="#9fb0ff" fill-opacity=".55" stroke="#bfefff" stroke-width="3"/><line x1="-30.0" y1="35" x2="-72.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="-15.0" y1="35" x2="-36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="0.0" y1="35" x2="0.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="15.0" y1="35" x2="36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="30.0" y1="35" x2="72.0" y2="80" stroke="#bfefff" stroke-width="5"/><circle cx="-24" cy="-18" r="3" fill="#fff"/><circle cx="-12" cy="-18" r="3" fill="#fff"/><circle cx="0" cy="-18" r="3" fill="#fff"/><circle cx="12" cy="-18" r="3" fill="#fff"/><circle cx="24" cy="-18" r="3" fill="#fff"/></g>' + cap("Amplitud nunca acepta un éxito sin ver la factura","#9fd8ff"),
-"tabla": notaFig(['La estrella perdió luz,','por unos segundos.']) + cap("los números de la estrella","#9fd8ff"),
-"cara_lian": caraLian(),
-"cara_miguel": caraMiguel(false),
-"shim_voz": intercomFig("") + cap("intercomunicador neural","#7ff0b6"),
-"emc2": notaFig(['E = m c²','50 kg → 4,5 × 10^18 J']) + cap("la relación de Einstein","#9fd8ff"),
-"estrella": notaFig(['TRAPPIST-1: ~2 × 10^23 W.','4,5 × 10^18 J < 1 s de luz.']) + cap("la brecha entre física y ficción","#9fd8ff"),
-"supuesto": notaFig(['SUPUESTO DE LA FICCIÓN:','costo × un millón.']) + cap("rotulado como supuesto","#9fd8ff"),
-"cara_capataz": caraCapataz(),
-"reflexion": baseTaller() + miguelFig(400,410,1.50,false) + cap("un padre campesino entiende la termodinámica","#9fd8ff"),
-"opcion": '<rect width="800" height="450" fill="#1a0a0c"/><circle cx="620" cy="120" r="70" fill="#a8301a" opacity=".85"/><rect y="320" width="800" height="130" fill="#20161a"/><g transform="translate(400,260) scale(1.5)"><polygon points="0,-60 45,-20 30,35 -30,35 -45,-20" fill="#9fb0ff" fill-opacity=".55" stroke="#bfefff" stroke-width="3"/><line x1="-30.0" y1="35" x2="-72.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="-15.0" y1="35" x2="-36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="0.0" y1="35" x2="0.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="15.0" y1="35" x2="36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="30.0" y1="35" x2="72.0" y2="80" stroke="#bfefff" stroke-width="5"/><circle cx="-24" cy="-18" r="3" fill="#fff"/><circle cx="-12" cy="-18" r="3" fill="#fff"/><circle cx="0" cy="-18" r="3" fill="#fff"/><circle cx="12" cy="-18" r="3" fill="#fff"/><circle cx="24" cy="-18" r="3" fill="#fff"/></g>' + cap("otra batería","#9fd8ff"),
-"lyra": baseTorreNoche() + cap("lyra","#9fd8ff"),
-"cara_suri": caraSuri(),
+"p188_0": baseTorreNoche() + cap("p188·0","#9fd8ff"),
 "cara_tulo": caraTulo(),
-"auditores": baseTorreNoche() + cap("auditores","#9fd8ff"),
-"debate": baseTorreNoche() + cap("debate","#9fd8ff"),
+"p188_1": baseTorreNoche() + cap("Las Vecinas Ruidosas (El Error de las Gemelas)","#9fd8ff"),
+"p188_2": baseTorreNoche() + cap("La Caída del Telón","#9fd8ff"),
+"cara_miguel": caraMiguel(false),
+"p188_3": baseTorreNoche() + cap("La Vista desde la Habitación 104","#9fd8ff"),
+"cara_viejo": caraViejo(),
+"p188_4": baseTorreNoche() + cap("El Pánico y la Indiferencia","#9fd8ff"),
+"cara_zarek": caraZarek(),
+"p188_5": baseTorreNoche() + cap("La Improvisación del Doctor Milian","#9fd8ff"),
+"cara_oma": caraOma(),
+"p188_6": baseTorreNoche() + cap("El Colapso Final de la Mentira (Casi)","#9fd8ff"),
 "debate2": baseTorreNoche() + cap("debate2","#9fd8ff"),
+"cara_capataz": caraCapataz(),
 "plan": baseTorreNoche() + cap("plan","#9fd8ff"),
-"cierre": baseTaller() + miguelFig(400,410,1.50,false) + cap("les pregunta antes de seguir","#9fd8ff"),
+"cara_suri": caraSuri(),
+"shim_voz": intercomFig("") + cap("intercomunicador neural","#7ff0b6"),
 "negro": '<rect width="800" height="450" fill="#000"/><text x="400" y="240" font-size="46" text-anchor="middle" fill="#8fa8bb" letter-spacing="6">CONTINUARÁ...</text>'
 };
 
@@ -936,7 +1020,7 @@ function render(){
   const p = planes[idx];
   const [quien, vin, dialogo, plano, dur] = p;
 
-  artG.innerHTML = ART[vin] || ART["titulo"];
+  artG.innerHTML = ART[vin] || ART["p188_0"];
 
   shotChip.textContent = "PLANO " + String(idx + 1).padStart(2, "0") + " · " + vin;
   whoChip.textContent = quien;
@@ -1082,7 +1166,7 @@ lanzarPlano();
 /* ============================================================
    LISTA DE VERIFICACIÓN DE CONSISTENCIA — NO CAMBIAR NUNCA
 
-   ACADÉMICO — E=mc² y luminosidad: cifras reales; el sobrecosto es un supuesto rotulado. 
+   CANON — texto íntegro del Drive original (/home/claude/drive_old/96.txt); sin resumir.
    ============================================================ */
 </script>
 </body>

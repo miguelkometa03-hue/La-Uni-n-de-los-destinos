@@ -1,157 +1,134 @@
-# Capítulo 193: La Ecuación de la Soledad y el Retorno de la Masa Crítica
+# Capítulo 193: La Cumbre de los Tres Soles y la Pregunta Ausente
 
-Descripción de escenas, plano por plano. 151 planos · duración estimada 11 min 55 s (la real depende de las voces).
+Descripción de escenas, plano por plano. 128 planos · duración estimada 11 min 41 s (la real depende de las voces).
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
-| 01 | NARRADOR | `c193_0` | PLANO MEDIO — c193·0, 35 mm | 8 | Ubicación: Zipaquirá, Cundinamarca (2014) / Estación Esculapio (Futuro). Estado: Aborto de Extracción de la Variable Lisset. Causa: Insuficiencia Energética para Doble Transporte. |
-| 02 | NARRADOR | `c193_0` | PLANO MEDIO — c193·0, 35 mm | 4 | Miguel caminó por la Calle 5ta sin mirar atrás. |
-| 03 | NARRADOR | `c193_0` | PLANO MEDIO — c193·0, 35 mm | 5 | Cada paso le pesaba como si la gravedad hubiera aumentado a 5G. |
-| 04 | NARRADOR | `c193_0` | PLANO MEDIO — c193·0, 35 mm | 6 | Sentía la mirada de Lisset clavada en su nuca. Sentía su confusión y su rabia. |
-| 05 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Cero |
-| 06 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 6 | Dime los números. Dímelos otra vez. Convénceme de que no soy un cobarde. |
-| 07 | CERO | `cero_ia` | PLANO MEDIO — cero·ia, 35 mm | 5 | CÁLCULO DE MASA-ENERGÍA: LA RESERVA DE NEUTRONIO ESTÁ AL 51%. |
-| 08 | CERO | `cero_ia` | PLANO MEDIO — cero·ia, 35 mm | 4 | COSTO DE RETORNO PARA MASA ACTUAL (55 KG): 49%. |
-| 09 | CERO | `cero_ia` | PLANO MEDIO — cero·ia, 35 mm | 4 | COSTO DE RETORNO PARA MASA CONJUNTA (105 KG): 98%. |
-| 10 | CERO | `cero_ia` | PLANO MEDIO — cero·ia, 35 mm | 3 | MARGEN DE ERROR: 2%. |
-| 11 | CERO | `cero_ia` | PLANO MEDIO — cero·ia, 35 mm | 10 | CONCLUSIÓN: SI LA LLEVABAS, LA PROBABILIDAD DE QUE AMBOS SE DESINTEGRARAN EN EL VÓRTICE ERA DEL 94.6%. NO LA ESTÁS ABANDONANDO. LA ESTÁS SALVANDO DE LA ATOMIZACIÓN. |
-| 12 | NARRADOR | `c193_0` | PLANO MEDIO — c193·0, 35 mm | 5 | Miguel apretó los dientes hasta que le dolió la mandíbula adolescente. |
-| 13 | CERO | `c193_0` | PLANO MEDIO — c193·0, 35 mm | 8 | La estoy salvando para que viva una vida mortal y aburrida, mientras yo juego a ser dios en las estrellas. |
-| 14 | CERO | `c193_0` | PLANO MEDIO — c193·0, 35 mm | 5 | Es la decisión lógica. Pero se siente como una traición. |
-| 15 | NARRADOR | `c193_0` | PLANO MEDIO — c193·0, 35 mm | 8 | Llegó a la esquina. La lluvia había cesado, dejando ese olor a ladrillo mojado y eucalipto que tanto le dolía. |
-| 16 | NARRADOR | `c193_0` | PLANO MEDIO — c193·0, 35 mm | 4 | Metió las manos en los bolsillos de la sudadera. |
-| 17 | CERO | `c193_0` | PLANO MEDIO — c193·0, 35 mm | 3 | Espérame, Lisset |
-| 18 | CERO | `c193_0` | PLANO MEDIO — c193·0, 35 mm | 3 | No tengo la energía hoy. |
-| 19 | CERO | `c193_0` | PLANO MEDIO — c193·0, 35 mm | 4 | Pero voy a construir una batería más grande. |
-| 20 | CERO | `c193_0` | PLANO MEDIO — c193·0, 35 mm | 4 | Voy a envolver una estrella entera si hace falta. |
-| 21 | CERO | `c193_0` | PLANO MEDIO — c193·0, 35 mm | 5 | Y volveré. No en 100 años. Volveré el día después de hoy. |
-| 22 | NARRADOR | `c193_1` | PLANO MEDIO — El Ascenso al Páramo (La Huida), 35 mm | 9 | Miguel corrió hacia la montaña. No podía perder tiempo. El "Efecto Mariposa" aumentaba con cada segundo que pasaba respirando el aire de 2014. |
-| 23 | NARRADOR | `c193_1` | PLANO MEDIO — El Ascenso al Páramo (La Huida), 35 mm | 6 | Llegó a la zona de los frailejones donde la cápsula invisible lo esperaba. |
-| 24 | NARRADOR | `c193_1` | PLANO MEDIO — El Ascenso al Páramo (La Huida), 35 mm | 4 | Se metió dentro. El interior de Unbihexio estaba helado. |
-| 25 | NARRADOR | `c193_1` | PLANO MEDIO — El Ascenso al Páramo (La Huida), 35 mm | 4 | Cerró la escotilla. El silencio fue absoluto. |
-| 26 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Iniciando Secuencia de Retorno |
-| 27 | NARRADOR | `c193_1` | PLANO MEDIO — El Ascenso al Páramo (La Huida), 35 mm | 4 | Conectó su interfaz neuronal al núcleo de la cápsula. |
-| 28 | NARRADOR | `c193_1` | PLANO MEDIO — El Ascenso al Páramo (La Huida), 35 mm | 5 | Vio la batería de Materia Degenerada (Neutronio). Brillaba con un pulso inestable. |
-| 29 | NARRADOR | `c193_1` | PLANO MEDIO — El Ascenso al Páramo (La Huida), 35 mm | 6 | La esfera minada de la estrella de neutrones estaba "sudando" radiación. Se estaba desestabilizando. |
-| 30 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | ¡Arranca ya! |
-| 31 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | ¡Antes de que la batería colapse aquí y borre Zipaquirá del mapa! |
-| 32 | NARRADOR | `c193_2` | PLANO MEDIO — El Túnel de la Entropía, 35 mm | 3 | El dispositivo se activó. |
-| 33 | NARRADOR | `c193_2` | PLANO MEDIO — El Túnel de la Entropía, 35 mm | 4 | No hubo luz violeta esta vez. Hubo Negrura. |
-| 34 | NARRADOR | `c193_2` | PLANO MEDIO — El Túnel de la Entropía, 35 mm | 5 | La cápsula fue arrancada del tejido del espacio-tiempo de 2014. |
-| 35 | NARRADOR | `c193_2` | PLANO MEDIO — El Túnel de la Entropía, 35 mm | 4 | Miguel sintió cómo su cuerpo adolescente era estirado. |
-| 36 | NARRADOR | `c193_2` | PLANO MEDIO — El Túnel de la Entropía, 35 mm | 3 | Sintió el Arrastre Cronológico. |
-| 37 | NARRADOR | `c193_2` | PLANO MEDIO — El Túnel de la Entropía, 35 mm | 6 | Al no tener suficiente energía para un "salto limpio", el viaje fue sucio. |
-| 38 | NARRADOR | `c193_2` | PLANO MEDIO — El Túnel de la Entropía, 35 mm | 4 | Era como ser arrastrado por un río de grava. |
-| 39 | NARRADOR | `c193_2` | PLANO MEDIO — El Túnel de la Entropía, 35 mm | 7 | Vio pasar décadas en flashes estroboscópicos fuera de la ventanilla (que en realidad era una pantalla de sensores). |
-| 40 | NARRADOR | `c193_2` | PLANO MEDIO — El Túnel de la Entropía, 35 mm | 8 | Vio la Tierra cambiar. Vio ciudades crecer y caer. Vio el momento en que la humanidad abandonó el planeta. |
-| 41 | NARRADOR | `c193_2` | PLANO MEDIO — El Túnel de la Entropía, 35 mm | 3 | Vio la llegada del Sínodo. |
-| 42 | CERO | `c193_2` | PLANO MEDIO — El Túnel de la Entropía, 35 mm | 3 | ¡Alerta! |
-| 43 | CERO | `c193_2` | PLANO MEDIO — El Túnel de la Entropía, 35 mm | 5 | Turbulencia en el Sector 2100. La Entropía está intentando colapsar la burbuja. |
-| 44 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 7 | Mantén la concentración en el Vector de Destino. Si dudas, nos quedamos atrapados en el vacío. |
-| 45 | NARRADOR | `c193_2` | PLANO MEDIO — El Túnel de la Entropía, 35 mm | 7 | Miguel cerró los ojos y se concentró en una sola imagen: La Estación Esculapio. Su hogar. |
-| 46 | NARRADOR | `c193_2` | PLANO MEDIO — El Túnel de la Entropía, 35 mm | 4 | Usó su mente cuántica para "anclar" la realidad. |
-| 47 | NARRADOR | `c193_2` | PLANO MEDIO — El Túnel de la Entropía, 35 mm | 7 | Yo existo en el Futuro. Yo soy Miguel Ángel de 115 años. Este cuerpo es un traje. |
-| 48 | NARRADOR | `c193_3` | PLANO MEDIO — El Aterrizaje Forzoso (Regreso al Presente), 35 mm | 4 | En el laboratorio de Penumbra, las alarmas aullaban. |
-| 49 | LYRA | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 3 | ¡Pico de energía detectado! |
-| 50 | LYRA | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 3 | ¡Viene muy rápido! |
-| 51 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | ¡Está entrando con demasiada inercia! |
-| 52 | NARRADOR | `c193_3` | PLANO MEDIO — El Aterrizaje Forzoso (Regreso al Presente), 35 mm | 3 | ¡BOOOOM! |
-| 53 | NARRADOR | `c193_3` | PLANO MEDIO — El Aterrizaje Forzoso (Regreso al Presente), 35 mm | 5 | El aire del laboratorio se desplazó violentamente. Cristales de las vitrinas estallaron. |
-| 54 | NARRADOR | `c193_3` | PLANO MEDIO — El Aterrizaje Forzoso (Regreso al Presente), 35 mm | 6 | La cápsula apareció de la nada en la plataforma, pero no aterrizó suavemente. |
-| 55 | NARRADOR | `c193_3` | PLANO MEDIO — El Aterrizaje Forzoso (Regreso al Presente), 35 mm | 10 | Cayó desde dos metros de altura, rebotó contra el suelo blindado y se deslizó, soltando chispas y humo de radiación temporal, hasta chocar contra la pared de Space-dark. |
-| 56 | NARRADOR | `c193_3` | PLANO MEDIO — El Aterrizaje Forzoso (Regreso al Presente), 35 mm | 4 | Arturo y Lyra corrieron hacia la máquina humeante. |
-| 57 | NARRADOR | `c193_3` | PLANO MEDIO — El Aterrizaje Forzoso (Regreso al Presente), 35 mm | 5 | El metal violeta estaba al rojo vivo en los bordes. |
-| 58 | NARRADOR | `c193_3` | PLANO MEDIO — El Aterrizaje Forzoso (Regreso al Presente), 35 mm | 5 | Jax (el ciborg) arrancó la puerta con sus brazos hidráulicos. |
-| 59 | NARRADOR | `c193_3` | PLANO MEDIO — El Aterrizaje Forzoso (Regreso al Presente), 35 mm | 3 | Dentro, Miguel (el adolescente) estaba inconsciente. |
-| 60 | NARRADOR | `c193_3` | PLANO MEDIO — El Aterrizaje Forzoso (Regreso al Presente), 35 mm | 4 | Sangraba por la nariz. Su piel estaba gris. |
-| 61 | NARRADOR | `c193_3` | PLANO MEDIO — El Aterrizaje Forzoso (Regreso al Presente), 35 mm | 5 | La batería de Neutronio estaba negra, inerte. Agotada hasta el último electrón. |
-| 62 | LYRA | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 3 | ¡Rápido! |
-| 63 | LYRA | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 5 | ¡El cuerpo clon está fallando! ¡Tiene daño celular masivo por radiación cronal! |
-| 64 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | ¡Hay que sacar su conciencia antes de que el cerebro biológico muera! |
-| 65 | NARRADOR | `c193_4` | PLANO MEDIO — La Transferencia Dolorosa, 35 mm | 7 | Llevaron al chico a la camilla, junto al cuerpo original (el de 115 años) que yacía en estasis. |
-| 66 | NARRADOR | `c193_4` | PLANO MEDIO — La Transferencia Dolorosa, 35 mm | 3 | Conectaron los cables de fibra óptica. |
-| 67 | NARRADOR | `c193_4` | PLANO MEDIO — La Transferencia Dolorosa, 35 mm | 3 | Lyra inició el protocolo de Inversión. |
-| 68 | NARRADOR | `c193_4` | PLANO MEDIO — La Transferencia Dolorosa, 35 mm | 3 | Fue brutal. |
-| 69 | NARRADOR | `c193_4` | PLANO MEDIO — La Transferencia Dolorosa, 35 mm | 8 | Miguel sintió cómo era arrancado de la carne joven y frágil, y empujado de vuelta a su cuerpo denso, mejorado y poderoso. |
-| 70 | NARRADOR | `c193_4` | PLANO MEDIO — La Transferencia Dolorosa, 35 mm | 6 | Fue como pasar de manejar una bicicleta a manejar un tanque de guerra. |
-| 71 | NARRADOR | `c193_4` | PLANO MEDIO — La Transferencia Dolorosa, 35 mm | 5 | El peso de la inmortalidad cayó sobre él de nuevo. |
-| 72 | NARRADOR | `c193_4` | PLANO MEDIO — La Transferencia Dolorosa, 35 mm | 6 | El cuerpo de 115 años (con apariencia de 40) dio una bocanada de aire. |
-| 73 | NARRADOR | `c193_4` | PLANO MEDIO — La Transferencia Dolorosa, 35 mm | 6 | Los ojos se abrieron. El brillo violeta de Cero se estabilizó en sus pupilas. |
-| 74 | NARRADOR | `c193_4` | PLANO MEDIO — La Transferencia Dolorosa, 35 mm | 3 | Miguel se incorporó, arrancándose los cables. |
-| 75 | NARRADOR | `c193_4` | PLANO MEDIO — La Transferencia Dolorosa, 35 mm | 3 | Miró a la otra camilla. |
-| 76 | NARRADOR | `c193_4` | PLANO MEDIO — La Transferencia Dolorosa, 35 mm | 4 | El cuerpo adolescente, su clon, estaba quieto. Muerto. |
-| 77 | NARRADOR | `c193_4` | PLANO MEDIO — La Transferencia Dolorosa, 35 mm | 5 | Había servido su propósito. Un traje desechable para un viaje imposible. |
-| 78 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 3 | Miguel... |
-| 79 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 3 | Arturo lo miró con miedo |
-| 80 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 3 | ¿Lo lograste? ¿La viste? |
-| 81 | NARRADOR | `c193_4` | PLANO MEDIO — La Transferencia Dolorosa, 35 mm | 5 | Miguel se miró las manos. Manos fuertes. Manos que podían doblar acero. |
-| 82 | NARRADOR | `c193_4` | PLANO MEDIO — La Transferencia Dolorosa, 35 mm | 5 | Pero sentía el fantasma del tacto de Lisset en ellas. |
-| 83 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | La vi, padre. |
-| 84 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 3 | Hablé con ella. |
-| 85 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Le di la fórmula. |
-| 86 | JORGE | `cara_zarek` | PRIMER PLANO — Zarek, 85 mm | 3 | ¿Y por qué no la trajiste? |
-| 87 | JORGE | `cara_zarek` | PRIMER PLANO — Zarek, 85 mm | 3 | Dijiste que ibas a... |
-| 88 | NARRADOR | `c193_4` | PLANO MEDIO — La Transferencia Dolorosa, 35 mm | 5 | Miguel golpeó la camilla de metal, abollándola con su puño desnudo. |
-| 89 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | ¡Porque no cabía! |
-| 90 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | ¡La física me ganó esta vez! |
-| 91 | JORGE | `cara_zarek` | PRIMER PLANO — Zarek, 85 mm | 3 | ¡Me faltaron Julios! ¡Me faltó potencia! |
-| 92 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Si la traía, la mataba. |
-| 93 | NARRADOR | `c193_4` | PLANO MEDIO — La Transferencia Dolorosa, 35 mm | 8 | Se pasó la mano por el pelo, frustrado. La lógica de Cero intentaba calmarlo, pero la emoción humana estaba desbordada. |
-| 94 | JORGE | `cara_zarek` | PRIMER PLANO — Zarek, 85 mm | 4 | La dejé ahí. En esa mesa de plástico. |
-| 95 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Pensando que soy un loco o un sueño. |
-| 96 | NARRADOR | `c193_5` | PLANO MEDIO — La Semilla del Caos (El Efecto Mariposa), 35 mm | 4 | Lyra estaba revisando los monitores de causalidad. |
-| 97 | JORGE | `cara_zarek` | PRIMER PLANO — Zarek, 85 mm | 3 | Abuelo... cálmate. |
-| 98 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Tienes que ver esto. |
-| 99 | JORGE | `cara_zarek` | PRIMER PLANO — Zarek, 85 mm | 3 | El viaje... cambió algo. |
-| 100 | NARRADOR | `c193_5` | PLANO MEDIO — La Semilla del Caos (El Efecto Mariposa), 35 mm | 3 | Miguel se acercó a la pantalla. |
-| 101 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | ¿Qué cambió? ¿La guerra? ¿El Sínodo? |
-| 102 | LYRA | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 3 | No |
-| 103 | LYRA | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 3 | La historia macro sigue igual. |
-| 104 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 7 | Pero mira los registros de la Biblioteca Histórica de la Tierra (recuperados por los Eruditos de Ross). |
-| 105 | NARRADOR | `c193_5` | PLANO MEDIO — La Semilla del Caos (El Efecto Mariposa), 35 mm | 5 | En la pantalla, apareció una entrada de una enciclopedia antigua. |
-| 106 | NARRADOR | `c193_5` | PLANO MEDIO — La Semilla del Caos (El Efecto Mariposa), 35 mm | 3 | Buscaban a Lisset. |
-| 107 | NARRADOR | `c193_5` | PLANO MEDIO — La Semilla del Caos (El Efecto Mariposa), 35 mm | 9 | En la línea de tiempo original, Lisset se casaba con un contador, tenía dos hijos y moría de vejez en Zipaquirá en 2085. |
-| 108 | NARRADOR | `c193_5` | PLANO MEDIO — La Semilla del Caos (El Efecto Mariposa), 35 mm | 3 | Pero ahora, el registro había cambiado. |
-| 109 | NARRADOR | `c193_5` | PLANO MEDIO — La Semilla del Caos (El Efecto Mariposa), 35 mm | 3 | Nombre: Lisset N. |
-| 110 | NARRADOR | `c193_5` | PLANO MEDIO — La Semilla del Caos (El Efecto Mariposa), 35 mm | 10 | Biografía: Destacada física teórica y matemática colombiana. Desapareció de la vida pública en 2020 tras publicar el controvertido tratado "Teoría de la Unificación por Resonancia Gravitatoria". |
-| 111 | NARRADOR | `c193_5` | PLANO MEDIO — La Semilla del Caos (El Efecto Mariposa), 35 mm | 13 | Sus papeles, encontrados décadas después, contenían ecuaciones que la ciencia de la época no pudo descifrar hasta la llegada de la Era Espacial. Se le conoce como "La Profeta de la Física". Nunca se casó. |
-| 112 | NARRADOR | `c193_5` | PLANO MEDIO — La Semilla del Caos (El Efecto Mariposa), 35 mm | 5 | Sus diarios mencionan una obsesión con "La espera del Viajero". |
-| 113 | NARRADOR | `c193_5` | PLANO MEDIO — La Semilla del Caos (El Efecto Mariposa), 35 mm | 4 | Miguel leyó el texto. Se le cortó la respiración. |
-| 114 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Ella no olvidó |
-| 115 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Ella usó el papelito. |
-| 116 | LYRA | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 3 | Se convirtió en científica. |
-| 117 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Me esperó. |
-| 118 | LYRA | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 5 | Dedicó su vida a entender lo que yo le mostré. |
-| 119 | NARRADOR | `c193_5` | PLANO MEDIO — La Semilla del Caos (El Efecto Mariposa), 35 mm | 5 | Arturo puso una mano en el hombro de su hijo. |
-| 120 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | No la condenaste a una vida aburrida, Miguel. |
-| 121 | LYRA | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 3 | Le diste un propósito. |
-| 122 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Pero ahora... ahora tienes una deuda más grande. |
-| 123 | NARRADOR | `c193_5` | PLANO MEDIO — La Semilla del Caos (El Efecto Mariposa), 35 mm | 7 | Miguel asintió. Su mirada se endureció. El dolor desapareció, reemplazado por una determinación fría, de ingeniería pura. |
-| 124 | LYRA | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 3 | Ella hizo su parte. Estudió. Esperó. |
-| 125 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Ahora me toca a mí. |
-| 126 | NARRADOR | `c193_5` | PLANO MEDIO — La Semilla del Caos (El Efecto Mariposa), 35 mm | 3 | Se giró hacia su equipo. |
-| 127 | LYRA | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 4 | Se acabó el juego de las baterías robadas. |
-| 128 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Se acabaron las sondas y los clones. |
-| 129 | LYRA | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 5 | La próxima vez que vaya, no iré en una cápsula pequeña. |
-| 130 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Necesito energía estelar total. |
-| 131 | LYRA | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 3 | Necesito una Esfera de Dyson. |
-| 132 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | Vamos a desmantelar el sistema solar de Wolf 1061 si es necesario. |
-| 133 | LYRA | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 7 | Voy a construir un puente tan ancho y tan estable que podré traerla caminando de la mano. |
-| 134 | NARRADOR | `c193_5` | PLANO MEDIO — La Semilla del Caos (El Efecto Mariposa), 35 mm | 4 | Miguel miró al cielo, hacia donde las estrellas brillaban. |
-| 135 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | No fue un adiós, Lisset. Fue una pausa. |
-| 136 | LYRA | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 3 | Empieza el Proyecto: Éxodo. |
-| 137 | NARRADOR | `c193_5` | PLANO MEDIO — La Semilla del Caos (El Efecto Mariposa), 35 mm | 3 | Análisis Científico y Narrativo: |
-| 138 | NARRADOR | `c193_5` | PLANO MEDIO — La Semilla del Caos (El Efecto Mariposa), 35 mm | 13 | 1. Integridad Energética: Al retractarse, validamos la regla de que la energía no es gratis. El Unbihexio resiste, pero el combustible (Neutronio) se agota. Esto hace que el universo se sienta real y restrictivo. 2. |
-| 139 | NARRADOR | `c193_5` | PLANO MEDIO — La Semilla del Caos (El Efecto Mariposa), 35 mm | 10 | El Efecto Mariposa Sutil: En lugar de cambiar guerras o presidentes, el cambio es personal. Lisset cambia su destino por decisión propia basada en la información recibida. |
-| 140 | NARRADOR | `c193_5` | PLANO MEDIO — La Semilla del Caos (El Efecto Mariposa), 35 mm | 15 | Esto empodera al personaje femenino: no es una damisela en apuros, es una genio que solo necesitaba un empujón. 3. Nueva Motivación: El objetivo de Miguel escala. Ya no es "visitar". Ahora es "rescatar a la mujer que dedicó su vida a esperarlo". |
-| 141 | NARRADOR | `c193_5` | PLANO MEDIO — La Semilla del Caos (El Efecto Mariposa), 35 mm | 6 | La culpa y la admiración se mezclan para impulsar la trama hacia la Mega-Ingeniería. |
-| 142 | NARRADOR | `plegaria` | PLANO MEDIO — plegaria, 35 mm | 8 | Esa noche Esperanza rezó una oración corta, de las que se dicen sin pedir nada. Arturo la acompañó con la cabeza gacha. |
-| 143 | ESPERANZA | `cara_lina` | PRIMER PLANO — Lina, 85 mm | 3 | Que vuelva. |
-| 144 | ARTURO | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 3 | Que vuelva con hambre. |
-| 145 | NARRADOR | `jardin` | PLANO MEDIO — jardin, 35 mm | 8 | Antes del amanecer, Miguel bajó al Jardín de Cristal. Se arrodilló junto al tanque donde dormía el cuerpo de catorce años. |
-| 146 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Voy a usarte una hora. Y después, descansarás. |
-| 147 | NARRADOR | `silencio` | PLANO MEDIO — silencio, 35 mm | 6 | El tanque no respondió. Lían, que lo había seguido, se quedó atrás, sin interrumpir. |
-| 148 | LIAN | `cara_lian` | PRIMER PLANO — Lian, 85 mm | 3 | Papá, ¿estás seguro? |
-| 149 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | No. Pero estoy decidido, que es otra cosa. |
-| 150 | NARRADOR | `ultima` | PLANO MEDIO — ultima, 35 mm | 7 | Esperanza dejó sobre el tanque una pequeña flor del Jardín. Nadie dijo quién la había traído. |
-| 151 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |
+| 01 | NARRADOR | `p193_0` | PLANO MEDIO — p193·0, 35 mm | 9 | Ubicación: El Gran Ágora de Cristal, Ciudadela de Penumbra / Sala de Recepción Diplomática. Estado: Fundación de la Unión de Sistemas Libres (USL). |
+| 02 | NARRADOR | `p193_0` | PLANO MEDIO — p193·0, 35 mm | 6 | Tecnología Clave: Células Hidrovoltaicas Herméticas y Tecnología de Efecto de Resonancia Molecular (MRET). |
+| 03 | NARRADOR | `p193_0` | PLANO MEDIO — p193·0, 35 mm | 13 | Miguel se ajustó el cuello de su traje. No era un traje espacial, ni una bata de laboratorio. Era un traje formal de tejido de carbono mate, corte clásico, diseñado para proyectar autoridad civil, no científica. |
+| 04 | NARRADOR | `p193_0` | PLANO MEDIO — p193·0, 35 mm | 6 | Miró por el ventanal de su oficina en la torre más alta de la Ciudadela. |
+| 05 | NARRADOR | `p193_0` | PLANO MEDIO — p193·0, 35 mm | 4 | Abajo, la ciudad brillaba con una luz nueva. |
+| 06 | NARRADOR | `p193_0` | PLANO MEDIO — p193·0, 35 mm | 7 | Ya no era solo la bioluminiscencia azul de los Kymati. Había luces naranjas, verdes y violetas. |
+| 07 | NARRADOR | `p193_0` | PLANO MEDIO — p193·0, 35 mm | 7 | Miles de naves de refugiados, comerciantes y delegados orbitaban el planeta o descansaban en los puertos espaciales flotantes. |
+| 08 | NARRADOR | `p193_0` | PLANO MEDIO — p193·0, 35 mm | 8 | El problema energético de tal aglomeración había sido resuelto esa misma semana con la implementación masiva de las Células Hidrovoltaicas Herméticas. |
+| 09 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Eficiencia de la Red Energética: 99.8% |
+| 10 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 8 | Las células están extrayendo electricidad de la humedad respirada por los visitantes y del gradiente salino de los residuos líquidos. |
+| 11 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 6 | Literalmente, la presencia de los alienígenas está alimentando las luces que los iluminan. |
+| 12 | NARRADOR | `p193_0` | PLANO MEDIO — p193·0, 35 mm | 8 | Arturo, sentado en un sofá de cuero sintético, miraba a su hijo con una mezcla de orgullo y preocupación. |
+| 13 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 6 | Te ves como un presidente, Miguel. De esos que salen en los billetes. |
+| 14 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 8 | Pero tienes esa cara... la cara que ponías cuando tenías que ir a cobrarle arriendo a un vecino que no tenía plata. |
+| 15 | NARRADOR | `p193_0` | PLANO MEDIO — p193·0, 35 mm | 3 | Miguel se giró. |
+| 16 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | Hoy no voy a cobrar, papá. Hoy voy a comprar lealtades. |
+| 17 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Hoy vienen los emisarios de Kepler. |
+| 18 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Mis nietos. |
+| 19 | NARRADOR | `p193_1` | PLANO MEDIO — El Desembarco de la Gravedad, 35 mm | 5 | La nave diplomática de Kepler, el Suri-Alpha, descendió sobre la plataforma principal. |
+| 20 | NARRADOR | `p193_1` | PLANO MEDIO — El Desembarco de la Gravedad, 35 mm | 7 | No era una nave de guerra, pero su blindaje cerámico blanco denotaba que venía de un mundo militarizado. |
+| 21 | NARRADOR | `p193_1` | PLANO MEDIO — El Desembarco de la Gravedad, 35 mm | 3 | La rampa bajó. |
+| 22 | NARRADOR | `p193_1` | PLANO MEDIO — El Desembarco de la Gravedad, 35 mm | 7 | Una guardia de honor de doce soldados Kymati (con sus exoesqueletos ceremoniales) se alineó vibrando en armonía. |
+| 23 | NARRADOR | `p193_1` | PLANO MEDIO — El Desembarco de la Gravedad, 35 mm | 4 | Del interior de la nave salieron dos figuras. |
+| 24 | NARRADOR | `p193_1` | PLANO MEDIO — El Desembarco de la Gravedad, 35 mm | 14 | Bajos, anchos, densos. La gravedad de 2G de su mundo natal los había esculpido como estatuas de granito. Su piel color miel brillaba bajo la luz de la estrella roja. Sus ojos violetas escaneaban el entorno con precisión depredadora. |
+| 25 | NARRADOR | `p193_1` | PLANO MEDIO — El Desembarco de la Gravedad, 35 mm | 6 | Eran Kael (Comandante Supremo de la Flota de Kepler) y Lyra (Ministra de Biociencias). |
+| 26 | NARRADOR | `p193_1` | PLANO MEDIO — El Desembarco de la Gravedad, 35 mm | 4 | Los hijos de Suri. Los nietos adoptivos de Miguel. |
+| 27 | NARRADOR | `p193_1` | PLANO MEDIO — El Desembarco de la Gravedad, 35 mm | 3 | Miguel avanzó con los brazos abiertos. |
+| 28 | NARRADOR | `p193_1` | PLANO MEDIO — El Desembarco de la Gravedad, 35 mm | 11 | Kael, al verlo, detuvo su marcha militar. Golpeó su pecho con el puño (un sonido sordo y metálico) y se arrodilló, rompiendo levemente el suelo de cristal con su rodilla blindada. |
+| 29 | KAEL | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 3 | Padre-Fundador |
+| 30 | KAEL | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 4 | El Primer Reino saluda al Segundo Reino. |
+| 31 | NARRADOR | `p193_1` | PLANO MEDIO — El Desembarco de la Gravedad, 35 mm | 9 | Miguel lo levantó. A pesar de sus mejoras genéticas, Miguel se sentía ligero y frágil comparado con la masa muscular de su nieto. |
+| 32 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Levántate, Kael. Aquí no hay reyes. Solo aliados. |
+| 33 | KAEL | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 3 | Hola, Lyra. |
+| 34 | NARRADOR | `p193_1` | PLANO MEDIO — El Desembarco de la Gravedad, 35 mm | 6 | Lyra, menos marcial y más analítica, le dio un abrazo breve pero intenso. |
+| 35 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 7 | Has envejecido bien, Abuelo. Tu firma de MRET es estable. Veo que has estado bebiendo el agua estructurada. |
+| 36 | NARRADOR | `p193_2` | PLANO MEDIO — La Mesa de Negociación (Ciencia por Seguridad), 35 mm | 8 | En la Sala de Juntas, blindada contra el espionaje con paneles de Space-dark, se sentaron a trazar el futuro del sector. |
+| 37 | NARRADOR | `p193_2` | PLANO MEDIO — La Mesa de Negociación (Ciencia por Seguridad), 35 mm | 4 | Miguel puso sobre la mesa un pequeño dispositivo cilíndrico. |
+| 38 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Tecnología MRET (Molecular Resonance Effect Technology) |
+| 39 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Esto es lo que todos quieren. |
+| 40 | KAEL | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 3 | No es inmortalidad mágica. Es física. |
+| 41 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 8 | Este emisor crea un campo electromagnético sutil que alinea los enlaces de hidrógeno del agua dentro de las células. |
+| 42 | KAEL | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 6 | Evita que el ADN se deshidrate y se fracture. Detiene la entropía biológica. |
+| 43 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Yo tengo la patente. Ustedes tienen el ejército. |
+| 44 | NARRADOR | `p193_2` | PLANO MEDIO — La Mesa de Negociación (Ciencia por Seguridad), 35 mm | 3 | Kael asintió. |
+| 45 | KAEL | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 9 | Kepler tiene la flota más grande del sector, Abuelo. Pero nuestra población crece lento. Necesitamos que nuestros soldados vivan más tiempo para mantener la defensa. |
+| 46 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Aceptamos el trato. |
+| 47 | KAEL | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 8 | Kepler protegerá las rutas comerciales de Penumbra. Penumbra nos dará la tecnología MRET y acceso a la Universidad del Pensamiento. |
+| 48 | NARRADOR | `p193_2` | PLANO MEDIO — La Mesa de Negociación (Ciencia por Seguridad), 35 mm | 8 | El trato estaba cerrado. La Unión de Sistemas Libres tenía ahora el músculo militar de Kepler y el cerebro científico de Penumbra. |
+| 49 | NARRADOR | `p193_3` | PLANO MEDIO — La Pregunta Dolorosa, 35 mm | 7 | Cuando los protocolos terminaron y los hologramas se apagaron, Miguel pidió a los guardias que salieran. |
+| 50 | NARRADOR | `p193_3` | PLANO MEDIO — La Pregunta Dolorosa, 35 mm | 4 | Se quedó a solas con Kael y Lyra. |
+| 51 | NARRADOR | `p193_3` | PLANO MEDIO — La Pregunta Dolorosa, 35 mm | 6 | Arturo y Esperanza observaban desde una esquina, maravillados por esos "nietos" tan extraños y poderosos. |
+| 52 | NARRADOR | `p193_3` | PLANO MEDIO — La Pregunta Dolorosa, 35 mm | 5 | Miguel se sirvió un vaso de agua, mirando el líquido girar. |
+| 53 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | ¿Cómo está Suri? |
+| 54 | LYRA | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 3 | Madre gobierna con mano de hierro |
+| 55 | LYRA | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 6 | Te extraña, pero el deber la consume. Ella es la Reina Eterna ahora. |
+| 56 | NARRADOR | `p193_3` | PLANO MEDIO — La Pregunta Dolorosa, 35 mm | 4 | Miguel asintió. Hizo una pausa. El silencio se estiró. |
+| 57 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | ¿Y... Elena? |
+| 58 | NARRADOR | `p193_3` | PLANO MEDIO — La Pregunta Dolorosa, 35 mm | 6 | Kael y Lyra intercambiaron una mirada rápida. Esos ojos violetas no sabían mentir. |
+| 59 | KAEL | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 3 | La Dama Elena está bien |
+| 60 | KAEL | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 5 | Recibió el tratamiento MRET hace años, por decreto de mi madre. |
+| 61 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | Mantiene la apariencia de una mujer de cuarenta años. Está sana. Fuerte. |
+| 62 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | ¿Por qué no vino? |
+| 63 | NARRADOR | `p193_3` | PLANO MEDIO — La Pregunta Dolorosa, 35 mm | 3 | Lyra respondió suavemente. |
+| 64 | KAEL | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 3 | Ella preguntó si debía venir. |
+| 65 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 12 | Pero su esposo, el Lord de las Minas del Sur, está delicado de salud. Él no calificó para el tratamiento de inmortalidad, abuelo. No cumplía los requisitos de "Aporte a la Neguentropía". |
+| 66 | KAEL | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 4 | Ella decidió quedarse a cuidarlo en sus últimos años. |
+| 67 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 10 | Dijo... dijo que la eternidad es muy larga, y que ya habrá tiempo para visitar a los viejos amigos cuando el deber del amor mortal haya terminado. |
+| 68 | NARRADOR | `p193_3` | PLANO MEDIO — La Pregunta Dolorosa, 35 mm | 5 | Miguel sintió el golpe. Era una respuesta elegante, ética y devastadora. |
+| 69 | NARRADOR | `p193_3` | PLANO MEDIO — La Pregunta Dolorosa, 35 mm | 6 | Elena había elegido la mortalidad de su esposo sobre la gloria de Penumbra. |
+| 70 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Entiendo |
+| 71 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Es lo correcto. Ella siempre fue leal. |
+| 72 | NARRADOR | `p193_3` | PLANO MEDIO — La Pregunta Dolorosa, 35 mm | 11 | Esperanza, desde la esquina, sintió el dolor de su hijo. Se acercó y le puso una mano en el hombro, sin decir nada. Miguel la cubrió con la suya. |
+| 73 | NARRADOR | `p193_4` | PLANO MEDIO — El Discurso de la Unión, 35 mm | 4 | Horas después, Miguel salió al balcón del Ágora. |
+| 74 | NARRADOR | `p193_4` | PLANO MEDIO — El Discurso de la Unión, 35 mm | 6 | Abajo, miles de representantes de Draco (aún en naves prestadas), Kepler, Luyten y Wolf esperaban. |
+| 75 | NARRADOR | `p193_4` | PLANO MEDIO — El Discurso de la Unión, 35 mm | 4 | Miguel activó el micrófono de resonancia planetaria. |
+| 76 | KAEL | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 3 | Ciudadanos de las Estrellas. |
+| 77 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 7 | Durante eras, hemos vivido aislados, temiendo a la oscuridad, temiendo a la enfermedad, temiendo a la muerte. |
+| 78 | KAEL | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 4 | Hoy, declaramos que el miedo es ineficiente. |
+| 79 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 6 | Hemos unido la Física de Penumbra, la Biología de Kepler y la Industria de Wolf. |
+| 80 | KAEL | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 7 | Con la nueva red de Células Hidrovoltaicas, garantizamos energía gratuita para cada nave que llegue en paz. |
+| 81 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 7 | Con la tecnología MRET, garantizamos que la vida de aquellos que sirvan al Bien Común será preservada. |
+| 82 | KAEL | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 3 | Pero no somos un club cerrado. |
+| 83 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Miramos hacia Draco. Miramos hacia los sistemas pre-industriales. |
+| 84 | KAEL | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 4 | No vamos a conquistarlos. Vamos a elevarlos. |
+| 85 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | La Universidad del Pensamiento abre sus puertas hoy. |
+| 86 | KAEL | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 5 | El conocimiento es la única moneda que se multiplica cuando se gasta. |
+| 87 | NARRADOR | `p193_4` | PLANO MEDIO — El Discurso de la Unión, 35 mm | 5 | La ovación fue sísmica. Vibraciones Kymati, gritos humanos, rugidos Draken. |
+| 88 | NARRADOR | `p193_4` | PLANO MEDIO — El Discurso de la Unión, 35 mm | 3 | Miguel levantó la mano. |
+| 89 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Bienvenidos a la Era de la Unión. |
+| 90 | NARRADOR | `p193_5` | PLANO MEDIO — El Observador Oculto, 35 mm | 5 | Mientras Miguel recibía los aplausos, su mente estaba en otra parte. |
+| 91 | NARRADOR | `p193_5` | PLANO MEDIO — El Observador Oculto, 35 mm | 4 | Pensaba en Elena cuidando a un anciano en Kepler. |
+| 92 | NARRADOR | `p193_5` | PLANO MEDIO — El Observador Oculto, 35 mm | 3 | Y pensaba en algo más. |
+| 93 | NARRADOR | `p193_5` | PLANO MEDIO — El Observador Oculto, 35 mm | 8 | Esa mañana, al revisar los informes de la CTE sobre la llegada de las naves de Kepler, notó una anomalía. |
+| 94 | NARRADOR | `p193_5` | PLANO MEDIO — El Observador Oculto, 35 mm | 5 | Había un retraso de 0.003 segundos en la comunicación con Shimaitín. |
+| 95 | NARRADOR | `p193_5` | PLANO MEDIO — El Observador Oculto, 35 mm | 3 | No era lag por distancia. |
+| 96 | NARRADOR | `p193_5` | PLANO MEDIO — El Observador Oculto, 35 mm | 6 | Era como si Shimaitín hubiera "parpadeado". Como si el universo hubiera tenido que cargar texturas. |
+| 97 | NARRADOR | `p193_5` | PLANO MEDIO — El Observador Oculto, 35 mm | 4 | Miguel miró hacia arriba, hacia el cielo negro. |
+| 98 | NARRADOR | `p193_5` | PLANO MEDIO — El Observador Oculto, 35 mm | 8 | "¿Qué estás mirando, Shimaitín?" pensó. "¿Por qué siento que este escenario de victoria es solo un nuevo nivel en tu juego?" |
+| 99 | NARRADOR | `p193_5` | PLANO MEDIO — El Observador Oculto, 35 mm | 3 | Dejó el balcón y entró. |
+| 100 | NARRADOR | `p193_5` | PLANO MEDIO — El Observador Oculto, 35 mm | 3 | La política estaba asegurada. |
+| 101 | NARRADOR | `p193_5` | PLANO MEDIO — El Observador Oculto, 35 mm | 4 | Ahora tenía que preparar la misión a Draco. |
+| 102 | NARRADOR | `p193_5` | PLANO MEDIO — El Observador Oculto, 35 mm | 4 | Necesitaba a los Draken. No solo como soldados. |
+| 103 | NARRADOR | `p193_5` | PLANO MEDIO — El Observador Oculto, 35 mm | 12 | Los necesitaba porque los Draken tenían una leyenda antigua sobre "Los Dioses que nos soñaron". Y Miguel empezaba a sospechar que esa leyenda no era religión, sino una memoria residual de la simulación. |
+| 104 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Kael |
+| 105 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Prepara tu nave más rápida. |
+| 106 | KAEL | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 3 | Vamos a visitar a los dragones. |
+| 107 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Y trae armaduras extra. Arturo dice que quiere ir. |
+| 108 | NARRADOR | `p193_5` | PLANO MEDIO — El Observador Oculto, 35 mm | 3 | Análisis Hard Sci-Fi y Trama: |
+| 109 | NARRADOR | `p193_5` | PLANO MEDIO — El Observador Oculto, 35 mm | 11 | 1. Células Hidrovoltaicas Herméticas: Se introduce como la solución energética realista para una estación espacial superpoblada (aprovechando la humedad de la respiración y transpiración de miles de seres). 2. |
+| 110 | NARRADOR | `p193_5` | PLANO MEDIO — El Observador Oculto, 35 mm | 12 | MRET: Se fundamenta la "inmortalidad" no en magia, sino en la estructuración molecular del agua celular, alineando la narrativa con la biofísica teórica. 3. Política Galáctica: Se consolida el poder de Miguel. |
+| 111 | NARRADOR | `p193_5` | PLANO MEDIO — El Observador Oculto, 35 mm | 14 | Ya no es un científico solitario; es el eje de una alianza. 4. El Dolor de Elena: La ausencia de Elena refuerza el costo personal de las decisiones de Miguel. Él tiene poder, pero está solo románticamente. 5. |
+| 112 | NARRADOR | `p193_5` | PLANO MEDIO — El Observador Oculto, 35 mm | 8 | La Semilla de la Duda (Simulación): El pequeño "glitch" en Shimaitín prepara el terreno para el conflicto metafísico futuro contra Baltalaw. |
+| 113 | NARRADOR | `p193_5` | PLANO MEDIO — El Observador Oculto, 35 mm | 3 | Siguiente Paso: |
+| 114 | NARRADOR | `p193_5` | PLANO MEDIO — El Observador Oculto, 35 mm | 3 | Viaje a Draco. |
+| 115 | NARRADOR | `p193_5` | PLANO MEDIO — El Observador Oculto, 35 mm | 5 | Miguel, Kael y Arturo viajan al sistema de los Draken. |
+| 116 | NARRADOR | `p193_5` | PLANO MEDIO — El Observador Oculto, 35 mm | 6 | Allí encontrarán una sociedad que mezcla el honor samurái con la tecnología industrial temprana. |
+| 117 | NARRADOR | `p193_5` | PLANO MEDIO — El Observador Oculto, 35 mm | 6 | Miguel debe ofrecerles el "Salto Espacial" (Motores Kármán) sin romper su estructura social. |
+| 118 | NARRADOR | `p193_5` | PLANO MEDIO — El Observador Oculto, 35 mm | 9 | Arturo se entenderá bien con los Draken (que valoran la tierra y la fuerza), mientras que Kael tendrá una rivalidad amistosa con los guerreros reptiles. |
+| 119 | NARRADOR | `plegaria` | PLANO MEDIO — plegaria, 35 mm | 8 | Esa noche Esperanza rezó una oración corta, de las que se dicen sin pedir nada. Arturo la acompañó con la cabeza gacha. |
+| 120 | ESPERANZA | `cara_lina` | PRIMER PLANO — Lina, 85 mm | 3 | Que vuelva. |
+| 121 | ARTURO | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 3 | Que vuelva con hambre. |
+| 122 | NARRADOR | `jardin` | PLANO MEDIO — jardin, 35 mm | 8 | Antes del amanecer, Miguel bajó al Jardín de Cristal. Se arrodilló junto al tanque donde dormía el cuerpo de catorce años. |
+| 123 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Voy a usarte una hora. Y después, descansarás. |
+| 124 | NARRADOR | `silencio` | PLANO MEDIO — silencio, 35 mm | 6 | El tanque no respondió. Lían, que lo había seguido, se quedó atrás, sin interrumpir. |
+| 125 | LIAN | `cara_lian` | PRIMER PLANO — Lian, 85 mm | 3 | Papá, ¿estás seguro? |
+| 126 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | No. Pero estoy decidido, que es otra cosa. |
+| 127 | NARRADOR | `ultima` | PLANO MEDIO — ultima, 35 mm | 7 | Esperanza dejó sobre el tanque una pequeña flor del Jardín. Nadie dijo quién la había traído. |
+| 128 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |

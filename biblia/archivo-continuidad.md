@@ -933,3 +933,15 @@ Zipaquira, 2056. Miguel cumple la promesa a su madre y habla con el hombre que s
 ## Cap. Ccxx — Continuidad
 
 Zipaquira, 2056. Miguel encuentra a Lisset, maestra de 56 anos. Te demoraste. El cuaderno azul y la piedra violeta de 2014. Shimaitin se despide como voz. Cena familiar. Nuevo salon con tabla de tres columnas: Comprobado, Hipotesis, Ficcion. Fin de la serie.
+
+## Cap. Ccxxi — Continuidad
+
+Capitulo 221 (El Alegato de la Carne y el Derecho de Usucapion Cosmica). Fuente Drive original /home/claude/drive_final/19_bca8a754.txt. Ubicacion: El Consenso (Nucleo de Procesamiento de Baltalaw). Dimension: Nula / Conceptual. Partes: La Humanidad (Representada por Miguel Angel) vs. El Protocolo de Saneamiento. Juez: La Logica Absoluta (El Quorum).
+
+## Cap. Ccxxii — Continuidad
+
+Capitulo 222 (El Juego de la Vida y la Paradoja del Dios Esteril). Fuente Drive original /home/claude/drive_final/20_f7eb9bd0.txt. Ubicacion: Terraza Privada de Miguel, Ciudadela de Penumbra. Momento: Post-Juicio de Baltalaw. Tema: La Revelacion del Origen y el Fracaso del Planeta Tesoro.
+
+## Cap. Ccxxiii — Continuidad
+
+Capitulo 223 (Epilogo: La Ultima Ecuacion y el Primer Dia del Infinito). Fuente Drive original /home/claude/drive_final/21_2a33615c.txt. Ubicacion: El Borde del Tiempo (Eones despues del Siglo XXI). Coordenadas: Parque Principal de Zipaquira (Replica Cuantica en el Centro del Multiverso). Estado: Neguentropia Absoluta.

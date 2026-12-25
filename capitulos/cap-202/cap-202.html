@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>La Unión de los destinos — Cap. CCII: La Arquitectura de la Abundancia y los Gigantes Pequeños</title>
+<title>La Unión de los destinos — Cap. CCII: El Martirio de Orión y la Paradoja de la Carne</title>
 <style>
   *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
   html,body{margin:0;padding:0;background:#070a0d;color:#e8eef4;
@@ -94,7 +94,7 @@
 
   <header>
     <h1>La Unión de los destinos</h1>
-    <div class="sub">CAP. CCII · LA ARQUITECTURA DE LA ABUNDANCIA Y LOS GIGANTES PEQUEÑOS · ANIMATIC</div>
+    <div class="sub">CAP. CCII · EL MARTIRIO DE ORIÓN Y LA PARADOJA DE LA CARNE · ANIMATIC</div>
   </header>
 
   <div class="stage" id="stage">
@@ -146,7 +146,7 @@
 
   <section class="biblia">
     <h2>Biblia de personajes</h2>
-    <div class="card shim"><h3>FUENTE ORIGINAL</h3><p>Ubicación: Ciudadela "Nueva Zipaquirá", Superficie del Anillo Interior de la Esfera de Dyson. Tiempo: 5 Años después del rescate de Lisset (Año 2150). Estado: Transición a Civilización Tipo 2 Completa (Economía Post-Escasez).</p></div>
+    <div class="card shim"><h3>FUENTE ORIGINAL</h3><p>Ubicación: Búnker de Cronos (Bajo el Escudo de Space-dark). Experimento: Salto Temporal Biológico de Corto Alcance (STB-1). Sujeto de Prueba: Canino Sintético "Orión". Resultado: Fallo Crítico de Decoherencia.</p></div>
   </section>
 
 </div>
@@ -154,110 +154,140 @@
 <script>
 /* ============================================================
    LA UNIÓN DE LOS DESTINOS — CAP. CCII
-   "La Arquitectura de la Abundancia y los Gigantes Pequeños"
+   "El Martirio de Orión y la Paradoja de la Carne"
    ARREGLO EDITABLE DE PLANOS:
    [quién habla, viñeta, diálogo exacto, tipo de plano/cámara, duración s]
    ============================================================ */
 const planes = [
-["NARRADOR","c202_0",`Ubicación: Ciudadela "Nueva Zipaquirá", Superficie del Anillo Interior de la Esfera de Dyson. Tiempo: 5 Años después del rescate de Lisset (Año 2150). Estado: Transición a Civilización Tipo 2 Completa (Economía Post-Escasez).`,"PLANO MEDIO — c202·0, 35 mm",12],
-["NARRADOR","c202_0",`El tiempo en Penumbra ya no se medía en horas, sino en Logros.`,"PLANO MEDIO — c202·0, 35 mm",6],
-["NARRADOR","c202_0",`Cinco años habían bastado para que la obsesión de Miguel y la intuición de Lisset transformaran la realidad.`,"PLANO MEDIO — c202·0, 35 mm",7],
-["NARRADOR","c202_0",`La Esfera de Dyson estaba terminada.`,"PLANO MEDIO — c202·0, 35 mm",3],
-["NARRADOR","c202_0",`Ya no era solo un enjambre de espejos. Ahora tenía un Anillo Habitable en su ecuador. Una franja de tierra artificial de millones de kilómetros cuadrados, con gravedad perfecta, atmósfera controlada y océanos de agua pura sintetizada.`,"PLANO MEDIO — c202·0, 35 mm",13],
-["NARRADOR","c202_0",`Allí, las seis especies vivían juntas.`,"PLANO MEDIO — c202·0, 35 mm",3],
-["NARRADOR","c202_1",`En la residencia principal (una réplica de la finca de Zipaquirá, pero con paredes de Space-dark transparente), Esperanza estaba peleando con la tecnología, como siempre.`,"PLANO MEDIO — La Cocina de Materia (El Fin del Hambre), 35 mm",9],
-["NARRADOR","c202_1",`Frente a ella había una máquina elegante: el Compilador de Materia.`,"PLANO MEDIO — La Cocina de Materia (El Fin del Hambre), 35 mm",5],
-["NARRADOR","c202_1",`Era el invento cumbre de Jax y Miguel. Convertía la energía de la estrella (E) directamente en masa atómica (m) siguiendo la ecuación E=mc2.`,"PLANO MEDIO — La Cocina de Materia (El Fin del Hambre), 35 mm",9],
-["ESPERANZA","cara_oma",`Maldita sea`,"PRIMER PLANO — Oma, 85 mm",3],
-["ESPERANZA","cara_oma",`Yo le pedí cilantro, no pasto, aparato del demonio.`,"PRIMER PLANO — Oma, 85 mm",4],
-["NARRADOR","c202_1",`Jax (el líder ciborg de Wolf) estaba sentado a la mesa, ajustando su brazo mecánico.`,"PLANO MEDIO — La Cocina de Materia (El Fin del Hambre), 35 mm",6],
-["ESPERANZA","cara_oma",`Doña Esperanza, debe visualizar la estructura molecular del cilantro. El Compilador responde a la intención psíquica.`,"PRIMER PLANO — Oma, 85 mm",7],
-["ESPERANZA","cara_oma",`Yo no sé de moléculas, mijo. Yo sé de sabor.`,"PRIMER PLANO — Oma, 85 mm",5],
-["NARRADOR","c202_1",`Arturo entró riendo, trayendo una cesta de "tomates".`,"PLANO MEDIO — La Cocina de Materia (El Fin del Hambre), 35 mm",4],
-["ESPERANZA","cara_oma",`Deja a la máquina quieta, vieja. Mira esto. Los cultivé en el jardín hidropónico. Tienen tierra de verdad.`,"PRIMER PLANO — Oma, 85 mm",7],
-["ESPERANZA","cara_oma",`La máquina te da comida, pero la tierra te da alegría.`,"PRIMER PLANO — Oma, 85 mm",5],
-["NARRADOR","c202_1",`La cena esa noche no fue impresa. Fue cocinada a mano.`,"PLANO MEDIO — La Cocina de Materia (El Fin del Hambre), 35 mm",5],
-["NARRADOR","c202_1",`Alrededor de la mesa se sentaba el consejo más extraño del universo.`,"PLANO MEDIO — La Cocina de Materia (El Fin del Hambre), 35 mm",5],
-["NARRADOR","c202_2",`Suri y Kael entraron.`,"PLANO MEDIO — Los Verdaderos Keplerianos (Biología Correcta), 35 mm",3],
-["NARRADOR","c202_2",`Ahora que no llevaban armaduras ceremoniales ni estaban proyectados en hologramas, se veía su verdadera naturaleza.`,"PLANO MEDIO — Los Verdaderos Keplerianos (Biología Correcta), 35 mm",7],
-["NARRADOR","c202_2",`Los Keplerianos venían de un mundo de Gravedad 2G (el doble que la Tierra).`,"PLANO MEDIO — Los Verdaderos Keplerianos (Biología Correcta), 35 mm",6],
-["NARRADOR","c202_2",`La evolución no favorece la altura en esos mundos; favorece la densidad.`,"PLANO MEDIO — Los Verdaderos Keplerianos (Biología Correcta), 35 mm",5],
-["NARRADOR","c202_2",`Kael medía 1.50 metros.`,"PLANO MEDIO — Los Verdaderos Keplerianos (Biología Correcta), 35 mm",3],
-["NARRADOR","c202_2",`Suri medía 1.48 metros.`,"PLANO MEDIO — Los Verdaderos Keplerianos (Biología Correcta), 35 mm",3],
-["NARRADOR","c202_2",`Eran bajos, sí. Pero eran Densos.`,"PLANO MEDIO — Los Verdaderos Keplerianos (Biología Correcta), 35 mm",3],
-["NARRADOR","c202_2",`Sus hombros eran anchos. Sus huesos eran casi indestructibles, hechos de una matriz de calcio y metales pesados. Su piel color miel oscuro parecía piedra pulida. Y sus ojos violetas brillaban con una intensidad gravitatoria.`,"PLANO MEDIO — Los Verdaderos Keplerianos (Biología Correcta), 35 mm",13],
-["NARRADOR","c202_2",`Jorge (el primo) bromeó:`,"PLANO MEDIO — Los Verdaderos Keplerianos (Biología Correcta), 35 mm",3],
-["ESPERANZA","cara_oma",`Oiga, Kael, páseme la sal. Y cuidado no rompe la mesa, "Pequeño Hulk".`,"PRIMER PLANO — Oma, 85 mm",6],
-["NARRADOR","c202_2",`Kael no se ofendió. Sonrió, mostrando sus dientes densos.`,"PLANO MEDIO — Los Verdaderos Keplerianos (Biología Correcta), 35 mm",4],
-["NARRADOR","c202_2",`Agarró el salero. Pero antes, levantó con una sola mano la silla de acero macizo donde estaba sentado Jorge (con Jorge encima), la movió dos centímetros para acomodarlo, y la bajó suavemente.`,"PLANO MEDIO — Los Verdaderos Keplerianos (Biología Correcta), 35 mm",12],
-["NARRADOR","c202_2",`Jorge pesaba 80 kilos. Para Kael, pesaba lo que una pluma.`,"PLANO MEDIO — Los Verdaderos Keplerianos (Biología Correcta), 35 mm",5],
-["KAEL","cara_kael",`La sal, humano`,"PRIMER PLANO — Kael, 85 mm",3],
-["KAEL","cara_kael",`Y recuerda: En mi planeta, los árboles son bajos, pero ni un huracán los tumba.`,"PRIMER PLANO — Kael, 85 mm",6],
-["NARRADOR","c202_3",`Después de la cena, las Gemelas (las biólogas humanas, ahora con implantes cognitivos brillantes en las sienes) llamaron a todos a la terraza.`,"PLANO MEDIO — El Nimbus y los Inmortales Digitales, 35 mm",9],
-["ESPERANZA","cara_oma",`Tenemos la actualización del sistema`,"PRIMER PLANO — Oma, 85 mm",3],
-["KAEL","cara_kael",`El Proyecto Nimbus está en línea.`,"PRIMER PLANO — Kael, 85 mm",3],
-["NARRADOR","c202_3",`Presentaron a Borek, el piloto.`,"PLANO MEDIO — El Nimbus y los Inmortales Digitales, 35 mm",3],
-["NARRADOR","c202_3",`Borek ya no usaba silla de ruedas. De hecho, rara vez usaba su cuerpo.`,"PLANO MEDIO — El Nimbus y los Inmortales Digitales, 35 mm",6],
-["NARRADOR","c202_3",`Estaba conectado a una interfaz, pero su conciencia se proyectaba en el aire mediante nanoniebla.`,"PLANO MEDIO — El Nimbus y los Inmortales Digitales, 35 mm",6],
-["BOREK","cara_tulo",`Hola, familia`,"PRIMER PLANO — Tulo, 85 mm",3],
-["BOREK","cara_tulo",`Ya no estoy solo en la nave.`,"PRIMER PLANO — Tulo, 85 mm",4],
-["KAEL","cara_kael",`Ahora estoy en la Red.`,"PRIMER PLANO — Kael, 85 mm",3],
-["ISÓTOPO","c202_3",`Hemos creado una copia de seguridad en tiempo real de cada ciudadano de Penumbra`,"PLANO MEDIO — El Nimbus y los Inmortales Digitales, 35 mm",6],
-["ISÓTOPO","c202_3",`¡Es delicioso!`,"PLANO MEDIO — El Nimbus y los Inmortales Digitales, 35 mm",3],
-["ISÓTOPO","c202_3",`La muerte es obsoleta. Si un cuerpo falla, la conciencia se descarga en uno nuevo impreso por el Compilador. O se queda viviendo en la Nube de Dyson.`,"PLANO MEDIO — El Nimbus y los Inmortales Digitales, 35 mm",10],
-["KAEL","cara_kael",`Somos eternos. Somos datos.`,"PRIMER PLANO — Kael, 85 mm",3],
-["NARRADOR","c202_3",`Arturo miró al cielo artificial.`,"PLANO MEDIO — El Nimbus y los Inmortales Digitales, 35 mm",3],
-["ISÓTOPO","c202_3",`O sea que si me da un infarto... ¿simplemente me reinician?`,"PLANO MEDIO — El Nimbus y los Inmortales Digitales, 35 mm",5],
-["KAEL","cara_kael",`Como al módem de la casa.`,"PRIMER PLANO — Kael, 85 mm",3],
-["MIGUEL","cara_miguel",`Exacto, papá`,"PRIMER PLANO — Miguel, 85 mm",3],
-["NARRADOR","c202_4",`Miguel y Lisset caminaban juntos.`,"PLANO MEDIO — La Pareja de Arquitectos, 35 mm",3],
-["NARRADOR","c202_4",`Ya no había diferencia de edad. Ambos tenían cuerpos biológicos optimizados, aparentando unos 25 años eternos.`,"PLANO MEDIO — La Pareja de Arquitectos, 35 mm",7],
-["NARRADOR","c202_4",`Pero lo que imponía respeto no era su juventud, sino su sincronía.`,"PLANO MEDIO — La Pareja de Arquitectos, 35 mm",5],
-["NARRADOR","c202_4",`Miguel ponía la Lógica (Cero).`,"PLANO MEDIO — La Pareja de Arquitectos, 35 mm",3],
-["NARRADOR","c202_4",`Lisset ponía la Intuición (Caos).`,"PLANO MEDIO — La Pareja de Arquitectos, 35 mm",3],
-["NARRADOR","c202_4",`Juntos, habían resuelto en 5 años problemas que a la Unión le habrían tomado siglos.`,"PLANO MEDIO — La Pareja de Arquitectos, 35 mm",6],
-["LISSET","cara_lina",`Hemos eliminado la moneda`,"PRIMER PLANO — Lina, 85 mm",3],
-["LISSET","cara_lina",`Xylar casi llora, pero le dimos un nuevo trabajo: Curador de Experiencias. Ahora organiza viajes turísticos a agujeros negros seguros.`,"PRIMER PLANO — Lina, 85 mm",8],
-["MIGUEL","cara_miguel",`Y hemos eliminado las fronteras`,"PRIMER PLANO — Miguel, 85 mm",3],
-["MIGUEL","cara_miguel",`El Puente Einstein-Rosen ya es estable.`,"PRIMER PLANO — Miguel, 85 mm",3],
-["LISSET","cara_lina",`Podemos ir a la Tierra (Línea Temporal Segura) y volver en un paso.`,"PRIMER PLANO — Lina, 85 mm",6],
-["MIGUEL","cara_miguel",`Jorge, Emilio... pueden ir a ver los partidos de la Selección Colombia en vivo y volver a dormir aquí.`,"PRIMER PLANO — Miguel, 85 mm",8],
-["NARRADOR","c202_4",`Jorge casi escupe su bebida.`,"PLANO MEDIO — La Pareja de Arquitectos, 35 mm",3],
-["LISSET","cara_lina",`¿En serio? ¿Puedo ir a Bogotá?`,"PRIMER PLANO — Lina, 85 mm",3],
-["MIGUEL","cara_miguel",`¿Sin que me persigan Hombres Grises?`,"PRIMER PLANO — Miguel, 85 mm",3],
-["MIGUEL","cara_miguel",`Los Auditores no entran en nuestra red`,"PRIMER PLANO — Miguel, 85 mm",4],
-["MIGUEL","cara_miguel",`Hemos creado una "Zona de Exclusión de Probabilidad".`,"PRIMER PLANO — Miguel, 85 mm",4],
-["LISSET","cara_lina",`Dentro de la Esfera, Baltalaw es ciego.`,"PRIMER PLANO — Lina, 85 mm",4],
-["MIGUEL","cara_miguel",`Somos soberanos.`,"PRIMER PLANO — Miguel, 85 mm",3],
-["NARRADOR","c202_5",`La fiesta continuó. Había música (una mezcla de cumbia y vibraciones Kymati). Había risas.`,"PLANO MEDIO — La Nube en el Horizonte, 35 mm",6],
-["NARRADOR","c202_5",`Lisset se acercó a la baranda, mirando la inmensidad de la estructura que habían construido.`,"PLANO MEDIO — La Nube en el Horizonte, 35 mm",6],
-["NARRADOR","c202_5",`Miguel se puso a su lado.`,"PLANO MEDIO — La Nube en el Horizonte, 35 mm",3],
-["LISSET","cara_lina",`Es perfecto, Miguel`,"PRIMER PLANO — Lina, 85 mm",3],
-["LISSET","cara_lina",`Demasiado perfecto.`,"PRIMER PLANO — Lina, 85 mm",3],
-["MIGUEL","cara_miguel",`La gente es feliz. No hay hambre. No hay muerte.`,"PRIMER PLANO — Miguel, 85 mm",5],
-["LISSET","cara_lina",`Pero...`,"PRIMER PLANO — Lina, 85 mm",3],
-["MIGUEL","cara_miguel",`Pero se están aburriendo`,"PRIMER PLANO — Miguel, 85 mm",3],
-["NARRADOR","c202_5",`Lisset asintió.`,"PLANO MEDIO — La Nube en el Horizonte, 35 mm",3],
-["LISSET","cara_lina",`La utopía estanca. Mira a los de Tesoro. Eran perfectos y estaban muertos por dentro.`,"PRIMER PLANO — Lina, 85 mm",6],
-["MIGUEL","cara_miguel",`Nuestra gente necesita un desafío. Necesitan un propósito más allá de "vivir bien".`,"PRIMER PLANO — Miguel, 85 mm",6],
-["NARRADOR","c202_5",`Miguel miró hacia el centro de la habitación.`,"PLANO MEDIO — La Nube en el Horizonte, 35 mm",4],
-["NARRADOR","c202_5",`Allí, en una esquina, casi invisible, había aparecido una figura.`,"PLANO MEDIO — La Nube en el Horizonte, 35 mm",5],
-["NARRADOR","c202_5",`No entró por la puerta. Simplemente se densificó.`,"PLANO MEDIO — La Nube en el Horizonte, 35 mm",4],
-["NARRADOR","c202_5",`Era un cilindro con tentáculos suaves y luces bioluminiscentes tenues.`,"PLANO MEDIO — La Nube en el Horizonte, 35 mm",5],
-["NARRADOR","c202_5",`Shimaitín.`,"PLANO MEDIO — La Nube en el Horizonte, 35 mm",3],
-["NARRADOR","c202_5",`El Maestro había vuelto. No como un holograma roto, sino en persona.`,"PLANO MEDIO — La Nube en el Horizonte, 35 mm",5],
-["NARRADOR","c202_5",`Miguel sonrió.`,"PLANO MEDIO — La Nube en el Horizonte, 35 mm",3],
-["LISSET","cara_lina",`Creo que el desafío acaba de llegar, Lisset.`,"PRIMER PLANO — Lina, 85 mm",4],
-["MIGUEL","cara_miguel",`El recreo terminó. Es hora del examen final.`,"PRIMER PLANO — Miguel, 85 mm",4],
-["NARRADOR","c202_5",`Shimaitín flotó hacia ellos. Sus colores eran de un azul profundo (orgullo) mezclado con gris (preocupación).`,"PLANO MEDIO — La Nube en el Horizonte, 35 mm",7],
-["NARRADOR","c202_5",`"MIGUEL ÁNGEL. LISSET N."`,"PLANO MEDIO — La Nube en el Horizonte, 35 mm",3],
-["NARRADOR","c202_5",`"HABÉIS CONSTRUIDO UN JARDÍN HERMOSO."`,"PLANO MEDIO — La Nube en el Horizonte, 35 mm",3],
-["NARRADOR","c202_5",`"PERO EL DUEÑO DEL TERRENO QUIERE SABER SI VALE LA PENA MANTENERLO."`,"PLANO MEDIO — La Nube en el Horizonte, 35 mm",5],
-["NARRADOR","c202_5",`"PREPARAD VUESTRA TESIS. BALTALAW NOS HA CITADO."`,"PLANO MEDIO — La Nube en el Horizonte, 35 mm",4],
-["NARRADOR","c202_5",`Análisis de Progreso:`,"PLANO MEDIO — La Nube en el Horizonte, 35 mm",3],
-["NARRADOR","c202_5",`1. Tecnología Consolidada: Hemos establecido los Compiladores y el Nimbus. Esto define el nivel tecnológico Tipo 2. 2. Corrección Biológica: Los Keplerianos (Kael y Suri) ahora son físicamente coherentes con su planeta de origen (bajos y densos).`,"PLANO MEDIO — La Nube en el Horizonte, 35 mm",13],
-["NARRADOR","c202_5",`Esto añade riqueza visual y Hard Sci-Fi. 3. Personajes Secundarios: Isótopo (el Kymati excéntrico) y los primos le dan vida a la escena, evitando que sea solo una exposición técnica. 4.`,"PLANO MEDIO — La Nube en el Horizonte, 35 mm",11],
-["NARRADOR","c202_5",`Conflicto Filosófico: Se plantea el problema de la Utopía: el aburrimiento y el estancamiento. Esto prepara el terreno para la defensa ante Baltalaw: "No somos estáticos, somos evolutivos".`,"PLANO MEDIO — La Nube en el Horizonte, 35 mm",10],
+["NARRADOR","p202_0",`Ubicación: Búnker de Cronos (Bajo el Escudo de Space-dark). Experimento: Salto Temporal Biológico de Corto Alcance (STB-1). Sujeto de Prueba: Canino Sintético "Orión". Resultado: Fallo Crítico de Decoherencia.`,"PLANO MEDIO — p202·0, 35 mm",10],
+["NARRADOR","p202_0",`Bajo la cúpula de oscuridad eterna que protegía a Penumbra de los Auditores, el tiempo parecía haberse detenido. Pero en el laboratorio de Miguel, corría más rápido que nunca.`,"PLANO MEDIO — p202·0, 35 mm",11],
+["NARRADOR","p202_0",`Jorge estaba parado frente a la cápsula abierta.`,"PLANO MEDIO — p202·0, 35 mm",4],
+["MIGUEL","cara_miguel",`Tío, hablo en serio. Tengo los reflejos. Tengo el implante neural Wolf. Déjame ir.`,"PRIMER PLANO — Miguel, 85 mm",6],
+["MIGUEL","cara_miguel",`Es solo un minuto hacia atrás. Entro, saludo a mi yo de hace un minuto, y volvemos.`,"PRIMER PLANO — Miguel, 85 mm",7],
+["NARRADOR","p202_0",`Miguel ni siquiera lo miró. Estaba ajustando los inyectores de plasma de la cápsula.`,"PLANO MEDIO — p202·0, 35 mm",6],
+["MIGUEL","cara_miguel",`No.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["MIGUEL","cara_miguel",`La radiación cronométrica te freiría las sinapsis antes de que pudieras decir "Game Over".`,"PRIMER PLANO — Miguel, 85 mm",6],
+["MIGUEL","cara_miguel",`No voy a arriesgar a mi sangre hasta estar seguro.`,"PRIMER PLANO — Miguel, 85 mm",5],
+["NARRADOR","p202_0",`Miguel hizo una señal a un droide médico.`,"PLANO MEDIO — p202·0, 35 mm",4],
+["NARRADOR","p202_0",`El robot trajo una jaula transportadora. Dentro había un perro.`,"PLANO MEDIO — p202·0, 35 mm",5],
+["NARRADOR","p202_0",`No era un perro cualquiera. Era un Pastor Alemán sintetizado en los laboratorios biológicos de Penumbra, basado en el código genético de las mascotas de la policía de Kepler.`,"PLANO MEDIO — p202·0, 35 mm",11],
+["NARRADOR","p202_0",`Se llamaba Orión.`,"PLANO MEDIO — p202·0, 35 mm",3],
+["NARRADOR","p202_0",`Era inteligente, leal y miraba a Miguel con ojos oscuros y confiados, moviendo la cola.`,"PLANO MEDIO — p202·0, 35 mm",6],
+["NARRADOR","p202_0",`Arturo, que había bajado a traer comida, se detuvo en la puerta.`,"PLANO MEDIO — p202·0, 35 mm",5],
+["MIGUEL","cara_miguel",`Miguel... ¿qué vas a hacer con el perro?`,"PRIMER PLANO — Miguel, 85 mm",4],
+["NARRADOR","p202_0",`Miguel acarició la cabeza de Orión. El perro le lamió la mano (hecha de metal y carne inmortal).`,"PLANO MEDIO — p202·0, 35 mm",7],
+["MIGUEL","cara_miguel",`Va a ser famoso, papá.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["MIGUEL","cara_miguel",`Va a ser el primer ser vivo en romper la flecha del tiempo.`,"PRIMER PLANO — Miguel, 85 mm",6],
+["MIGUEL","cara_miguel",`Como Laika. Pero esta vez, lo traeremos de vuelta.`,"PRIMER PLANO — Miguel, 85 mm",4],
+["NARRADOR","p202_0",`Arturo sintió un nudo en el estómago. Recordaba la historia de Laika. La perra soviética que murió de calor y pánico en órbita.`,"PLANO MEDIO — p202·0, 35 mm",9],
+["MIGUEL","cara_miguel",`A Laika no la trajeron de vuelta, Miguel.`,"PRIMER PLANO — Miguel, 85 mm",4],
+["MIGUEL","cara_miguel",`Ten cuidado. Los animales no entienden de "gloria científica". Solo entienden de miedo.`,"PRIMER PLANO — Miguel, 85 mm",6],
+["NARRADOR","p202_1",`Metieron a Orión en la cápsula.`,"PLANO MEDIO — La Jaula de Unbihexio, 35 mm",3],
+["NARRADOR","p202_1",`El interior estaba acolchado, iluminado con luz suave. Había comida y agua.`,"PLANO MEDIO — La Jaula de Unbihexio, 35 mm",5],
+["NARRADOR","p202_1",`Pero las paredes eran de Unbihexio puro, el metal violeta indestructible forjado en la estrella.`,"PLANO MEDIO — La Jaula de Unbihexio, 35 mm",6],
+["NARRADOR","p202_1",`Miguel cerró la escotilla. El sello hermético siseó.`,"PLANO MEDIO — La Jaula de Unbihexio, 35 mm",4],
+["CERO","p202_1",`Secuencia de Salto iniciada`,"PLANO MEDIO — La Jaula de Unbihexio, 35 mm",3],
+["CERO","p202_1",`Destino: T-minus 60 segundos.`,"PLANO MEDIO — La Jaula de Unbihexio, 35 mm",3],
+["MIGUEL","cara_miguel",`Objetivo: La cápsula debe desaparecer del presente y reaparecer en esta misma plataforma hace un minuto.`,"PRIMER PLANO — Miguel, 85 mm",7],
+["CERO","p202_1",`Teoría: Deberíamos ver dos cápsulas durante un minuto. La original y la que llega del futuro.`,"PLANO MEDIO — La Jaula de Unbihexio, 35 mm",7],
+["MIGUEL","cara_miguel",`Inyecten la energía`,"PRIMER PLANO — Miguel, 85 mm",3],
+["NARRADOR","p202_2",`Los generadores de fusión de la estación aullaron.`,"PLANO MEDIO — El Aullido en el Vacío, 35 mm",4],
+["NARRADOR","p202_2",`El Ojo de Cronos (aunque apagado hacia afuera, seguía conectado internamente) canalizó la energía de punto cero del vacío.`,"PLANO MEDIO — El Aullido en el Vacío, 35 mm",8],
+["NARRADOR","p202_2",`Alrededor de la cápsula, el aire se distorsionó.`,"PLANO MEDIO — El Aullido en el Vacío, 35 mm",4],
+["NARRADOR","p202_2",`La luz se curvó.`,"PLANO MEDIO — El Aullido en el Vacío, 35 mm",3],
+["NARRADOR","p202_2",`No hubo un destello brillante tipo Hollywood.`,"PLANO MEDIO — El Aullido en el Vacío, 35 mm",4],
+["NARRADOR","p202_2",`Hubo una ausencia.`,"PLANO MEDIO — El Aullido en el Vacío, 35 mm",3],
+["NARRADOR","p202_2",`La cápsula simplemente dejó de estar allí. Se borró de la existencia.`,"PLANO MEDIO — El Aullido en el Vacío, 35 mm",5],
+["JORGE","cara_zarek",`Salto confirmado`,"PRIMER PLANO — Zarek, 85 mm",3],
+["JORGE","cara_zarek",`¡Salió del flujo temporal!`,"PRIMER PLANO — Zarek, 85 mm",3],
+["MIGUEL","cara_miguel",`¡Esperen la reentrada!`,"PRIMER PLANO — Miguel, 85 mm",3],
+["MIGUEL","cara_miguel",`¡Debería haber aparecido hace un minuto! ¡Miren los registros pasados!`,"PRIMER PLANO — Miguel, 85 mm",5],
+["NARRADOR","p202_2",`Revisaron las cámaras de seguridad de hace 60 segundos.`,"PLANO MEDIO — El Aullido en el Vacío, 35 mm",4],
+["NARRADOR","p202_2",`En la pantalla, vieron la plataforma vacía.`,"PLANO MEDIO — El Aullido en el Vacío, 35 mm",4],
+["NARRADOR","p202_2",`Y de repente... algo apareció.`,"PLANO MEDIO — El Aullido en el Vacío, 35 mm",3],
+["NARRADOR","p202_2",`Pero no era la cápsula sólida.`,"PLANO MEDIO — El Aullido en el Vacío, 35 mm",3],
+["NARRADOR","p202_2",`Era un Fantasma.`,"PLANO MEDIO — El Aullido en el Vacío, 35 mm",3],
+["NARRADOR","p202_2",`Una imagen translúcida de la cápsula parpadeó en el video durante un segundo y luego se desvaneció.`,"PLANO MEDIO — El Aullido en el Vacío, 35 mm",7],
+["MIGUEL","cara_miguel",`No ancló`,"PRIMER PLANO — Miguel, 85 mm",3],
+["MIGUEL","cara_miguel",`No tuvo suficiente "peso" de realidad para quedarse en el pasado.`,"PRIMER PLANO — Miguel, 85 mm",5],
+["JORGE","cara_zarek",`¿Dónde está ahora?`,"PRIMER PLANO — Zarek, 85 mm",3],
+["CERO","p202_2",`Detectando señal de retorno`,"PLANO MEDIO — El Aullido en el Vacío, 35 mm",3],
+["CERO","p202_2",`La cápsula está rebotando hacia el presente. Viene con alta entropía.`,"PLANO MEDIO — El Aullido en el Vacío, 35 mm",5],
+["NARRADOR","p202_2",`¡CRACK!`,"PLANO MEDIO — El Aullido en el Vacío, 35 mm",3],
+["NARRADOR","p202_2",`El aire en el centro de la sala se rasgó con el sonido de un trueno.`,"PLANO MEDIO — El Aullido en el Vacío, 35 mm",7],
+["NARRADOR","p202_2",`La cápsula de metal violeta cayó pesadamente sobre la plataforma, humeando. Estaba cubierta de escarcha, a pesar de la temperatura ambiente.`,"PLANO MEDIO — El Aullido en el Vacío, 35 mm",8],
+["NARRADOR","p202_3",`Miguel corrió hacia la escotilla. El metal estaba helado al tacto, casi al cero absoluto.`,"PLANO MEDIO — El Estado de Schrödinger, 35 mm",6],
+["JORGE","cara_zarek",`¡Orión!`,"PRIMER PLANO — Zarek, 85 mm",3],
+["NARRADOR","p202_3",`Giró la rueda de apertura. Estaba atascada.`,"PLANO MEDIO — El Estado de Schrödinger, 35 mm",4],
+["NARRADOR","p202_3",`Jax (el ciborg Wolf) se acercó y usó su brazo hidráulico para forzarla.`,"PLANO MEDIO — El Estado de Schrödinger, 35 mm",6],
+["NARRADOR","p202_3",`La puerta cedió con un gemido metálico.`,"PLANO MEDIO — El Estado de Schrödinger, 35 mm",4],
+["NARRADOR","p202_3",`Lo que vieron dentro hizo que Arturo se persignara y se tapara la boca.`,"PLANO MEDIO — El Estado de Schrödinger, 35 mm",6],
+["NARRADOR","p202_3",`Jorge retrocedió, pálido.`,"PLANO MEDIO — El Estado de Schrödinger, 35 mm",3],
+["NARRADOR","p202_3",`Orión estaba vivo. Y estaba muerto.`,"PLANO MEDIO — El Estado de Schrödinger, 35 mm",3],
+["NARRADOR","p202_3",`No era una metáfora.`,"PLANO MEDIO — El Estado de Schrödinger, 35 mm",3],
+["NARRADOR","p202_3",`La parte delantera del perro —la cabeza y las patas delanteras— era un cachorro. Un cachorro recién nacido, ciego, llorando débilmente.`,"PLANO MEDIO — El Estado de Schrödinger, 35 mm",8],
+["NARRADOR","p202_3",`La parte trasera del perro era un esqueleto antiguo, polvo y huesos secos que se deshacían al contacto con el aire.`,"PLANO MEDIO — El Estado de Schrödinger, 35 mm",8],
+["NARRADOR","p202_3",`Y en el medio... en el medio, la biología era un caos de carne tumoral que intentaba unir la vida con la muerte.`,"PLANO MEDIO — El Estado de Schrödinger, 35 mm",9],
+["NARRADOR","p202_3",`El animal (o lo que quedaba de él) gemía con un sonido que no pertenecía a este mundo. Era el sonido de una existencia estirada hasta romperse.`,"PLANO MEDIO — El Estado de Schrödinger, 35 mm",10],
+["ARTURO","cara_viejo",`¡Mátenlo!`,"PRIMER PLANO — Viejo, 85 mm",3],
+["ARTURO","cara_viejo",`¡Por Dios, mátenlo ya!`,"PRIMER PLANO — Viejo, 85 mm",3],
+["NARRADOR","p202_3",`Miguel sacó su pistola de energía y disparó.`,"PLANO MEDIO — El Estado de Schrödinger, 35 mm",4],
+["NARRADOR","p202_3",`El rayo vaporizó los restos de Orión, acabando con su sufrimiento instantáneo.`,"PLANO MEDIO — El Estado de Schrödinger, 35 mm",5],
+["NARRADOR","p202_4",`Hubo un silencio largo y terrible en el laboratorio. Solo se escuchaba la respiración agitada de Jorge.`,"PLANO MEDIO — El Análisis del Fracaso, 35 mm",7],
+["NARRADOR","p202_4",`Miguel se acercó a la cápsula vacía. Tocó el metal.`,"PLANO MEDIO — El Análisis del Fracaso, 35 mm",5],
+["JORGE","cara_zarek",`El contenedor sobrevivió`,"PRIMER PLANO — Zarek, 85 mm",3],
+["JORGE","cara_zarek",`El Unbihexio aguantó el viaje.`,"PRIMER PLANO — Zarek, 85 mm",3],
+["ARTURO","cara_viejo",`Pero el contenido... la biología... no sabía "cuándo" estaba.`,"PRIMER PLANO — Viejo, 85 mm",4],
+["NARRADOR","p202_4",`Se giró hacia su equipo. Su cara era una máscara de frustración científica.`,"PLANO MEDIO — El Análisis del Fracaso, 35 mm",6],
+["JORGE","cara_zarek",`Análisis:`,"PRIMER PLANO — Zarek, 85 mm",3],
+["ARTURO","cara_viejo",`El cuerpo de Orión viajó, pero su "reloj biológico" interno se desincronizó.`,"PRIMER PLANO — Viejo, 85 mm",5],
+["JORGE","cara_zarek",`Una parte de él viajó al pasado (rejuveneciendo hasta ser cachorro).`,"PRIMER PLANO — Zarek, 85 mm",5],
+["ARTURO","cara_viejo",`Otra parte viajó al futuro lejano (envejeciendo hasta ser polvo).`,"PRIMER PLANO — Viejo, 85 mm",5],
+["JORGE","cara_zarek",`No logramos mantener la Coherencia Cuántica del sujeto.`,"PRIMER PLANO — Zarek, 85 mm",4],
+["JAX","cara_capataz",`Nos falta energía`,"PRIMER PLANO — Capataz, 85 mm",3],
+["JAX","cara_capataz",`Necesitamos más potencia para mantener la burbuja estable.`,"PRIMER PLANO — Capataz, 85 mm",4],
+["MIGUEL","cara_miguel",`No`,"PRIMER PLANO — Miguel, 85 mm",3],
+["MIGUEL","cara_miguel",`No es energía. Tenemos energía de sobra.`,"PRIMER PLANO — Miguel, 85 mm",4],
+["JAX","cara_capataz",`Es Información.`,"PRIMER PLANO — Capataz, 85 mm",3],
+["MIGUEL","cara_miguel",`Es Observación.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["JAX","cara_capataz",`La materia biológica es caótica. Cada átomo vibra a su propio tiempo.`,"PRIMER PLANO — Capataz, 85 mm",5],
+["MIGUEL","cara_miguel",`Necesitamos una forma de "bloquear" el estado cuántico del viajero para que el universo no lo despedace.`,"PRIMER PLANO — Miguel, 85 mm",7],
+["NARRADOR","p202_5",`Miguel caminó hacia la pizarra holográfica y borró los cálculos anteriores con un gesto furioso.`,"PLANO MEDIO — La Necesidad de Tecnología Tipo 2 Real, 35 mm",6],
+["JAX","cara_capataz",`Somos unos niños jugando con fuego.`,"PRIMER PLANO — Capataz, 85 mm",3],
+["MIGUEL","cara_miguel",`Creímos que con metal duro y mucha electricidad bastaba.`,"PRIMER PLANO — Miguel, 85 mm",4],
+["JAX","cara_capataz",`Pero el Tiempo no es una carretera. Es un océano. Y acabamos de tirar a un perro al agua sin enseñarle a nadar.`,"PRIMER PLANO — Capataz, 85 mm",9],
+["MIGUEL","cara_miguel",`Para navegar el tiempo`,"PRIMER PLANO — Miguel, 85 mm",3],
+["MIGUEL","cara_miguel",`necesitamos controlar la Probabilidad.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["JAX","cara_capataz",`Necesitamos tecnología que pueda calcular la posición de cada átomo del cuerpo del viajero y mantenerla fija durante el tránsito.`,"PRIMER PLANO — Capataz, 85 mm",8],
+["MIGUEL","cara_miguel",`Necesitamos Computación de Planck.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["JAX","cara_capataz",`Y necesitamos un material que no solo sea duro, sino que sea Consciente.`,"PRIMER PLANO — Capataz, 85 mm",6],
+["NARRADOR","p202_5",`Arturo, todavía temblando por lo que había visto, habló con voz dura.`,"PLANO MEDIO — La Necesidad de Tecnología Tipo 2 Real, 35 mm",5],
+["MIGUEL","cara_miguel",`Entonces para.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["JAX","cara_capataz",`Ya mataste al perro. Casi matas a Jorge si te hubiera dejado.`,"PRIMER PLANO — Capataz, 85 mm",5],
+["MIGUEL","cara_miguel",`Miguel, esto es antinatural. Dios puso el tiempo en una sola dirección por una razón.`,"PRIMER PLANO — Miguel, 85 mm",6],
+["NARRADOR","p202_5",`Miguel miró a su padre. Sus ojos brillaban con esa terquedad peligrosa.`,"PLANO MEDIO — La Necesidad de Tecnología Tipo 2 Real, 35 mm",5],
+["JAX","cara_capataz",`No voy a parar, papá.`,"PRIMER PLANO — Capataz, 85 mm",3],
+["MIGUEL","cara_miguel",`Solo voy a mejorar.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["JAX","cara_capataz",`Orión no murió en vano. Me enseñó el error.`,"PRIMER PLANO — Capataz, 85 mm",4],
+["MIGUEL","cara_miguel",`Necesito ir al Planeta Tesoro.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["JAX","cara_capataz",`Necesito los archivos originales de Shimaitín. Él sabía cómo crear materia estable. Él debe tener la clave para el "Anclaje Cuántico".`,"PRIMER PLANO — Capataz, 85 mm",8],
+["JORGE","cara_zarek",`Shimaitín se fue`,"PRIMER PLANO — Zarek, 85 mm",3],
+["JORGE","cara_zarek",`Dijo que no volviéramos.`,"PRIMER PLANO — Zarek, 85 mm",3],
+["MIGUEL","cara_miguel",`Dijo que usáramos la improvisación`,"PRIMER PLANO — Miguel, 85 mm",3],
+["MIGUEL","cara_miguel",`Bueno, voy a improvisar una visita familiar.`,"PRIMER PLANO — Miguel, 85 mm",4],
+["JORGE","cara_zarek",`Preparad la nave.`,"PRIMER PLANO — Zarek, 85 mm",3],
+["MIGUEL","cara_miguel",`Vamos a buscar al Maestro. Si alguien sabe cómo engañar a la muerte y al tiempo, es él.`,"PRIMER PLANO — Miguel, 85 mm",7],
+["NARRADOR","p202_5",`Análisis Hard Sci-Fi:`,"PLANO MEDIO — La Necesidad de Tecnología Tipo 2 Real, 35 mm",3],
+["NARRADOR","p202_5",`1.`,"PLANO MEDIO — La Necesidad de Tecnología Tipo 2 Real, 35 mm",3],
+["NARRADOR","p202_5",`Decoherencia Temporal: El fallo del experimento se explica mediante la física cuántica: un objeto macroscópico (el perro) no puede mantener su coherencia en un viaje temporal sin un "observador" o campo que colapse su función de onda en un solo estado.`,"PLANO MEDIO — La Necesidad de Tecnología Tipo 2 Real, 35 mm",15],
+["NARRADOR","p202_5",`El resultado (mitad cachorro, mitad polvo) es una representación visual del error de superposición temporal. 2. Límites de la Fuerza Bruta: Se establece que la energía (Tipo 1 o casi 2) no es suficiente.`,"PLANO MEDIO — La Necesidad de Tecnología Tipo 2 Real, 35 mm",12],
+["NARRADOR","p202_5",`Se requiere sofisticación (control a escala de Planck), justificando la necesidad de buscar conocimientos más avanzados. 3. Ética Científica: La referencia a Laika y la muerte grotesca de Orión refuerzan el costo moral de la ambición de Miguel.`,"PLANO MEDIO — La Necesidad de Tecnología Tipo 2 Real, 35 mm",14],
+["NARRADOR","p202_5",`No es un héroe limpio; es un científico dispuesto a sacrificar.`,"PLANO MEDIO — La Necesidad de Tecnología Tipo 2 Real, 35 mm",5],
+["NARRADOR","p202_5",`Siguiente Paso:`,"PLANO MEDIO — La Necesidad de Tecnología Tipo 2 Real, 35 mm",3],
+["NARRADOR","p202_5",`El viaje a Tesoro.`,"PLANO MEDIO — La Necesidad de Tecnología Tipo 2 Real, 35 mm",3],
+["NARRADOR","p202_5",`Pero Tesoro no está "aquí al lado". Está en coordenadas ocultas.`,"PLANO MEDIO — La Necesidad de Tecnología Tipo 2 Real, 35 mm",5],
+["NARRADOR","p202_5",`Y para llegar, tendrán que cruzar una zona de espacio controlada por una civilización hostil o una anomalía natural (un cinturón de radiación o agujeros negros).`,"PLANO MEDIO — La Necesidad de Tecnología Tipo 2 Real, 35 mm",10],
+["NARRADOR","p202_5",`Miguel tendrá que usar el Space-dark de formas creativas para llegar a la casa de su mentor.`,"PLANO MEDIO — La Necesidad de Tecnología Tipo 2 Real, 35 mm",7],
 ["NARRADOR","negro",`Continuará...`,"PLANO GENERAL — fundido a negro, 24 mm",3]
 ];
 
@@ -911,17 +941,16 @@ function notaFig(lines,bg){
 }
 
 const ART = {
-"c202_0": baseTorreNoche() + cap("c202·0","#9fd8ff"),
-"c202_1": baseTorreNoche() + cap("La Cocina de Materia (El Fin del Hambre)","#9fd8ff"),
-"cara_oma": caraOma(),
-"c202_2": baseTorreNoche() + cap("Los Verdaderos Keplerianos (Biología Correcta)","#9fd8ff"),
-"cara_kael": caraKael(),
-"c202_3": baseTorreNoche() + cap("El Nimbus y los Inmortales Digitales","#9fd8ff"),
-"cara_tulo": caraTulo(),
+"p202_0": baseTorreNoche() + cap("p202·0","#9fd8ff"),
 "cara_miguel": caraMiguel(false),
-"c202_4": baseTorreNoche() + cap("La Pareja de Arquitectos","#9fd8ff"),
-"cara_lina": caraLina(),
-"c202_5": baseTorreNoche() + cap("La Nube en el Horizonte","#9fd8ff"),
+"p202_1": baseTorreNoche() + cap("La Jaula de Unbihexio","#9fd8ff"),
+"p202_2": baseTorreNoche() + cap("El Aullido en el Vacío","#9fd8ff"),
+"cara_zarek": caraZarek(),
+"p202_3": baseTorreNoche() + cap("El Estado de Schrödinger","#9fd8ff"),
+"cara_viejo": caraViejo(),
+"p202_4": baseTorreNoche() + cap("El Análisis del Fracaso","#9fd8ff"),
+"cara_capataz": caraCapataz(),
+"p202_5": baseTorreNoche() + cap("La Necesidad de Tecnología Tipo 2 Real","#9fd8ff"),
 "negro": '<rect width="800" height="450" fill="#000"/><text x="400" y="240" font-size="46" text-anchor="middle" fill="#8fa8bb" letter-spacing="6">CONTINUARÁ...</text>'
 };
 
@@ -984,7 +1013,7 @@ function render(){
   const p = planes[idx];
   const [quien, vin, dialogo, plano, dur] = p;
 
-  artG.innerHTML = ART[vin] || ART["c202_0"];
+  artG.innerHTML = ART[vin] || ART["p202_0"];
 
   shotChip.textContent = "PLANO " + String(idx + 1).padStart(2, "0") + " · " + vin;
   whoChip.textContent = quien;
@@ -1130,7 +1159,7 @@ lanzarPlano();
 /* ============================================================
    LISTA DE VERIFICACIÓN DE CONSISTENCIA — NO CAMBIAR NUNCA
 
-   CANON — texto íntegro del Drive original (16_c030214e.txt); sin resumir.
+   CANON — texto íntegro del Drive original (/home/claude/drive_old/113.txt); sin resumir.
    ============================================================ */
 </script>
 </body>

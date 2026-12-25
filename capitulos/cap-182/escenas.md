@@ -1,47 +1,97 @@
-# Capítulo 182: Las Cuatro Preguntas
+# Capítulo 182: El Hospital Fantasma
 
-Descripción de escenas, plano por plano. 41 planos · duración estimada 4 min 49 s (la real depende de las voces).
+Descripción de escenas, plano por plano. 91 planos · duración estimada 8 min 13 s (la real depende de las voces).
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
-| 01 | NARRADOR | `titulo` | PLANO MEDIO — cuatro nombres en la arena, 35 mm | 8 | Penumbra, mes 20. Cuatro nombres. Los escribió Miguel en la arena, con un palo, uno debajo del otro. Arturo. Esperanza. Jorge. Emilio. |
-| 02 | NARRADOR | `hist` | PLANO MEDIO — el mismo patio, la misma lluvia, 35 mm | 11 | Eran su padre, su madre y sus dos primos: Jorge, de dieciséis años, y Emilio, de quince. Habían crecido con él. Habían compartido el mismo patio y la misma lluvia. |
-| 03 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 11 | Ese martes de 2014 hubo un accidente en la finca de mis tíos. Un cerco de alambre, una infección. Jorge y Emilio estaban en el hospital. Mi papá fue a verlos. |
-| 04 | SHIMAITÍN | `shim_voz` | PRIMER PLANO — ondas verdes, 85 mm | 5 | Y se contagió. Su infección pulmonar empeoró esa misma semana. |
-| 05 | NARRADOR | `madre` | PLANO MEDIO — murió a los 77, en 2051, 35 mm | 9 | Su madre, Esperanza, sobrevivió. Vivió con el muchacho que se quedó. Murió a los setenta y siete años, en 2051, acompañada por él. |
-| 06 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 7 | Esa parte me duele de otra manera. Ella tuvo un hijo hasta el final. Y no fui yo. |
-| 07 | SHIMAITÍN | `shim_voz` | PRIMER PLANO — ondas verdes, 85 mm | 5 | No lo discuta con la memoria. Dígaselo cuando ella esté despierta. |
-| 08 | NARRADOR | `regla` | PLANO MEDIO — una pregunta, una sola vez, 35 mm | 9 | Los Auditores recordaron las reglas. Una pregunta, una sola vez, con consentimiento. El observador no toca nada. Nadie sale de una rama sin haberlo querido. |
-| 09 | NARRADOR | `primera` | PLANO MEDIO — las cuatro de la madrugada, 35 mm | 11 | La primera pregunta era para Arturo. En el hospital de Zipaquirá, de noche, a las cuatro de la madrugada, él respiraba con dificultad. El archivista, sin cuerpo, se acercó. |
-| 10 | ARTURO | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 3 | ¿Quién es usted? |
-| 11 | SHIMAITÍN | `shim_voz` | PRIMER PLANO — ondas verdes, 85 mm | 5 | Alguien que le trae una pregunta, señor Arturo. Puede decir que no. |
-| 12 | ARTURO | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 3 | ¿Es por mi hijo? |
-| 13 | SHIMAITÍN | `shim_voz` | PRIMER PLANO — ondas verdes, 85 mm | 4 | Es por usted. Pero lo trae su hijo. |
-| 14 | NARRADOR | `silencio` | PLANO MEDIO — tres respiraciones difíciles, 35 mm | 6 | El hombre cerró los ojos. Pasó un tiempo largo, el tiempo de tres respiraciones difíciles. |
-| 15 | ARTURO | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 10 | Acepto. Con una condición. Que mi muchacho no me trate como un fantasma. Que me trate como a un viejo que llegó tarde a una cena. |
-| 16 | NARRADOR | `primos` | PLANO MEDIO — fiebre, y la misma pregunta, 35 mm | 17 | A pocos metros, en otra cama, Jorge y Emilio dormían con fiebre. A ellos les hicieron la misma pregunta, en voz baja, sin prisa. Jorge dijo que sí de inmediato. Emilio lo pensó un minuto y dijo que sí, pero que no quería dejar solo a su primo. |
-| 17 | NARRADOR | `miguel` | PLANO MEDIO — mira sin tocar, 35 mm | 7 | Miguel miraba en silencio, sin tocar, sin voz. Era la regla. Pero las manos le temblaban. |
-| 18 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Gracias por decir que sí. |
-| 19 | NARRADOR | `equipo` | PLANO MEDIO — equipo, 35 mm | 9 | Reunió a su equipo en el borde del círculo de piedra. Nadie dijo que sí en seguida. Lyra fue la primera en hablar. |
-| 20 | LYRA | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 9 | Mi madre me enseñó que hay cosas que no se hacen aunque se puedan hacer. ¿Cómo sabemos que esto está del lado bueno? |
-| 21 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | No lo sabemos todavía. Por eso tenemos las cuatro preguntas. |
-| 22 | NARRADOR | `lista` | PLANO MEDIO — lista, 35 mm | 11 | Escribió en la arena: primera, ¿ellos quieren? Segunda, ¿saben lo que se les ofrece? Tercera, ¿pueden decir que no, y que se respete? Cuarta, ¿quién responde si algo sale mal? |
-| 23 | JAX | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 4 | Eso último es la parte que casi nadie escribe. |
-| 24 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Por eso la escribo yo. |
-| 25 | NARRADOR | `gemelas` | PLANO MEDIO — gemelas, 35 mm | 8 | Las Gemelas añadieron una condición médica: que cualquier persona que despertara fuera atendida primero como persona, antes que como proyecto. |
-| 26 | BOREK | `cara_tulo` | PRIMER PLANO — Tulo, 85 mm | 7 | Y que no la dejen sola con un aparato extraño. Que haya una mano de verdad. |
-| 27 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Será la mía, don Borek. O la de Lyra. |
-| 28 | NARRADOR | `reglas` | PLANO MEDIO — reglas, 35 mm | 13 | Pasaron la noche redactando. A la mañana, una hoja con cinco reglas quedó pegada al muro de la Escuela. La primera: se invita, no se obliga. La segunda: quien no quiere, no vuelve a ser preguntado. |
-| 29 | NARRADOR | `mapa` | PLANO MEDIO — mapa, 35 mm | 10 | Dibujaron un mapa de la sala con cada paso: quién entra, quién espera, cuánto tiempo dura cada conversación. Lyra lo copió tres veces y lo repartió. |
-| 30 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 6 | No quiero sorpresas para ellos. Si alguien tiene un mal día, se pospone. |
-| 31 | LYRA | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 3 | ¿Y si alguien se pone triste? |
-| 32 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | Entonces yo me quedo y se queda quien él quiera. |
-| 33 | NARRADOR | `llave` | PLANO MEDIO — llave, 35 mm | 10 | Borek forjó una pequeña llave de bronce. No abría nada. Era la llave simbólica de la puerta de la sala, para que cualquiera pudiera irse cuando quisiera. |
-| 34 | BOREK | `cara_tulo` | PRIMER PLANO — Tulo, 85 mm | 7 | Una puerta sin llave es una trampa. Una puerta con llave que nadie usa es una cortesía. |
-| 35 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Cuélguela del lado de adentro. |
-| 36 | NARRADOR | `casa` | PLANO MEDIO — casa, 35 mm | 9 | Esa tarde, Miguel recorrió solo el Jardín de Cristal. Se sentó en la roca donde había hablado con Shimaitín por primera vez en Penumbra. |
-| 37 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | No sé si hago bien. |
-| 38 | SHIMAITÍN | `shim_voz` | PRIMER PLANO — ondas verdes, 85 mm | 6 | Nadie lo sabe, Milian. Por eso se preguntan cuatro cosas antes de empezar. |
-| 39 | NARRADOR | `llanto` | PLANO MEDIO — llanto, 35 mm | 8 | Miguel apoyó la frente en las manos. No lloraba; respiraba hondo, como cuando era niño y esperaba la lluvia. |
-| 40 | NARRADOR | `cierre` | PLANO MEDIO — la primera pregunta bien respondida, 35 mm | 9 | Ellos no pudieron oírlo. Pero se durmieron tranquilos. Y esa tranquilidad, esa sola, fue para Miguel la primera pregunta bien respondida de su vida. |
-| 41 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |
+| 01 | NARRADOR | `p182_0` | PLANO MEDIO — p182·0, 35 mm | 5 | Ubicación: Sector de Aislamiento 4, Ciudadela de la Resonancia (Simulación Física). |
+| 02 | NARRADOR | `p182_0` | PLANO MEDIO — p182·0, 35 mm | 4 | Escenario: Hospital Regional de Zipaquirá (Recreación Año 2014). |
+| 03 | NARRADOR | `p182_0` | PLANO MEDIO — p182·0, 35 mm | 7 | La puerta se cerró con un chirrido de bisagras oxidadas. Un sonido falso, diseñado por ordenador, pero perfecto. |
+| 04 | NARRADOR | `p182_0` | PLANO MEDIO — p182·0, 35 mm | 3 | Miguel se ajustó la bata blanca. |
+| 05 | NARRADOR | `p182_0` | PLANO MEDIO — p182·0, 35 mm | 12 | Se miró en el espejo del baño sintético. No usaba hologramas para su cara, pero sí Bio-Piel Sintética sobre sus brazos y cuello para ocultar los músculos artificiales y los puertos de conexión neuronal. |
+| 06 | NARRADOR | `p182_0` | PLANO MEDIO — p182·0, 35 mm | 7 | Parecía un hombre de 45 años, cansado, con una barba recortada y gafas. Un médico competente. |
+| 07 | NARRADOR | `p182_0` | PLANO MEDIO — p182·0, 35 mm | 7 | Fuera de la habitación, en el pasillo, Shimaitín y Borek observaban a través de cámaras ocultas. |
+| 08 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Estabilidad del entorno: 100% |
+| 09 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | Olor a desinfectante sintetizado. Ruido de tráfico lejano sintetizado. Temperatura: 18°C. |
+| 10 | NARRADOR | `p182_0` | PLANO MEDIO — p182·0, 35 mm | 8 | Miguel respiró hondo. Al otro lado de esa puerta no estaban los emperadores galácticos ni los invasores alienígenas. Estaban sus fantasmas. |
+| 11 | NARRADOR | `p182_0` | PLANO MEDIO — p182·0, 35 mm | 5 | Y esta vez, tenía que mentirles a la cara para salvarlos. |
+| 12 | NARRADOR | `p182_1` | PLANO MEDIO — La Sala de Urgencias (El Padre), 35 mm | 3 | Miguel entró en la habitación 104. |
+| 13 | NARRADOR | `p182_1` | PLANO MEDIO — La Sala de Urgencias (El Padre), 35 mm | 3 | Había tres camas. |
+| 14 | NARRADOR | `p182_1` | PLANO MEDIO — La Sala de Urgencias (El Padre), 35 mm | 12 | En la primera, Arturo (su padre) respiraba con un sonido burbujeante y doloroso. La infección pulmonar estaba en su etapa crítica. En 2014, esto lo mató. Sus pulmones se habían llenado de líquido. |
+| 15 | NARRADOR | `p182_1` | PLANO MEDIO — La Sala de Urgencias (El Padre), 35 mm | 12 | En las otras dos camas, los primos sudaban fiebre alta. Las piernas, cubiertas por sábanas, emanaban el olor dulce y podrido de la gangrena avanzada por las heridas del alambre de púas. |
+| 16 | NARRADOR | `p182_1` | PLANO MEDIO — La Sala de Urgencias (El Padre), 35 mm | 10 | Esperanza (su madre) estaba sentada en una silla de plástico incómoda, rezando con un rosario. Se veía joven, fuerte, tal como Miguel la recordaba antes de irse. |
+| 17 | NARRADOR | `p182_1` | PLANO MEDIO — La Sala de Urgencias (El Padre), 35 mm | 5 | Al ver entrar a Miguel (el "Doctor"), se levantó de un salto. |
+| 18 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | ¡Doctor! |
+| 19 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 7 | Por favor, mi esposo no puede respirar. Y los muchachos... dicen que hay que cortarles las piernas. |
+| 20 | NARRADOR | `p182_1` | PLANO MEDIO — La Sala de Urgencias (El Padre), 35 mm | 10 | Miguel sintió un golpe en el pecho al oír su voz. Tuvo que usar toda su disciplina mental de 110 años para no derrumbarse y abrazarla. |
+| 21 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Tranquila, señora Esperanza |
+| 22 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Soy el Doctor Milian. He tomado el caso. |
+| 23 | NARRADOR | `p182_2` | PLANO MEDIO — El Milagro Médico (Tecnología Oculta), 35 mm | 3 | Miguel se acercó a Arturo. |
+| 24 | NARRADOR | `p182_2` | PLANO MEDIO — El Milagro Médico (Tecnología Oculta), 35 mm | 4 | Arturo abrió los ojos, vidriosos por la fiebre. |
+| 25 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Me... ahogo... |
+| 26 | NARRADOR | `p182_2` | PLANO MEDIO — El Milagro Médico (Tecnología Oculta), 35 mm | 5 | Miguel sacó una jeringa de aspecto antiguo, de vidrio y metal. |
+| 27 | NARRADOR | `p182_2` | PLANO MEDIO — El Milagro Médico (Tecnología Oculta), 35 mm | 6 | Dentro no había antibióticos de 2014. Había un suero de Lázaro-126 y Nanobots Reparadores. |
+| 28 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Esto es un nuevo tratamiento experimental, Don Arturo |
+| 29 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Va a sentir un calor en el pecho. |
+| 30 | NARRADOR | `p182_2` | PLANO MEDIO — El Milagro Médico (Tecnología Oculta), 35 mm | 4 | Le inyectó el líquido en la vía intravenosa. |
+| 31 | NARRADOR | `p182_2` | PLANO MEDIO — El Milagro Médico (Tecnología Oculta), 35 mm | 4 | Los nanobots entraron en el torrente sanguíneo. |
+| 32 | NARRADOR | `p182_2` | PLANO MEDIO — El Milagro Médico (Tecnología Oculta), 35 mm | 13 | Para la CTE monitoreando desde fuera, fue una limpieza táctica. Los robots microscópicos cazaron las bacterias de la neumonía y las desintegraron en segundos. Luego, absorbieron el líquido de los pulmones y repararon el tejido alveolar. |
+| 33 | NARRADOR | `p182_2` | PLANO MEDIO — El Milagro Médico (Tecnología Oculta), 35 mm | 8 | Arturo tosió violentamente una vez. Luego, tomó una bocanada de aire profunda y limpia. El estertor de muerte desapareció. |
+| 34 | NARRADOR | `p182_2` | PLANO MEDIO — El Milagro Médico (Tecnología Oculta), 35 mm | 3 | El color volvió a sus mejillas. |
+| 35 | NARRADOR | `p182_2` | PLANO MEDIO — El Milagro Médico (Tecnología Oculta), 35 mm | 3 | Esperanza se tapó la boca. |
+| 36 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | ¡Respiró! ¡Doctor, respiró bien! |
+| 37 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Es un medicamento potente |
+| 38 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Se pondrá bien. |
+| 39 | NARRADOR | `p182_2` | PLANO MEDIO — El Milagro Médico (Tecnología Oculta), 35 mm | 3 | Luego fue con los primos. |
+| 40 | NARRADOR | `p182_2` | PLANO MEDIO — El Milagro Médico (Tecnología Oculta), 35 mm | 6 | Levantó la sábana. La gangrena era negra y fea. En 2014, la amputación era obligatoria. |
+| 41 | NARRADOR | `p182_2` | PLANO MEDIO — El Milagro Médico (Tecnología Oculta), 35 mm | 5 | Miguel aplicó un "ungüento" (Gel de Células Madre Kymati aceleradas). |
+| 42 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | No vamos a cortar nada |
+| 43 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Vamos a salvar esas piernas. |
+| 44 | NARRADOR | `p182_2` | PLANO MEDIO — El Milagro Médico (Tecnología Oculta), 35 mm | 13 | El gel comenzó a comerse el tejido muerto y a estimular la regeneración ósea y muscular a una velocidad visible, aunque Miguel lo vendó rápido para que no vieran la "magia" de la regeneración instantánea. |
+| 45 | NARRADOR | `p182_3` | PLANO MEDIO — La Pregunta Dolorosa (El Clon), 35 mm | 7 | Con los pacientes estabilizados y durmiendo un sueño reparador (inducido químicamente), Miguel se quedó a solas con Esperanza. |
+| 46 | NARRADOR | `p182_3` | PLANO MEDIO — La Pregunta Dolorosa (El Clon), 35 mm | 3 | Ella lo miró con gratitud infinita. |
+| 47 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 6 | Gracias, Doctor. Es un milagro. Nos dijeron que no pasarían de esta noche. |
+| 48 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | La ciencia avanza rápido |
+| 49 | NARRADOR | `p182_3` | PLANO MEDIO — La Pregunta Dolorosa (El Clon), 35 mm | 4 | Entonces, Esperanza miró hacia la puerta, preocupada. |
+| 50 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Doctor... ¿ha visto a mi hijo? |
+| 51 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 9 | Se llama Miguel Ángel. Tiene 14 años. Estaba aquí hace un momento... o eso creo. Todo ha sido tan confuso desde el accidente. |
+| 52 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Es un muchacho flaquito, de ojos grandes. Muy inteligente. |
+| 53 | NARRADOR | `p182_3` | PLANO MEDIO — La Pregunta Dolorosa (El Clon), 35 mm | 4 | Miguel sintió el frío en su estómago. |
+| 54 | NARRADOR | `p182_3` | PLANO MEDIO — La Pregunta Dolorosa (El Clon), 35 mm | 4 | Ella no preguntaba por él. Preguntaba por el Clon. |
+| 55 | NARRADOR | `p182_3` | PLANO MEDIO — La Pregunta Dolorosa (El Clon), 35 mm | 12 | Shimaitín había hecho bien su trabajo en la línea temporal original. Ese clon la había acompañado, la había cuidado hasta su muerte por vejez. Para ella, ese clon era su hijo real. |
+| 56 | NARRADOR | `p182_3` | PLANO MEDIO — La Pregunta Dolorosa (El Clon), 35 mm | 7 | El Miguel que tenía enfrente, el hombre centenario que había movido estrellas para salvarla, era un desconocido. |
+| 57 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | No... no he visto a ningún niño |
+| 58 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 6 | Probablemente lo enviaron a casa para descansar. Los hospitales no son lugar para niños. |
+| 59 | NARRADOR | `p182_3` | PLANO MEDIO — La Pregunta Dolorosa (El Clon), 35 mm | 3 | Esperanza asintió, aunque parecía confundida. |
+| 60 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 9 | Qué raro... él nunca se separa de su papá. Es un buen muchacho. A veces siento que es... demasiado perfecto. Pero es mi niño. |
+| 61 | NARRADOR | `p182_3` | PLANO MEDIO — La Pregunta Dolorosa (El Clon), 35 mm | 6 | Esa frase le dolió a Miguel más que cualquier herida de guerra. "Demasiado perfecto". |
+| 62 | NARRADOR | `p182_3` | PLANO MEDIO — La Pregunta Dolorosa (El Clon), 35 mm | 9 | Él, el original, era imperfecto, humano, lleno de errores. El clon había sido diseñado para ser el hijo ideal que nunca se iba. |
+| 63 | NARRADOR | `p182_3` | PLANO MEDIO — La Pregunta Dolorosa (El Clon), 35 mm | 3 | Sintió celos de su propia copia. |
+| 64 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Descanse, señora |
+| 65 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Volveré en unas horas para revisar a los pacientes. |
+| 66 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Nadie va a morir hoy. Se lo prometo. |
+| 67 | NARRADOR | `p182_4` | PLANO MEDIO — La Salida del Escenario, 35 mm | 4 | Miguel salió de la habitación y cerró la puerta. |
+| 68 | NARRADOR | `p182_4` | PLANO MEDIO — La Salida del Escenario, 35 mm | 5 | Caminó por el pasillo falso hasta la esclusa de aire. |
+| 69 | NARRADOR | `p182_4` | PLANO MEDIO — La Salida del Escenario, 35 mm | 9 | Al cruzarla, el hospital desapareció y volvió a entrar en la Ciudadela de Penumbra, con sus luces de neón y paredes de Space-dark. |
+| 70 | NARRADOR | `p182_4` | PLANO MEDIO — La Salida del Escenario, 35 mm | 5 | Se arrancó la bata blanca y la tiró al suelo. |
+| 71 | NARRADOR | `p182_4` | PLANO MEDIO — La Salida del Escenario, 35 mm | 3 | Borek y Shimaitín lo esperaban. |
+| 72 | SHIMAITÍN | `p182_4` | PLANO MEDIO — La Salida del Escenario, 35 mm | 3 | Signos vitales de los objetivos: Óptimos |
+| 73 | SHIMAITÍN | `p182_4` | PLANO MEDIO — La Salida del Escenario, 35 mm | 5 | Has curado la neumonía y la gangrena. Has alterado su destino biológico. |
+| 74 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Físicamente están bien |
+| 75 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Pero tenemos un problema lógico. |
+| 76 | SHIMAITÍN | `p182_4` | PLANO MEDIO — La Salida del Escenario, 35 mm | 5 | Mi madre espera ver a un niño de 14 años. |
+| 77 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 13 | Si le digo que soy yo... no me creerá. Y si me cree, llorará la pérdida de los años que "vivió" con el clon en la otra línea temporal, o sufrirá por haberse perdido mi vida. |
+| 78 | SHIMAITÍN | `p182_4` | PLANO MEDIO — La Salida del Escenario, 35 mm | 4 | El clon es una variable que no podemos replicar |
+| 79 | SHIMAITÍN | `p182_4` | PLANO MEDIO — La Salida del Escenario, 35 mm | 4 | No podemos crear un niño falso para engañarla eternamente. |
+| 80 | NARRADOR | `p182_4` | PLANO MEDIO — La Salida del Escenario, 35 mm | 6 | Miguel miró la pantalla, donde su madre acariciaba la frente de su padre curado. |
+| 81 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Lo sé. |
+| 82 | SHIMAITÍN | `p182_4` | PLANO MEDIO — La Salida del Escenario, 35 mm | 3 | Tengo que matar al niño. |
+| 83 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | No literalmente. Pero tengo que inventar una narrativa. |
+| 84 | SHIMAITÍN | `p182_4` | PLANO MEDIO — La Salida del Escenario, 35 mm | 7 | Tendré que decirles que "Miguelito" fue trasladado a un centro de estudios especial... o que está lejos. |
+| 85 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 6 | Tengo que sacarlo de la ecuación para poder entrar yo en sus vidas. |
+| 86 | SHIMAITÍN | `p182_4` | PLANO MEDIO — La Salida del Escenario, 35 mm | 8 | Es irónico, Sh'ma. Me he salvado a ellos, pero para hacerlo, tengo que borrarme a mí mismo de su memoria inmediata. |
+| 87 | NARRADOR | `casa` | PLANO MEDIO — casa, 35 mm | 9 | Esa tarde, Miguel recorrió solo el Jardín de Cristal. Se sentó en la roca donde había hablado con Shimaitín por primera vez en Penumbra. |
+| 88 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | No sé si hago bien. |
+| 89 | SHIMAITÍN | `shim_voz` | PRIMER PLANO — ondas verdes, 85 mm | 6 | Nadie lo sabe, Milian. Por eso se preguntan cuatro cosas antes de empezar. |
+| 90 | NARRADOR | `llanto` | PLANO MEDIO — llanto, 35 mm | 8 | Miguel apoyó la frente en las manos. No lloraba; respiraba hondo, como cuando era niño y esperaba la lluvia. |
+| 91 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |

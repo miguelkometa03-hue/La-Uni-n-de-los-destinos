@@ -1,156 +1,121 @@
-# Capítulo 196: Los Hombres de Gris y el Silencio de Bogotá
+# Capítulo 196: Choque de Culturas en el Bar 'Gravedad Cero'
 
-Descripción de escenas, plano por plano. 150 planos · duración estimada 13 min 3 s (la real depende de las voces).
+Descripción de escenas, plano por plano. 115 planos · duración estimada 9 min 53 s (la real depende de las voces).
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
-| 01 | NARRADOR | `c196_0` | PLANO MEDIO — c196·0, 35 mm | 17 | No usó una radio convencional (ondas electromagnéticas), porque como bien intuyes, una señal de radio enviada en 2024 tardaría 40 años en llegar a Trappist-1 (llegaría en 2064, no al 2135 de Miguel) y además, no viajaría hacia adelante en el tiempo, solo viajaría por el espacio. |
-| 02 | NARRADOR | `c196_0` | PLANO MEDIO — c196·0, 35 mm | 4 | La Solución: Resonancia Cuántica No-Local (Efecto EPR). |
-| 03 | NARRADOR | `c196_0` | PLANO MEDIO — c196·0, 35 mm | 11 | 1. El Vínculo: Cuando Miguel (Avatar STB-2) y Lisset estuvieron en contacto dentro de la cápsula de Unbihexio durante el intento fallido de viaje, sus partículas subatómicas se entrelazaron cuánticamente. |
-| 04 | NARRADOR | `c196_0` | PLANO MEDIO — c196·0, 35 mm | 12 | Lisset quedó "contaminada" con radiación de cronones (partículas de tiempo). 2. La Ecuación: El "papelito" que Miguel le dio no era solo matemáticas; era la frecuencia de resonancia de su propia conciencia (Cero). 3. |
-| 05 | NARRADOR | `c196_0` | PLANO MEDIO — c196·0, 35 mm | 5 | El Dispositivo: Lisset no construyó una radio. Construyó un Interferómetro de Entrelazamiento. |
-| 06 | NARRADOR | `c196_0` | PLANO MEDIO — c196·0, 35 mm | 3 | <!-- end list --> |
-| 07 | NARRADOR | `c196_0` | PLANO MEDIO — c196·0, 35 mm | 9 | - Ella no "envió" una señal que viaja a la velocidad de la luz. - Ella excitó las partículas entrelazadas en su propio cerebro/equipo. |
-| 08 | NARRADOR | `c196_0` | PLANO MEDIO — c196·0, 35 mm | 17 | Debido al entrelazamiento cuántico, el cambio de estado ocurre instantáneamente en la partícula gemela (Miguel/Cero), sin importar la distancia ni el tiempo. - Es como tener dos diapasones idénticos: golpeas uno en 2024 y el otro vibra en 2135 porque están conectados por fuera del espacio-tiempo convencional. |
-| 09 | NARRADOR | `c196_0` | PLANO MEDIO — c196·0, 35 mm | 3 | <!-- end list --> |
-| 10 | NARRADOR | `c196_0` | PLANO MEDIO — c196·0, 35 mm | 11 | 1. La Paradoja: Ella no se comunica con el año 2135 arbitrariamente. Se comunica con Miguel, donde sea (y cuando sea) que él esté, porque están vinculados a nivel cuántico. |
-| 11 | NARRADOR | `c196_0` | PLANO MEDIO — c196·0, 35 mm | 8 | Aclarado esto, vamos con el capítulo. Baltalaw entra en acción. Y no usan naves espaciales; usan la realidad misma. |
-| 12 | NARRADOR | `c196_0` | PLANO MEDIO — c196·0, 35 mm | 10 | Ubicación: Barrio La Soledad, Bogotá D.C. (Línea Temporal Alterada). Fecha: 14 de Noviembre de 2024. Sujeto: Lisset N. (24 años). Amenaza: Protocolo de Saneamiento de Baltalaw (Nivel: Infiltración). |
-| 13 | NARRADOR | `c196_0` | PLANO MEDIO — c196·0, 35 mm | 3 | Bogotá llovía. No era una novedad. |
-| 14 | NARRADOR | `c196_0` | PLANO MEDIO — c196·0, 35 mm | 12 | Pero esta lluvia era distinta. Caía en silencio. Las gotas golpeaban el asfalto y no hacían ruido. Los carros pasaban por la Avenida NQS y sus motores parecían estar bajo el agua. |
-| 15 | NARRADOR | `c196_0` | PLANO MEDIO — c196·0, 35 mm | 6 | Lisset estaba en su apartamento, un tercer piso en un edificio de ladrillo viejo. |
-| 16 | NARRADOR | `c196_0` | PLANO MEDIO — c196·0, 35 mm | 6 | El lugar parecía menos una casa y más un taller de electrónica desquiciado. |
-| 17 | NARRADOR | `c196_0` | PLANO MEDIO — c196·0, 35 mm | 10 | Había pizarras llenas de ecuaciones escritas con marcador rojo. Había servidores robados de la universidad zumbando en la cocina (usando el sistema de refrigeración de la nevera abierta). |
-| 18 | NARRADOR | `c196_0` | PLANO MEDIO — c196·0, 35 mm | 4 | Y en el centro de la sala, el Artefacto. |
-| 19 | NARRADOR | `c196_0` | PLANO MEDIO — c196·0, 35 mm | 16 | Era una estructura fea: bobinas de cobre, piezas de microondas viejos y, en el centro, un pequeño fragmento de metal violeta que Lisset había raspado de la ropa de Miguel el día que se abrazaron en la cápsula. Una mota de polvo de Unbihexio. |
-| 20 | NARRADOR | `c196_0` | PLANO MEDIO — c196·0, 35 mm | 3 | Lisset ajustó la frecuencia. |
-| 21 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | El término de entropía es negativo |
-| 22 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Si invierto la polaridad del espín... clic. |
-| 23 | NARRADOR | `c196_0` | PLANO MEDIO — c196·0, 35 mm | 7 | El dispositivo emitió un pulso. No fue sonido. Fue una sensación de "vacío" en el estómago. |
-| 24 | NARRADOR | `c196_0` | PLANO MEDIO — c196·0, 35 mm | 6 | La señal había salido. El mensaje había sido enviado a través de la espuma cuántica. |
-| 25 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Espero que me hayas oído, idiota espacial |
-| 26 | NARRADOR | `c196_0` | PLANO MEDIO — c196·0, 35 mm | 3 | Entonces, la luz del apartamento parpadeó. |
-| 27 | NARRADOR | `c196_0` | PLANO MEDIO — c196·0, 35 mm | 3 | No se fue. Se puso Gris. |
-| 28 | NARRADOR | `c196_0` | PLANO MEDIO — c196·0, 35 mm | 8 | Los colores desaparecieron. El rojo de los cojines, el verde de las plantas... todo se volvió escala de grises. |
-| 29 | NARRADOR | `c196_0` | PLANO MEDIO — c196·0, 35 mm | 6 | Lisset se levantó de un salto. Su instinto, afilado por una década de paranoia, gritó. |
-| 30 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Ya están aquí. |
-| 31 | NARRADOR | `c196_1` | PLANO MEDIO — La Anomalía en la Puerta, 35 mm | 3 | Alguien tocó a la puerta. |
-| 32 | NARRADOR | `c196_1` | PLANO MEDIO — La Anomalía en la Puerta, 35 mm | 3 | Tres golpes. Secos. Perfectamente espaciados. |
-| 33 | NARRADOR | `c196_1` | PLANO MEDIO — La Anomalía en la Puerta, 35 mm | 3 | Toc. Toc. Toc. |
-| 34 | NARRADOR | `c196_1` | PLANO MEDIO — La Anomalía en la Puerta, 35 mm | 3 | Lisset no preguntó "¿quién es?". |
-| 35 | NARRADOR | `c196_1` | PLANO MEDIO — La Anomalía en la Puerta, 35 mm | 8 | Agarró su mochila de emergencia (disco duro con los datos, pasaporte falso, dinero en efectivo) y corrió hacia la ventana trasera. |
-| 36 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | ABRA, VARIABLE LISSET |
-| 37 | NARRADOR | `c196_1` | PLANO MEDIO — La Anomalía en la Puerta, 35 mm | 8 | No era una voz humana. Sonaba como si alguien estuviera reproduciendo sílabas grabadas de diferentes personas para formar una frase. |
-| 38 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | SE HA DETECTADO UNA INFRACCIÓN DE CAUSALIDAD EN ESTE DOMICILIO. |
-| 39 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | VENIMOS A CORREGIR EL ERROR. |
-| 40 | NARRADOR | `c196_1` | PLANO MEDIO — La Anomalía en la Puerta, 35 mm | 5 | La cerradura de la puerta no se rompió. Simplemente, dejó de existir. |
-| 41 | NARRADOR | `c196_1` | PLANO MEDIO — La Anomalía en la Puerta, 35 mm | 6 | El metal del cerrojo se convirtió en polvo y la puerta se abrió suavemente. |
-| 42 | NARRADOR | `c196_1` | PLANO MEDIO — La Anomalía en la Puerta, 35 mm | 3 | Entraron dos figuras. |
-| 43 | NARRADOR | `c196_1` | PLANO MEDIO — La Anomalía en la Puerta, 35 mm | 5 | Parecían hombres. Llevaban trajes grises de corte anticuado, sombreros y maletines. |
-| 44 | NARRADOR | `c196_1` | PLANO MEDIO — La Anomalía en la Puerta, 35 mm | 7 | Pero si intentabas mirarles la cara, la vista se desenfocaba. Sus rasgos eran borrosos, como una foto movida. |
-| 45 | NARRADOR | `c196_1` | PLANO MEDIO — La Anomalía en la Puerta, 35 mm | 5 | Eran Agentes de Entropía. Ejecutores de Baltalaw proyectados en la Tierra. |
-| 46 | NARRADOR | `c196_2` | PLANO MEDIO — La Persecución Imposible, 35 mm | 5 | Lisset saltó por la ventana hacia la escalera de incendios. |
-| 47 | NARRADOR | `c196_2` | PLANO MEDIO — La Persecución Imposible, 35 mm | 3 | Aterrizó en el callejón mojado. |
-| 48 | NARRADOR | `c196_2` | PLANO MEDIO — La Persecución Imposible, 35 mm | 3 | Corrió hacia la avenida. |
-| 49 | NARRADOR | `c196_2` | PLANO MEDIO — La Persecución Imposible, 35 mm | 6 | Miró hacia atrás. Los Hombres de Gris no corrían. Caminaban con paso tranquilo, sincronizado. |
-| 50 | NARRADOR | `c196_2` | PLANO MEDIO — La Persecución Imposible, 35 mm | 4 | Pero cada vez que Lisset parpadeaba, estaban más cerca. |
-| 51 | NARRADOR | `c196_2` | PLANO MEDIO — La Persecución Imposible, 35 mm | 3 | Se "saltaban" fotogramas de la realidad. |
-| 52 | NARRADOR | `c196_2` | PLANO MEDIO — La Persecución Imposible, 35 mm | 5 | Un segundo estaban a 20 metros. Parpadeo. Estaban a 10 metros. |
-| 53 | NARRADOR | `c196_2` | PLANO MEDIO — La Persecución Imposible, 35 mm | 5 | Lisset llegó a la esquina. Un bus del SITP venía bajando. |
-| 54 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | ¡Pare! |
-| 55 | NARRADOR | `c196_2` | PLANO MEDIO — La Persecución Imposible, 35 mm | 3 | El conductor la vio y frenó. |
-| 56 | NARRADOR | `c196_2` | PLANO MEDIO — La Persecución Imposible, 35 mm | 3 | Lisset subió. |
-| 57 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | ¡Arranque, por favor! ¡Me van a robar! |
-| 58 | NARRADOR | `c196_2` | PLANO MEDIO — La Persecución Imposible, 35 mm | 3 | El conductor aceleró. |
-| 59 | NARRADOR | `c196_2` | PLANO MEDIO — La Persecución Imposible, 35 mm | 6 | Lisset se fue hacia la parte de atrás, mirando por el vidrio trasero. |
-| 60 | NARRADOR | `c196_2` | PLANO MEDIO — La Persecución Imposible, 35 mm | 4 | Los Hombres de Gris se detuvieron en la acera. |
-| 61 | NARRADOR | `c196_2` | PLANO MEDIO — La Persecución Imposible, 35 mm | 3 | No persiguieron el bus. |
-| 62 | NARRADOR | `c196_2` | PLANO MEDIO — La Persecución Imposible, 35 mm | 5 | Uno de ellos levantó la mano y señaló el semáforo de adelante. |
-| 63 | NARRADOR | `c196_2` | PLANO MEDIO — La Persecución Imposible, 35 mm | 4 | El semáforo cambió a Verde para el bus. |
-| 64 | NARRADOR | `c196_2` | PLANO MEDIO — La Persecución Imposible, 35 mm | 7 | Pero también cambió a Verde para el camión de carga que venía por la intersección transversal. |
-| 65 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Probabilidad de Colisión: 100% |
-| 66 | NARRADOR | `c196_2` | PLANO MEDIO — La Persecución Imposible, 35 mm | 6 | Lisset, experta en física, vio venir el camión. Calculó la trayectoria en un milisegundo. |
-| 67 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | ¡Cuidado! |
-| 68 | NARRADOR | `c196_2` | PLANO MEDIO — La Persecución Imposible, 35 mm | 3 | ¡CRASH! |
-| 69 | NARRADOR | `c196_2` | PLANO MEDIO — La Persecución Imposible, 35 mm | 7 | El impacto fue brutal. El bus se volcó, arrastrándose por el asfalto entre chispas y gritos. |
-| 70 | NARRADOR | `c196_3` | PLANO MEDIO — La Corrección del Error, 35 mm | 3 | El silencio volvió tras el estruendo. |
-| 71 | NARRADOR | `c196_3` | PLANO MEDIO — La Corrección del Error, 35 mm | 5 | El bus estaba de lado, destrozado. Humo y vapor salían del motor. |
-| 72 | NARRADOR | `c196_3` | PLANO MEDIO — La Corrección del Error, 35 mm | 3 | Los pasajeros gemían, heridos. |
-| 73 | NARRADOR | `c196_3` | PLANO MEDIO — La Corrección del Error, 35 mm | 9 | Lisset salió gateando de una ventana rota. Tenía un corte en la frente y el brazo izquierdo le colgaba en un ángulo raro (dislocado). |
-| 74 | NARRADOR | `c196_3` | PLANO MEDIO — La Corrección del Error, 35 mm | 8 | Pero estaba viva. Su propia comprensión de las fuerzas físicas le había permitido rodar en el momento exacto para minimizar el daño. |
-| 75 | NARRADOR | `c196_3` | PLANO MEDIO — La Corrección del Error, 35 mm | 4 | Se arrastró por la acera mojada, tosiendo. |
-| 76 | NARRADOR | `c196_3` | PLANO MEDIO — La Corrección del Error, 35 mm | 3 | Levantó la vista. |
-| 77 | NARRADOR | `c196_3` | PLANO MEDIO — La Corrección del Error, 35 mm | 6 | Los zapatos negros impecables de los Hombres de Gris estaban frente a ella. |
-| 78 | NARRADOR | `c196_3` | PLANO MEDIO — La Corrección del Error, 35 mm | 5 | No tenían ni una gota de lluvia ni de sangre. |
-| 79 | NARRADOR | `c196_3` | PLANO MEDIO — La Corrección del Error, 35 mm | 9 | Uno de ellos se agachó. Su rostro borroso se aclaró por un instante, mostrando una piel pálida, sin poros, y ojos completamente blancos. |
-| 80 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | RESISTENCIA NOTABLE |
-| 81 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | LA VARIABLE POSEE UN COEFICIENTE DE SUERTE ANÓMALO. |
-| 82 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | PROCEDIENDO A LA PODA MANUAL. |
-| 83 | NARRADOR | `c196_3` | PLANO MEDIO — La Corrección del Error, 35 mm | 3 | El Agente abrió su maletín. |
-| 84 | NARRADOR | `c196_3` | PLANO MEDIO — La Corrección del Error, 35 mm | 3 | No sacó un arma. |
-| 85 | NARRADOR | `c196_3` | PLANO MEDIO — La Corrección del Error, 35 mm | 3 | Sacó una Jeringa de Vacío. |
-| 86 | NARRADOR | `c196_3` | PLANO MEDIO — La Corrección del Error, 35 mm | 5 | Contenía un líquido negro que no reflejaba la luz. Entropía líquida. |
-| 87 | NARRADOR | `c196_3` | PLANO MEDIO — La Corrección del Error, 35 mm | 11 | Si la inyectaban, Lisset no moriría simplemente. Su cuerpo sufriría un fallo celular total instantáneo. Parecería un ataque cardíaco natural. "Muerte por causas naturales". Así operaba Baltalaw: sin dejar rastro. |
-| 88 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | NO TEMA |
-| 89 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | ES COMO DORMIR. USTED NUNCA DEBIÓ EXISTIR COMO CIENTÍFICA. ESTO ES MISERICORDIA. |
-| 90 | NARRADOR | `c196_3` | PLANO MEDIO — La Corrección del Error, 35 mm | 4 | El Agente acercó la aguja al cuello de Lisset. |
-| 91 | NARRADOR | `c196_3` | PLANO MEDIO — La Corrección del Error, 35 mm | 5 | Ella intentó moverse, pero estaba paralizada por el dolor y el miedo. |
-| 92 | NARRADOR | `c196_3` | PLANO MEDIO — La Corrección del Error, 35 mm | 3 | Miró al cielo gris de Bogotá. |
-| 93 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Miguel... |
-| 94 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Si me escuchaste... más te vale que vengas rápido. |
-| 95 | NARRADOR | `c196_4` | PLANO MEDIO — La Intervención (Deus Ex Machina Cuántico), 35 mm | 4 | La aguja estaba a milímetros de su piel. |
-| 96 | NARRADOR | `c196_4` | PLANO MEDIO — La Intervención (Deus Ex Machina Cuántico), 35 mm | 4 | De repente, el aire alrededor de Lisset vibró. |
-| 97 | NARRADOR | `c196_4` | PLANO MEDIO — La Intervención (Deus Ex Machina Cuántico), 35 mm | 6 | Un sonido agudo, como el de una copa de cristal rompiéndose, llenó la calle. |
-| 98 | NARRADOR | `c196_4` | PLANO MEDIO — La Intervención (Deus Ex Machina Cuántico), 35 mm | 4 | El Agente se detuvo. Miró su propia mano. |
-| 99 | NARRADOR | `c196_4` | PLANO MEDIO — La Intervención (Deus Ex Machina Cuántico), 35 mm | 3 | La jeringa... estaba envejeciendo. |
-| 100 | NARRADOR | `c196_4` | PLANO MEDIO — La Intervención (Deus Ex Machina Cuántico), 35 mm | 7 | El metal de la aguja se oxidó en un segundo y se deshizo en polvo rojo. |
-| 101 | NARRADOR | `c196_4` | PLANO MEDIO — La Intervención (Deus Ex Machina Cuántico), 35 mm | 3 | El plástico se quebró. |
-| 102 | NARRADOR | `c196_4` | PLANO MEDIO — La Intervención (Deus Ex Machina Cuántico), 35 mm | 5 | El líquido negro cayó al suelo y siseó, comiéndose el asfalto. |
-| 103 | NARRADOR | `c196_4` | PLANO MEDIO — La Intervención (Deus Ex Machina Cuántico), 35 mm | 3 | Los Hombres de Gris retrocedieron, confundidos. |
-| 104 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | ANOMALÍA DETECTADA. CAMPO DE NEGUENTROPÍA LOCALIZADO. |
-| 105 | NARRADOR | `c196_4` | PLANO MEDIO — La Intervención (Deus Ex Machina Cuántico), 35 mm | 3 | Lisset sintió calor. |
-| 106 | NARRADOR | `c196_4` | PLANO MEDIO — La Intervención (Deus Ex Machina Cuántico), 35 mm | 7 | En el bolsillo de su chaqueta, el fragmento de Unbihexio (el que usó para la transmisión) estaba brillando. |
-| 107 | NARRADOR | `c196_4` | PLANO MEDIO — La Intervención (Deus Ex Machina Cuántico), 35 mm | 3 | Estaba reaccionando a algo. |
-| 108 | NARRADOR | `c196_4` | PLANO MEDIO — La Intervención (Deus Ex Machina Cuántico), 35 mm | 6 | Alguien, al otro lado de la línea (en el futuro), había encendido una "linterna" masiva. |
-| 109 | NARRADOR | `c196_4` | PLANO MEDIO — La Intervención (Deus Ex Machina Cuántico), 35 mm | 13 | Una voz resonó, no en el aire, sino directamente en la mente de todos los presentes (Lisset y los Agentes). Era la voz de Miguel, amplificada por la energía de una estrella Dyson al 60%. |
-| 110 | NARRADOR | `c196_4` | PLANO MEDIO — La Intervención (Deus Ex Machina Cuántico), 35 mm | 3 | "¡ALÉJENSE DE ELLA!" |
-| 111 | NARRADOR | `c196_4` | PLANO MEDIO — La Intervención (Deus Ex Machina Cuántico), 35 mm | 9 | Un rayo de luz violeta, fino como un cabello pero denso como una estrella, cayó desde las nubes, atravesando la atmósfera, atravesando el tiempo. |
-| 112 | NARRADOR | `c196_4` | PLANO MEDIO — La Intervención (Deus Ex Machina Cuántico), 35 mm | 4 | Golpeó el suelo entre Lisset y los Agentes. |
-| 113 | NARRADOR | `c196_4` | PLANO MEDIO — La Intervención (Deus Ex Machina Cuántico), 35 mm | 5 | El asfalto se fundió instantáneamente, creando una barrera de lava. |
-| 114 | NARRADOR | `c196_4` | PLANO MEDIO — La Intervención (Deus Ex Machina Cuántico), 35 mm | 7 | Los Hombres de Gris miraron al cielo. Sus rostros inexpresivos mostraron algo nuevo: Cálculo de Riesgo. |
-| 115 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | INTERFERENCIA DE NIVEL 5 |
-| 116 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | LA LÍNEA DE TIEMPO ESTÁ COMPROMETIDA. RETIRADA TÁCTICA. |
-| 117 | NARRADOR | `c196_4` | PLANO MEDIO — La Intervención (Deus Ex Machina Cuántico), 35 mm | 6 | Los Agentes dieron un paso atrás y se desvanecieron, convirtiéndose en lluvia y sombra. |
-| 118 | NARRADOR | `c196_4` | PLANO MEDIO — La Intervención (Deus Ex Machina Cuántico), 35 mm | 8 | Sabían que no podían luchar contra una proyección directa de una Esfera de Dyson en ese momento. Necesitaban refuerzos. |
-| 119 | NARRADOR | `c196_5` | PLANO MEDIO — El Mensaje de Respuesta, 35 mm | 5 | Lisset, temblando, sacó el fragmento de metal brillante de su bolsillo. |
-| 120 | NARRADOR | `c196_5` | PLANO MEDIO — El Mensaje de Respuesta, 35 mm | 3 | El metal vibraba. |
-| 121 | NARRADOR | `c196_5` | PLANO MEDIO — El Mensaje de Respuesta, 35 mm | 5 | Se escuchó la voz de Miguel, esta vez suave, solo para ella. |
-| 122 | NARRADOR | `c196_5` | PLANO MEDIO — El Mensaje de Respuesta, 35 mm | 3 | "Te tengo, Lisset. Te escuché." |
-| 123 | NARRADOR | `c196_5` | PLANO MEDIO — El Mensaje de Respuesta, 35 mm | 4 | "He bloqueado sus sensores por ahora, pero volverán." |
-| 124 | NARRADOR | `c196_5` | PLANO MEDIO — El Mensaje de Respuesta, 35 mm | 4 | "No vayas a tu casa. No confíes en nadie." |
-| 125 | NARRADOR | `c196_5` | PLANO MEDIO — El Mensaje de Respuesta, 35 mm | 4 | "Ve a las coordenadas: Latitud 4.5981, Longitud -74.0758." |
-| 126 | NARRADOR | `c196_5` | PLANO MEDIO — El Mensaje de Respuesta, 35 mm | 4 | "Ahí dejé algo enterrado en 2014, por si acaso." |
-| 127 | NARRADOR | `c196_5` | PLANO MEDIO — El Mensaje de Respuesta, 35 mm | 3 | "Resiste. La Caballería ya salió." |
-| 128 | NARRADOR | `c196_5` | PLANO MEDIO — El Mensaje de Respuesta, 35 mm | 3 | El brillo se apagó. |
-| 129 | NARRADOR | `c196_5` | PLANO MEDIO — El Mensaje de Respuesta, 35 mm | 4 | Lisset se levantó, sosteniendo su brazo roto. |
-| 130 | NARRADOR | `c196_5` | PLANO MEDIO — El Mensaje de Respuesta, 35 mm | 6 | Miró el caos del accidente, la lava enfriándose en el suelo y la lluvia gris. |
-| 131 | NARRADOR | `c196_5` | PLANO MEDIO — El Mensaje de Respuesta, 35 mm | 3 | Sonrió con sangre en los dientes. |
-| 132 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Sabía que eras real, maldito genio. |
-| 133 | NARRADOR | `c196_5` | PLANO MEDIO — El Mensaje de Respuesta, 35 mm | 5 | Empezó a caminar, cojeando, perdiéndose en las calles de Bogotá. |
-| 134 | NARRADOR | `c196_5` | PLANO MEDIO — El Mensaje de Respuesta, 35 mm | 5 | La cacería había comenzado, pero ahora ella tenía un arma. |
-| 135 | NARRADOR | `c196_5` | PLANO MEDIO — El Mensaje de Respuesta, 35 mm | 3 | Análisis de la Amenaza (Baltalaw): |
-| 136 | NARRADOR | `c196_5` | PLANO MEDIO — El Mensaje de Respuesta, 35 mm | 13 | 1. Sigilo sobre Fuerza Bruta: Los Agentes no usan naves gigantes. Usan "coincidencias" (semáforos, fallos mecánicos) y armas sutiles (jeringas de entropía). Esto los hace más terroríficos y omnipresentes. Son burócratas de la muerte. 2. |
-| 137 | NARRADOR | `c196_5` | PLANO MEDIO — El Mensaje de Respuesta, 35 mm | 13 | La Naturaleza de los Agentes: No son humanos. Son proyecciones de la simulación. Por eso se ven borrosos y no sangran. 3. La Intervención Limitada: Miguel no pudo "aparecer" físicamente todavía (la flota está viajando). |
-| 138 | NARRADOR | `c196_5` | PLANO MEDIO — El Mensaje de Respuesta, 35 mm | 11 | Solo pudo enviar un pulso de energía a través del enlace cuántico que Lisset abrió. Fue un disparo de francotirador a través del tiempo para salvarla en el último segundo. |
-| 139 | NARRADOR | `cena2` | PLANO MEDIO — cena2, 35 mm | 9 | Esa noche, el equipo cenó junto. Hubo sopa, pan de cristal y un pastel torcido que había hecho Emilio con las instrucciones de Borek. |
-| 140 | EMILIO | `cara_tulo` | PRIMER PLANO — Tulo, 85 mm | 3 | Está feo. |
-| 141 | BOREK | `cara_tulo` | PRIMER PLANO — Tulo, 85 mm | 3 | Está hecho con ganas. |
-| 142 | NARRADOR | `brindis` | PLANO MEDIO — brindis, 35 mm | 9 | Arturo levantó una taza de café. Miró a su hijo y no dijo nada. Después, con la voz ronca, dijo una sola frase. |
-| 143 | ARTURO | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 3 | Gracias por volver. |
-| 144 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Siempre vuelvo. |
-| 145 | NARRADOR | `jorge` | PLANO MEDIO — jorge, 35 mm | 6 | Jorge se acercó con la cara seria. Quería preguntar algo, y le costaba. |
-| 146 | JORGE | `cara_tulo` | PRIMER PLANO — Tulo, 85 mm | 3 | Tío, ¿ella te reconoció? |
-| 147 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | No. Me tomó por un primo. |
-| 148 | JORGE | `cara_tulo` | PRIMER PLANO — Tulo, 85 mm | 3 | Entonces estuvo bien. |
-| 149 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Sí. Estuvo bien. |
-| 150 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |
+| 01 | NARRADOR | `p196_0` | PLANO MEDIO — p196·0, 35 mm | 9 | Ubicación: Estación Orbital "Esculapio", Sector de Ocio y Tránsito. Conflicto: Integración de la Flota Draken vs. Mercenarios de Wolf 1061. Estado: Alerta de Disturbios Civiles. |
+| 02 | NARRADOR | `p196_0` | PLANO MEDIO — p196·0, 35 mm | 4 | Habían pasado tres días desde la partida de Shimaitín. |
+| 03 | NARRADOR | `p196_0` | PLANO MEDIO — p196·0, 35 mm | 8 | Miguel no había dormido mucho. Estaba supervisando la entrega de las primeras 50 Corbetas Clase-Kármán a los pilotos Draken. |
+| 04 | NARRADOR | `p196_0` | PLANO MEDIO — p196·0, 35 mm | 5 | Pero la logística no era el problema. El problema era la testosterona. |
+| 05 | NARRADOR | `p196_0` | PLANO MEDIO — p196·0, 35 mm | 5 | La Estación Esculapio se había convertido en un punto de fusión peligroso. |
+| 06 | NARRADOR | `p196_0` | PLANO MEDIO — p196·0, 35 mm | 8 | En el Módulo Cantina, diseñado para relajar a los viajeros, coincidieron dos grupos que eran como el agua y el aceite hirviendo: |
+| 07 | NARRADOR | `p196_0` | PLANO MEDIO — p196·0, 35 mm | 8 | 1. Los Draken: Recién llegados, orgullosos, gigantes de 2 metros con colas inquietas, celebrando que por fin tenían alas. 2. |
+| 08 | NARRADOR | `p196_0` | PLANO MEDIO — p196·0, 35 mm | 9 | Los Mineros de Wolf 1061: Veteranos del espacio, cibernéticos, rudos y con un sentido del humor muy ácido sobre los "lagartos de pueblo". |
+| 09 | NARRADOR | `p196_1` | PLANO MEDIO — La Chispa del Conflicto, 35 mm | 8 | Tharok, el Vocero Draken, estaba intentando beber una cerveza sintética de una taza demasiado pequeña para su mano tridáctila. |
+| 10 | NARRADOR | `p196_1` | PLANO MEDIO — La Chispa del Conflicto, 35 mm | 9 | En la mesa de al lado, un capataz de Wolf llamado Jax (con un brazo mecánico de minería y un ojo biónico rojo) se reía. |
+| 11 | JAX | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 3 | Oye, Godzilla |
+| 12 | JAX | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 5 | Cuidado rompes el vaso. En tu pueblo todavía beben en cráneos, ¿no? |
+| 13 | NARRADOR | `p196_1` | PLANO MEDIO — La Chispa del Conflicto, 35 mm | 5 | Tharok giró su cabeza crestada lentamente. Sus pupilas verticales se contrajeron. |
+| 14 | JAX | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 8 | En mi mundo, hombre de hojalata, no necesitamos reemplazar nuestros brazos porque somos lo suficientemente fuertes para no rompernos. |
+| 15 | NARRADOR | `p196_1` | PLANO MEDIO — La Chispa del Conflicto, 35 mm | 6 | Jax se levantó. El zumbido de sus servos hidráulicos llenó el silencio del bar. |
+| 16 | JAX | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 5 | Estos brazos han partido asteroides, escamoso. ¿Tú qué has partido? ¿Leña? |
+| 17 | NARRADOR | `p196_1` | PLANO MEDIO — La Chispa del Conflicto, 35 mm | 7 | Tharok se levantó. Su altura (2.10m) eclipsó al ciborg. Su cola golpeó el suelo con un THUMP seco. |
+| 18 | JAX | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 5 | He partido cuellos de bestias que te usarían de mondadientes. |
+| 19 | NARRADOR | `p196_1` | PLANO MEDIO — La Chispa del Conflicto, 35 mm | 5 | Un minero de Wolf le lanzó una aceituna a Tharok. |
+| 20 | NARRADOR | `p196_1` | PLANO MEDIO — La Chispa del Conflicto, 35 mm | 3 | Rebotó en su escama nasal. |
+| 21 | NARRADOR | `p196_1` | PLANO MEDIO — La Chispa del Conflicto, 35 mm | 3 | Y el infierno se desató. |
+| 22 | NARRADOR | `p196_2` | PLANO MEDIO — La Pelea de Bar Intergaláctica, 35 mm | 6 | No fue una pelea de láseres. Fue una pelea de taberna a la antigua. |
+| 23 | NARRADOR | `p196_2` | PLANO MEDIO — La Pelea de Bar Intergaláctica, 35 mm | 8 | Un Draken rugió y usó su cola como un bate de béisbol, barriendo a tres mineros de Wolf de un solo golpe. |
+| 24 | NARRADOR | `p196_2` | PLANO MEDIO — La Pelea de Bar Intergaláctica, 35 mm | 8 | Jax activó su brazo de minería y le dio un puñetazo a Tharok que lo mandó contra la barra, abollando el metal. |
+| 25 | NARRADOR | `p196_2` | PLANO MEDIO — La Pelea de Bar Intergaláctica, 35 mm | 7 | Kael (el Kepleriano) y su escuadrón de seguridad intentaron entrar, pero la masa de cuerpos era impenetrable. |
+| 26 | KAEL | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 3 | ¡Dispersense! |
+| 27 | KAEL | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 3 | ¡Orden! |
+| 28 | NARRADOR | `p196_2` | PLANO MEDIO — La Pelea de Bar Intergaláctica, 35 mm | 7 | Pero los Draken estaban en frenesí de batalla, y los Wolf estaban encantados de tener una pelea real. |
+| 29 | NARRADOR | `p196_2` | PLANO MEDIO — La Pelea de Bar Intergaláctica, 35 mm | 3 | Sillas volaban. |
+| 30 | NARRADOR | `p196_2` | PLANO MEDIO — La Pelea de Bar Intergaláctica, 35 mm | 3 | Botellas de licor kymati estallaban. |
+| 31 | NARRADOR | `p196_2` | PLANO MEDIO — La Pelea de Bar Intergaláctica, 35 mm | 5 | Un Draken mordió el cableado del hombro de un ciborg, sacando chispas. |
+| 32 | NARRADOR | `p196_2` | PLANO MEDIO — La Pelea de Bar Intergaláctica, 35 mm | 6 | Arturo, que estaba en una esquina tomando café con Jorge, negó con la cabeza. |
+| 33 | JAX | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 10 | Mire eso, mijo. Tanta tecnología, tantos viajes a la velocidad de la luz... y se comportan igual que los borrachos en la feria de mi pueblo. |
+| 34 | NARRADOR | `p196_2` | PLANO MEDIO — La Pelea de Bar Intergaláctica, 35 mm | 3 | Jorge grababa con su comunicador. |
+| 35 | KAEL | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 8 | Tío, esto es oro puro. "Ciborgs vs Dinosaurios". Si subo esto a la red de la Universidad, me hago viral. |
+| 36 | NARRADOR | `p196_3` | PLANO MEDIO — La Entrada del Patrón, 35 mm | 5 | Las luces de la cantina parpadearon y se pusieron rojas. |
+| 37 | NARRADOR | `p196_3` | PLANO MEDIO — La Entrada del Patrón, 35 mm | 5 | La gravedad artificial del salón aumentó de golpe a 3G. |
+| 38 | NARRADOR | `p196_3` | PLANO MEDIO — La Entrada del Patrón, 35 mm | 5 | Todos —Draken, Wolf, Kael— cayeron al suelo, aplastados por su propio peso. |
+| 39 | NARRADOR | `p196_3` | PLANO MEDIO — La Entrada del Patrón, 35 mm | 6 | Los Draken rugieron, incapaces de levantarse. Los servos de los ciborgs chillaron bajo la presión. |
+| 40 | NARRADOR | `p196_3` | PLANO MEDIO — La Entrada del Patrón, 35 mm | 7 | Solo Kael y sus Keplerianos (adaptados a 2G) lograron mantenerse en una rodilla, aunque con dificultad. |
+| 41 | NARRADOR | `p196_3` | PLANO MEDIO — La Entrada del Patrón, 35 mm | 3 | La puerta se abrió. |
+| 42 | NARRADOR | `p196_3` | PLANO MEDIO — La Entrada del Patrón, 35 mm | 3 | Miguel entró caminando con normalidad. |
+| 43 | NARRADOR | `p196_3` | PLANO MEDIO — La Entrada del Patrón, 35 mm | 6 | Llevaba un pequeño dispositivo en el cinturón: un Compensador de Inercia Personal de Space-dark. |
+| 44 | NARRADOR | `p196_3` | PLANO MEDIO — La Entrada del Patrón, 35 mm | 5 | Caminaba entre los cuerpos aplastados como un maestro entre alumnos castigados. |
+| 45 | JAX | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 3 | ¡Suficiente! |
+| 46 | NARRADOR | `p196_3` | PLANO MEDIO — La Entrada del Patrón, 35 mm | 8 | Llegó al centro del caos. Miró a Tharok (con el hocico pegado al suelo) y a Jax (con el ojo biónico parpadeando). |
+| 47 | KAEL | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 4 | Acabamos de fundar la Unión hace una semana. |
+| 48 | JAX | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 5 | ¿Y ya queréis destruirla por ver quién la tiene más grande? |
+| 49 | NARRADOR | `p196_3` | PLANO MEDIO — La Entrada del Patrón, 35 mm | 8 | Miguel desactivó la gravedad extra solo en su zona, permitiendo que Tharok y Jax levantaran la cabeza, pero no el cuerpo. |
+| 50 | KAEL | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 7 | Tharok. Te di naves para que protegieras este sistema, no para que presumieras en los bares. |
+| 51 | JAX | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 8 | Jax. Te di una piel nueva para que vivieras más, no para que te mataras en una pelea estúpida. |
+| 52 | JAX | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 3 | Él empezó |
+| 53 | THAROK | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 3 | Él insultó mi honor |
+| 54 | NARRADOR | `p196_4` | PLANO MEDIO — El Juicio de Salomón (Versión Ingeniero), 35 mm | 3 | Miguel suspiró. |
+| 55 | JAX | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 3 | Honor. Orgullo. |
+| 56 | THAROK | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 4 | Bien. Si tanta energía tenéis, vamos a usarla. |
+| 57 | NARRADOR | `p196_4` | PLANO MEDIO — El Juicio de Salomón (Versión Ingeniero), 35 mm | 5 | Miguel manipuló su tablet y la gravedad volvió a la normalidad (1G). |
+| 58 | NARRADOR | `p196_4` | PLANO MEDIO — El Juicio de Salomón (Versión Ingeniero), 35 mm | 5 | Todos se levantaron, avergonzados, sacudiéndose el polvo y la sangre. |
+| 59 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Tharok |
+| 60 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 9 | Tus pilotos Draken tienen problemas para calibrar los inyectores de flujo de las nuevas naves Kármán. Tienen la fuerza, pero les falta la precisión fina. |
+| 61 | THAROK | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 3 | Jax |
+| 62 | THAROK | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 8 | Tus mineros tienen los mejores dedos de precisión del sector para manipular micro-circuitos, pero sus naves viejas son lentas y pesadas. |
+| 63 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Os condeno a colaborar. |
+| 64 | THAROK | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 7 | Jax, tú y tus hombres vais a ser los Ingenieros de Vuelo de la Flota Draken. |
+| 65 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Vais a enseñarles a calibrar los motores. |
+| 66 | THAROK | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 9 | Tharok, tú y tus guerreros vais a proteger las naves mineras de Wolf en el Cinturón de Asteroides, donde los piratas los atacan. |
+| 67 | NARRADOR | `p196_4` | PLANO MEDIO — El Juicio de Salomón (Versión Ingeniero), 35 mm | 3 | Ambos se miraron con asco. |
+| 68 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | ¿Trabajar con el lagarto? |
+| 69 | THAROK | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 4 | ¿Confiar mi espalda al hombre de metal? |
+| 70 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | O eso |
+| 71 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | o revoco las licencias de vuelo de ambos. |
+| 72 | THAROK | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 4 | Y os mando a casa a pie. |
+| 73 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | ¿Entendido? |
+| 74 | NARRADOR | `p196_4` | PLANO MEDIO — El Juicio de Salomón (Versión Ingeniero), 35 mm | 4 | Tharok miró a Jax. Jax miró a Tharok. |
+| 75 | NARRADOR | `p196_4` | PLANO MEDIO — El Juicio de Salomón (Versión Ingeniero), 35 mm | 5 | Jax escupió un diente roto. Tharok se limpió una escama partida. |
+| 76 | JAX | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 3 | Entendido, Jefe |
+| 77 | THAROK | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 3 | La Asamblea obedece |
+| 78 | NARRADOR | `p196_5` | PLANO MEDIO — La Lección de Arturo, 35 mm | 7 | Cuando la cantina se vació y los médicos robots entraron a limpiar, Arturo se acercó a Miguel. |
+| 79 | JAX | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 3 | Buena maniobra, mijo. |
+| 80 | THAROK | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 4 | Los obligaste a casarse a la fuerza. |
+| 81 | JAX | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 3 | Es la única forma, papá. |
+| 82 | THAROK | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 8 | Los Draken tienen la fuerza bruta. Los Wolf tienen la técnica. Si no los uno, se matarán. Juntos... juntos son imparables. |
+| 83 | NARRADOR | `p196_5` | PLANO MEDIO — La Lección de Arturo, 35 mm | 4 | Arturo recogió una botella intacta del suelo. |
+| 84 | JAX | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 3 | ¿Sabes qué les falta? |
+| 85 | THAROK | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 3 | Un enemigo común. |
+| 86 | JAX | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 6 | Hiciste bien en ponerlos a trabajar juntos. Pero ten cuidado. Ahora tienes un ejército mestizo. |
+| 87 | THAROK | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 4 | Y los ejércitos, cuando se aburren, buscan guerra. |
+| 88 | NARRADOR | `p196_5` | PLANO MEDIO — La Lección de Arturo, 35 mm | 5 | Miguel miró hacia las estrellas a través del ventanal blindado. |
+| 89 | JAX | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 3 | No tendrán que buscarla, papá. |
+| 90 | THAROK | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 3 | Los Auditores siguen ahí fuera. |
+| 91 | JAX | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 6 | Y tengo la sensación de que Baltalaw no ha dicho su última palabra. |
+| 92 | NARRADOR | `p196_5` | PLANO MEDIO — La Lección de Arturo, 35 mm | 3 | Análisis de la Escena: |
+| 93 | NARRADOR | `p196_5` | PLANO MEDIO — La Lección de Arturo, 35 mm | 12 | 1. Resolución de Conflictos: Miguel usa la tecnología (Space-dark / Gravedad Artificial) para imponer orden, demostrando que es el "Macho Alfa" tecnológico del grupo, pero resuelve el problema políticamente (integración de habilidades). 2. |
+| 94 | NARRADOR | `p196_5` | PLANO MEDIO — La Lección de Arturo, 35 mm | 11 | Hard Sci-Fi Táctico: Se muestra la debilidad de los Draken (falta de motricidad fina para calibrar tecnología avanzada) y la fortaleza de los Ciborgs (precisión), creando una simbiosis lógica. 3. |
+| 95 | NARRADOR | `p196_5` | PLANO MEDIO — La Lección de Arturo, 35 mm | 7 | Liderazgo Solitario: Sin Shimaitín para mediar, Miguel tiene que ser más duro, casi autoritario, para mantener la paz. |
+| 96 | NARRADOR | `p196_5` | PLANO MEDIO — La Lección de Arturo, 35 mm | 3 | Siguiente Paso: |
+| 97 | NARRADOR | `p196_5` | PLANO MEDIO — La Lección de Arturo, 35 mm | 6 | La flota mixta (Draken pilotando + Wolf en ingeniería) sale en su primera patrulla. |
+| 98 | NARRADOR | `p196_5` | PLANO MEDIO — La Lección de Arturo, 35 mm | 3 | Y encuentran algo. |
+| 99 | NARRADOR | `p196_5` | PLANO MEDIO — La Lección de Arturo, 35 mm | 4 | No es una nave. Es una Boyas de Datos. |
+| 100 | NARRADOR | `p196_5` | PLANO MEDIO — La Lección de Arturo, 35 mm | 5 | Una boya antigua, de origen desconocido, flotando en el borde del sistema. |
+| 101 | NARRADOR | `p196_5` | PLANO MEDIO — La Lección de Arturo, 35 mm | 7 | Al traerla a Penumbra y decodificarla, Miguel descubre que contiene... Música de la Tierra de los años 80. |
+| 102 | NARRADOR | `p196_5` | PLANO MEDIO — La Lección de Arturo, 35 mm | 7 | Alguien más estuvo aquí antes. O alguien está enviando mensajes desde el "futuro" de la simulación. |
+| 103 | NARRADOR | `p196_5` | PLANO MEDIO — La Lección de Arturo, 35 mm | 5 | Esto da pie al inicio del proyecto Ojo de Cronos. |
+| 104 | NARRADOR | `cena2` | PLANO MEDIO — cena2, 35 mm | 9 | Esa noche, el equipo cenó junto. Hubo sopa, pan de cristal y un pastel torcido que había hecho Emilio con las instrucciones de Borek. |
+| 105 | EMILIO | `cara_tulo` | PRIMER PLANO — Tulo, 85 mm | 3 | Está feo. |
+| 106 | BOREK | `cara_tulo` | PRIMER PLANO — Tulo, 85 mm | 3 | Está hecho con ganas. |
+| 107 | NARRADOR | `brindis` | PLANO MEDIO — brindis, 35 mm | 9 | Arturo levantó una taza de café. Miró a su hijo y no dijo nada. Después, con la voz ronca, dijo una sola frase. |
+| 108 | ARTURO | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 3 | Gracias por volver. |
+| 109 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Siempre vuelvo. |
+| 110 | NARRADOR | `jorge` | PLANO MEDIO — jorge, 35 mm | 6 | Jorge se acercó con la cara seria. Quería preguntar algo, y le costaba. |
+| 111 | JORGE | `cara_tulo` | PRIMER PLANO — Tulo, 85 mm | 3 | Tío, ¿ella te reconoció? |
+| 112 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | No. Me tomó por un primo. |
+| 113 | JORGE | `cara_tulo` | PRIMER PLANO — Tulo, 85 mm | 3 | Entonces estuvo bien. |
+| 114 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Sí. Estuvo bien. |
+| 115 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |

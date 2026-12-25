@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>La Unión de los destinos — Cap. CCVI: El Juego de la Vida y la Paradoja del Dios Estéril</title>
+<title>La Unión de los destinos — Cap. CCVI: Crónicas del Desorden: Arepas, Aguardiente y la Cumbia del Ciborg</title>
 <style>
   *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
   html,body{margin:0;padding:0;background:#070a0d;color:#e8eef4;
@@ -94,7 +94,7 @@
 
   <header>
     <h1>La Unión de los destinos</h1>
-    <div class="sub">CAP. CCVI · EL JUEGO DE LA VIDA Y LA PARADOJA DEL DIOS ESTÉRIL · ANIMATIC</div>
+    <div class="sub">CAP. CCVI · CRÓNICAS DEL DESORDEN: AREPAS, AGUARDIENTE Y LA CUMBIA DEL CIBORG · ANIMATIC</div>
   </header>
 
   <div class="stage" id="stage">
@@ -146,7 +146,7 @@
 
   <section class="biblia">
     <h2>Biblia de personajes</h2>
-    <div class="card shim"><h3>FUENTE ORIGINAL</h3><p>Ubicación: Terraza Privada de Miguel, Ciudadela de Penumbra. Momento: Post-Juicio de Baltalaw. Tema: La Revelación del Origen y el Fracaso del Planeta Tesoro.</p></div>
+    <div class="card shim"><h3>FUENTE ORIGINAL</h3><p>Ubicación: Zona Recreativa de la Estación Esculapio (convertida temporalmente en "La Fonda de Doña Esperanza"). Estado: Caos Cultural de Nivel 5. Objetivo: Integración Social Forzada (o "Aprender a relajarse antes del fin del mundo").</p></div>
   </section>
 
 </div>
@@ -154,113 +154,130 @@
 <script>
 /* ============================================================
    LA UNIÓN DE LOS DESTINOS — CAP. CCVI
-   "El Juego de la Vida y la Paradoja del Dios Estéril"
+   "Crónicas del Desorden: Arepas, Aguardiente y la Cumbia del Ciborg"
    ARREGLO EDITABLE DE PLANOS:
    [quién habla, viñeta, diálogo exacto, tipo de plano/cámara, duración s]
    ============================================================ */
 const planes = [
-["NARRADOR","c206_0",`Ubicación: Terraza Privada de Miguel, Ciudadela de Penumbra. Momento: Post-Juicio de Baltalaw. Tema: La Revelación del Origen y el Fracaso del Planeta Tesoro.`,"PLANO MEDIO — c206·0, 35 mm",9],
-["NARRADOR","c206_0",`El universo estaba a salvo. La fiesta de celebración en la Esfera de Dyson rugía abajo, pero en la terraza más alta, bajo la luz filtrada de la estrella enana roja, solo estaban dos: El Creador y la Creación.`,"PLANO MEDIO — c206·0, 35 mm",14],
-["NARRADOR","c206_0",`Miguel servía dos copas. Una de vino sintético para él, y una de isótopos puros para la proyección densificada de Shimaitín.`,"PLANO MEDIO — c206·0, 35 mm",8],
-["MIGUEL","cara_miguel",`Salvamos la casa`,"PRIMER PLANO — Miguel, 85 mm",3],
-["MIGUEL","cara_miguel",`Pero todavía hay algo que no encaja en mi ecuación, Maestro.`,"PRIMER PLANO — Miguel, 85 mm",5],
-["MIGUEL","cara_miguel",`El Planeta Tesoro.`,"PRIMER PLANO — Miguel, 85 mm",3],
-["MIGUEL","cara_miguel",`Tu utopía original.`,"PRIMER PLANO — Miguel, 85 mm",3],
-["MIGUEL","cara_miguel",`Dijiste que era una prueba. Pero al ver tu laboratorio, al ver tu pasado... sospecho que no fue una prueba. Fue un intento fallido.`,"PRIMER PLANO — Miguel, 85 mm",9],
-["NARRADOR","c206_0",`Shimaitín tomó la copa. Su forma fluctuó, volviéndose melancólica.`,"PLANO MEDIO — c206·0, 35 mm",4],
-["MIGUEL","cara_miguel",`Eres perspicaz, Miguel. La inmortalidad te ha agudizado el cinismo.`,"PRIMER PLANO — Miguel, 85 mm",5],
-["MIGUEL","cara_miguel",`Tienes razón. Tesoro no fue un examen para ti.`,"PRIMER PLANO — Miguel, 85 mm",4],
-["MIGUEL","cara_miguel",`Fue mi propia Tesis de Grado... y la reprobé.`,"PRIMER PLANO — Miguel, 85 mm",4],
-["NARRADOR","c206_0",`Shimaitín hizo un gesto y el aire alrededor de ellos cambió. Ya no estaban en Penumbra. Estaban dentro del último recuerdo. El recuerdo de la decisión.`,"PLANO MEDIO — c206·0, 35 mm",10],
-["NARRADOR","c206_1",`Volvieron al Laboratorio de la Dimensión 5.`,"PLANO MEDIO — El Microscopio de Causalidad, 35 mm",4],
-["NARRADOR","c206_1",`Shimaitín (el técnico) había regresado de su "hora del café".`,"PLANO MEDIO — El Microscopio de Causalidad, 35 mm",5],
-["NARRADOR","c206_1",`El universo accidental en la caja de contención había florecido.`,"PLANO MEDIO — El Microscopio de Causalidad, 35 mm",5],
-["SHIMAITÍN","c206_1",`Cuando regresé y vi la explosión de vida, no usé un telescopio`,"PLANO MEDIO — El Microscopio de Causalidad, 35 mm",5],
-["SHIMAITÍN","c206_1",`Una lente óptica es inútil para mirar lo subatómico. Usé un Interferómetro de Probabilidad*.*`,"PLANO MEDIO — El Microscopio de Causalidad, 35 mm",6],
-["MIGUEL","cara_miguel",`No veía formas. Veía datos.`,"PRIMER PLANO — Miguel, 85 mm",3],
-["SHIMAITÍN","c206_1",`Veía una matriz binaria.`,"PLANO MEDIO — El Microscopio de Causalidad, 35 mm",3],
-["NARRADOR","c206_1",`En el aire, Shimaitín proyectó lo que vio:`,"PLANO MEDIO — El Microscopio de Causalidad, 35 mm",4],
-["NARRADOR","c206_1",`Una rejilla infinita de celdas negras y blancas que se encendían y apagaban.`,"PLANO MEDIO — El Microscopio de Causalidad, 35 mm",6],
-["SHIMAITÍN","c206_1",`¿Conoces el "Juego de la Vida" de Conway?`,"PLANO MEDIO — El Microscopio de Causalidad, 35 mm",4],
-["MIGUEL","cara_miguel",`Reglas simples: Una célula viva con menos de dos vecinos muere de soledad. Con más de tres, muere de sobrepoblación.`,"PRIMER PLANO — Miguel, 85 mm",8],
-["NARRADOR","c206_1",`Miguel observó la proyección. Vio patrones. Destellos de luz que representaban civilizaciones enteras.`,"PLANO MEDIO — El Microscopio de Causalidad, 35 mm",6],
-["NARRADOR","c206_1",`Aparecían. Brillaban un momento (miles de años para ellos, nanosegundos para Shimaitín). Y luego... se apagaban.`,"PLANO MEDIO — El Microscopio de Causalidad, 35 mm",7],
-["NARRADOR","c206_1",`El caos las devoraba. O la guerra. O simplemente la mala suerte estelar.`,"PLANO MEDIO — El Microscopio de Causalidad, 35 mm",6],
-["SHIMAITÍN","c206_1",`Era desgarrador`,"PLANO MEDIO — El Microscopio de Causalidad, 35 mm",3],
-["SHIMAITÍN","c206_1",`Veía nacer poetas, arquitectos, amantes... y veía cómo la entropía los borraba sin piedad.`,"PLANO MEDIO — El Microscopio de Causalidad, 35 mm",6],
-["MIGUEL","cara_miguel",`El sistema era cruel. Era aleatorio.`,"PRIMER PLANO — Miguel, 85 mm",3],
-["SHIMAITÍN","c206_1",`Y yo, el responsable del laboratorio, sentí Piedad*.*`,"PLANO MEDIO — El Microscopio de Causalidad, 35 mm",4],
-["MIGUEL","cara_miguel",`Decidí que no iba a reciclar los elementos`,"PRIMER PLANO — Miguel, 85 mm",4],
-["MIGUEL","cara_miguel",`Decidí intervenir.`,"PRIMER PLANO — Miguel, 85 mm",3],
-["SHIMAITÍN","c206_2",`Me dije: "Voy a bajar ahí. Voy a crear un refugio. Un lugar donde las reglas de Conway no apliquen. Un lugar donde nadie muera de soledad ni de caos".`,"PLANO MEDIO — La Intervención del Jardinero, 35 mm",11],
-["NARRADOR","c206_2",`Shimaitín mostró cómo inyectó su avatar en la simulación.`,"PLANO MEDIO — La Intervención del Jardinero, 35 mm",4],
-["NARRADOR","c206_2",`Eligió un planeta alejado. El Planeta Tesoro.`,"PLANO MEDIO — La Intervención del Jardinero, 35 mm",4],
-["NARRADOR","c206_2",`Y empezó a construir.`,"PLANO MEDIO — La Intervención del Jardinero, 35 mm",3],
-["MIGUEL","cara_miguel",`Quería perfección, Miguel. Estaba obsesionado con el Orden.`,"PRIMER PLANO — Miguel, 85 mm",4],
-["SHIMAITÍN","c206_2",`Así que eliminé la variable más peligrosa: La Biología*.*`,"PLANO MEDIO — La Intervención del Jardinero, 35 mm",4],
-["NARRADOR","c206_2",`Miguel abrió los ojos, comprendiendo de golpe.`,"PLANO MEDIO — La Intervención del Jardinero, 35 mm",4],
-["MIGUEL","cara_miguel",`Por eso Tesoro era de cristal y luz.`,"PRIMER PLANO — Miguel, 85 mm",4],
-["SHIMAITÍN","c206_2",`Por eso los habitantes eran energía pura en contenedores perfectos.`,"PLANO MEDIO — La Intervención del Jardinero, 35 mm",5],
-["SHIMAITÍN","c206_2",`Exacto`,"PLANO MEDIO — La Intervención del Jardinero, 35 mm",3],
-["SHIMAITÍN","c206_2",`La biología es sucia. La biología se pudre. Las células fallan. Las hormonas causan guerras.`,"PLANO MEDIO — La Intervención del Jardinero, 35 mm",6],
-["MIGUEL","cara_miguel",`Para hacer mi Utopía, cree seres de lógica pura. Sin hambre. Sin sueño. Sin muerte.`,"PRIMER PLANO — Miguel, 85 mm",6],
-["SHIMAITÍN","c206_2",`Les di todo. Energía infinita. Conocimiento absoluto.`,"PLANO MEDIO — La Intervención del Jardinero, 35 mm",4],
-["MIGUEL","cara_miguel",`Y me senté a esperar que fueran felices.`,"PRIMER PLANO — Miguel, 85 mm",4],
-["NARRADOR","c206_3",`La proyección mostró el Planeta Tesoro en sus inicios. Era hermoso. Perfecto.`,"PLANO MEDIO — La Paradoja de la Estática, 35 mm",5],
-["NARRADOR","c206_3",`Y estaba totalmente quieto.`,"PLANO MEDIO — La Paradoja de la Estática, 35 mm",3],
-["NARRADOR","c206_3",`Los seres perfectos de Shimaitín no hacían nada. No creaban arte, porque no sufrían. No exploraban, porque ya lo sabían todo. No amaban, porque no tenían miedo a perderse.`,"PLANO MEDIO — La Paradoja de la Estática, 35 mm",11],
-["SHIMAITÍN","c206_3",`Fracasé`,"PLANO MEDIO — La Paradoja de la Estática, 35 mm",3],
-["SHIMAITÍN","c206_3",`Creé un museo de cera. No una civilización.`,"PLANO MEDIO — La Paradoja de la Estática, 35 mm",4],
-["MIGUEL","cara_miguel",`Descubrí la Paradoja del Dios Estéril: Sin la amenaza de la muerte, la vida no tiene motor*.*`,"PRIMER PLANO — Miguel, 85 mm",7],
-["SHIMAITÍN","c206_3",`Mi utopía era, funcionalmente, idéntica a la muerte térmica del universo. Era entropía disfrazada de orden.`,"PLANO MEDIO — La Paradoja de la Estática, 35 mm",7],
-["NARRADOR","c206_3",`Shimaitín miró a Miguel a los ojos.`,"PLANO MEDIO — La Paradoja de la Estática, 35 mm",4],
-["MIGUEL","cara_miguel",`Intenté arreglarlo. Les di retos. Les di acertijos (El Juego).`,"PRIMER PLANO — Miguel, 85 mm",5],
-["SHIMAITÍN","c206_3",`Pero ellos jugaban por obediencia, no por pasión.`,"PLANO MEDIO — La Paradoja de la Estática, 35 mm",4],
-["MIGUEL","cara_miguel",`Me di cuenta de que mi diseño tenía un error fundamental: Faltaba el Caos Biológico.`,"PRIMER PLANO — Miguel, 85 mm",6],
-["SHIMAITÍN","c206_3",`Faltaba la "Humedad". La víscera. El miedo irracional que te hace levantarte a las 4 de la mañana a inventar algo imposible.`,"PLANO MEDIO — La Paradoja de la Estática, 35 mm",8],
-["MIGUEL","cara_miguel",`No podía inyectar biología en Tesoro; el sistema la rechazaba como un virus.`,"PRIMER PLANO — Miguel, 85 mm",6],
-["SHIMAITÍN","c206_4",`Así que tuve que buscar afuera.`,"PLANO MEDIO — La Búsqueda del Híbrido, 35 mm",3],
-["MIGUEL","cara_miguel",`Necesitaba un Agente Externo.`,"PRIMER PLANO — Miguel, 85 mm",3],
-["NARRADOR","c206_4",`El holograma mostró el escáner recorriendo la galaxia de nuevo, hasta detenerse en la Tierra, año 2014.`,"PLANO MEDIO — La Búsqueda del Híbrido, 35 mm",7],
-["SHIMAITÍN","c206_4",`Buscaba una contradicción viviente.`,"PLANO MEDIO — La Búsqueda del Híbrido, 35 mm",3],
-["MIGUEL","cara_miguel",`Alguien que fuera Biológico (nacido del barro, sufriente, mortal) pero que tuviera la mente de un Lógico (obsesionado con el orden, la eficiencia y la eternidad).`,"PRIMER PLANO — Miguel, 85 mm",10],
-["SHIMAITÍN","c206_4",`Te encontré a ti, Miguel Ángel.`,"PLANO MEDIO — La Búsqueda del Híbrido, 35 mm",3],
-["MIGUEL","cara_miguel",`Tú odiabas tu biología (la pobreza, el cansancio), pero la usabas como combustible.`,"PRIMER PLANO — Miguel, 85 mm",6],
-["SHIMAITÍN","c206_4",`Eras el puente.`,"PLANO MEDIO — La Búsqueda del Híbrido, 35 mm",3],
-["MIGUEL","cara_miguel",`Te traje a Tesoro no para que aprendieras de mí.`,"PRIMER PLANO — Miguel, 85 mm",5],
-["SHIMAITÍN","c206_4",`Te traje para que tú inyectaras el "virus de la vida" en mi sistema muerto.`,"PLANO MEDIO — La Búsqueda del Híbrido, 35 mm",6],
-["NARRADOR","c206_4",`Miguel dejó la copa en la mesa. El sonido del cristal fue nítido.`,"PLANO MEDIO — La Búsqueda del Híbrido, 35 mm",6],
-["MIGUEL","cara_miguel",`Fui el cultivo bacteriano que necesitabas para fermentar tu vino.`,"PRIMER PLANO — Miguel, 85 mm",5],
-["SHIMAITÍN","c206_4",`Fuiste el Enzima`,"PLANO MEDIO — La Búsqueda del Híbrido, 35 mm",3],
-["SHIMAITÍN","c206_4",`Sin ti, Tesoro hubiera seguido siendo una estatua hermosa y fría eternamente.`,"PLANO MEDIO — La Búsqueda del Híbrido, 35 mm",5],
-["MIGUEL","cara_miguel",`Tú trajiste el conflicto. Trajiste el deseo de volver. Trajiste el amor por Lisset.`,"PRIMER PLANO — Miguel, 85 mm",6],
-["SHIMAITÍN","c206_4",`Y al hacerlo, me enseñaste que la verdadera Utopía no es un lugar donde nada pasa.`,"PLANO MEDIO — La Búsqueda del Híbrido, 35 mm",7],
-["MIGUEL","cara_miguel",`Es un lugar donde todo puede pasar, pero tenemos las herramientas para manejarlo.`,"PRIMER PLANO — Miguel, 85 mm",6],
-["NARRADOR","c206_5",`La proyección se apagó. Volvieron a la terraza de Penumbra.`,"PLANO MEDIO — El Legado, 35 mm",5],
-["NARRADOR","c206_5",`Abajo, en la ciudadela, se oían risas. Se oía música.`,"PLANO MEDIO — El Legado, 35 mm",5],
-["NARRADOR","c206_5",`Había Kymatis (energía) bailando con Humanos (biología). Había Keplerianos (piedra) debatiendo con Ciborgs (metal).`,"PLANO MEDIO — El Legado, 35 mm",6],
-["NARRADOR","c206_5",`Era un caos hermoso. Era imperfecto. Era real.`,"PLANO MEDIO — El Legado, 35 mm",4],
-["SHIMAITÍN","c206_5",`Mira eso`,"PLANO MEDIO — El Legado, 35 mm",3],
-["SHIMAITÍN","c206_5",`Eso es lo que yo no pude hacer.`,"PLANO MEDIO — El Legado, 35 mm",4],
-["MIGUEL","cara_miguel",`Yo hice los ladrillos. Tú hiciste la casa.`,"PRIMER PLANO — Miguel, 85 mm",4],
-["NARRADOR","c206_5",`Miguel respiró el aire reciclado de la Esfera, oliendo a ozono y a flores sintéticas.`,"PLANO MEDIO — El Legado, 35 mm",6],
-["SHIMAITÍN","c206_5",`Entonces, la lección final es que Dios necesita al Hombre tanto como el Hombre necesita a Dios.`,"PLANO MEDIO — El Legado, 35 mm",7],
-["SHIMAITÍN","c206_5",`Correcto`,"PLANO MEDIO — El Legado, 35 mm",3],
-["SHIMAITÍN","c206_5",`El Creador pone el escenario. Pero son los actores los que hacen la obra.`,"PLANO MEDIO — El Legado, 35 mm",6],
-["MIGUEL","cara_miguel",`Ahora el escenario es tuyo, Miguel.`,"PRIMER PLANO — Miguel, 85 mm",3],
-["SHIMAITÍN","c206_5",`Ya no hay guion. Escribe lo que quieras.`,"PLANO MEDIO — El Legado, 35 mm",4],
-["NARRADOR","c206_5",`Shimaitín desapareció, dejando solo el brillo de las estrellas en la copa de vino.`,"PLANO MEDIO — El Legado, 35 mm",6],
-["NARRADOR","c206_5",`Miguel se quedó solo un momento, asimilando que su sufrimiento, su viaje y su lucha habían servido para corregir el error de un dios.`,"PLANO MEDIO — El Legado, 35 mm",9],
-["NARRADOR","c206_5",`No se sintió utilizado. Se sintió Validado.`,"PLANO MEDIO — El Legado, 35 mm",4],
-["NARRADOR","c206_5",`La puerta de la terraza se abrió. Lisset entró, con el pelo un poco desordenado por el viento artificial.`,"PLANO MEDIO — El Legado, 35 mm",8],
-["MIGUEL","cara_miguel",`Hey, Filósofo. Suri está a punto de dar un discurso y dice que si no bajas, te declara en desacato.`,"PRIMER PLANO — Miguel, 85 mm",8],
-["NARRADOR","c206_5",`Miguel sonrió. Esa era la variable biológica. La interrupción. La vida.`,"PLANO MEDIO — El Legado, 35 mm",5],
-["MIGUEL","cara_miguel",`Vamos`,"PRIMER PLANO — Miguel, 85 mm",3],
-["MIGUEL","cara_miguel",`No hagamos esperar al caos.`,"PRIMER PLANO — Miguel, 85 mm",3],
-["NARRADOR","c206_5",`Análisis del Cierre del Arco:`,"PLANO MEDIO — El Legado, 35 mm",3],
-["NARRADOR","c206_5",`1. Resolución de la Paradoja: Se explica por qué Tesoro se sentía "falso" o "estático" al principio de la historia. No era fallo de escritura, era fallo de diseño de Shimaitín. 2.`,"PLANO MEDIO — El Legado, 35 mm",12],
-["NARRADOR","c206_5",`Validación del Protagonista: Miguel no es solo un elegido por azar; es funcionalmente necesario. Su naturaleza humana (imperfecta, biológica) es su superpoder. 3.`,"PLANO MEDIO — El Legado, 35 mm",9],
-["NARRADOR","c206_5",`Hard Sci-Fi + Filosofía: Usamos el concepto de "Autómata Celular" (Game of Life) y la diferencia entre "Hardware" (Shimaitín) y "Wetware" (Miguel) para explicar la creación.`,"PLANO MEDIO — El Legado, 35 mm",10],
+["NARRADOR","p206_0",`Ubicación: Zona Recreativa de la Estación Esculapio (convertida temporalmente en "La Fonda de Doña Esperanza"). Estado: Caos Cultural de Nivel 5. Objetivo: Integración Social Forzada (o "Aprender a relajarse antes del fin del mundo").`,"PLANO MEDIO — p206·0, 35 mm",12],
+["NARRADOR","p206_0",`Mientras Miguel estaba encerrado en el laboratorio oscuro fusionando su cerebro con una IA y robando estrellas, el resto de la Unión tenía un problema diferente: El Aburrimiento.`,"PLANO MEDIO — p206·0, 35 mm",10],
+["NARRADOR","p206_0",`Y como dice el dicho: "Manos ociosas son el taller del diablo", o en este caso, el taller de Jorge y Emilio.`,"PLANO MEDIO — p206·0, 35 mm",8],
+["NARRADOR","p206_0",`Los primos habían decidido que la Estación Esculapio era muy "estéril". Faltaba vida. Faltaba ruido.`,"PLANO MEDIO — p206·0, 35 mm",6],
+["NARRADOR","p206_0",`Así que, con la complicidad de Esperanza (que pensaba que los alienígenas estaban "muy flacos y tristes"), organizaron el Primer Festival de Integración Inter-Especies.`,"PLANO MEDIO — p206·0, 35 mm",9],
+["NARRADOR","p206_1",`En la cocina industrial de la estación, Esperanza dirigía un ejército de robots culinarios y dos ayudantes Kymati.`,"PLANO MEDIO — La Cocina del Infierno (Versión Esperanza), 35 mm",7],
+["NARRADOR","p206_1",`El problema es que los Kymati (seres pentápodos que comen electricidad) no entendían el concepto de "ingrediente".`,"PLANO MEDIO — La Cocina del Infierno (Versión Esperanza), 35 mm",7],
+["ESPERANZA","cara_oma",`¡No!`,"PRIMER PLANO — Oma, 85 mm",3],
+["ESPERANZA","cara_oma",`¡Esa batería de litio no va en el sancocho!`,"PRIMER PLANO — Oma, 85 mm",4],
+["ESPERANZA","cara_oma",`¡Eso es veneno! ¡Pásame la yuca!`,"PRIMER PLANO — Oma, 85 mm",3],
+["NARRADOR","p206_1",`El Kymati vibró en gris (confusión).`,"PLANO MEDIO — La Cocina del Infierno (Versión Esperanza), 35 mm",3],
+["ESPERANZA","cara_oma",`Señora Madre. La raíz tuberosa "Yuca" tiene baja densidad energética. La batería aporta 4000 kilojulios.`,"PRIMER PLANO — Oma, 85 mm",6],
+["ESPERANZA","cara_oma",`A mí no me hable de julios, hábleme de sabor`,"PRIMER PLANO — Oma, 85 mm",5],
+["ESPERANZA","cara_oma",`Y cuidado con el cilantro, que eso es oro.`,"PRIMER PLANO — Oma, 85 mm",4],
+["NARRADOR","p206_1",`En otra mesa, un Draken (un reptil de dos metros llamado Gorn) estaba intentando pelar papas con sus garras de guerra.`,"PLANO MEDIO — La Cocina del Infierno (Versión Esperanza), 35 mm",8],
+["NARRADOR","p206_1",`Era una tarea delicada. Gorn estaba acostumbrado a destripar enemigos, no a quitarle la cáscara a una papa sabanera.`,"PLANO MEDIO — La Cocina del Infierno (Versión Esperanza), 35 mm",8],
+["NARRADOR","p206_1",`SPLAT.`,"PLANO MEDIO — La Cocina del Infierno (Versión Esperanza), 35 mm",3],
+["NARRADOR","p206_1",`Gorn aplastó la papa, convirtiéndola en puré instantáneo.`,"PLANO MEDIO — La Cocina del Infierno (Versión Esperanza), 35 mm",4],
+["GORN","p206_1",`Esta fruta de tierra es débil`,"PLANO MEDIO — La Cocina del Infierno (Versión Esperanza), 35 mm",3],
+["GORN","p206_1",`No tiene honor. Se rinde demasiado fácil.`,"PLANO MEDIO — La Cocina del Infierno (Versión Esperanza), 35 mm",4],
+["ESPERANZA","cara_oma",`Es que tienes mano de piedra, mijo`,"PRIMER PLANO — Oma, 85 mm",4],
+["ESPERANZA","cara_oma",`Trátala como si fuera un huevo de dragón. Con cariño.`,"PRIMER PLANO — Oma, 85 mm",5],
+["NARRADOR","p206_2",`En la sala de recreación, Jorge y Emilio habían hackeado la pantalla holográfica gigante.`,"PLANO MEDIO — Los Primos y el Torneo de \"FIFA Galáctico\", 35 mm",6],
+["NARRADOR","p206_2",`Habían conectado una consola retro emulada.`,"PLANO MEDIO — Los Primos y el Torneo de \"FIFA Galáctico\", 35 mm",3],
+["NARRADOR","p206_2",`Estaban enseñándole a Kael (el comandante supremo de Kepler) y a Jax (el líder ciborg de Wolf) a jugar fútbol virtual.`,"PLANO MEDIO — Los Primos y el Torneo de \"FIFA Galáctico\", 35 mm",8],
+["EMILIO","cara_lian",`No, no, no`,"PRIMER PLANO — Lian, 85 mm",3],
+["EMILIO","cara_lian",`Jax, no puedes usar tu ojo biónico para calcular la trayectoria del balón. ¡Eso es trampa!`,"PRIMER PLANO — Lian, 85 mm",7],
+["JAX","cara_capataz",`Es eficiencia`,"PRIMER PLANO — Capataz, 85 mm",3],
+["JAX","cara_capataz",`He calculado que si chuto en el píxel 405 a 30 grados, es gol el 100% de las veces.`,"PRIMER PLANO — Capataz, 85 mm",8],
+["EMILIO","cara_lian",`¡Pues deja de hacerlo!`,"PRIMER PLANO — Lian, 85 mm",3],
+["EMILIO","cara_lian",`¡El chiste es fallar a veces!`,"PRIMER PLANO — Lian, 85 mm",3],
+["NARRADOR","p206_2",`Kael, por su parte, tenía un problema físico.`,"PLANO MEDIO — Los Primos y el Torneo de \"FIFA Galáctico\", 35 mm",4],
+["NARRADOR","p206_2",`El control del juego era de plástico estándar.`,"PLANO MEDIO — Los Primos y el Torneo de \"FIFA Galáctico\", 35 mm",4],
+["NARRADOR","p206_2",`Kael venía de un mundo de Gravedad 2G. Sus dedos eran densos como martillos hidráulicos.`,"PLANO MEDIO — Los Primos y el Torneo de \"FIFA Galáctico\", 35 mm",6],
+["NARRADOR","p206_2",`En un momento de emoción (cuando le metieron un gol), Kael apretó el control.`,"PLANO MEDIO — Los Primos y el Torneo de \"FIFA Galáctico\", 35 mm",6],
+["NARRADOR","p206_2",`CRACK.`,"PLANO MEDIO — Los Primos y el Torneo de \"FIFA Galáctico\", 35 mm",3],
+["NARRADOR","p206_2",`El control explotó en mil pedazos de plástico y silicio en su mano.`,"PLANO MEDIO — Los Primos y el Torneo de \"FIFA Galáctico\", 35 mm",6],
+["NARRADOR","p206_2",`Kael miró los restos, avergonzado.`,"PLANO MEDIO — Los Primos y el Torneo de \"FIFA Galáctico\", 35 mm",3],
+["JAX","cara_capataz",`Esta tecnología terrestre es... frágil.`,"PRIMER PLANO — Capataz, 85 mm",3],
+["EMILIO","cara_lian",`Pido disculpas. Pagaré los daños con lingotes de iridio.`,"PRIMER PLANO — Lian, 85 mm",4],
+["JORGE","cara_zarek",`Relájate, Rambo`,"PRIMER PLANO — Zarek, 85 mm",3],
+["JORGE","cara_zarek",`Tenemos una impresora 3D. Imprimo otro en dos minutos. Pero esta vez, trata de no usar tu "Fuerza de Aplastamiento Táctica", ¿vale?`,"PRIMER PLANO — Zarek, 85 mm",8],
+["NARRADOR","p206_3",`En la barra, Arturo estaba con un grupo de mineros de Wolf y un par de Eruditos de Ross.`,"PLANO MEDIO — El Experimento del Aguardiente Sintético, 35 mm",8],
+["NARRADOR","p206_3",`Arturo había sintetizado una bebida usando etanol puro y anís, intentando replicar el "Néctar" de Cundinamarca.`,"PLANO MEDIO — El Experimento del Aguardiente Sintético, 35 mm",7],
+["NARRADOR","p206_3",`Lo llamaba: "Combustible de Cohete Tipo A".`,"PLANO MEDIO — El Experimento del Aguardiente Sintético, 35 mm",4],
+["ARTURO","cara_viejo",`Bueno, muchachos`,"PRIMER PLANO — Viejo, 85 mm",3],
+["ARTURO","cara_viejo",`Esto se toma de un golpe. Nada de olerlo, que se les queman los pelos de la nariz.`,"PRIMER PLANO — Viejo, 85 mm",7],
+["JORGE","cara_zarek",`¡Pa'rriba, pa'bajo, al centro y pa'dentro!`,"PRIMER PLANO — Zarek, 85 mm",3],
+["NARRADOR","p206_3",`Los mineros de Wolf (cuyos hígados eran filtros de carbono sintético) se lo tomaron sin problemas.`,"PLANO MEDIO — El Experimento del Aguardiente Sintético, 35 mm",7],
+["ARTURO","cara_viejo",`Detecto un aumento de temperatura en el núcleo`,"PRIMER PLANO — Viejo, 85 mm",4],
+["ARTURO","cara_viejo",`Agradable.`,"PRIMER PLANO — Viejo, 85 mm",3],
+["NARRADOR","p206_3",`Pero el Erudito de Ross (un ser alto, delgado y muy formal) tomó un sorbo.`,"PLANO MEDIO — El Experimento del Aguardiente Sintético, 35 mm",6],
+["NARRADOR","p206_3",`Sus ojos se abrieron como platos. Su piel pálida se puso roja, luego verde, luego azul.`,"PLANO MEDIO — El Experimento del Aguardiente Sintético, 35 mm",7],
+["NARRADOR","p206_3",`Empezó a hablar muy rápido.`,"PLANO MEDIO — El Experimento del Aguardiente Sintético, 35 mm",3],
+["JORGE","cara_zarek",`La... la... la historia del universo es un círculo... y yo... ¡yo amo a todos ustedes! ¡Son mis mejores amigos!`,"PRIMER PLANO — Zarek, 85 mm",8],
+["NARRADOR","p206_3",`El Erudito abrazó a Arturo y se puso a llorar de felicidad.`,"PLANO MEDIO — El Experimento del Aguardiente Sintético, 35 mm",5],
+["ARTURO","cara_viejo",`Vea pues`,"PRIMER PLANO — Viejo, 85 mm",3],
+["ARTURO","cara_viejo",`Parece que el aguardiente funciona igual en todas las galaxias. Desbloquea el "modo compadre".`,"PRIMER PLANO — Viejo, 85 mm",6],
+["NARRADOR","p206_4",`La noche llegó al punto álgido cuando Jorge puso música.`,"PLANO MEDIO — El Baile: Cumbia vs. Biomecánica, 35 mm",5],
+["NARRADOR","p206_4",`No puso música electrónica sofisticada.`,"PLANO MEDIO — El Baile: Cumbia vs. Biomecánica, 35 mm",3],
+["NARRADOR","p206_4",`Puso "La Pollera Colorá".`,"PLANO MEDIO — El Baile: Cumbia vs. Biomecánica, 35 mm",3],
+["ESPERANZA","cara_oma",`¡A ver, a ver!`,"PRIMER PLANO — Oma, 85 mm",3],
+["ESPERANZA","cara_oma",`¡Todo el mundo a la pista! ¡A bajar el sancocho!`,"PRIMER PLANO — Oma, 85 mm",5],
+["NARRADOR","p206_4",`Los alienígenas miraban aterrados.`,"PLANO MEDIO — El Baile: Cumbia vs. Biomecánica, 35 mm",3],
+["NARRADOR","p206_4",`Para los Draken, los movimientos rítmicos de cadera parecían un ritual de apareamiento o una preparación para la guerra.`,"PLANO MEDIO — El Baile: Cumbia vs. Biomecánica, 35 mm",8],
+["NARRADOR","p206_4",`Para los Kymati, la música era solo ruido matemático desordenado.`,"PLANO MEDIO — El Baile: Cumbia vs. Biomecánica, 35 mm",5],
+["NARRADOR","p206_4",`Esperanza no aceptó un no por respuesta. Agarró a Tharok (el Vocero Draken de 2.10 metros, recién rejuvenecido).`,"PLANO MEDIO — El Baile: Cumbia vs. Biomecánica, 35 mm",7],
+["ARTURO","cara_viejo",`Venga, mi viejo. Usted tiene piernas nuevas. ¡Úselas!`,"PRIMER PLANO — Viejo, 85 mm",4],
+["NARRADOR","p206_4",`Tharok, un guerrero que había matado bestias con sus propias manos, estaba paralizado de terror ante la pequeña mujer humana.`,"PLANO MEDIO — El Baile: Cumbia vs. Biomecánica, 35 mm",8],
+["ESPERANZA","cara_oma",`Señora Madre... mis caderas no rotan en ese eje. Mi anatomía es dígitigrada.`,"PRIMER PLANO — Oma, 85 mm",6],
+["ESPERANZA","cara_oma",`¡Excusas!`,"PRIMER PLANO — Oma, 85 mm",3],
+["ESPERANZA","cara_oma",`¡Mueve la cola al ritmo! ¡Un, dos, un, dos!`,"PRIMER PLANO — Oma, 85 mm",4],
+["NARRADOR","p206_4",`Fue un espectáculo dantesco y maravilloso.`,"PLANO MEDIO — El Baile: Cumbia vs. Biomecánica, 35 mm",3],
+["NARRADOR","p206_4",`Tharok intentaba seguir el ritmo, golpeando el suelo con sus garras, haciendo temblar la pista.`,"PLANO MEDIO — El Baile: Cumbia vs. Biomecánica, 35 mm",6],
+["NARRADOR","p206_4",`Jorge y Emilio bailaban con las Gemelas (que analizaban la física del baile y trataban de optimizarla, bailando como robots perfectos).`,"PLANO MEDIO — El Baile: Cumbia vs. Biomecánica, 35 mm",8],
+["NARRADOR","p206_4",`Arturo le enseñaba a un Kymati a dar vueltas (lo cual era fácil, porque el Kymati no tenía pies, solo giraba sobre sí mismo como un trompo).`,"PLANO MEDIO — El Baile: Cumbia vs. Biomecánica, 35 mm",10],
+["NARRADOR","p206_4",`Kael, sentado en una esquina con los brazos cruzados, miraba todo con su seriedad habitual.`,"PLANO MEDIO — El Baile: Cumbia vs. Biomecánica, 35 mm",6],
+["ARTURO","cara_viejo",`Esto es un caos táctico`,"PRIMER PLANO — Viejo, 85 mm",3],
+["NARRADOR","p206_4",`Una Draken hembra (más alta y fuerte que Tharok) se acercó a Kael.`,"PLANO MEDIO — El Baile: Cumbia vs. Biomecánica, 35 mm",6],
+["ESPERANZA","cara_oma",`Pequeño hombre de piedra`,"PRIMER PLANO — Oma, 85 mm",3],
+["ESPERANZA","cara_oma",`¿Tienes miedo de la danza?`,"PRIMER PLANO — Oma, 85 mm",3],
+["NARRADOR","p206_4",`Kael levantó una ceja. Su orgullo Kepleriano fue tocado.`,"PLANO MEDIO — El Baile: Cumbia vs. Biomecánica, 35 mm",4],
+["ARTURO","cara_viejo",`Los Keplerianos no tenemos miedo. Tenemos dignidad.`,"PRIMER PLANO — Viejo, 85 mm",4],
+["ESPERANZA","cara_oma",`La dignidad es aburrida`,"PRIMER PLANO — Oma, 85 mm",3],
+["ESPERANZA","cara_oma",`Demuestra tu resistencia en la pista.`,"PRIMER PLANO — Oma, 85 mm",3],
+["NARRADOR","p206_4",`Kael se levantó, se quitó la armadura ceremonial superior (quedando en una camiseta ajustada que mostraba músculos densos como acero) y entró a la pista.`,"PLANO MEDIO — El Baile: Cumbia vs. Biomecánica, 35 mm",9],
+["NARRADOR","p206_4",`No bailaba cumbia. Bailaba algo parecido a una marcha militar funky.`,"PLANO MEDIO — El Baile: Cumbia vs. Biomecánica, 35 mm",5],
+["NARRADOR","p206_4",`Pero le puso ganas.`,"PLANO MEDIO — El Baile: Cumbia vs. Biomecánica, 35 mm",3],
+["NARRADOR","p206_5",`En un balcón superior, oculto en las sombras, Miguel observaba.`,"PLANO MEDIO — La Mirada del Dios Triste, 35 mm",5],
+["NARRADOR","p206_5",`Su cuerpo de 115 años, recién operado, con la IA Cero zumbando en su cabeza, no sentía la música.`,"PLANO MEDIO — La Mirada del Dios Triste, 35 mm",8],
+["NARRADOR","p206_5",`Analizaba los patrones de movimiento. Calculaba la ingesta calórica del sancocho. Predecía quién se emborracharía primero.`,"PLANO MEDIO — La Mirada del Dios Triste, 35 mm",7],
+["NARRADOR","p206_5",`Pero, por un segundo, Cero se calló.`,"PLANO MEDIO — La Mirada del Dios Triste, 35 mm",4],
+["NARRADOR","p206_5",`Y Miguel vio a sus padres reír.`,"PLANO MEDIO — La Mirada del Dios Triste, 35 mm",4],
+["NARRADOR","p206_5",`Vio a sus primos siendo idiotas felices.`,"PLANO MEDIO — La Mirada del Dios Triste, 35 mm",4],
+["NARRADOR","p206_5",`Vio a cinco especies que hace un mes se querían matar, compartiendo comida y vergüenza ajena.`,"PLANO MEDIO — La Mirada del Dios Triste, 35 mm",7],
+["MIGUEL","cara_miguel",`Esto es`,"PRIMER PLANO — Miguel, 85 mm",3],
+["MIGUEL","cara_miguel",`Esto es lo que estoy protegiendo.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["ESPERANZA","cara_oma",`Esta estupidez hermosa.`,"PRIMER PLANO — Oma, 85 mm",3],
+["MIGUEL","cara_miguel",`Ellos viven en el "Ahora". Yo vivo en el "Ayer" y en el "Mañana".`,"PRIMER PLANO — Miguel, 85 mm",6],
+["ESPERANZA","cara_oma",`Yo soy el muro que separa su felicidad de la entropía.`,"PRIMER PLANO — Oma, 85 mm",5],
+["CERO","p206_5",`DETECTO AUMENTO DE SEROTONINA EN EL OBSERVADOR EXTERNO`,"PLANO MEDIO — La Mirada del Dios Triste, 35 mm",4],
+["MIGUEL","cara_miguel",`Cállate, Cero`,"PRIMER PLANO — Miguel, 85 mm",3],
+["MIGUEL","cara_miguel",`Déjame ver bailar a mi mamá.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["NARRADOR","p206_5",`Abajo, en la pista, Arturo alzó su vaso hacia el balcón oscuro, como si supiera que su hijo estaba ahí.`,"PLANO MEDIO — La Mirada del Dios Triste, 35 mm",8],
+["ARTURO","cara_viejo",`¡Salud, Genio!`,"PRIMER PLANO — Viejo, 85 mm",3],
+["ARTURO","cara_viejo",`¡Te estás perdiendo la mejor parte!`,"PRIMER PLANO — Viejo, 85 mm",3],
+["NARRADOR","p206_5",`Miguel sonrió levemente, una sonrisa triste y vieja.`,"PLANO MEDIO — La Mirada del Dios Triste, 35 mm",4],
+["NARRADOR","p206_5",`Se dio la vuelta y regresó a la oscuridad del laboratorio.`,"PLANO MEDIO — La Mirada del Dios Triste, 35 mm",5],
+["NARRADOR","p206_5",`La fiesta era para los vivos.`,"PLANO MEDIO — La Mirada del Dios Triste, 35 mm",3],
+["NARRADOR","p206_5",`Él tenía un trabajo que hacer con los muertos.`,"PLANO MEDIO — La Mirada del Dios Triste, 35 mm",4],
+["NARRADOR","p206_5",`Análisis del Capítulo:`,"PLANO MEDIO — La Mirada del Dios Triste, 35 mm",3],
+["NARRADOR","p206_5",`Este capítulo cumple la función de descompresión. Humaniza a los alienígenas (Gorn pelando papas, el Erudito borracho) y refuerza los lazos familiares.`,"PLANO MEDIO — La Mirada del Dios Triste, 35 mm",8],
+["NARRADOR","p206_5",`Sobre todo, establece el contraste: Mientras abajo hay luz, calor y ruido humano, arriba Miguel está cada vez más solo, frío y mecánico. Esto hace que su sacrificio futuro sea más potente.`,"PLANO MEDIO — La Mirada del Dios Triste, 35 mm",12],
+["NARRADOR","p206_5",`Siguiente Paso:`,"PLANO MEDIO — La Mirada del Dios Triste, 35 mm",3],
+["NARRADOR","p206_5",`Se acabó la fiesta.`,"PLANO MEDIO — La Mirada del Dios Triste, 35 mm",3],
+["NARRADOR","p206_5",`La resaca será cósmica.`,"PLANO MEDIO — La Mirada del Dios Triste, 35 mm",3],
+["NARRADOR","p206_5",`Miguel se pone el traje de carne adolescente.`,"PLANO MEDIO — La Mirada del Dios Triste, 35 mm",4],
+["NARRADOR","p206_5",`La cápsula está cargada con neutronio.`,"PLANO MEDIO — La Mirada del Dios Triste, 35 mm",3],
+["NARRADOR","p206_5",`Es hora de viajar a 2014.`,"PLANO MEDIO — La Mirada del Dios Triste, 35 mm",3],
 ["NARRADOR","negro",`Continuará...`,"PLANO GENERAL — fundido a negro, 24 mm",3]
 ];
 
@@ -914,13 +931,18 @@ function notaFig(lines,bg){
 }
 
 const ART = {
-"c206_0": baseTorreNoche() + cap("c206·0","#9fd8ff"),
+"p206_0": baseTorreNoche() + cap("p206·0","#9fd8ff"),
+"p206_1": baseTorreNoche() + cap("La Cocina del Infierno (Versión Esperanza)","#9fd8ff"),
+"cara_oma": caraOma(),
+"p206_2": baseTorreNoche() + cap("Los Primos y el Torneo de 'FIFA Galáctico'","#9fd8ff"),
+"cara_lian": caraLian(),
+"cara_capataz": caraCapataz(),
+"cara_zarek": caraZarek(),
+"p206_3": baseTorreNoche() + cap("El Experimento del Aguardiente Sintético","#9fd8ff"),
+"cara_viejo": caraViejo(),
+"p206_4": baseTorreNoche() + cap("El Baile: Cumbia vs. Biomecánica","#9fd8ff"),
+"p206_5": baseTorreNoche() + cap("La Mirada del Dios Triste","#9fd8ff"),
 "cara_miguel": caraMiguel(false),
-"c206_1": baseTorreNoche() + cap("El Microscopio de Causalidad","#9fd8ff"),
-"c206_2": baseTorreNoche() + cap("La Intervención del Jardinero","#9fd8ff"),
-"c206_3": baseTorreNoche() + cap("La Paradoja de la Estática","#9fd8ff"),
-"c206_4": baseTorreNoche() + cap("La Búsqueda del Híbrido","#9fd8ff"),
-"c206_5": baseTorreNoche() + cap("El Legado","#9fd8ff"),
 "negro": '<rect width="800" height="450" fill="#000"/><text x="400" y="240" font-size="46" text-anchor="middle" fill="#8fa8bb" letter-spacing="6">CONTINUARÁ...</text>'
 };
 
@@ -983,7 +1005,7 @@ function render(){
   const p = planes[idx];
   const [quien, vin, dialogo, plano, dur] = p;
 
-  artG.innerHTML = ART[vin] || ART["c206_0"];
+  artG.innerHTML = ART[vin] || ART["p206_0"];
 
   shotChip.textContent = "PLANO " + String(idx + 1).padStart(2, "0") + " · " + vin;
   whoChip.textContent = quien;
@@ -1129,7 +1151,7 @@ lanzarPlano();
 /* ============================================================
    LISTA DE VERIFICACIÓN DE CONSISTENCIA — NO CAMBIAR NUNCA
 
-   CANON — texto íntegro del Drive original (20_f7eb9bd0.txt); sin resumir.
+   CANON — texto íntegro del Drive original (/home/claude/drive_old/118.txt); sin resumir.
    ============================================================ */
 </script>
 </body>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>La Unión de los destinos — Cap. CXCV: La Cantera Planetaria y la Minería de Sangre Estelar</title>
+<title>La Unión de los destinos — Cap. CXCV: El Silencio del Maestro y el Regreso a Tesoro</title>
 <style>
   *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
   html,body{margin:0;padding:0;background:#070a0d;color:#e8eef4;
@@ -94,7 +94,7 @@
 
   <header>
     <h1>La Unión de los destinos</h1>
-    <div class="sub">CAP. CXCV · LA CANTERA PLANETARIA Y LA MINERÍA DE SANGRE ESTELAR · ANIMATIC</div>
+    <div class="sub">CAP. CXCV · EL SILENCIO DEL MAESTRO Y EL REGRESO A TESORO · ANIMATIC</div>
   </header>
 
   <div class="stage" id="stage">
@@ -146,7 +146,7 @@
 
   <section class="biblia">
     <h2>Biblia de personajes</h2>
-    <div class="card shim"><h3>FUENTE ORIGINAL</h3><p>Ubicación: Sistema Trappist-1 (Penumbra). Tiempo: 10 Años después del "Salto Fallido". Proyecto: Esfera de Dyson (Fase 2: Enjambre de Espejos). Recurso Crítico: Masa Planetaria y Plasma Solar.</p></div>
+    <div class="card shim"><h3>FUENTE ORIGINAL</h3><p>Ubicación: Hangar Privado "Prometeo", Nivel Cero de la Ciudadela. Evento: La Partida de Shimaitín. Nave: La Prometeo (Clase Explorador Experimental de Baltalaw).</p></div>
   </section>
 
 </div>
@@ -154,143 +154,95 @@
 <script>
 /* ============================================================
    LA UNIÓN DE LOS DESTINOS — CAP. CXCV
-   "La Cantera Planetaria y la Minería de Sangre Estelar"
+   "El Silencio del Maestro y el Regreso a Tesoro"
    ARREGLO EDITABLE DE PLANOS:
    [quién habla, viñeta, diálogo exacto, tipo de plano/cámara, duración s]
    ============================================================ */
 const planes = [
-["NARRADOR","c195_0",`Ubicación: Sistema Trappist-1 (Penumbra). Tiempo: 10 Años después del "Salto Fallido". Proyecto: Esfera de Dyson (Fase 2: Enjambre de Espejos). Recurso Crítico: Masa Planetaria y Plasma Solar.`,"PLANO MEDIO — c195·0, 35 mm",10],
-["NARRADOR","c195_0",`Habían pasado diez años terrestres.`,"PLANO MEDIO — c195·0, 35 mm",3],
-["NARRADOR","c195_0",`Si un viajero hubiera llegado al sistema Trappist-1 hoy, no lo habría reconocido.`,"PLANO MEDIO — c195·0, 35 mm",6],
-["NARRADOR","c195_0",`La estrella enana roja ya no era un punto libre en el espacio.`,"PLANO MEDIO — c195·0, 35 mm",6],
-["NARRADOR","c195_0",`Estaba rodeada por una "Nube de Mosquitos" brillante. Billones de satélites, espejos hexagonales y estaciones de recolección orbitaban en formación precisa, creando un anillo denso que cubría el 40% de la luz de la estrella.`,"PLANO MEDIO — c195·0, 35 mm",13],
-["NARRADOR","c195_0",`En la Estación de Mando "El Arquitecto", suspendida sobre el polo norte del sol, Miguel Ángel observaba la obra.`,"PLANO MEDIO — c195·0, 35 mm",8],
-["NARRADOR","c195_0",`Su apariencia había cambiado poco físicamente (la inmortalidad biológica funcionaba), pero su aura era distinta.`,"PLANO MEDIO — c195·0, 35 mm",6],
-["NARRADOR","c195_0",`Ya no caminaba. Levitaba unos centímetros sobre el suelo usando botas de gravedad inversa.`,"PLANO MEDIO — c195·0, 35 mm",6],
-["NARRADOR","c195_0",`Estaba conectado permanentemente a la red de la Esfera. Sus ojos violetas rara vez parpadeaban.`,"PLANO MEDIO — c195·0, 35 mm",6],
-["NARRADOR","c195_0",`A su lado, Jax (el líder de los ingenieros ciborg de Wolf 1061) presentaba el informe de "presupuesto".`,"PLANO MEDIO — c195·0, 35 mm",7],
-["JAX","cara_capataz",`Informe de Demolición, Arquitecto`,"PRIMER PLANO — Capataz, 85 mm",3],
-["JAX","cara_capataz",`El planeta Trappist-1h ha sido procesado al 85%.`,"PRIMER PLANO — Capataz, 85 mm",4],
-["NARRADOR","c195_0",`Miguel asintió, mirando la pantalla holográfica.`,"PLANO MEDIO — c195·0, 35 mm",3],
-["NARRADOR","c195_0",`Donde antes había un planeta de hielo en el borde del sistema, ahora solo quedaba un núcleo rocoso rodeado de naves mineras gigantescas.`,"PLANO MEDIO — c195·0, 35 mm",9],
-["NARRADOR","c195_0",`Habían desmantelado un mundo entero.`,"PLANO MEDIO — c195·0, 35 mm",3],
-["NARRADOR","c195_0",`Lo habían roto en pedazos, fundido y convertido en paneles para la Esfera.`,"PLANO MEDIO — c195·0, 35 mm",6],
-["MIGUEL","cara_miguel",`Excelente`,"PRIMER PLANO — Miguel, 85 mm",3],
-["MIGUEL","cara_miguel",`Necesitamos más hierro.`,"PRIMER PLANO — Miguel, 85 mm",3],
-["JAX","cara_capataz",`Autorizo el inicio de la Fase de Trituración de Trappist-1g.`,"PRIMER PLANO — Capataz, 85 mm",5],
-["MIGUEL","cara_miguel",`No tiene atmósfera respirable ni biosfera compleja. Es solo masa inútil esperando propósito. Conviértanlo en vigas de soporte.`,"PRIMER PLANO — Miguel, 85 mm",7],
-["XYLAR","cara_capataz",`Pero, Arquitecto`,"PRIMER PLANO — Capataz, 85 mm",3],
-["XYLAR","cara_capataz",`Tenemos un déficit de Hidrógeno.`,"PRIMER PLANO — Capataz, 85 mm",3],
-["MIGUEL","cara_miguel",`Los paneles necesitan combustible de fusión para mantener su órbita geoestacionaria.`,"PRIMER PLANO — Miguel, 85 mm",5],
-["XYLAR","cara_capataz",`Desmantelar planetas nos da metal, pero no nos da gas suficiente.`,"PRIMER PLANO — Capataz, 85 mm",5],
-["NARRADOR","c195_1",`Miguel giró su silla gravitatoria hacia el ventanal blindado que daba directamente al Polo Norte de la estrella.`,"PLANO MEDIO — El Levantamiento Estelar (Star Lifting), 35 mm",7],
-["MIGUEL","cara_miguel",`No buscaremos gas en los gigantes gaseosos, Xylar. Es ineficiente viajar tan lejos.`,"PRIMER PLANO — Miguel, 85 mm",6],
-["XYLAR","cara_capataz",`Tenemos el tanque de gasolina más grande del sector justo debajo de nuestros pies.`,"PRIMER PLANO — Capataz, 85 mm",6],
-["NARRADOR","c195_1",`Miguel activó la consola de Ingeniería Estelar.`,"PLANO MEDIO — El Levantamiento Estelar (Star Lifting), 35 mm",4],
-["MIGUEL","cara_miguel",`Cero. Inicia el Protocolo de Levantamiento Estelar (Star Lifting).`,"PRIMER PLANO — Miguel, 85 mm",4],
-["NARRADOR","c195_1",`En el espacio, una estructura colosal en forma de anillo descendió sobre el polo de la estrella.`,"PLANO MEDIO — El Levantamiento Estelar (Star Lifting), 35 mm",7],
-["NARRADOR","c195_1",`Era un Generador de Campo Magnético Toroidal.`,"PLANO MEDIO — El Levantamiento Estelar (Star Lifting), 35 mm",4],
-["NARRADOR","c195_1",`Al encenderse, generó un campo magnético tan potente que "estranguló" la atmósfera solar.`,"PLANO MEDIO — El Levantamiento Estelar (Star Lifting), 35 mm",6],
-["NARRADOR","c195_1",`La estrella reaccionó.`,"PLANO MEDIO — El Levantamiento Estelar (Star Lifting), 35 mm",3],
-["NARRADOR","c195_1",`Un chorro de plasma (Hidrógeno y Helio ionizado) salió disparado hacia arriba, canalizado por el campo magnético, directo a los recolectores de la Unión.`,"PLANO MEDIO — El Levantamiento Estelar (Star Lifting), 35 mm",9],
-["ARTURO","cara_viejo",`Estamos... ¿ordeñando al sol?`,"PRIMER PLANO — Viejo, 85 mm",3],
-["MIGUEL","cara_miguel",`Estamos minando su atmósfera, padre`,"PRIMER PLANO — Miguel, 85 mm",3],
-["MIGUEL","cara_miguel",`Al quitarle masa a la estrella, reducimos su presión interna.`,"PRIMER PLANO — Miguel, 85 mm",5],
-["ARTURO","cara_viejo",`Hacemos que queme su combustible más despacio.`,"PRIMER PLANO — Viejo, 85 mm",4],
-["MIGUEL","cara_miguel",`Extendemos su vida útil en mil millones de años, y a cambio, nos da el hidrógeno puro que necesitamos.`,"PRIMER PLANO — Miguel, 85 mm",8],
-["ARTURO","cara_viejo",`Es una simbiosis forzada.`,"PRIMER PLANO — Viejo, 85 mm",3],
-["NARRADOR","c195_2",`Xylar miraba los números en su tableta con horror y fascinación.`,"PLANO MEDIO — El Presupuesto de los Dioses, 35 mm",5],
-["MIGUEL","cara_miguel",`La escala de esto... es obscena.`,"PRIMER PLANO — Miguel, 85 mm",3],
-["ARTURO","cara_viejo",`Señor Miguel, para construir el Segmento 4 del Anillo Ecuatorial, hemos gastado:`,"PRIMER PLANO — Viejo, 85 mm",5],
-["NARRADOR","c195_2",`* La masa de dos lunas.`,"PLANO MEDIO — El Presupuesto de los Dioses, 35 mm",3],
-["NARRADOR","c195_2",`* 400 billones de toneladas de Silicio.`,"PLANO MEDIO — El Presupuesto de los Dioses, 35 mm",3],
-["NARRADOR","c195_2",`* Toda la producción de Unbihexio de la última década.`,"PLANO MEDIO — El Presupuesto de los Dioses, 35 mm",4],
-["MIGUEL","cara_miguel",`Si convirtiéramos esto a créditos galácticos... no habría suficientes ceros en la economía para pagarlo. Estamos en quiebra técnica.`,"PRIMER PLANO — Miguel, 85 mm",8],
-["NARRADOR","c195_2",`Miguel lo miró con desdén.`,"PLANO MEDIO — El Presupuesto de los Dioses, 35 mm",3],
-["ARTURO","cara_viejo",`El dinero es una ficción de Civilizaciones Tipo 0, Xylar.`,"PRIMER PLANO — Viejo, 85 mm",5],
-["MIGUEL","cara_miguel",`El dinero es un vale por energía que no tienes.`,"PRIMER PLANO — Miguel, 85 mm",5],
-["ARTURO","cara_viejo",`Nosotros tenemos la energía.`,"PRIMER PLANO — Viejo, 85 mm",3],
-["MIGUEL","cara_miguel",`Mira el medidor.`,"PRIMER PLANO — Miguel, 85 mm",3],
-["NARRADOR","c195_2",`Miguel señaló la pantalla principal.`,"PLANO MEDIO — El Presupuesto de los Dioses, 35 mm",3],
-["NARRADOR","c195_2",`PRODUCCIÓN ENERGÉTICA ACTUAL DE LA ESFERA: 3.81026 Watts.`,"PLANO MEDIO — El Presupuesto de los Dioses, 35 mm",4],
-["NARRADOR","c195_2",`CAPTURA: 40% Total.`,"PLANO MEDIO — El Presupuesto de los Dioses, 35 mm",3],
-["MIGUEL","cara_miguel",`Somos los seres más ricos de la historia`,"PRIMER PLANO — Miguel, 85 mm",4],
-["MIGUEL","cara_miguel",`Tenemos moneda fuerte: Fotones y Plasma.`,"PRIMER PLANO — Miguel, 85 mm",3],
-["ARTURO","cara_viejo",`Con esa energía, ya no necesito "comprar" cosas.`,"PRIMER PLANO — Viejo, 85 mm",4],
-["MIGUEL","cara_miguel",`Puedo transmutar plomo en oro si quiero.`,"PRIMER PLANO — Miguel, 85 mm",4],
-["ARTURO","cara_viejo",`Puedo imprimir comida para mil millones de seres.`,"PRIMER PLANO — Viejo, 85 mm",4],
-["MIGUEL","cara_miguel",`El presupuesto es infinito, siempre y cuando la estrella brille.`,"PRIMER PLANO — Miguel, 85 mm",5],
-["NARRADOR","c195_3",`La estructura no era una cáscara sólida (eso sería físicamente imposible, la tensión la rompería).`,"PLANO MEDIO — La Mega-Estructura: El Enjambre, 35 mm",6],
-["NARRADOR","c195_3",`Era un Enjambre de Dyson.`,"PLANO MEDIO — La Mega-Estructura: El Enjambre, 35 mm",3],
-["NARRADOR","c195_3",`Millones de satélites independientes, cada uno del tamaño de una ciudad, flotando en capas superpuestas.`,"PLANO MEDIO — La Mega-Estructura: El Enjambre, 35 mm",6],
-["NARRADOR","c195_3",`Estaban conectados por haces de luz láser que transferían la energía de uno a otro, creando una red que parecía una tela de araña hecha de luz.`,"PLANO MEDIO — La Mega-Estructura: El Enjambre, 35 mm",10],
-["LYRA","cara_suri",`Es hermosa`,"PRIMER PLANO — Suri, 85 mm",3],
-["LYRA","cara_suri",`Es una catedral matemática.`,"PRIMER PLANO — Suri, 85 mm",3],
-["MIGUEL","cara_miguel",`Es un arma`,"PRIMER PLANO — Miguel, 85 mm",3],
-["MIGUEL","cara_miguel",`Y es una llave.`,"PRIMER PLANO — Miguel, 85 mm",3],
-["LYRA","cara_suri",`Cada panel no solo recoge luz. También es un emisor.`,"PRIMER PLANO — Suri, 85 mm",5],
-["MIGUEL","cara_miguel",`Cuando el enjambre esté al 100%, podré enfocar toda la energía de la estrella en un solo punto.`,"PRIMER PLANO — Miguel, 85 mm",7],
-["LYRA","cara_suri",`Un láser del tamaño de un sistema solar.`,"PRIMER PLANO — Suri, 85 mm",4],
-["MIGUEL","cara_miguel",`Con eso, no solo podré viajar al pasado. Podré taladrar la realidad hasta llegar al sótano de Baltalaw si me molestan.`,"PRIMER PLANO — Miguel, 85 mm",8],
-["NARRADOR","c195_4",`De repente, una alarma suave sonó en el implante de Miguel.`,"PLANO MEDIO — El Costo Humano (La Vejez de Lisset), 35 mm",5],
-["NARRADOR","c195_4",`No era una alarma técnica. Era una alarma de calendario.`,"PLANO MEDIO — El Costo Humano (La Vejez de Lisset), 35 mm",5],
-["NARRADOR","c195_4",`FECHA TERRESTRE (LÍNEA ALTERADA): 2024.`,"PLANO MEDIO — El Costo Humano (La Vejez de Lisset), 35 mm",3],
-["NARRADOR","c195_4",`Lisset tenía ahora 24 años en la Tierra.`,"PLANO MEDIO — El Costo Humano (La Vejez de Lisset), 35 mm",4],
-["NARRADOR","c195_4",`Miguel cerró los ojos y se desconectó momentáneamente de la red de la Esfera.`,"PLANO MEDIO — El Costo Humano (La Vejez de Lisset), 35 mm",6],
-["NARRADOR","c195_4",`Sintió el peso de los 10 años que habían pasado para él.`,"PLANO MEDIO — El Costo Humano (La Vejez de Lisset), 35 mm",5],
-["NARRADOR","c195_4",`Para él, había sido trabajo constante.`,"PLANO MEDIO — El Costo Humano (La Vejez de Lisset), 35 mm",3],
-["NARRADOR","c195_4",`Para ella... había sido una década de soledad y estudio, perseguida por sombras.`,"PLANO MEDIO — El Costo Humano (La Vejez de Lisset), 35 mm",6],
-["MIGUEL","cara_miguel",`Cero`,"PRIMER PLANO — Miguel, 85 mm",3],
-["MIGUEL","cara_miguel",`Estado de la Variable.`,"PRIMER PLANO — Miguel, 85 mm",3],
-["CERO","cero_ia",`OBJETIVO: LISSET N. UBICACIÓN: BOGOTÁ. ESTADO: ACTIVA.`,"PLANO MEDIO — cero·ia, 35 mm",4],
-["CERO","cero_ia",`HA PUBLICADO SU TERCER PAPER SOBRE "RESONANCIA TEMPORAL". LA COMUNIDAD CIENTÍFICA LA RIDICULIZA, PERO ELLA PERSISTE.`,"PLANO MEDIO — cero·ia, 35 mm",7],
-["CERO","cero_ia",`ALERTA: SEÑALES DE VIGILANCIA EN SU ENTORNO. AGENTES NO IDENTIFICADOS (PROBABLEMENTE AUDITORES LOCALES).`,"PLANO MEDIO — cero·ia, 35 mm",6],
-["NARRADOR","c195_4",`Miguel apretó el puño. El metal de la consola crujió bajo su fuerza.`,"PLANO MEDIO — El Costo Humano (La Vejez de Lisset), 35 mm",6],
-["CERO","c195_4",`Diez años...`,"PLANO MEDIO — El Costo Humano (La Vejez de Lisset), 35 mm",3],
-["CERO","c195_4",`La dejé sola diez años.`,"PLANO MEDIO — El Costo Humano (La Vejez de Lisset), 35 mm",3],
-["CERO","c195_4",`Xylar, ¿cuánto falta para completar la Fase de Enfoque?`,"PLANO MEDIO — El Costo Humano (La Vejez de Lisset), 35 mm",4],
-["CERO","c195_4",`Al ritmo actual de minería... cinco años más, Arquitecto.`,"PLANO MEDIO — El Costo Humano (La Vejez de Lisset), 35 mm",4],
-["MIGUEL","cara_miguel",`Demasiado tiempo`,"PRIMER PLANO — Miguel, 85 mm",3],
-["MIGUEL","cara_miguel",`En cinco años, los Auditores la encontrarán. O se cansará de esperar. O se casará con algún idiota.`,"PRIMER PLANO — Miguel, 85 mm",7],
-["NARRADOR","c195_4",`Miguel se levantó y su capa de Space-dark ondeó.`,"PLANO MEDIO — El Costo Humano (La Vejez de Lisset), 35 mm",4],
-["CERO","c195_4",`Aumenten la producción.`,"PLANO MEDIO — El Costo Humano (La Vejez de Lisset), 35 mm",3],
-["MIGUEL","cara_miguel",`Protocolo Caníbal: Dejen de minar asteroides.`,"PRIMER PLANO — Miguel, 85 mm",3],
-["CERO","c195_4",`Empiecen a desmantelar las naves viejas de la flota.`,"PLANO MEDIO — El Costo Humano (La Vejez de Lisset), 35 mm",4],
-["MIGUEL","cara_miguel",`Desmantelen la Estación Esculapio si hace falta. Viviremos en las naves.`,"PRIMER PLANO — Miguel, 85 mm",5],
-["CERO","c195_4",`Necesito esa energía AHORA.`,"PLANO MEDIO — El Costo Humano (La Vejez de Lisset), 35 mm",3],
-["ARTURO","cara_viejo",`¡Es una locura!`,"PRIMER PLANO — Viejo, 85 mm",3],
-["ARTURO","cara_viejo",`¡Vas a desarmar nuestra casa para terminar tu máquina!`,"PRIMER PLANO — Viejo, 85 mm",4],
-["MIGUEL","cara_miguel",`Nuestra casa no es de metal, padre`,"PRIMER PLANO — Miguel, 85 mm",4],
-["MIGUEL","cara_miguel",`Nuestra casa es el Tiempo. Y se nos está acabando.`,"PRIMER PLANO — Miguel, 85 mm",5],
-["NARRADOR","c195_5",`Justo entonces, los sensores de largo alcance del Enjambre (que ahora funcionaban como un radiotelescopio del tamaño de una órbita) captaron algo.`,"PLANO MEDIO — La Señal de Respuesta, 35 mm",8],
-["NARRADOR","c195_5",`No era ruido estelar.`,"PLANO MEDIO — La Señal de Respuesta, 35 mm",3],
-["NARRADOR","c195_5",`Era una transmisión de radio. Muy débil. Muy primitiva.`,"PLANO MEDIO — La Señal de Respuesta, 35 mm",4],
-["NARRADOR","c195_5",`Venía del Sistema Solar. De la Tierra.`,"PLANO MEDIO — La Señal de Respuesta, 35 mm",4],
-["NARRADOR","c195_5",`Frecuencia: 1420 MHz (Línea de Hidrógeno).`,"PLANO MEDIO — La Señal de Respuesta, 35 mm",3],
-["NARRADOR","c195_5",`El audio se filtró por los altavoces. Era estática, y luego, una voz.`,"PLANO MEDIO — La Señal de Respuesta, 35 mm",6],
-["NARRADOR","c195_5",`Una voz de mujer, joven pero firme.`,"PLANO MEDIO — La Señal de Respuesta, 35 mm",4],
-["NARRADOR","c195_5",`...Aquí Estación Experimental Zipa. Transmitiendo en banda abierta hacia el Sector Trappist. Si alguien escucha... si TÚ escuchas... la ecuación de la página 4 está incompleta. El término de entropía... es negativo. Lo corregí.`,"PLANO MEDIO — La Señal de Respuesta, 35 mm",12],
-["NARRADOR","c195_5",`Te estoy esperando, Viajero. No tardes.`,"PLANO MEDIO — La Señal de Respuesta, 35 mm",3],
-["NARRADOR","c195_5",`Era Lisset.`,"PLANO MEDIO — La Señal de Respuesta, 35 mm",3],
-["NARRADOR","c195_5",`Había construido su propio radiotelescopio casero. Había apuntado a la estrella que Miguel le mencionó una vez.`,"PLANO MEDIO — La Señal de Respuesta, 35 mm",7],
-["NARRADOR","c195_5",`Y le estaba corrigiendo la tarea a través de años luz de distancia.`,"PLANO MEDIO — La Señal de Respuesta, 35 mm",6],
-["NARRADOR","c195_5",`Miguel sonrió. Una sonrisa real, humana, que rompió su máscara de tecnócrata.`,"PLANO MEDIO — La Señal de Respuesta, 35 mm",5],
-["ARTURO","cara_viejo",`Es negativa...`,"PRIMER PLANO — Viejo, 85 mm",3],
-["ARTURO","cara_viejo",`Claro. La entropía negativa. Neguentropía.`,"PRIMER PLANO — Viejo, 85 mm",3],
-["MIGUEL","cara_miguel",`Ella resolvió el problema de la estabilización que me faltaba.`,"PRIMER PLANO — Miguel, 85 mm",5],
-["ARTURO","cara_viejo",`Ella tiene la pieza final del motor.`,"PRIMER PLANO — Viejo, 85 mm",4],
-["NARRADOR","c195_5",`Miguel se volvió hacia su gente. Sus ojos ardían.`,"PLANO MEDIO — La Señal de Respuesta, 35 mm",4],
-["MIGUEL","cara_miguel",`Cambio de planes.`,"PRIMER PLANO — Miguel, 85 mm",3],
-["ARTURO","cara_viejo",`No esperaremos cinco años.`,"PRIMER PLANO — Viejo, 85 mm",3],
-["MIGUEL","cara_miguel",`Usaremos lo que tenemos.`,"PRIMER PLANO — Miguel, 85 mm",3],
-["ARTURO","cara_viejo",`La Esfera está al 60%. Es suficiente para abrir un puente de ida.`,"PRIMER PLANO — Viejo, 85 mm",6],
-["MIGUEL","cara_miguel",`No voy a ir en una cápsula.`,"PRIMER PLANO — Miguel, 85 mm",4],
-["ARTURO","cara_viejo",`Preparad la Nave Insignia.`,"PRIMER PLANO — Viejo, 85 mm",3],
-["MIGUEL","cara_miguel",`Vamos a saltar con toda la flota.`,"PRIMER PLANO — Miguel, 85 mm",4],
-["NARRADOR","c195_5",`Análisis de Mega-Ingeniería y Trama:`,"PLANO MEDIO — La Señal de Respuesta, 35 mm",3],
-["NARRADOR","c195_5",`1. Star Lifting: Se describe correctamente como el método definitivo para obtener recursos en una civilización avanzada. Minar la estrella es más lógico que minar planetas a largo plazo. 2. Economía Post-Escasez: Se aborda el tema del "dinero".`,"PLANO MEDIO — La Señal de Respuesta, 35 mm",14],
-["NARRADOR","c195_5",`Cuando tienes energía nivel estelar, el costo material es irrelevante. El único límite es el tiempo y la mano de obra. 3. La Conexión de Lisset: Ella no es pasiva.`,"PLANO MEDIO — La Señal de Respuesta, 35 mm",11],
-["NARRADOR","c195_5",`Al contactarlo y corregir su ecuación, demuestra que es esencial para el proyecto, no solo un trofeo romántico. Justifica que Miguel arriesgue todo por ella: necesita su cerebro.`,"PLANO MEDIO — La Señal de Respuesta, 35 mm",10],
+["NARRADOR","p195_0",`Ubicación: Hangar Privado "Prometeo", Nivel Cero de la Ciudadela. Evento: La Partida de Shimaitín. Nave: La Prometeo (Clase Explorador Experimental de Baltalaw).`,"PLANO MEDIO — p195·0, 35 mm",8],
+["NARRADOR","p195_0",`La atmósfera en el Hangar Cero era pesada. No había multitudes, ni delegaciones diplomáticas. Solo el círculo íntimo: Miguel, Arturo, Esperanza, las Gemelas y Borek.`,"PLANO MEDIO — p195·0, 35 mm",9],
+["NARRADOR","p195_0",`Frente a ellos descansaba la Prometeo.`,"PLANO MEDIO — p195·0, 35 mm",3],
+["NARRADOR","p195_0",`No se parecía a las naves geométricas de Penumbra ni a las naves blancas de Kepler.`,"PLANO MEDIO — p195·0, 35 mm",7],
+["NARRADOR","p195_0",`Era una nave extraña, asimétrica, de un metal plateado que parecía líquido detenido en el tiempo. Era la nave con la que Shimaitín había secuestrado a Miguel en 2014. La nave con la que huyeron de Draco.`,"PLANO MEDIO — p195·0, 35 mm",13],
+["NARRADOR","p195_0",`La nave que había orbitado Kepler durante 50 años protegiéndolo.`,"PLANO MEDIO — p195·0, 35 mm",5],
+["NARRADOR","p195_0",`Era una reliquia viva de su historia compartida.`,"PLANO MEDIO — p195·0, 35 mm",4],
+["NARRADOR","p195_0",`Shimaitín estaba al pie de la rampa.`,"PLANO MEDIO — p195·0, 35 mm",4],
+["NARRADOR","p195_0",`Sus diez tentáculos descansaban en el suelo, soportando su cuerpo cilíndrico sin la ayuda de sus habituales levitadores. Su piel, usualmente un festival de luces lógicas, hoy brillaba con un tono Ámbar Profundo y Constante.`,"PLANO MEDIO — p195·0, 35 mm",13],
+["NARRADOR","p195_0",`En el lenguaje cromático de su especie, eso significaba: Culminación / Regreso al Origen.`,"PLANO MEDIO — p195·0, 35 mm",6],
+["NARRADOR","p195_1",`Miguel se acercó. Se sentía de nuevo como ese niño de 14 años asustado en Zipaquirá.`,"PLANO MEDIO — La Decisión del Fundador, 35 mm",7],
+["MIGUEL","cara_miguel",`No tienes que irte, Sh'ma.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["MIGUEL","cara_miguel",`La Unión apenas está gateando. Los Draken acaban de recibir sus motores. Los de Luyten siguen enfermos.`,"PRIMER PLANO — Miguel, 85 mm",7],
+["MIGUEL","cara_miguel",`Te necesito aquí. Eres mi procesador lógico cuando yo me pongo emocional.`,"PRIMER PLANO — Miguel, 85 mm",5],
+["NARRADOR","p195_1",`Shimaitín levantó tres tentáculos y tocó suavemente el hombro de Miguel. Su piel cambió brevemente a Azul (Calma).`,"PLANO MEDIO — La Decisión del Fundador, 35 mm",7],
+["SHIMAITÍN","p195_1",`Miguel Ángel`,"PLANO MEDIO — La Decisión del Fundador, 35 mm",3],
+["SHIMAITÍN","p195_1",`Mira a tu alrededor.`,"PLANO MEDIO — La Decisión del Fundador, 35 mm",3],
+["MIGUEL","cara_miguel",`Tienes una flota. Tienes una familia. Tienes un propósito.`,"PRIMER PLANO — Miguel, 85 mm",4],
+["SHIMAITÍN","p195_1",`Yo era tu andamio. Pero el edificio ya está construido. Si el andamio se queda, estorba la vista.`,"PLANO MEDIO — La Decisión del Fundador, 35 mm",7],
+["SHIMAITÍN","p195_1",`Además...`,"PLANO MEDIO — La Decisión del Fundador, 35 mm",3],
+["SHIMAITÍN","p195_1",`Yo también tengo un hogar.`,"PLANO MEDIO — La Decisión del Fundador, 35 mm",3],
+["MIGUEL","cara_miguel",`El Planeta Tesoro.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["SHIMAITÍN","p195_1",`Lo fundé hace ciclos estelares que tu mente biológica no podría contar. Es una utopía que dejé en piloto automático para venir a buscarte.`,"PLANO MEDIO — La Decisión del Fundador, 35 mm",9],
+["MIGUEL","cara_miguel",`Mis propios "hijos" (mis creaciones en Tesoro) deben preguntarse si su Padre ha muerto.`,"PRIMER PLANO — Miguel, 85 mm",6],
+["SHIMAITÍN","p195_1",`Es hora de que yo atienda mi jardín, como tu padre atiende sus tomates.`,"PLANO MEDIO — La Decisión del Fundador, 35 mm",6],
+["NARRADOR","p195_2",`Borek, el ingeniero cíborg, se adelantó. Sus manos mecánicas temblaban levemente, un fallo en sus giroscopios provocado por la emoción.`,"PLANO MEDIO — La Despedida de los Veteranos, 35 mm",8],
+["MIGUEL","cara_miguel",`Maestro Shimaitín. Usted me enseñó a fusionar el metal con la carne. Sin usted, yo seguiría en una silla de ruedas en Kepler.`,"PRIMER PLANO — Miguel, 85 mm",9],
+["SHIMAITÍN","p195_2",`¿Volveremos a vernos?`,"PLANO MEDIO — La Despedida de los Veteranos, 35 mm",3],
+["NARRADOR","p195_2",`Shimaitín vibró en Verde (Esperanza/Probabilidad).`,"PLANO MEDIO — La Despedida de los Veteranos, 35 mm",3],
+["MIGUEL","cara_miguel",`El universo es un pañuelo cuántico, Borek. Las líneas de vida tienden a cruzarse de nuevo si la masa de la amistad es suficiente.`,"PRIMER PLANO — Miguel, 85 mm",9],
+["SHIMAITÍN","p195_2",`Cuida los motores. No dejes que Cero sobrecaliente el núcleo.`,"PLANO MEDIO — La Despedida de los Veteranos, 35 mm",5],
+["NARRADOR","p195_2",`Las Gemelas, Alfa y Beta, hicieron una reverencia sincrónica perfecta.`,"PLANO MEDIO — La Despedida de los Veteranos, 35 mm",5],
+["MIGUEL","cara_miguel",`Gracias por los datos, Maestro.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["SHIMAITÍN","p195_2",`Intentaremos no explotar el planeta mientras no estés.`,"PLANO MEDIO — La Despedida de los Veteranos, 35 mm",4],
+["NARRADOR","p195_3",`Arturo y Esperanza se acercaron.`,"PLANO MEDIO — El Adiós de la Tierra, 35 mm",3],
+["NARRADOR","p195_3",`Para ellos, Shimaitín era el "Jefe" que le dio la oportunidad a su hijo. Un monstruo bondadoso.`,"PLANO MEDIO — El Adiós de la Tierra, 35 mm",7],
+["NARRADOR","p195_3",`Esperanza le entregó un paquete envuelto en tela.`,"PLANO MEDIO — El Adiós de la Tierra, 35 mm",4],
+["MIGUEL","cara_miguel",`Don Shimaitín...`,"PRIMER PLANO — Miguel, 85 mm",3],
+["MIGUEL","cara_miguel",`Miguel me dijo que usted come energía, pero... le hice esto.`,"PRIMER PLANO — Miguel, 85 mm",5],
+["SHIMAITÍN","p195_3",`Es un cristal de cuarzo de la mina de Penumbra, pero lo tallé con la forma de la Virgen del Carmen.`,"PLANO MEDIO — El Adiós de la Tierra, 35 mm",8],
+["MIGUEL","cara_miguel",`No sé si allá en su planeta Tesoro crean en estas cosas, pero dicen que ella protege a los viajeros.`,"PRIMER PLANO — Miguel, 85 mm",8],
+["SHIMAITÍN","p195_3",`Llévesela. Para que no se olvide de los viejos de la Tierra.`,"PLANO MEDIO — El Adiós de la Tierra, 35 mm",5],
+["NARRADOR","p195_3",`Shimaitín tomó la pequeña escultura con la punta de un tentáculo. Sus luces giraron en un vórtice de colores cálidos (Gratitud).`,"PLANO MEDIO — El Adiós de la Tierra, 35 mm",8],
+["MIGUEL","cara_miguel",`La pondré en el puente de mando, Doña Esperanza.`,"PRIMER PLANO — Miguel, 85 mm",4],
+["SHIMAITÍN","p195_3",`La belleza de la fe humana es una variable que nunca pude cuantificar, pero que siempre admiré.`,"PLANO MEDIO — El Adiós de la Tierra, 35 mm",7],
+["NARRADOR","p195_3",`Arturo le estrechó un tentáculo con firmeza de campesino.`,"PLANO MEDIO — El Adiós de la Tierra, 35 mm",4],
+["MIGUEL","cara_miguel",`Vaya con Dios, Patrón.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["SHIMAITÍN","p195_3",`Si ve que en su planeta la gente se está portando mal, les mete un susto. A usted le hacen caso.`,"PLANO MEDIO — El Adiós de la Tierra, 35 mm",8],
+["NARRADOR","p195_4",`Shimaitín se giró hacia Miguel por última vez.`,"PLANO MEDIO — El Último Consejo, 35 mm",4],
+["NARRADOR","p195_4",`La compuerta de la Prometeo siseó, preparándose para el sellado.`,"PLANO MEDIO — El Último Consejo, 35 mm",5],
+["MIGUEL","cara_miguel",`Miguel.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["SHIMAITÍN","p195_4",`Te dejo la Space-dark. Te dejo la Inmortalidad. Te dejo la Unión.`,"PLANO MEDIO — El Último Consejo, 35 mm",5],
+["MIGUEL","cara_miguel",`Pero ten cuidado.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["SHIMAITÍN","p195_4",`Al crear tanto orden, has llamado la atención de la Entropía.`,"PLANO MEDIO — El Último Consejo, 35 mm",5],
+["MIGUEL","cara_miguel",`Los Auditores no me detendrán a mí. Yo soy un nativo de Baltalaw, tengo pasaporte diplomático en el tejido de la realidad.`,"PRIMER PLANO — Miguel, 85 mm",8],
+["SHIMAITÍN","p195_4",`Pero tú... tú eres una anomalía.`,"PLANO MEDIO — El Último Consejo, 35 mm",3],
+["MIGUEL","cara_miguel",`Si la oscuridad viene... no intentes calcular una salida.`,"PRIMER PLANO — Miguel, 85 mm",4],
+["SHIMAITÍN","p195_4",`Usa lo que te hace humano. La improvisación. El caos benévolo.`,"PLANO MEDIO — El Último Consejo, 35 mm",5],
+["MIGUEL","cara_miguel",`Esa es la única variable que Baltalaw no puede predecir.`,"PRIMER PLANO — Miguel, 85 mm",5],
+["NARRADOR","p195_4",`Shimaitín subió la rampa.`,"PLANO MEDIO — El Último Consejo, 35 mm",3],
+["NARRADOR","p195_4",`La nave de metal líquido se cerró, volviéndose una esfera perfecta y lisa.`,"PLANO MEDIO — El Último Consejo, 35 mm",6],
+["NARRADOR","p195_4",`Los motores de la Prometeo no rugieron. Simplemente, el espacio alrededor de la nave se distorsionó. La luz se curvó.`,"PLANO MEDIO — El Último Consejo, 35 mm",8],
+["NARRADOR","p195_4",`Y en un parpadeo silencioso, la nave desapareció.`,"PLANO MEDIO — El Último Consejo, 35 mm",4],
+["NARRADOR","p195_4",`No hubo estela. Solo vacío.`,"PLANO MEDIO — El Último Consejo, 35 mm",3],
+["NARRADOR","p195_5",`El hangar quedó en silencio.`,"PLANO MEDIO — La Soledad del Mando, 35 mm",3],
+["NARRADOR","p195_5",`Miguel se quedó mirando el lugar donde había estado su mentor.`,"PLANO MEDIO — La Soledad del Mando, 35 mm",5],
+["NARRADOR","p195_5",`Sintió un vacío en el pecho. Por primera vez en 110 años, Shimaitín no estaba a una llamada de distancia.`,"PLANO MEDIO — La Soledad del Mando, 35 mm",8],
+["NARRADOR","p195_5",`Ya no había red de seguridad.`,"PLANO MEDIO — La Soledad del Mando, 35 mm",3],
+["NARRADOR","p195_5",`Si se equivocaba, si la Unión fallaba, si los Auditores atacaban... era su responsabilidad absoluta.`,"PLANO MEDIO — La Soledad del Mando, 35 mm",6],
+["NARRADOR","p195_5",`Kael, el nieto Kepleriano, se acercó y se paró en posición de firmes a su lado.`,"PLANO MEDIO — La Soledad del Mando, 35 mm",7],
+["NARRADOR","p195_5",`Jorge y Emilio se acercaron por el otro.`,"PLANO MEDIO — La Soledad del Mando, 35 mm",4],
+["NARRADOR","p195_5",`Arturo y Esperanza le pusieron las manos en la espalda.`,"PLANO MEDIO — La Soledad del Mando, 35 mm",5],
+["MIGUEL","cara_miguel",`Se fue`,"PRIMER PLANO — Miguel, 85 mm",3],
+["SHIMAITÍN","p195_5",`Ahora estamos solos.`,"PLANO MEDIO — La Soledad del Mando, 35 mm",3],
+["ARTURO","cara_viejo",`No`,"PRIMER PLANO — Viejo, 85 mm",3],
+["ARTURO","cara_viejo",`Él se fue a su casa. Nosotros estamos en la nuestra.`,"PRIMER PLANO — Viejo, 85 mm",5],
+["SHIMAITÍN","p195_5",`Y tienes mucho trabajo, mijo.`,"PLANO MEDIO — La Soledad del Mando, 35 mm",3],
+["ARTURO","cara_viejo",`Esos lagartos de Draco llegan mañana para el entrenamiento.`,"PRIMER PLANO — Viejo, 85 mm",4],
+["SHIMAITÍN","p195_5",`Y tengo que ver cómo le vendo papas a los de Luyten.`,"PLANO MEDIO — La Soledad del Mando, 35 mm",5],
+["NARRADOR","p195_5",`Miguel respiró hondo. Su padre tenía razón. La vida seguía.`,"PLANO MEDIO — La Soledad del Mando, 35 mm",5],
+["NARRADOR","p195_5",`Se ajustó el traje de embajador.`,"PLANO MEDIO — La Soledad del Mando, 35 mm",3],
+["ARTURO","cara_viejo",`Vamos.`,"PRIMER PLANO — Viejo, 85 mm",3],
+["SHIMAITÍN","p195_5",`Tesoro está lejos, pero Penumbra está despierta.`,"PLANO MEDIO — La Soledad del Mando, 35 mm",4],
+["ARTURO","cara_viejo",`A trabajar.`,"PRIMER PLANO — Viejo, 85 mm",3],
 ["NARRADOR","negro",`Continuará...`,"PLANO GENERAL — fundido a negro, 24 mm",3]
 ];
 
@@ -944,17 +896,14 @@ function notaFig(lines,bg){
 }
 
 const ART = {
-"c195_0": baseTorreNoche() + cap("c195·0","#9fd8ff"),
-"cara_capataz": caraCapataz(),
+"p195_0": baseTorreNoche() + cap("p195·0","#9fd8ff"),
+"p195_1": baseTorreNoche() + cap("La Decisión del Fundador","#9fd8ff"),
 "cara_miguel": caraMiguel(false),
-"c195_1": baseTorreNoche() + cap("El Levantamiento Estelar (Star Lifting)","#9fd8ff"),
+"p195_2": baseTorreNoche() + cap("La Despedida de los Veteranos","#9fd8ff"),
+"p195_3": baseTorreNoche() + cap("El Adiós de la Tierra","#9fd8ff"),
+"p195_4": baseTorreNoche() + cap("El Último Consejo","#9fd8ff"),
+"p195_5": baseTorreNoche() + cap("La Soledad del Mando","#9fd8ff"),
 "cara_viejo": caraViejo(),
-"c195_2": baseTorreNoche() + cap("El Presupuesto de los Dioses","#9fd8ff"),
-"c195_3": baseTorreNoche() + cap("La Mega-Estructura: El Enjambre","#9fd8ff"),
-"cara_suri": caraSuri(),
-"c195_4": baseTorreNoche() + cap("El Costo Humano (La Vejez de Lisset)","#9fd8ff"),
-"cero_ia": baseTorreNoche() + cap("cero·ia","#9fd8ff"),
-"c195_5": baseTorreNoche() + cap("La Señal de Respuesta","#9fd8ff"),
 "negro": '<rect width="800" height="450" fill="#000"/><text x="400" y="240" font-size="46" text-anchor="middle" fill="#8fa8bb" letter-spacing="6">CONTINUARÁ...</text>'
 };
 
@@ -1017,7 +966,7 @@ function render(){
   const p = planes[idx];
   const [quien, vin, dialogo, plano, dur] = p;
 
-  artG.innerHTML = ART[vin] || ART["c195_0"];
+  artG.innerHTML = ART[vin] || ART["p195_0"];
 
   shotChip.textContent = "PLANO " + String(idx + 1).padStart(2, "0") + " · " + vin;
   whoChip.textContent = quien;
@@ -1163,7 +1112,7 @@ lanzarPlano();
 /* ============================================================
    LISTA DE VERIFICACIÓN DE CONSISTENCIA — NO CAMBIAR NUNCA
 
-   CANON — texto íntegro del Drive original (08_5a7e5bdf.txt); sin resumir.
+   CANON — texto íntegro del Drive original (/home/claude/drive_old/106.txt); sin resumir.
    ============================================================ */
 </script>
 </body>

@@ -203,34 +203,50 @@ herramientas/       Scripts auxiliares (voces)
 | 177 | Cero y su Nombre | ✅ | ⏳ | pendiente |
 | 178 | La Herramienta de Cero | ✅ | ⏳ | pendiente |
 | 179 | El Equipo | ✅ | ⏳ | pendiente |
-| 180 | El Ojo de Cronos | ✅ | ⏳ | pendiente |
-| 181 | Lo que la Luz no Guarda | ✅ | ⏳ | pendiente |
-| 182 | Las Cuatro Preguntas | ✅ | ⏳ | pendiente |
-| 183 | La Sala 104 | ✅ | ⏳ | pendiente |
-| 184 | La Madre y el que se Quedó | ✅ | ⏳ | pendiente |
-| 185 | Los Primos | ✅ | ⏳ | pendiente |
-| 186 | Orión | ✅ | ⏳ | pendiente |
-| 187 | Félix | ✅ | ⏳ | pendiente |
-| 188 | La Factura | ✅ | ⏳ | pendiente |
-| 189 | El Cadáver que Gira | ✅ | ⏳ | pendiente |
-| 190 | La Cuchara | ✅ | ⏳ | pendiente |
-| 191 | La Ecuación del Peso Muerto y la Tiranía de los Julios | ✅ | ⏳ | pendiente |
-| 192 | El Olor de la Tierra Mojada y la Sudadera Oscura | ✅ | ⏳ | pendiente |
-| 193 | La Ecuación de la Soledad y el Retorno de la Masa Crítica | ✅ | ⏳ | pendiente |
-| 194 | El Juicio del Despilfarrador y la Censura Cósmica | ✅ | ⏳ | pendiente |
-| 195 | La Cantera Planetaria y la Minería de Sangre Estelar | ✅ | ⏳ | pendiente |
-| 196 | Los Hombres de Gris y el Silencio de Bogotá | ✅ | ⏳ | pendiente |
-| 197 | La Aguja de Zafiro y el Francotirador Temporal | ✅ | ⏳ | pendiente |
-| 198 | Anatomía de un Milagro (Lección de Física en un Callejón) | ✅ | ⏳ | pendiente |
-| 199 | El Abrazo Líquido y la Tormenta de Ruido Blanco | ✅ | ⏳ | pendiente |
-| 200 | La Jaula de Ceniza y el Pararrayos de Dios | ✅ | ⏳ | pendiente |
-| 201 | La Medalla de la Entropía y el Costo de la Carne | ✅ | ⏳ | pendiente |
-| 202 | La Arquitectura de la Abundancia y los Gigantes Pequeños | ✅ | ⏳ | pendiente |
-| 203 | El Procesador de Lágrimas y la Última Visita a la Gravedad | ✅ | ⏳ | pendiente |
-| 204 | El Becario de Dios y la Placa de Petri | ✅ | ⏳ | pendiente |
-| 205 | El Alegato de la Carne y el Derecho de Usucapión Cósmica | ✅ | ⏳ | pendiente |
-| 206 | El Juego de la Vida y la Paradoja del Dios Estéril | ✅ | ⏳ | pendiente |
-| 207 | Epílogo: La Última Ecuación y el Primer Día del Infinito (FIN) | ✅ | ⏳ | pendiente |
+| 180 | El Telar de Carne (Génesis Biológico) | ✅ | ⏳ | pendiente |
+| 181 | El Terapeuta Cuántico | ✅ | ⏳ | pendiente |
+| 182 | El Hospital Fantasma | ✅ | ⏳ | pendiente |
+| 183 | La Beca del Nuevo Mundo | ✅ | ⏳ | pendiente |
+| 184 | La Paradoja del Padre y el Mensaje a las Estrellas | ✅ | ⏳ | pendiente |
+| 185 | El Abismo de los 1,400 Años Luz | ✅ | ⏳ | pendiente |
+| 186 | Excursión a la Universidad de las Estrellas (Y prohibido decirle a mi tía) | ✅ | ⏳ | pendiente |
+| 187 | Tomates de Plástico y la Abuela Dictadora | ✅ | ⏳ | pendiente |
+| 188 | Grietas en el Cielo y un Ciborg Pegado | ✅ | ⏳ | pendiente |
+| 189 | El Patrón de las Estrellas | ✅ | ⏳ | pendiente |
+| 190 | Raíces de Carne en Suelo de Cristal | ✅ | ⏳ | pendiente |
+| 191 | La Guerra del Micelio y el Sulfato de Cobre | ✅ | ⏳ | pendiente |
+| 192 | Los Nietos de la Gravedad (Sangre Violeta) | ✅ | ⏳ | pendiente |
+| 193 | La Cumbre de los Tres Soles y la Pregunta Ausente | ✅ | ⏳ | pendiente |
+| 194 | El Parlamento de Escamas y la Singularidad de Kármán | ✅ | ⏳ | pendiente |
+| 195 | El Silencio del Maestro y el Regreso a Tesoro | ✅ | ⏳ | pendiente |
+| 196 | Choque de Culturas en el Bar 'Gravedad Cero' | ✅ | ⏳ | pendiente |
+| 197 | El Hexágono del Saber y la Mentira del Dios Futuro | ✅ | ⏳ | pendiente |
+| 198 | El Anillo de Cronos y los Fotones Fantasmas | ✅ | ⏳ | pendiente |
+| 199 | El Protocolo Lázaro y el Martes Perdido | ✅ | ⏳ | pendiente |
+| 200 | La Fragua Estelar y el Elemento 126 | ✅ | ⏳ | pendiente |
+| 201 | La Plaga del Olvido y el Ruido Blanco Neural | ✅ | ⏳ | pendiente |
+| 202 | El Martirio de Orión y la Paradoja de la Carne | ✅ | ⏳ | pendiente |
+| 203 | La Catedral de la Sinapsis y el Silogismo de Carne | ✅ | ⏳ | pendiente |
+| 204 | El Traje de Carne Adolescente y el Ocaso de la Estrella | ✅ | ⏳ | pendiente |
+| 205 | La Cuchara de Dios y el Robo del Fuego Negro | ✅ | ⏳ | pendiente |
+| 206 | Crónicas del Desorden: Arepas, Aguardiente y la Cumbia del Ciborg | ✅ | ⏳ | pendiente |
+| 207 | La Ecuación del Peso Muerto y la Tiranía de los Julios | ✅ | ⏳ | pendiente |
+| 208 | El Olor de la Tierra Mojada y la Sudadera Oscura | ✅ | ⏳ | pendiente |
+| 209 | La Ecuación de la Soledad y el Retorno de la Masa Crítica | ✅ | ⏳ | pendiente |
+| 210 | El Juicio del Despilfarrador y la Censura Cósmica | ✅ | ⏳ | pendiente |
+| 211 | La Cantera Planetaria y la Minería de Sangre Estelar | ✅ | ⏳ | pendiente |
+| 212 | Los Hombres de Gris y el Silencio de Bogotá | ✅ | ⏳ | pendiente |
+| 213 | La Aguja de Zafiro y el Francotirador Temporal | ✅ | ⏳ | pendiente |
+| 214 | Anatomía de un Milagro (Lección de Física en un Callejón) | ✅ | ⏳ | pendiente |
+| 215 | El Abrazo Líquido y la Tormenta de Ruido Blanco | ✅ | ⏳ | pendiente |
+| 216 | La Jaula de Ceniza y el Pararrayos de Dios | ✅ | ⏳ | pendiente |
+| 217 | La Medalla de la Entropía y el Costo de la Carne | ✅ | ⏳ | pendiente |
+| 218 | La Arquitectura de la Abundancia y los Gigantes Pequeños | ✅ | ⏳ | pendiente |
+| 219 | El Procesador de Lágrimas y la Última Visita a la Gravedad | ✅ | ⏳ | pendiente |
+| 220 | El Becario de Dios y la Placa de Petri | ✅ | ⏳ | pendiente |
+| 221 | El Alegato de la Carne y el Derecho de Usucapión Cósmica | ✅ | ⏳ | pendiente |
+| 222 | El Juego de la Vida y la Paradoja del Dios Estéril | ✅ | ⏳ | pendiente |
+| 223 | Epílogo: La Última Ecuación y el Primer Día del Infinito (FIN) | ✅ | ⏳ | pendiente |
 
 ✅ listo · ⏳ pendiente.
 
