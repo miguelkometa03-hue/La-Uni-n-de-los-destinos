@@ -1,6 +1,6 @@
 # Capítulo 100: Milian
 
-Descripción de escenas, plano por plano. 46 planos · duración estimada 4 min 2 s (la real depende de las voces).
+Descripción de escenas, plano por plano. 46 planos · duración estimada 4 min 3 s (la real depende de las voces).
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
@@ -13,7 +13,7 @@ Descripción de escenas, plano por plano. 46 planos · duración estimada 4 min 
 | 07 | ZAREK | `cara_zarek` | PRIMER PLANO — Zarek, 85 mm | 3 | Consta. Y suena bien. |
 | 08 | SHIMAITÍN | `shim_voz` | PRIMER PLANO — ondas verdes, 85 mm | 7 | Milian. Seis letras. Mi-guel más Lían. Eficiente, y nadie lo va a olvidar porque suena a medicina. |
 | 09 | DOC | `cara_doc` | PRIMER PLANO — Doc, 85 mm | 3 | A mí me suena a antibiótico. |
-| 10 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | Sigo siendo yo. Solo que con otro envase y una pieza menos. |
+| 10 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 6 | Sigo siendo yo. Solo que en otro cuerpo y con una pieza menos. |
 | 11 | KAEL | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 4 | Pues entonces, general Milian, el Senado sigue pidiendo sopa. |
 | 12 | NARRADOR | `acta` | PLANO DETALLE — la página del cuaderno, 100 mm | 7 | Zarek abrió el cuaderno y escribió con letra grande: Mes 40, día 4. Nace Milian. Antes llamado Miguel. |
 | 13 | ZAREK | `cara_zarek` | PRIMER PLANO — Zarek, 85 mm | 5 | Tachar el nombre antiguo sería mentir. Lo dejo entre paréntesis. |
@@ -46,7 +46,7 @@ Descripción de escenas, plano por plano. 46 planos · duración estimada 4 min 
 | 40 | NARRADOR | `lian_sale` | PLANO MEDIO — Lían saliendo del salón, 35 mm | 6 | Se fue como había llegado, con tres pasos cortos y la puerta cerrada con cuidado. |
 | 41 | NARRADOR | `quedan` | PLANO GENERAL — salón en silencio, 24 mm | 7 | Los demás se quedaron sentados un rato, sin ganas de seguir con el orden del día. |
 | 42 | SHIMAITÍN | `shim_voz` | PRIMER PLANO — ondas verdes, 85 mm | 4 | Nombre registrado. Lían queda anotado como acreedor. |
-| 43 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | No es un chiste, ¿verdad? |
+| 43 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Esto no es un chiste, ¿verdad? |
 | 44 | SHIMAITÍN | `shim_voz` | PRIMER PLANO — ondas verdes, 85 mm | 3 | No. Es contabilidad. |
 | 45 | NARRADOR | `cierre` | PLANO DETALLE — la última línea del cuaderno, 100 mm | 9 | Esa noche, Zarek abrió el cuaderno otra vez y, debajo del nombre nuevo, añadió una línea más: Deuda pendiente con Lían. Sin fecha. |
 | 46 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |

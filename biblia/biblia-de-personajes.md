@@ -736,7 +736,7 @@ Ano 25, mes 7. La sonda deja una senal: Quien vive. Callar o responder son ambas
 
 ## Línea de tiempo (planeta Kepler-452b)
 
-Mes 0 = caída de Miguel en el valle del Serpens (Cap. 55). Plazo dado por Baltalaw: 4 años (48 meses). Los meses van tal como los fija cada capítulo.
+Mes 0 = caída de Miguel en el valle del Serpens (Cap. 55). Plazo dado por Baltalaw: primero 4 años (48 meses); la propuesta de Shimaitín fue de 5 años (60 meses), vencida en el Cap. 108, y desde el Cap. 109 el plazo total es de 50 años. Los meses van tal como los fija cada capítulo.
 
 | Cap. | Mes | Hito principal |
 |---|---|---|
@@ -785,7 +785,7 @@ Mes 0 = caída de Miguel en el valle del Serpens (Cap. 55). Plazo dado por Balta
 | 96 | 39 (sem. 7) | Búsqueda por mitades (logaritmo), «Método de Misfar» para ordenar y compresión sin pérdida; aun así el cerebro NO cabe |
 | 97 | 39 (sem. 8) | Prueba final (9.000 operaciones en 4 min 20 s); once números que nadie programó, sin explicación elegida; MUERE MISFAR; la máquina se llama EL ÁBACO y el lenguaje MISFAR; humo del Reino de Hierro en el horizonte |
 
-**Edades:** Miguel 14 al inicio de la serie. Suri 8 en el Mes 28, 9 en el Mes 33. Lian 8 en el Mes 28, 9 en el Mes 31.
+**Edades:** Miguel 14 al inicio de la serie (mental); cuerpo nuevo de ~18 desde el Cap. 99. Suri 8 en el Mes 28, 9 en el Mes 33, 10 hacia el Mes 42. Lían 8 en el Mes 28, 9 en el Mes 31, 10 en el Mes 40. En el Año 20 ambos rondan los 24; en el Año 25, los 25.
 
 **Resuelto el 25-12-2026:** meses de los Caps. 55, 57, 59 y 75; orden 80 → 81 (prototipo, luego tubo definitivo) → 82 (imagen nítida); gravedad 2 G también en el Cap. 54; plazo de 48 meses (en el Mes 32 quedan 16); Tulo asciende de Voz del Senado a Cónsul Mercader en el Mes 20.
 
@@ -898,3 +898,16 @@ Sacada de los Caps. 1-8. Con el paso de los años se había vuelto más ocurrent
 - **Ciencia:** doble rendija (112), fotoeléctrico (114), superposición (115), entrelazamiento sin mensajes (116), qubit y esfera (117), decoherencia (118), puertas Hadamard y CNOT (119), primer qubit de diamante N-V de ~4 s (120), ocho qubits (128) y la «llave 17» (130).
 - **Fiebre Gris:** brote Año 22-24. Suero con anticuerpos del pantano (124-125), cuarentena (122, 127), «llave 17» cura 19 de cada 20 (130). Gobierno asume la responsabilidad de las muertes. Origen: abierto al final del 130.
 - **Milian:** tono canónico restaurado (cortés, serio, de «usted», sin chistes de salón); trata a Shimaitín de «don Shimaitín».
+
+
+## Auditores — canon ampliado (Caps. 138-140)
+- Siguen SIN rostro; símbolo en HEXÁGONO PERFECTO, luz roja, alarma silenciosa. No hablan: preguntan o ejecutan.
+- Cap. 138: tras borrarse la huella térmica, mandan una SONDA DE ESCUCHA oscura que no refleja luz (órbita de 90 min). Busca calor, ruido y luz.
+- Cap. 139: Korus guarda silencio 30 días. La sonda se aleja y deja una señal.
+- Cap. 140: la señal es «¿Quién vive?». Milian responde con la verdad: «Aquí vive gente. Estamos aprendiendo. No les deseamos mal.» Nadie contesta; la sonda pasa más despacio.
+- REGLA: los Auditores no son «malvados»: son policía sanitaria. Aplican reglas; no hay villano con monólogo.
+
+## Cambios de forma pendientes de respetar
+- Misfar: NADIE lo nombra en voz alta tras el Cap. 97 (corregido en el Cap. 118; solo se alude: «con otro hombre y otro metal»).
+- Shimaitín es masculino («él», «don Shimaitín»).
+- Cap. 133: habla Lina (no Oma, que murió en el 111).

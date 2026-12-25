@@ -1,6 +1,6 @@
 # Capítulo 118: El Enemigo es el Ruido
 
-Descripción de escenas, plano por plano. 33 planos · duración estimada 2 min 45 s (la real depende de las voces).
+Descripción de escenas, plano por plano. 33 planos · duración estimada 2 min 48 s (la real depende de las voces).
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
@@ -24,10 +24,10 @@ Descripción de escenas, plano por plano. 33 planos · duración estimada 2 min 
 | 18 | NARRADOR | `fallo` | PLANO MEDIO — la gota se parte en dos, 35 mm | 7 | Entonces el hielo se derritió, el cuenco se movió y la gota se partió en dos. Todos retrocedieron. |
 | 19 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Atrás, por favor. Nadie respire cerca. |
 | 20 | KAEL | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 3 | Nadie respira. |
-| 21 | NARRADOR | `silencio` | PLANO MEDIO — el nombre que se atasca, 35 mm | 9 | El taller se quedó en pie y en apnea. Un nombre pasó por la cabeza de Milian y se quedó atascado en la garganta. |
-| 22 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Don Misfar. |
-| 23 | ZAREK | `cara_zarek` | PRIMER PLANO — Zarek, 85 mm | 3 | Dijiste que nadie volvía a nombrarlo. |
-| 24 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | No lo nombré. Solo lo recordé. |
+| 21 | NARRADOR | `silencio` | PLANO MEDIO — el nombre que se atasca, 35 mm | 10 | El taller se quedó en pie y en apnea. Un nombre pasó por la cabeza de Milian y se quedó atascado en la garganta, sin salir. |
+| 22 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | Aquí ya vivimos esto una vez. Con otro hombre y otro metal. |
+| 23 | ZAREK | `cara_zarek` | PRIMER PLANO — Zarek, 85 mm | 3 | No hace falta decir su nombre. |
+| 24 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | No lo digo. Solo lo recuerdo. |
 | 25 | NARRADOR | `limpia` | PLANO MEDIO — tres horas de lavado, 35 mm | 8 | Limpiaron la gota con arena fina, guantes dobles y trapos húmedos. Doc, desde la puerta, supervisó con su bastón. |
 | 26 | DOC | `cara_doc` | PRIMER PLANO — Doc, 85 mm | 7 | Tres horas de lavado. Y nadie toca nada más con mercurio. Se lo prohíbo como médico. |
 | 27 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Entendido, Doc. |
