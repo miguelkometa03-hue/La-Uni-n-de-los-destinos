@@ -69,7 +69,9 @@ herramientas/       Scripts auxiliares (voces)
 | 43 | La Criogenia y el Terror del Fluor | ✅ | ⏳ | pendiente |
 | 44 | La Batisfera y el Ascensor del Abismo | ✅ | ⏳ | pendiente |
 | 45 | El Cable Roto y el Sacrificio de Dientes-Chuecos | ✅ | ⏳ | pendiente |
-| 46 a 200 | Por escribir | | | |
+| 46 | La Escala Industrial y la Fundicion Submarina | ✅ | ⏳ | pendiente |
+| 47 | La Nevera, Caballo de Troya del Cohete | ✅ | ⏳ | pendiente |
+| 48 a 200 | Por escribir | | | |
 
 ✅ listo · ⏳ pendiente.
 

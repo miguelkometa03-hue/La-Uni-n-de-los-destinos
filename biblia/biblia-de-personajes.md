@@ -313,6 +313,14 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 
 - Muere Dientes-Chuecos: un cable dañado por una ola solitaria se parte; empuja la tobera de titanio lejos del Domo y cae al abismo con La Mula. Salvó la base. Sumi conserva su casco de soldar; el Alfa: Murió porque eligió salvarlos. Miguel graba NAVE «DIENTES-CHUECOS» en el cohete, al que le falta la tobera.
 
+## Cap. Xlvi — Continuidad
+
+- Flashback: tras la muerte de Dientes-Chuecos, «la escala manual mata». Refinería (gasolina, diésel, alquitrán), dumper Titán Mk-1 (V12, 25 t), planta de hormigón y fundición submarina Hall-Héroult (80 MW; Sumi, Jefa de Producción) con lingotes de aluminio aeroespacial. Los Draken, potencia industrial completa.
+
+## Cap. Xlvii — Continuidad
+
+- Tecnología de doble uso: la nevera doméstica y el oxígeno para hospitales justifican la Planta de Gases; en realidad producen LOX (90% al Módulo D) y argón para el cohete. Koro ocupa el puesto de Dientes-Chuecos. Drako, puerto mundial de comercio.
+
 ## Reglas De Dirección
 
 - Nunca todo plano y desde lejos: alternar primerísimo plano de manos/ objetos, primer plano de rostro, plano por encima del hombro, detalle, contrapicado, reacciones.
