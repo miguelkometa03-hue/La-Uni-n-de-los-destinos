@@ -260,6 +260,18 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 - El Senado aprueba construir el Calipso (Proyecto de Honor; el Alfa vota sí por el tablón azul). Soldadura de arco, bidón como burbuja de acero, hélice de bronce, caja reductora.
 - Calipso: 25 m x 8 m, acero de 20 mm, 80 t, naranja de minio; botadura con rodillos, Hércules y cien Draken. Gorko en silla de ruedas. Miguel: mañana buscamos a los dueños de la madera azul.
 
+## Cap. Xxxiii — Continuidad
+
+- El Leviatán Acorazado huye ante el transductor piezoeléctrico (martillo sónico, 180 dB). Escafandra Mark-I; Miguel desciende al fondo y ve cultivos submarinos. La Flotilla Nómada: Draken marinos grisáceos con tatuajes de tinta de calamar.
+
+## Cap. Xxxiv — Continuidad
+
+- Ciudad Flotante de los Thalassianos. Grak-Tul (Barbarroja): espejo de plata y penicilina. Trato: los Nómadas guían a las Islas Muertas (bauxita) y al Agua de Muerte (petróleo); Drako da acero, medicina y espejos. Advertencia: el Krakem. Reto: Hall-Héroult (15 kWh/kg) y minería naval.
+
+## Cap. Xxxv — Continuidad
+
+- Flashback: en una cala volcánica fabrican el espejo desde cero (vidrio de sílice, ceniza de barrilla y cal; plata por tostación y copelación; espejado con reactivo de Tollens). Brea trasera; será su moneda de cambio para comprar la entrada a la civilización.
+
 ## Reglas De Dirección
 
 - Nunca todo plano y desde lejos: alternar primerísimo plano de manos/ objetos, primer plano de rostro, plano por encima del hombro, detalle, contrapicado, reacciones.

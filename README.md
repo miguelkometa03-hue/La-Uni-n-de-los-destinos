@@ -56,7 +56,10 @@ herramientas/       Scripts auxiliares (voces)
 | 30 | La Carta Magna de la Selva y las Olimpiadas de Acero | ✅ | ⏳ | pendiente |
 | 31 | El Plastico Eterno y los Atletas del Barro | ✅ | ⏳ | pendiente |
 | 32 | El Parlamento del Miedo y el Leviatan de Hierro | ✅ | ⏳ | pendiente |
-| 33 a 200 | Por escribir | | | |
+| 33 | El Martillo Sonico y los Pulmones de Cobre | ✅ | ⏳ | pendiente |
+| 34 | El Espejo de Plata y los Mapas de la Tierra Roja | ✅ | ⏳ | pendiente |
+| 35 | La Alquimia de la Vanidad | ✅ | ⏳ | pendiente |
+| 36 a 200 | Por escribir | | | |
 
 ✅ listo · ⏳ pendiente.
 
