@@ -36,7 +36,8 @@ herramientas/       Scripts auxiliares (voces)
 | 10 | La Química del Pegante y las Paredes de Estiércol | ✅ | ⏳ | pendiente |
 | 11 | La Tiranía de la Herramienta | ✅ | ⏳ | pendiente |
 | 12 | El Faro de Calor y la Borradora Cósmica | ✅ | ⏳ | pendiente |
-| 13 a 200 | Por escribir | | | |
+| 13 | El Laboratorio del Volcán y el Vidrio Verde | ✅ | ⏳ | pendiente |
+| 14 a 200 | Por escribir | | | |
 
 ✅ listo · ⏳ pendiente.
 

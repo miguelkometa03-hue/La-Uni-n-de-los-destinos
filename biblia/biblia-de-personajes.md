@@ -132,6 +132,15 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 - Se salvaron enterrando el horno y apagando su rastro térmico.
 - REGLA NUEVA: Prohibido Calentarse (nada de Ruido Térmico). Plan: Ciencia Fría (electroquímica, baterías de ácido) o geotermia bajo tierra. Paradoja de Fermi: los Auditores apagan a quien hace ruido.
 
+## Cap. Xiii — Continuidad
+
+- Nueva base: FUMAROLA ACTIVA en las tierras altas con un TUBO DE LAVA cuya grieta conecta con el calor del manto: horno natural, perpetuo e indetectable. El ruido térmico de fondo oculta el calor ante los Auditores.
+- VIDRIO VERDE oscuro y rugoso: arena de sílice + ceniza de algas (soda) + conchas molidas (cal), en crisol refractario con cúpula de piedra pómez; Miguel sopla con caña de bambú cubierta de barro.
+- ÁCIDO SULFÚRICO (Vitriolo): disuelve roca de cobre (líquido azul).
+- MEDICINA destilada: ACEITE ROJO (anestesia) y ALCOHOL DE FRUTAS (antiséptico). Shimaitín: la morfina de este planeta. Tres frascos de vidrio verde en caja con musgo.
+- El papá de Miguel murió por falta de medicina.
+- "Somos brujos." Plan: bajar a ofrecer medicina a los nativos del valle bajo.
+
 ## Reglas De Dirección
 
 - Nunca todo plano y desde lejos: alternar primerísimo plano de manos/ objetos, primer plano de rostro, plano por encima del hombro, detalle, contrapicado, reacciones.
