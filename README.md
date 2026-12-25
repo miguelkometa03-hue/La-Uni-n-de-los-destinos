@@ -63,7 +63,9 @@ herramientas/       Scripts auxiliares (voces)
 | 37 | Las Islas Muertas y la Biolixiviacion | ✅ | ⏳ | pendiente |
 | 38 | La Sangre Plateada y el Molino de Bolas | ✅ | ⏳ | pendiente |
 | 39 | La Atlantida de Hormigon y la Mentira del Senado | ✅ | ⏳ | pendiente |
-| 40 a 200 | Por escribir | | | |
+| 40 | La Leccion de la Luz y el Hilo que no se Funde | ✅ | ⏳ | pendiente |
+| 41 | El Radar y la Muerte del Krakem | ✅ | ⏳ | pendiente |
+| 42 a 200 | Por escribir | | | |
 
 ✅ listo · ⏳ pendiente.
 

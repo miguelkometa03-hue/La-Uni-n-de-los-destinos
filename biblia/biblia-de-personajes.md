@@ -289,6 +289,14 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 
 - El Senado aprueba 6 a 4 el Refugio submarino (tapadera de la fábrica de cohetes). Hormigón romano, módulos flotantes de 500 t hundidos a 400 m en la Fosa (hogar del Krakem, que será eliminado con termita). Fumarola de 300 grados: 50 MW. Seis meses después: cinco módulos; el Módulo D oculta el esqueleto de un cohete.
 
+## Cap. Xl — Continuidad
+
+- Rumbo a la Fosa con Kaelo, líder Thalassiano. Lección-flashback: tungsteno por pulvimetalurgia, hidroeléctrica (Presa Miguel), triodo (vacío con trompa de agua) y motor V8 de Ciclo Otto (400 CV, etanol). Alarma de combate: despertar al Krakem.
+
+## Cap. Xli — Continuidad
+
+- Radar de microondas (magnetrón) y sonar de cuarzo. Combate contra el Krakem: cargas de profundidad, defensa galvánica de 400 V (falla) y arpón de termita que lo mata. Sumi recupera hígado y glándulas (esponjas de la inmortalidad). Plan: radares en la montaña para ver a los Auditores.
+
 ## Reglas De Dirección
 
 - Nunca todo plano y desde lejos: alternar primerísimo plano de manos/ objetos, primer plano de rostro, plano por encima del hombro, detalle, contrapicado, reacciones.
