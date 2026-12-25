@@ -105,7 +105,8 @@ herramientas/       Scripts auxiliares (voces)
 | 79 | La Captura de Zarek | ✅ | ⏳ | pendiente |
 | 80 | El Ojo de Sauron y la Escritura de la Vida | ✅ | ⏳ | pendiente |
 | 81 | La Rana del Sabotaje y el Punto Verde | ✅ | ⏳ | pendiente |
-| 82 a 200 | Por escribir | | | |
+| 82 | La Ley de Patentes y los Telefonos Espia | ✅ | ⏳ | pendiente |
+| 83 a 200 | Por escribir | | | |
 
 ✅ listo · ⏳ pendiente.
 

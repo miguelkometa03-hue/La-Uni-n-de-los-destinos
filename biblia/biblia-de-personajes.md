@@ -470,6 +470,10 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 
 - Mes 32, semana 1: el equipo fabrica el tubo de vacío del microscopio: Pyrex (borosilicato: SiO2 80%, B2O3 13%) a 1500 C; bomba de difusión de mercurio que se descontrola (la Rana del Sabotaje); fuga hallada con bobina de Tesla y sellada con grasa de vacío; cañón de electrones (W, 50.000 V) desviado por el generador (fuerza de Lorentz). Resultado: un punto verde borroso. Siguiente: imanes y cobre.
 
+## Cap. Lxxxii — Continuidad
+
+- Mes 33: PIB +400%, corrupción crítica; Tulo y el cemento de mala calidad. Zarek (tutor no oficial de Suri, 10 años) sugiere estigmatadores; el TEM da una imagen nítida del bacteriófago T4. Tulo impone la Ley de Patentes Estratégicas (penicilina vendida al Reino de Hierro) y amenaza con ejecutar a Zarek en un mes. Miguel decide regalar al Senado teléfonos privados con transistor de escucha.
+
 ## Reglas De Dirección
 
 - Nunca todo plano y desde lejos: alternar primerísimo plano de manos/ objetos, primer plano de rostro, plano por encima del hombro, detalle, contrapicado, reacciones.
