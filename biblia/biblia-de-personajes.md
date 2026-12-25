@@ -80,8 +80,9 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 - REGLA: todo lo genético/sangre/«soldados de» es de LIAN (niño), no de Suri.
 
 ## Suri (hija adoptiva de Miguel)
-- NIÑA huérfana de 6 años (Mes 28), del mismo clan; adoptada por su alto intelecto y bajos recursos. Estudia lectura con Lina.
-- REGLA: Suri es la niña intelectual; no le corresponde la sangre inmune ni el papel de Lian.
+- NIÑA huérfana del pantano (Hijos del Lodo, Delta del Río Serpens). 8 años cuando conoce a Miguel (Mes 28); 9 años en el Mes 33. Alto intelecto (el coeficiente más alto que Miguel ha conocido) y bajos recursos: por eso Miguel la adopta como hija. Estudia con Lina y, desde el Mes 33, con Zarek como tutor no oficial de química.
+- Lleva un vial de veneno de pez globo (regalo para Miguel en el Cap. 79, que ella vuelve a llevar). La llaman «pequeña del pantano».
+- REGLA: Suri es la niña intelectual; sangre inmune, genoma y células madre son de LIAN.
 
 ## Zarek
 - Contratado como LIMPIADOR de la Torre de Miguel (no era escriba por contrato); copió en secreto el contenido científico con memoria eidética, por eso se le llama «escriba». Robó tres libros. Hoy Gran Visir del Rey THOS de Marfil. Antagonista de la Guerra Química (Cap. 75).
@@ -436,7 +437,7 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 
 ## Cap. Lxxiii — Continuidad
 
-- Mes 28, Delta del Río Serpens: los HIJOS DEL LODO (patriarca Oma); Lian (8 años) y Suri (6, huérfana, adoptada) con el clan de 30 personas al Piso 3 de la Torre. PCR con «Kepler-Taq» del pantano y TERMOCICLADOR a vapor/amoníaco; millones de copias del genoma de Lian. Siguiente: cultivo celular (37 °C, 5% CO2, pH 7,4; suero de Drakma) e iPSC.
+- Mes 28, Delta del Río Serpens: los HIJOS DEL LODO (patriarca Oma); Lian (8 años) y Suri (8, huérfana, adoptada) con el clan de 30 personas al Piso 3 de la Torre. PCR con «Kepler-Taq» del pantano y TERMOCICLADOR a vapor/amoníaco; millones de copias del genoma de Lian. Siguiente: cultivo celular (37 °C, 5% CO2, pH 7,4; suero de Drakma) e iPSC.
 
 ## Cap. Lxxiv — Continuidad
 
@@ -452,7 +453,7 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 
 ## Cap. Lxxvii — Continuidad
 
-- Mes 31, día 3 tras el ataque químico: Sala de Guerra; Kael pide napalm, Miguel elige el desarme táctico («castrar» a Zarek). Globo de hidrógeno H2 (electrólisis) con cámara infrarroja (cianina): Sombra la pilota y fotografía una mancha negra en el Valle de la Serpiente (Sector 4). Operación Caballo de Troya con gadgets; Suri (7 años) le da veneno de pez globo; Miguel parte con los Fantasmas de Kael.
+- Mes 31, día 3 tras el ataque químico: Sala de Guerra; Kael pide napalm, Miguel elige el desarme táctico («castrar» a Zarek). Globo de hidrógeno H2 (electrólisis) con cámara infrarroja (cianina): Sombra la pilota y fotografía una mancha negra en el Valle de la Serpiente (Sector 4). Operación Caballo de Troya con gadgets; Suri (8 años) le da veneno de pez globo; Miguel parte con los Fantasmas de Kael.
 
 ## Cap. Lxxviii — Continuidad
 
@@ -472,7 +473,7 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 
 ## Cap. Lxxxii — Continuidad
 
-- Mes 33: PIB +400%, corrupción crítica; Tulo y el cemento de mala calidad. Zarek (tutor no oficial de Suri, 10 años) sugiere estigmatadores; el TEM da una imagen nítida del bacteriófago T4. Tulo impone la Ley de Patentes Estratégicas (penicilina vendida al Reino de Hierro) y amenaza con ejecutar a Zarek en un mes. Miguel decide regalar al Senado teléfonos privados con transistor de escucha.
+- Mes 33: PIB +400%, corrupción crítica; Tulo y el cemento de mala calidad. Zarek (tutor no oficial de Suri, 9 años) sugiere estigmatadores; el TEM da una imagen nítida del bacteriófago T4. Tulo impone la Ley de Patentes Estratégicas (penicilina vendida al Reino de Hierro) y amenaza con ejecutar a Zarek en un mes. Miguel decide regalar al Senado teléfonos privados con transistor de escucha.
 
 ## Cap. Lxxxiii — Continuidad
 
