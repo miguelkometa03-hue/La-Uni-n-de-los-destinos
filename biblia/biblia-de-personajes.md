@@ -215,6 +215,12 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 - Presa de bóveda de 30 m (hormigón refrigerado con tubos de bambú), turbina Francis, generador con imanes de neodimio, Lago Miguel, horno de arco eléctrico (3000 C).
 - Miguel revela su meta: una nave y la fórmula de la vida eterna; su mamá sigue esperando. Mañana: Gremio Aeroespacial.
 
+## Cap. Xxv — Continuidad
+
+- Electrólisis de salmuera con la energía de la presa: cloro (lejía) y sosa cáustica. Acero con horno de arco, tubos, bisturís y agujas; tornos mecánicos y red de tuberías.
+- Gran Baño: piscina clorada con agua geotérmica y ducha a presión de cobre perforado. Alfa: Huele a tormenta enojada. Esperanza de vida de la tribu de 35 a 60 años.
+- Shimaitín llama a Miguel Ángel; frasco con tumor en formol. Giro: dejar la ingeniería civil y estudiar la Medusa inmortal. Nace el Instituto de Ciencias de la Vida.
+
 ## Reglas De Dirección
 
 - Nunca todo plano y desde lejos: alternar primerísimo plano de manos/ objetos, primer plano de rostro, plano por encima del hombro, detalle, contrapicado, reacciones.

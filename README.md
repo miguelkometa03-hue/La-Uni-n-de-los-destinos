@@ -48,7 +48,8 @@ herramientas/       Scripts auxiliares (voces)
 | 22 | La Piedra Liquida y el Acero Vegetal | ✅ | ⏳ | pendiente |
 | 23 | El Cementerio Negro y la Torre de los Vapores | ✅ | ⏳ | pendiente |
 | 24 | El Muro que Detuvo al Rio y la Rebelion de la Panza Llena | ✅ | ⏳ | pendiente |
-| 25 a 200 | Por escribir | | | |
+| 25 | El Templo de Cloro y la Ducha de la Inmortalidad | ✅ | ⏳ | pendiente |
+| 26 a 200 | Por escribir | | | |
 
 ✅ listo · ⏳ pendiente.
 
