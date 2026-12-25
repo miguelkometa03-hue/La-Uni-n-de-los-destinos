@@ -94,7 +94,8 @@ herramientas/       Scripts auxiliares (voces)
 | 68 | El Metro y la Micropipeta | ✅ | ⏳ | pendiente |
 | 69 | El Petroleo y el Detector de Wolframita | ✅ | ⏳ | pendiente |
 | 70 | La Triple Helice y el Imperio de la Salud | ✅ | ⏳ | pendiente |
-| 71 a 200 | Por escribir | | | |
+| 71 | El Tejedor de Datos y el Monstruo del Limosno | ✅ | ⏳ | pendiente |
+| 72 a 200 | Por escribir | | | |
 
 ✅ listo · ⏳ pendiente.
 

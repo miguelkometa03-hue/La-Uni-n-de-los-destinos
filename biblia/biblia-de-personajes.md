@@ -414,6 +414,10 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 
 - Mes 24: Korus potencia hegemónica. Ley de Salud Universal aprobada, financiada con aranceles del 200% y deuda sobre los reinos vecinos («Pax Korusa»; Tulo Cónsul Mercader, Kael Cónsul de Guerra); Kael marcha sobre Marfil. Foto de rayos X tras 100 h: el ADN kepleriano es una TRIPLE HÉLICE (resonancia estocástica por el desfile). Shimaitín: Civilización Tipo 0,8; Miguel necesita un secuenciador y «CRISPR al cubo».
 
+## Cap. Lxxi — Continuidad
+
+- Mes 26: Escribas del ADN, base X. Proyecto «Dulce Limosno»: gen de insulina en un Limosno produce un monstruo (cáncer explosivo); sacrificado con cloroformo. Error: la Triple Hélice usa codones de 4 letras y la X es un SEPARADOR. Construye EL TEJEDOR DE DATOS, computadora mecánica de tarjetas perforadas con el Gremio de Tejedores; tarda seis meses. Tulo lo tolera. Miguel quiere hackear la Triple Hélice.
+
 ## Reglas De Dirección
 
 - Nunca todo plano y desde lejos: alternar primerísimo plano de manos/ objetos, primer plano de rostro, plano por encima del hombro, detalle, contrapicado, reacciones.
