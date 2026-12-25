@@ -1,0 +1,1072 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>La Unión de los destinos — Cap. CXII: La Luz que no se Decide</title>
+<style>
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0;background:#070a0d;color:#e8eef4;
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  body{padding:10px 10px 34px}
+  .wrap{max-width:860px;margin:0 auto}
+  header{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:8px;flex-wrap:wrap}
+  h1{font-size:14px;letter-spacing:.12em;text-transform:uppercase;margin:0;color:#7fd4c1;font-weight:800}
+  .sub{font-size:11px;color:#7d8c99;letter-spacing:.06em}
+
+  .stage{position:relative;width:100%;aspect-ratio:16/9;background:#000;border-radius:12px;
+    overflow:hidden;border:1px solid #1b2730;box-shadow:0 0 0 1px #0d1418 inset}
+  .stage svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+
+  .chip{position:absolute;font-size:11px;font-weight:800;letter-spacing:.08em;
+    padding:4px 8px;border-radius:6px;background:rgba(4,8,11,.72);border:1px solid rgba(120,170,190,.35);
+    color:#bfe8ff;text-transform:uppercase;backdrop-filter:blur(2px)}
+  #shotChip{top:8px;left:8px}
+  #whoChip{top:8px;right:8px;color:#ffd98a;border-color:rgba(255,200,110,.4)}
+  #whoChip.miguel{color:#8ec5ff;border-color:rgba(90,160,255,.5)}
+  #whoChip.shim{color:#7ff0b6;border-color:rgba(90,240,170,.5)}
+  #whoChip.zarek{color:#ffb3b3;border-color:rgba(255,120,120,.5)}
+  #whoChip.suri{color:#9fe8ff;border-color:rgba(120,220,255,.5)}
+  #whoChip.kael{color:#d0d8c8;border-color:rgba(200,210,190,.45)}
+  #whoChip.lina{color:#ffb3d9;border-color:rgba(255,150,210,.45)}
+  #whoChip.viejo{color:#b0c4de;border-color:rgba(170,190,220,.5)}
+  #whoChip.piro{color:#ffe0a3;border-color:rgba(255,215,150,.5)}
+  #whoChip.narr{color:#c9b28a;border-color:rgba(200,170,120,.4)}
+
+  .subtitle{position:absolute;left:0;right:0;bottom:0;padding:10px 14px 14px;
+    background:linear-gradient(to top,rgba(0,0,0,.92),rgba(0,0,0,.55) 70%,transparent);
+    font-size:clamp(14px,4.1vw,21px);line-height:1.28;font-weight:700;text-align:center;
+    color:#fff;text-shadow:0 2px 6px #000;min-height:56px;display:flex;align-items:flex-end;justify-content:center}
+  .subtitle strong{color:#ffe89a}
+  .subtitle em{color:#9fd8ff;font-style:italic}
+
+  .metaline{margin-top:8px;font-size:11.5px;color:#7d8c99;line-height:1.45;word-break:break-word}
+  .metaline b{color:#a9d7e8;font-weight:700}
+  .promptline{margin-top:4px;font-size:11px;color:#5f7484;line-height:1.4;font-style:italic;word-break:break-word}
+
+  .controls{display:flex;gap:8px;margin-top:12px}
+  button{flex:1;padding:13px 8px;border-radius:10px;border:1px solid #22313c;background:#101a21;
+    color:#d8e8f2;font-size:13px;font-weight:800;letter-spacing:.04em;cursor:pointer;transition:.12s}
+  button:active{transform:scale(.97);background:#17252f}
+  #btnPlay{background:#12414a;border-color:#1d6b78;color:#9ff0ff;flex:1.4}
+  #btnPlay.on{background:#4a1f1f;border-color:#8a3a3a;color:#ffb3b3}
+  #btnVoz{margin-top:8px;width:100%;flex:none;background:#1b2a17;border-color:#3a6b34;color:#9df08a}
+  #btnVoz.on{background:#2f6b3a;border-color:#6fe08a;color:#eaffea}
+
+  .bar{height:5px;background:#12202a;border-radius:99px;margin-top:10px;overflow:hidden}
+  .bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#2f8f7a,#7fd4c1);transition:width .3s}
+
+  .biblia{margin-top:22px;border-top:1px solid #16232c;padding-top:14px}
+  .biblia h2{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#7fd4c1;margin:0 0 10px}
+  .refs{display:flex;gap:8px;margin-bottom:10px;flex-wrap:wrap}
+  .ref{flex:1 1 220px;background:#0c1419;border:1px solid #17242d;border-radius:8px;overflow:hidden}
+  .ref svg{display:block;width:100%;height:auto}
+  .ref span{display:block;font-size:10.5px;padding:6px 8px;color:#93a6b3;letter-spacing:.05em}
+  .card{background:#0c1419;border:1px solid #17242d;border-left:3px solid #2a4d86;
+    border-radius:8px;padding:10px 12px;margin-bottom:8px}
+  .card::after{content:"";display:block;clear:both}
+  .card.shim{border-left-color:#2f6b3a}
+  .card.clon{border-left-color:#6a6a6a}
+  .card.madre{border-left-color:#c98a1e}
+  .card.aud{border-left-color:#c0392b}
+  .card.zarek{border-left-color:#c0392b}
+  .card.suri{border-left-color:#2f9a8a}
+  .card.viejo{border-left-color:#5a7a9a}
+  .card.piro{border-left-color:#b8862a}
+  .card.lina{border-left-color:#b04a7a}
+  .card.kael{border-left-color:#8a9a7a}
+  .card.torre{border-left-color:#3a7bd8}
+  .card.reino{border-left-color:#6a2a2a}
+  .card h3{margin:0 0 5px;font-size:12.5px;letter-spacing:.05em;color:#dff0ff}
+  .card p{margin:0;font-size:11.5px;line-height:1.5;color:#93a6b3}
+  .card p b{color:#cfe3f0}
+  .thumb{float:left;margin:2px 10px 6px 0;border-radius:8px;border:1px solid #1b2730}
+  .nota{font-size:10.5px;color:#7d8c99;margin-top:6px;line-height:1.45;font-style:italic}
+
+  .pulso{animation:pulso 1s infinite}
+  @keyframes pulso{0%,100%{opacity:1}50%{opacity:.35}}
+  .temblor{animation:temblor .28s infinite}
+  @keyframes temblor{0%,100%{transform:translate(0,0)}25%{transform:translate(-1.5px,1px)}75%{transform:translate(1.5px,-1px)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <h1>La Unión de los destinos</h1>
+    <div class="sub">CAP. CXII · LA LUZ QUE NO SE DECIDE · ANIMATIC</div>
+  </header>
+
+  <div class="stage" id="stage">
+    <svg id="svg" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs>
+        <pattern id="rain" width="26" height="60" patternUnits="userSpaceOnUse">
+          <line x1="14" y1="0" x2="8" y2="46" stroke="#cfe3f0" stroke-width="1.6" opacity=".55"/>
+        </pattern>
+        <pattern id="stars" width="90" height="90" patternUnits="userSpaceOnUse">
+          <circle cx="10" cy="20" r="1.4" fill="#fff" opacity=".9"/>
+          <circle cx="55" cy="62" r="1.1" fill="#fff" opacity=".6"/>
+          <circle cx="76" cy="14" r="1.6" fill="#cfe0ff" opacity=".8"/>
+          <circle cx="32" cy="80" r="1" fill="#fff" opacity=".5"/>
+        </pattern>
+        <radialGradient id="halo">
+          <stop offset="0" stop-color="#ffe9a3" stop-opacity=".9"/>
+          <stop offset="1" stop-color="#ffe9a3" stop-opacity="0"/>
+        </radialGradient>
+        <radialGradient id="zafiro">
+          <stop offset="0" stop-color="#eaf8ff" stop-opacity=".95"/>
+          <stop offset=".45" stop-color="#3a8aff" stop-opacity=".8"/>
+          <stop offset="1" stop-color="#0a2a7a" stop-opacity="0"/>
+        </radialGradient>
+        <radialGradient id="fuego">
+          <stop offset="0" stop-color="#fff0b0" stop-opacity="1"/>
+          <stop offset=".5" stop-color="#ffb84d" stop-opacity=".8"/>
+          <stop offset="1" stop-color="#ff6b1c" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+      <g id="art"></g>
+    </svg>
+
+    <div class="chip" id="shotChip">PLANO 01</div>
+    <div class="chip" id="whoChip">NARRADOR</div>
+    <div class="subtitle" id="subtitle">Cargando…</div>
+  </div>
+
+  <div class="metaline" id="camline"></div>
+  <div class="promptline" id="promptline"></div>
+
+  <div class="controls">
+    <button id="btnPrev">◀ ANTERIOR</button>
+    <button id="btnPlay">▶ REPRODUCIR</button>
+    <button id="btnNext">SIGUIENTE ▶</button>
+  </div>
+  <button id="btnVoz">🔊 ACTIVAR VOCES</button>
+
+  <div class="bar"><i id="bar"></i></div>
+
+  <section class="biblia">
+    <h2>Biblia de personajes</h2>
+    <div class="card"><h3>EXPERIMENTO</h3><p>Doble rendija con vela y cartón: una rendija da una raya, dos dan franjas. Con luz tenue llegan puntitos que acaban formando las franjas. Taparla destruye el patrón. Shimaitín aclara que es un modelo (en la realidad haría falta un detector de fotones).</p></div>
+    <div class="card"><h3>LÍAN (24)</h3><p>Propone el experimento sin explicarlo. Pregunta si «la luz sabe que la miras».</p></div>
+    <div class="card"><h3>ZAREK</h3><p>Apuesta una sopa a que es un truco. Pierde.</p></div>
+  </section>
+
+</div>
+
+<script>
+/* ============================================================
+   LA UNIÓN DE LOS DESTINOS — CAP. CXII
+   "La Luz que no se Decide"
+   ARREGLO EDITABLE DE PLANOS:
+   [quién habla, viñeta, diálogo exacto, tipo de plano/cámara, duración s]
+   ============================================================ */
+const planes = [
+["NARRADOR","titulo",`Año 20, mes 4. Lían entró al taller con una vela, un cartón con dos rendijas y la expresión de quien trae una trampa.`,"PLANO MEDIO — Lían con la vela y el cartón, 35 mm",9],
+["LIAN","cara_lian",`Milian, quiero mostrarte algo. Y no quiero que me expliques nada.`,"PRIMER PLANO — Lian, 85 mm",5],
+["MIGUEL","cara_miguel",`Entonces no sé para qué me llamas.`,"PRIMER PLANO — Miguel, 85 mm",4],
+["LIAN","cara_lian",`Para que mires.`,"PRIMER PLANO — Lian, 85 mm",3],
+["NARRADOR","montaje",`Cerró las ventanas, apagó los candiles y dejó solo la vela. Delante de ella puso el cartón con una rendija vertical, y detrás, una pared blanca.`,"PLANO MEDIO — la vela, el cartón y la pared, 35 mm",10],
+["ZAREK","cara_zarek",`Esto es un teatro de sombras.`,"PRIMER PLANO — Zarek, 85 mm",3],
+["LIAN","cara_lian",`Un momento.`,"PRIMER PLANO — Lian, 85 mm",3],
+["NARRADOR","una",`Con una sola rendija, la pared mostró una raya de luz, nítida y sola.`,"PLANO MEDIO — una sola raya de luz, 35 mm",6],
+["MIGUEL","cara_miguel",`Una raya. Normal.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["NARRADOR","dos",`Lían abrió la segunda rendija. En la pared aparecieron muchas rayas, claras y oscuras, alternadas, como un código de barras suave.`,"PLANO MEDIO — muchas rayas alternadas, 35 mm",8],
+["ZAREK","cara_zarek",`Eso es trampa. Dos rendijas tienen que dar dos rayas.`,"PRIMER PLANO — Zarek, 85 mm",5],
+["LIAN","cara_lian",`Eso es lo que dice el sentido común.`,"PRIMER PLANO — Lian, 85 mm",4],
+["MIGUEL","cara_miguel",`Es interferencia. La luz es una onda y se suma consigo misma.`,"PRIMER PLANO — Miguel, 85 mm",5],
+["LIAN","cara_lian",`Vale. Ahora mira esto.`,"PRIMER PLANO — Lian, 85 mm",3],
+["NARRADOR","granos",`Con una tela fina, Lían tapó la vela casi del todo. La luz ya no llegaba continua: llegaba en puntitos, uno a uno, en el papel sensible.`,"PLANO MEDIO — puntitos uno a uno, 35 mm",10],
+["SHIMAITÍN","shim_voz",`Esto es un modelo. Con la luz real habría un detector de fotones. Pero el resultado es el mismo.`,"PRIMER PLANO — ondas verdes, 85 mm",8],
+["MIGUEL","cara_miguel",`¿Qué resultado?`,"PRIMER PLANO — Miguel, 85 mm",3],
+["SHIMAITÍN","shim_voz",`Que cada grano cae en un sitio. Y que al juntarlos todos, forman las rayas.`,"PRIMER PLANO — ondas verdes, 85 mm",6],
+["NARRADOR","silencio",`Nadie habló. Cada punto aparecía solo, sin saber de los otros, y entre todos dibujaban el mismo patrón.`,"PLANO MEDIO — cada punto aparece solo, 35 mm",7],
+["ZAREK","cara_zarek",`Cada grano pasó por las dos rendijas a la vez.`,"PRIMER PLANO — Zarek, 85 mm",5],
+["MIGUEL","cara_miguel",`Eso no lo puede hacer una partícula.`,"PRIMER PLANO — Miguel, 85 mm",4],
+["LIAN","cara_lian",`Ni una onda caer en un solo punto. Y sin embargo.`,"PRIMER PLANO — Lian, 85 mm",5],
+["NARRADOR","tapa",`Lían tapó una rendija con el dedo. Las rayas desaparecieron. Quitó el dedo y volvieron.`,"PLANO MEDIO — el dedo tapa una rendija, 35 mm",6],
+["MIGUEL","cara_miguel",`Con solo saber por dónde pasa, ya no pasa por las dos.`,"PRIMER PLANO — Miguel, 85 mm",5],
+["LIAN","cara_lian",`¿Entonces la luz sabe que la miras?`,"PRIMER PLANO — Lian, 85 mm",4],
+["MIGUEL","cara_miguel",`No sé qué significa «saber».`,"PRIMER PLANO — Miguel, 85 mm",3],
+["SHIMAITÍN","shim_voz",`Esa es la pregunta correcta. Y no tiene respuesta cómoda.`,"PRIMER PLANO — ondas verdes, 85 mm",5],
+["ZAREK","cara_zarek",`Apuesto una sopa a que esto lo tapa un truco de la vela.`,"PRIMER PLANO — Zarek, 85 mm",6],
+["LIAN","cara_lian",`Acepto. Y pierdes.`,"PRIMER PLANO — Lian, 85 mm",3],
+["NARRADOR","cierre",`Esa noche, Milian anotó en su cuaderno una frase corta: «La luz no es una cosa o la otra. Es lo que hace según cómo la miremos.»`,"PLANO MEDIO — la frase en el cuaderno, 35 mm",10],
+["NARRADOR","negro",`Continuará...`,"PLANO GENERAL — fundido a negro, 24 mm",3]
+];
+
+/* ============================================================
+   HELPERS DE ARTE — bases y personajes
+   ============================================================ */
+function baseTaller(){
+  return '<rect width="800" height="450" fill="#14181d"/>' +
+    '<rect y="340" width="800" height="110" fill="#0c1014"/>' +
+    '<g stroke="#2a323a" stroke-width="3" fill="none" opacity=".6">' +
+      '<path d="M0 340 L800 340"/><path d="M120 0 L120 340"/><path d="M680 0 L680 340"/>' +
+    '</g>' +
+    /* mesa */
+    '<rect x="140" y="290" width="520" height="24" rx="6" fill="#3a424a"/>' +
+    '<rect x="170" y="314" width="16" height="90" fill="#2a323a"/>' +
+    '<rect x="614" y="314" width="16" height="90" fill="#2a323a"/>' +
+    /* rotores destrozados */
+    '<g fill="#6a7a82" stroke="#2a323a" stroke-width="2">' +
+      '<path d="M210 250 q40 -50 80 -10 q-30 30 -80 10z"/>' +
+      '<path d="M330 260 q60 -40 100 6 q-40 26 -100 -6z"/>' +
+      '<path d="M470 254 q50 -46 90 -4 q-36 30 -90 4z"/>' +
+    '</g>' +
+    '<g class="temblor" fill="#8a9aa2"><circle cx="250" cy="240" r="10"/><circle cx="390" cy="250" r="8"/><circle cx="520" cy="240" r="9"/></g>' +
+    '<text x="400" y="46" font-size="18" text-anchor="middle" fill="#9fd8ff" font-family="monospace">TALLER MECÁNICO · ROTORES DESTROZADOS</text>';
+}
+
+function basePizarra(){
+  return '<rect width="800" height="450" fill="#0b1218"/>' +
+    '<rect x="60" y="50" width="680" height="350" rx="8" fill="#0d1a14" stroke="#3a424a" stroke-width="8"/>' +
+    '<g stroke="#2a4a3a" stroke-width="2" opacity=".5">' +
+      '<path d="M80 150 L720 150"/><path d="M80 250 L720 250"/><path d="M80 350 L720 350"/>' +
+    '</g>';
+}
+
+function baseCentri(){
+  let s = '<rect width="800" height="450" fill="#0b1014"/>';
+  for (let i = 0; i < 6; i++){
+    const x = 90 + i * 120;
+    s += '<g>' +
+      '<rect x="' + (x - 26) + '" y="110" width="52" height="300" rx="18" fill="#2a3a44" stroke="#4a6a7a" stroke-width="3"/>' +
+      '<rect x="' + (x - 16) + '" y="130" width="32" height="260" rx="10" fill="#12303a"/>' +
+      '<circle cx="' + x + '" cy="160" r="8" fill="#4fe0c0" opacity=".7" class="pulso"/>' +
+      '<circle cx="' + x + '" cy="250" r="8" fill="#4fe0c0" opacity=".5" class="pulso"/>' +
+    '</g>';
+  }
+  s += '<rect x="0" y="410" width="800" height="40" fill="#05080a"/>';
+  s += '<text x="400" y="42" font-size="18" text-anchor="middle" fill="#9fd8ff" font-family="monospace">CASCADA SILENCIOSA · VACÍO Y MAGNETISMO</text>';
+  return s;
+}
+
+function baseSalaControl(){
+  return '<rect width="800" height="450" fill="#0a0f14"/>' +
+    '<rect x="40" y="60" width="720" height="240" rx="6" fill="#12303a" stroke="#5a6a72" stroke-width="10"/>' +
+    '<rect x="60" y="80" width="680" height="200" fill="#0b2a3a"/>' +
+    '<g class="pulso"><circle cx="400" cy="180" r="80" fill="#3a8aff" opacity=".35"/></g>' +
+    '<path d="M60 180 L740 180" stroke="#5a6a72" stroke-width="6" opacity=".5"/>' +
+    '<rect x="0" y="330" width="800" height="120" fill="#141a20"/>' +
+    '<g fill="#2a323a"><rect x="80" y="340" width="160" height="60" rx="6"/><rect x="320" y="340" width="160" height="60" rx="6"/><rect x="560" y="340" width="160" height="60" rx="6"/></g>' +
+    '<g fill="#4fe0c0" opacity=".7"><rect x="96" y="352" width="60" height="8"/><rect x="336" y="352" width="80" height="8"/><rect x="576" y="352" width="50" height="8"/></g>' +
+    '<text x="400" y="36" font-size="16" text-anchor="middle" fill="#9fd8ff" font-family="monospace">SALA DE CONTROL · VIDRIO DE PLOMO 30 CM</text>';
+}
+
+function baseReactor(){
+  return '<rect width="800" height="450" fill="#05080c"/>' +
+    '<rect x="80" y="150" width="640" height="260" rx="12" fill="#0a1a22" stroke="#2a4a5a" stroke-width="5"/>' +
+    '<rect x="100" y="170" width="600" height="220" fill="#0a1e3a"/>' +
+    '<g class="pulso">' +
+      '<circle cx="400" cy="310" r="190" fill="url(#zafiro)" opacity=".9"/>' +
+      '<circle cx="400" cy="310" r="90" fill="#7fc8ff" opacity=".8"/>' +
+      '<circle cx="400" cy="310" r="40" fill="#eaf8ff"/>' +
+    '</g>' +
+    '<g fill="#4fe0c0"><rect x="330" y="240" width="10" height="150"/><rect x="370" y="230" width="10" height="160"/><rect x="410" y="230" width="10" height="160"/><rect x="450" y="240" width="10" height="150"/></g>' +
+    '<text x="400" y="46" font-size="18" text-anchor="middle" fill="#9fd8ff" font-family="monospace">REACTOR · LUZ AZUL ZAFIRO · CHERENKOV</text>';
+}
+
+function baseTorreta(){
+  return '<rect width="800" height="450" fill="#0a0e14"/>' +
+    '<rect y="330" width="800" height="120" fill="#141a20"/>' +
+    '<rect x="280" y="150" width="240" height="220" rx="10" fill="#2a323a"/>' +
+    '<rect x="300" y="180" width="200" height="60" rx="6" fill="#12303a"/>' +
+    '<circle cx="400" cy="130" r="60" fill="#3a8aff" opacity=".35" class="pulso"/>' +
+    '<circle cx="400" cy="130" r="34" fill="#cfe3f0" stroke="#5a6a72" stroke-width="4"/>' +
+    '<path d="M400 164 L400 200" stroke="#8a9aa2" stroke-width="18"/>' +
+    '<g stroke="#9fd8ff" stroke-width="3" opacity=".8">' +
+      '<path d="M430 130 L520 90"/><path d="M436 140 L540 116"/>' +
+    '</g>' +
+    '<text x="400" y="36" font-size="16" text-anchor="middle" fill="#9fd8ff" font-family="monospace">TORRETA · ESPEJO DE MOLIBDENO</text>';
+}
+
+function baseMapa(){
+  return '<rect width="800" height="450" fill="#0a0f14"/>' +
+    '<rect y="300" width="800" height="150" fill="#141a20"/>' +
+    '<rect x="140" y="180" width="520" height="160" rx="10" fill="#2a323a"/>' +
+    '<g fill="#e8d8b8" opacity=".9">' +
+      '<path d="M180 240 Q300 200 420 240 Q540 280 620 240 L620 310 Q540 340 420 310 Q300 280 180 310 Z"/>' +
+    '</g>' +
+    '<g stroke="#3a7bd8" stroke-width="3" fill="none"><path d="M220 280 Q360 250 560 280"/></g>' +
+    '<g fill="#ff6b6b"><circle cx="520" cy="266" r="7"/><circle cx="550" cy="274" r="6"/><circle cx="580" cy="282" r="6"/></g>' +
+    '<g fill="#4fe0c0"><circle cx="260" cy="286" r="7"/></g>' +
+    '<text x="400" y="36" font-size="18" text-anchor="middle" fill="#9fd8ff" font-family="monospace">MAPA · FLOTA A 10 KM RÍO ARRIBA</text>';
+}
+
+function baseTorreNoche(){
+  return '<rect width="800" height="450" fill="#04070d"/>' +
+    '<rect width="800" height="450" fill="url(#stars)"/>' +
+    '<rect y="300" width="800" height="150" fill="#0c1014"/>' +
+    '<rect x="340" y="90" width="120" height="290" rx="8" fill="#e8f2f8"/>' +
+    '<rect x="320" y="70" width="160" height="30" rx="6" fill="#cfe3f0"/>' +
+    '<g fill="#9fd8ff">' +
+      '<rect x="360" y="130" width="18" height="22"/><rect x="394" y="130" width="18" height="22"/><rect x="428" y="130" width="18" height="22"/>' +
+    '</g>' +
+    '<g fill="#1a2026">' +
+      '<rect x="60" y="330" width="80" height="120"/><rect x="160" y="350" width="90" height="100"/>' +
+      '<rect x="550" y="330" width="80" height="120"/><rect x="650" y="350" width="90" height="100"/>' +
+    '</g>' +
+    '<g fill="#ffcf7a" opacity=".5">' +
+      '<rect x="76" y="350" width="10" height="14"/><rect x="170" y="366" width="10" height="14"/>' +
+      '<rect x="566" y="350" width="10" height="14"/><rect x="666" y="366" width="10" height="14"/>' +
+    '</g>' +
+    '<text x="400" y="36" font-size="18" text-anchor="middle" fill="#eaf8ff" font-family="monospace">LA TORRE BRILLA · INTENSIDAD BLANCA Y FIJA</text>';
+}
+
+function baseGordaBerta(){
+  return '<rect width="800" height="450" fill="#0a0e14"/>' +
+    '<rect y="340" width="800" height="110" fill="#141a20"/>' +
+    '<rect x="240" y="200" width="320" height="140" rx="26" fill="#3a2a22" stroke="#1a1410" stroke-width="6"/>' +
+    '<rect x="360" y="120" width="80" height="90" fill="#2a1e18"/>' +
+    '<circle cx="400" cy="250" r="46" fill="#1a1410" stroke="#5a4a3a" stroke-width="4"/>' +
+    '<rect x="280" y="340" width="30" height="40" fill="#2a2018"/><rect x="490" y="340" width="30" height="40" fill="#2a2018"/>' +
+    '<text x="400" y="60" font-size="22" text-anchor="middle" fill="#ffd166" font-family="monospace">“GORDA BERTA” · DETENIDA PARA SIEMPRE</text>';
+}
+
+/* Personajes */
+function miguelFig(x,y,s,flip){
+  const tr = flip ? 'translate('+x+','+y+') scale(-'+s+','+s+')' : 'translate('+x+','+y+') scale('+s+','+s+')';
+  return '<g transform="'+tr+'">' +
+    '<path d="M-28 0 L-20 -86 L20 -86 L28 0 Z" fill="#16242e"/>' +
+    '<path d="M-34 -86 Q-40 -150 0 -166 Q40 -150 34 -86 Z" fill="#1d3a6b"/>' +
+    '<path d="M-34 -86 L-46 -40 L-38 -36 L-26 -78 Z" fill="#1d3a6b"/>' +
+    '<path d="M34 -86 L46 -40 L38 -36 L26 -78 Z" fill="#1d3a6b"/>' +
+    '<circle cx="0" cy="-186" r="24" fill="#d9cbb8"/>' +
+    '<path d="M-24 -194 Q-18 -224 0 -226 Q18 -224 24 -194 Q12 -206 0 -204 Q-12 -206 -24 -194 Z" fill="#1a1410"/>' +
+    '<ellipse cx="-9" cy="-186" rx="5" ry="3" fill="#fff"/><circle cx="-9" cy="-186" r="2" fill="#1a2a3a"/>' +
+    '<ellipse cx="9" cy="-186" rx="5" ry="3" fill="#fff"/><circle cx="9" cy="-186" r="2" fill="#1a2a3a"/>' +
+    '<path d="M-8 -172 Q0 -166 8 -172" stroke="#6d5a45" stroke-width="2" fill="none"/>' +
+    '<rect x="16" y="-96" width="14" height="12" rx="2" fill="#0a0a0a"/>' +
+    '<circle cx="23" cy="-90" r="2" fill="#4fe0c0" class="pulso"/>' +
+  '</g>';
+}
+
+function suriFig(x,y,s,flip){
+  const tr = flip ? 'translate('+x+','+y+') scale(-'+s+','+s+')' : 'translate('+x+','+y+') scale('+s+','+s+')';
+  return '<g transform="'+tr+'">' +
+    '<path d="M-18 0 L-14 -58 L14 -58 L18 0 Z" fill="#243a32"/>' +
+    '<path d="M-24 -58 Q-28 -108 0 -120 Q28 -108 24 -58 Z" fill="#3a5a4a"/>' +
+    '<path d="M-24 -58 L-32 -28 L-26 -24 L-18 -52 Z" fill="#3a5a4a"/>' +
+    '<path d="M24 -58 L32 -28 L26 -24 L18 -52 Z" fill="#3a5a4a"/>' +
+    '<circle cx="0" cy="-136" r="18" fill="#d7b08a"/>' +
+    '<path d="M-18 -142 Q-12 -166 0 -168 Q12 -166 18 -142 Q10 -154 0 -152 Q-10 -154 -18 -142 Z" fill="#1a1410"/>' +
+    '<path d="M16 -138 Q34 -126 26 -98" stroke="#1a1410" stroke-width="6" fill="none" stroke-linecap="round"/>' +
+    '<ellipse cx="-7" cy="-136" rx="4" ry="2.6" fill="#fff"/><circle cx="-7" cy="-136" r="1.6" fill="#14140f"/>' +
+    '<ellipse cx="7" cy="-136" rx="4" ry="2.6" fill="#fff"/><circle cx="7" cy="-136" r="1.6" fill="#14140f"/>' +
+    '<circle cx="0" cy="-98" r="8" fill="#9fd8ff" stroke="#2a6a8a" stroke-width="2"/>' +
+    '<rect x="-22" y="-68" width="8" height="16" rx="2" fill="#3fd0b0"/>' +
+  '</g>';
+}
+
+function zarekFig(x,y,s,flip){
+  const tr = flip ? 'translate('+x+','+y+') scale(-'+s+','+s+')' : 'translate('+x+','+y+') scale('+s+','+s+')';
+  return '<g transform="'+tr+'">' +
+    '<path d="M-24 0 L-18 -92 L18 -92 L24 0 Z" fill="#2a3036"/>' +
+    '<path d="M-30 -92 Q-36 -160 0 -174 Q36 -160 30 -92 Z" fill="#8a9aa2"/>' +
+    '<path d="M-30 -92 L-42 -44 L-34 -40 L-22 -84 Z" fill="#8a9aa2"/>' +
+    '<path d="M30 -92 L42 -44 L34 -40 L22 -84 Z" fill="#8a9aa2"/>' +
+    '<circle cx="0" cy="-194" r="22" fill="#d8b08c"/>' +
+    '<path d="M-22 -202 Q-18 -228 0 -230 Q18 -228 22 -202 Q12 -212 0 -210 Q-12 -212 -22 -202 Z" fill="#6a6a6a"/>' +
+    '<path d="M-18 -228 l-10 -18 l14 10 z"/><path d="M18 -228 l10 -18 l-14 10 z"/>' +
+    '<rect x="-14" y="-198" width="10" height="7" rx="2" fill="#0a0a0a"/>' +
+    '<rect x="4" y="-198" width="10" height="7" rx="2" fill="#0a0a0a"/>' +
+    '<path d="M-10 -178 Q0 -168 10 -178" stroke="#4a2a2a" stroke-width="3" fill="none"/>' +
+  '</g>';
+}
+
+function viejoFig(x,y,s,flip){
+  const tr = flip ? 'translate('+x+','+y+') scale(-'+s+','+s+')' : 'translate('+x+','+y+') scale('+s+','+s+')';
+  return '<g transform="'+tr+'">' +
+    '<path d="M-30 0 L-24 -100 L24 -100 L30 0 Z" fill="#3a424a"/>' +
+    '<path d="M-40 -100 Q-50 -180 0 -196 Q50 -180 40 -100 Z" fill="#8a9aa2"/>' +
+    '<path d="M-40 -100 L-66 -44 L-52 -36 L-26 -88 Z" fill="#8a9aa2"/>' +
+    '<path d="M40 -100 L66 -44 L52 -36 L26 -88 Z" fill="#8a9aa2"/>' +
+    '<circle cx="0" cy="-216" r="26" fill="#d8b08c"/>' +
+    '<path d="M-24 -224 Q0 -248 24 -224 L24 -210 Q0 -228 -24 -210 Z" fill="#c8c8c8"/>' +
+    '<rect x="-18" y="-220" width="36" height="16" rx="6" fill="#cfe3f0" opacity=".9"/>' +
+    '<path d="M-8 -212 l16 0" stroke="#2a323a" stroke-width="2"/>' +
+    '<path d="M-12 -196 Q0 -190 12 -196" stroke="#5a4a3a" stroke-width="3" fill="none"/>' +
+  '</g>';
+}
+
+function piroFig(x,y,s,flip){
+  const tr = flip ? 'translate('+x+','+y+') scale(-'+s+','+s+')' : 'translate('+x+','+y+') scale('+s+','+s+')';
+  return '<g transform="'+tr+'">' +
+    '<path d="M-24 0 L-18 -80 L18 -80 L24 0 Z" fill="#24323a"/>' +
+    '<path d="M-30 -80 Q-36 -140 0 -154 Q36 -140 30 -80 Z" fill="#5a6a7a"/>' +
+    '<path d="M-30 -80 L-42 -38 L-34 -34 L-22 -72 Z" fill="#5a6a7a"/>' +
+    '<path d="M30 -80 L42 -38 L34 -34 L22 -72 Z" fill="#5a6a7a"/>' +
+    '<circle cx="0" cy="-172" r="20" fill="#d7b08a"/>' +
+    '<path d="M-22 -180 Q0 -200 22 -180 L22 -168 Q0 -184 -22 -168 Z" fill="#c98a1e"/>' +
+    '<path d="M22 -178 l16 6 l-4 8 l-14 -6z" fill="#c98a1e"/>' +
+    '<ellipse cx="-8" cy="-172" rx="4" ry="2.6" fill="#fff"/><circle cx="-8" cy="-172" r="1.6" fill="#14140f"/>' +
+    '<ellipse cx="8" cy="-172" rx="4" ry="2.6" fill="#fff"/><circle cx="8" cy="-172" r="1.6" fill="#14140f"/>' +
+    '<rect x="-24" y="-112" width="48" height="26" rx="4" fill="#12303a" stroke="#4fe0c0" stroke-width="2"/>' +
+  '</g>';
+}
+
+function linaFig(x,y,s,flip){
+  const tr = flip ? 'translate('+x+','+y+') scale(-'+s+','+s+')' : 'translate('+x+','+y+') scale('+s+','+s+')';
+  return '<g transform="'+tr+'">' +
+    '<path d="M-20 0 L-16 -84 L16 -84 L20 0 Z" fill="#2a3036"/>' +
+    '<path d="M-26 -84 Q-32 -146 0 -160 Q32 -146 26 -84 Z" fill="#5a4a3a"/>' +
+    '<circle cx="0" cy="-178" r="20" fill="#d7b08a"/>' +
+    '<path d="M-22 -184 Q-18 -212 0 -214 Q18 -212 22 -184 Q12 -196 0 -194 Q-12 -196 -22 -184 Z" fill="#1a1410"/>' +
+    '<path d="M-20 -184 Q-30 -120 -24 -80 L-14 -84 Q-18 -130 -12 -176 Z" fill="#1a1410"/>' +
+    '<path d="M20 -184 Q30 -120 24 -80 L14 -84 Q18 -130 12 -176 Z" fill="#1a1410"/>' +
+    '<path d="M-28 -146 Q0 -134 28 -146 L26 -126 Q0 -116 -26 -126 Z" fill="#c98a1e"/>' +
+    '<ellipse cx="-7" cy="-178" rx="4" ry="2.6" fill="#fff"/><circle cx="-7" cy="-178" r="1.6" fill="#14140f"/>' +
+    '<ellipse cx="7" cy="-178" rx="4" ry="2.6" fill="#fff"/><circle cx="7" cy="-178" r="1.6" fill="#14140f"/>' +
+  '</g>';
+}
+
+function kaelArmorFig(x,y,s,flip){
+  const tr = flip ? 'translate('+x+','+y+') scale(-'+s+','+s+')' : 'translate('+x+','+y+') scale('+s+','+s+')';
+  return '<g transform="'+tr+'">' +
+    '<path d="M-40 0 L-32 -104 L32 -104 L40 0 Z" fill="#2a2f38"/>' +
+    '<path d="M-52 -104 Q-64 -184 0 -202 Q64 -184 52 -104 Z" fill="#5a626a"/>' +
+    '<path d="M-52 -104 L-78 -46 L-64 -38 L-34 -92 Z" fill="#4a525a"/>' +
+    '<path d="M52 -104 L78 -46 L64 -38 L34 -92 Z" fill="#4a525a"/>' +
+    '<circle cx="0" cy="-222" r="28" fill="#c89a72"/>' +
+    '<path d="M-28 -230 Q0 -256 28 -230 L28 -214 Q0 -234 -28 -214 Z" fill="#3a424a"/>' +
+    '<ellipse cx="-9" cy="-222" rx="5" ry="3.4" fill="#fff"/><circle cx="-9" cy="-222" r="2" fill="#14140f"/>' +
+    '<ellipse cx="9" cy="-222" rx="5" ry="3.4" fill="#fff"/><circle cx="9" cy="-222" r="2" fill="#14140f"/>' +
+    '<path d="M-10 -206 Q0 -198 10 -206" stroke="#5a3a2a" stroke-width="3" fill="none"/>' +
+    '<g fill="#4a3a22" opacity=".8"><ellipse cx="-34" cy="-90" rx="18" ry="8"/><ellipse cx="28" cy="-60" rx="22" ry="9"/><ellipse cx="-20" cy="-30" rx="20" ry="8"/></g>' +
+    '<path d="M-52 -160 L52 -160" stroke="#3a424a" stroke-width="6"/>' +
+  '</g>';
+}
+
+function caraMiguel(shout){
+  const boca = shout
+    ? '<path d="M-34 54 Q0 88 34 54 Q0 68 -34 54 Z" fill="#3a1a1a"/>'
+    : '<path d="M-24 54 Q0 66 24 54" stroke="#6d5a45" stroke-width="6" fill="none"/>';
+  return '<rect width="800" height="450" fill="#04101c"/>' +
+    '<g transform="translate(400,240)">' +
+      '<circle r="150" fill="#d9cbb8"/>' +
+      '<path d="M-130 -40 Q-90 -140 0 -150 Q90 -140 130 -40 Q90 -96 0 -96 Q-90 -96 -130 -40 Z" fill="#1a1410"/>' +
+      '<ellipse cx="-58" cy="-18" rx="22" ry="14" fill="#fff"/><circle cx="-58" cy="-18" r="7" fill="#1a2a3a"/>' +
+      '<ellipse cx="58" cy="-18" rx="22" ry="14" fill="#fff"/><circle cx="58" cy="-18" r="7" fill="#1a2a3a"/>' +
+      boca +
+      '<path d="M46 78 l10 12" stroke="#c98a6a" stroke-width="4"/>' +
+    '</g>';
+}
+
+function caraZarek(){
+  return '<rect width="800" height="450" fill="#04101c"/>' +
+    '<g transform="translate(400,240)">' +
+      '<circle r="150" fill="#d8b08c"/>' +
+      '<path d="M-140 -50 Q-90 -160 0 -168 Q90 -160 140 -50 Q90 -110 0 -110 Q-90 -110 -140 -50 Z" fill="#6a6a6a"/>' +
+      '<path d="M-120 -150 l-30 -40 l44 22 z"/><path d="M120 -150 l30 -40 l-44 22 z"/>' +
+      '<rect x="-86" y="-30" width="58" height="32" rx="8" fill="#0a0a0a"/>' +
+      '<rect x="28" y="-30" width="58" height="32" rx="8" fill="#0a0a0a"/>' +
+      '<path d="M-28 -14 L28 -14" stroke="#0a0a0a" stroke-width="5"/>' +
+      '<circle cx="-58" cy="-14" r="8" fill="#ffd166"/><circle cx="58" cy="-14" r="8" fill="#ffd166"/>' +
+      '<path d="M-40 56 Q0 100 40 56 Q0 72 -40 56 Z" fill="#3a1a1a"/>' +
+      '<g fill="#f0f0e0"><path d="M-26 62 l8 12 l8 -12 z"/><path d="M-4 68 l8 12 l8 -12 z"/><path d="M18 62 l8 12 l8 -12 z"/></g>' +
+    '</g>';
+}
+
+function caraSuri(){
+  return '<rect width="800" height="450" fill="#04101c"/>' +
+    '<g transform="translate(400,240)">' +
+      '<circle r="145" fill="#d7b08a"/>' +
+      '<path d="M-135 -46 Q-80 -150 0 -158 Q80 -150 135 -46 Q90 -100 0 -100 Q-90 -100 -135 -46 Z" fill="#1a1410"/>' +
+      '<path d="M116 -130 Q160 -70 136 10" stroke="#1a1410" stroke-width="26" fill="none" stroke-linecap="round"/>' +
+      '<ellipse cx="-54" cy="-16" rx="24" ry="16" fill="#fff"/><circle cx="-54" cy="-16" r="8" fill="#2a1d12"/>' +
+      '<ellipse cx="54" cy="-16" rx="24" ry="16" fill="#fff"/><circle cx="54" cy="-16" r="8" fill="#2a1d12"/>' +
+      '<path d="M-22 62 Q0 74 22 62" stroke="#7a4a3a" stroke-width="5" fill="none"/>' +
+      '<circle cx="0" cy="118" r="26" fill="#9fd8ff" stroke="#2a6a8a" stroke-width="5"/>' +
+    '</g>';
+}
+
+function caraLina(){
+  return '<rect width="800" height="450" fill="#04101c"/>' +
+    '<g transform="translate(400,240)">' +
+      '<circle r="145" fill="#d7b08a"/>' +
+      '<path d="M-135 -46 Q-80 -150 0 -158 Q80 -150 135 -46 Q90 -100 0 -100 Q-90 -100 -135 -46 Z" fill="#1a1410"/>' +
+      '<path d="M-130 -40 Q-160 70 -120 150 L-84 130 Q-110 50 -90 -20 Z" fill="#1a1410"/>' +
+      '<path d="M130 -40 Q160 70 120 150 L84 130 Q110 50 90 -20 Z" fill="#1a1410"/>' +
+      '<ellipse cx="-54" cy="-14" rx="22" ry="14" fill="#fff"/><circle cx="-54" cy="-14" r="7" fill="#1a1410"/>' +
+      '<ellipse cx="54" cy="-14" rx="22" ry="14" fill="#fff"/><circle cx="54" cy="-14" r="7" fill="#1a1410"/>' +
+      '<path d="M-22 62 Q0 56 22 62" stroke="#7a4a3a" stroke-width="5" fill="none"/>' +
+    '</g>';
+}
+
+function caraViejo(){
+  return '<rect width="800" height="450" fill="#04101c"/>' +
+    '<g transform="translate(400,240)">' +
+      '<circle r="150" fill="#d8b08c"/>' +
+      '<path d="M-140 -50 Q-90 -160 0 -168 Q90 -160 140 -50 Q90 -110 0 -110 Q-90 -110 -140 -50 Z" fill="#c8c8c8"/>' +
+      '<rect x="-110" y="-40" width="220" height="60" rx="18" fill="#cfe3f0" opacity=".9"/>' +
+      '<path d="M-110 -10 L110 -10" stroke="#2a323a" stroke-width="4"/>' +
+      '<circle cx="-58" cy="-10" r="8" fill="#ffd166"/><circle cx="58" cy="-10" r="8" fill="#ffd166"/>' +
+      '<path d="M-30 60 Q0 72 30 60" stroke="#5a4a3a" stroke-width="5" fill="none"/>' +
+    '</g>';
+}
+
+function caraPiro(){
+  return '<rect width="800" height="450" fill="#04101c"/>' +
+    '<g transform="translate(400,240)">' +
+      '<circle r="145" fill="#d7b08a"/>' +
+      '<path d="M-135 -46 Q-80 -150 0 -158 Q80 -150 135 -46 Q90 -100 0 -100 Q-90 -100 -135 -46 Z" fill="#1a1410"/>' +
+      '<path d="M-140 -60 Q0 -110 140 -60 L140 -40 Q0 -86 -140 -40 Z" fill="#c98a1e"/>' +
+      '<path d="M140 -60 q30 0 46 14 l-16 12 q-14 -10 -30 -8z" fill="#c98a1e"/>' +
+      '<ellipse cx="-54" cy="-14" rx="22" ry="14" fill="#fff"/><circle cx="-54" cy="-14" r="7" fill="#14140f"/>' +
+      '<ellipse cx="54" cy="-14" rx="22" ry="14" fill="#fff"/><circle cx="54" cy="-14" r="7" fill="#14140f"/>' +
+      '<path d="M-22 62 Q0 68 22 62" stroke="#7a4a3a" stroke-width="5" fill="none"/>' +
+      '<rect x="-70" y="110" width="140" height="60" rx="8" fill="#12303a" stroke="#4fe0c0" stroke-width="3"/>' +
+      '<path d="M-50 140 l30 -16 l30 12 l30 -20" stroke="#4fe0a0" stroke-width="3" fill="none"/>' +
+    '</g>';
+}
+
+function caraKael(){
+  return '<rect width="800" height="450" fill="#04101c"/>' +
+    '<g transform="translate(400,240)">' +
+      '<circle r="150" fill="#c89a72"/>' +
+      '<path d="M-140 -50 Q-80 -160 0 -168 Q80 -160 140 -50 Q90 -106 0 -106 Q-90 -106 -140 -50 Z" fill="#3a424a"/>' +
+      '<ellipse cx="-58" cy="-18" rx="22" ry="14" fill="#fff"/><circle cx="-58" cy="-18" r="7" fill="#14140f"/>' +
+      '<ellipse cx="58" cy="-18" rx="22" ry="14" fill="#fff"/><circle cx="58" cy="-18" r="7" fill="#14140f"/>' +
+      '<path d="M-26 58 Q0 70 26 58" stroke="#5a3a2a" stroke-width="7" fill="none"/>' +
+      '<path d="M-72 -70 l-18 28" stroke="#8a3a1a" stroke-width="6"/>' +
+      '<g fill="#4a3a22" opacity=".85"><ellipse cx="-90" cy="80" rx="30" ry="12"/><ellipse cx="70" cy="110" rx="36" ry="14"/></g>' +
+    '</g>';
+}
+
+/* ============================================================
+   ARTE — viñetas pobres a propósito (SVG / emojis grandes)
+   ============================================================ */
+
+function cap(t,c){return '<text x="400" y="84" font-size="18" text-anchor="middle" fill="'+(c||'#9fd8ff')+'">'+t+'</text>';}
+function baseSalon(){
+  return '<rect width="800" height="450" fill="#121a1f"/>'+
+    '<rect y="350" width="800" height="100" fill="#0d1418"/>'+
+    '<g stroke="#1e2b33" stroke-width="3" fill="none"><path d="M0 120 L800 120"/><path d="M0 240 L800 240"/><path d="M170 0 L170 350"/><path d="M630 0 L630 350"/></g>'+
+    '<g fill="#2a3a42"><rect x="30" y="200" width="110" height="150" rx="6"/><rect x="660" y="190" width="110" height="160" rx="6"/></g>'+
+    '<g fill="#ffcf7a" opacity=".55"><rect x="50" y="220" width="70" height="10"/><rect x="50" y="250" width="70" height="10"/><rect x="680" y="214" width="70" height="10"/></g>'+
+    '<text x="400" y="36" font-size="16" text-anchor="middle" fill="#7fd4c1" font-family="monospace">LABORATORIO DE LA TORRE</text>';
+}
+function tabuladorFig(x,y,s){
+  let g='';
+  for(let i=0;i<6;i++){const cx=-150+i*60;
+    g+='<g transform="translate('+cx+',0)"><circle r="34" fill="#b08a3a" stroke="#6a4a1a" stroke-width="4"/><circle r="12" fill="#8a6a2a"/>';
+    for(let k=0;k<10;k++){const a=k*36*Math.PI/180;g+='<path d="M'+(Math.cos(a)*34).toFixed(1)+' '+(Math.sin(a)*34).toFixed(1)+' L'+(Math.cos(a)*42).toFixed(1)+' '+(Math.sin(a)*42).toFixed(1)+'" stroke="#8a6a2a" stroke-width="5"/>';}
+    g+='</g>';}
+  return '<g transform="translate('+x+','+y+') scale('+s+')">'+
+    '<rect x="-220" y="-130" width="440" height="200" rx="14" fill="#7a5a28" stroke="#4a3410" stroke-width="7"/>'+
+    '<rect x="-200" y="-110" width="400" height="90" rx="8" fill="#1a1410"/>'+
+    g+
+    '<rect x="-230" y="70" width="460" height="26" rx="8" fill="#5a4420"/>'+
+    '<rect x="150" y="-190" width="46" height="70" rx="8" fill="#4a3a2a"/>'+
+    '<g class="pulso" fill="#cfd8dc" opacity=".55"><circle cx="173" cy="-208" r="16"/><circle cx="196" cy="-232" r="12"/></g>'+
+  '</g>';
+}
+function abacoFig(x,y,s){
+  let g='';
+  for(let r=0;r<4;r++){const yy=-30+r*22;
+    g+='<path d="M-70 '+yy+' L70 '+yy+'" stroke="#6a4a2a" stroke-width="3"/>';
+    for(let k=0;k<6;k++){g+='<circle cx="'+(-60+k*16)+'" cy="'+yy+'" r="7" fill="#e8dcc0" stroke="#8a6a3a" stroke-width="2"/>';}}
+  return '<g transform="translate('+x+','+y+') scale('+s+')">'+
+    '<rect x="-84" y="-52" width="168" height="112" rx="8" fill="none" stroke="#6a4a2a" stroke-width="8"/>'+g+'</g>';
+}
+function misfarFig(x,y,s,flip){
+  const tr=flip?'translate('+x+','+y+') scale(-'+s+','+s+')':'translate('+x+','+y+') scale('+s+','+s+')';
+  return '<g transform="'+tr+'">'+
+    '<path d="M-26 0 L-20 -86 L20 -86 L26 0 Z" fill="#3a3a30"/>'+
+    '<path d="M-34 -86 Q-42 -148 0 -162 Q42 -148 34 -86 Z" fill="#5a5a44"/>'+
+    '<path d="M-34 -86 L-48 -44 L-40 -40 L-26 -80 Z" fill="#5a5a44"/>'+
+    '<path d="M34 -86 L48 -44 L40 -40 L26 -80 Z" fill="#5a5a44"/>'+
+    '<circle cx="0" cy="-182" r="22" fill="#d8b08c"/>'+
+    '<path d="M-22 -190 Q-18 -212 0 -214 Q18 -212 22 -190 Q12 -200 0 -198 Q-12 -200 -22 -190 Z" fill="#cfcfc4"/>'+
+    '<path d="M-28 -192 L28 -192 L24 -200 L-24 -200 Z" fill="#2f7a4a"/>'+
+    '<path d="M-30 -192 q30 16 60 0 l0 10 q-30 14 -60 0z" fill="#3a9a5e" opacity=".9"/>'+
+    '<ellipse cx="-8" cy="-180" rx="4" ry="2.6" fill="#fff"/><circle cx="-8" cy="-180" r="1.6" fill="#14140f"/>'+
+    '<ellipse cx="8" cy="-180" rx="4" ry="2.6" fill="#fff"/><circle cx="8" cy="-180" r="1.6" fill="#14140f"/>'+
+    '<path d="M-12 -160 q12 10 24 0" stroke="#8a6a4a" stroke-width="3" fill="none"/>'+
+    abacoFig(0,-110,0.42)+
+  '</g>';
+}
+function caraMisfar(grita){
+  const boca=grita?'<path d="M-36 52 Q0 100 36 52 Q0 70 -36 52 Z" fill="#3a1a1a"/>':'<path d="M-24 56 Q0 68 24 56" stroke="#8a6a4a" stroke-width="5" fill="none"/>';
+  return '<rect width="800" height="450" fill="#101a1c"/>'+
+    '<g transform="translate(400,240)">'+
+      '<circle r="150" fill="#d8b08c"/>'+
+      '<path d="M-140 -50 Q-90 -150 0 -158 Q90 -150 140 -50 Q90 -104 0 -104 Q-90 -104 -140 -50 Z" fill="#cfcfc4"/>'+
+      '<path d="M-180 -72 L180 -72 L160 -104 L-160 -104 Z" fill="#2f7a4a"/>'+
+      '<path d="M-184 -72 q184 54 368 0 l0 30 q-184 60 -368 0z" fill="#3a9a5e" opacity=".92"/>'+
+      '<ellipse cx="-56" cy="-14" rx="22" ry="14" fill="#fff"/><circle cx="-56" cy="-14" r="7" fill="#14140f"/>'+
+      '<ellipse cx="56" cy="-14" rx="22" ry="14" fill="#fff"/><circle cx="56" cy="-14" r="7" fill="#14140f"/>'+
+      boca+
+    '</g>';
+}
+function docFig(x,y,s,flip){
+  const tr=flip?'translate('+x+','+y+') scale(-'+s+','+s+')':'translate('+x+','+y+') scale('+s+','+s+')';
+  return '<g transform="'+tr+'">'+
+    '<path d="M-24 0 L-18 -92 L18 -92 L24 0 Z" fill="#2a3036"/>'+
+    '<path d="M-32 -92 Q-38 -158 0 -172 Q38 -158 32 -92 Z" fill="#e8f2f8"/>'+
+    '<circle cx="0" cy="-192" r="22" fill="#c89a72"/>'+
+    '<path d="M-22 -200 Q-18 -224 0 -226 Q18 -224 22 -200 Q12 -210 0 -208 Q-12 -210 -22 -200 Z" fill="#3a3028"/>'+
+    '<path d="M-16 -160 q16 30 32 0" stroke="#5a6a72" stroke-width="5" fill="none"/>'+
+    '<circle cx="0" cy="-122" r="9" fill="#5a6a72"/>'+
+  '</g>';
+}
+function caraDoc(){
+  return '<rect width="800" height="450" fill="#101a1c"/>'+
+    '<g transform="translate(400,240)">'+
+      '<circle r="150" fill="#c89a72"/>'+
+      '<path d="M-140 -50 Q-90 -160 0 -168 Q90 -160 140 -50 Q90 -110 0 -110 Q-90 -110 -140 -50 Z" fill="#3a3028"/>'+
+      '<ellipse cx="-58" cy="-18" rx="22" ry="14" fill="#fff"/><circle cx="-58" cy="-18" r="7" fill="#14140f"/>'+
+      '<ellipse cx="58" cy="-18" rx="22" ry="14" fill="#fff"/><circle cx="58" cy="-18" r="7" fill="#14140f"/>'+
+      '<path d="M-26 58 Q0 68 26 58" stroke="#5a3a2a" stroke-width="6" fill="none"/>'+
+    '</g>';
+}
+function tuloFig(x,y,s,flip){
+  const tr=flip?'translate('+x+','+y+') scale(-'+s+','+s+')':'translate('+x+','+y+') scale('+s+','+s+')';
+  return '<g transform="'+tr+'">'+
+    '<path d="M-48 0 L-38 -96 L38 -96 L48 0 Z" fill="#6a2a4a"/>'+
+    '<path d="M-56 -96 Q-66 -168 0 -186 Q66 -168 56 -96 Z" fill="#8a3a5a"/>'+
+    '<circle cx="0" cy="-206" r="26" fill="#d8b08c"/>'+
+    '<path d="M-24 -214 Q-18 -236 0 -238 Q18 -236 24 -214 Q12 -224 0 -222 Q-12 -224 -24 -214 Z" fill="#2a2018"/>'+
+    '<path d="M-14 -186 q14 14 28 0" stroke="#5a3a2a" stroke-width="4" fill="none"/>'+
+    '<g fill="#d8b04a"><circle cx="-30" cy="-120" r="6"/><circle cx="30" cy="-120" r="6"/></g>'+
+  '</g>';
+}
+function caraTulo(){
+  return '<rect width="800" height="450" fill="#140c14"/>'+
+    '<g transform="translate(400,240)">'+
+      '<circle r="155" fill="#d8b08c"/>'+
+      '<path d="M-140 -56 Q-90 -160 0 -170 Q90 -160 140 -56 Q90 -110 0 -110 Q-90 -110 -140 -56 Z" fill="#2a2018"/>'+
+      '<ellipse cx="-58" cy="-14" rx="22" ry="13" fill="#fff"/><circle cx="-58" cy="-14" r="7" fill="#14140f"/>'+
+      '<ellipse cx="58" cy="-14" rx="22" ry="13" fill="#fff"/><circle cx="58" cy="-14" r="7" fill="#14140f"/>'+
+      '<path d="M-36 56 Q0 88 36 56 Q0 70 -36 56 Z" fill="#3a1a1a"/>'+
+    '</g>';
+}
+function sillonFig(x,y,s){
+  return '<g transform="translate('+x+','+y+') scale('+s+')">'+
+    '<rect x="-96" y="-30" width="192" height="36" rx="12" fill="#3a2a2a"/>'+
+    '<rect x="-96" y="-150" width="30" height="124" rx="10" fill="#4a3434"/>'+
+    '<rect x="66" y="-150" width="30" height="124" rx="10" fill="#4a3434"/>'+
+    '<rect x="-80" y="-170" width="160" height="146" rx="14" fill="#5a3a3a"/>'+
+    '<path d="M-80 -10 q80 30 160 0 l0 26 q-80 24 -160 0z" fill="#8a9aa2" opacity=".85"/>'+
+    '<circle cx="0" cy="-196" r="24" fill="#d9cbb8"/>'+
+    '<path d="M-24 -204 Q-18 -230 0 -232 Q18 -230 24 -204 Q12 -216 0 -214 Q-12 -216 -24 -204 Z" fill="#1a1410"/>'+
+    '<ellipse cx="-9" cy="-196" rx="4.6" ry="3" fill="#fff"/><circle cx="-9" cy="-196" r="2" fill="#1a2a3a"/>'+
+    '<ellipse cx="9" cy="-196" rx="4.6" ry="3" fill="#fff"/><circle cx="9" cy="-196" r="2" fill="#1a2a3a"/>'+
+    '<path d="M-10 -178 q10 6 20 0" stroke="#6d5a45" stroke-width="3" fill="none"/>'+
+  '</g>';
+}
+function manoFig(x,y,s,marcas){
+  let m='';
+  if(marcas){const v=['1','2','4','8','16'];for(let i=0;i<5;i++){m+='<text x="'+(-80+i*40)+'" y="-150" font-size="22" text-anchor="middle" fill="#ffd166" font-family="monospace">'+v[i]+'</text>';}}
+  return '<g transform="translate('+x+','+y+') scale('+s+')">'+
+    '<path d="M-90 40 q0 -70 20 -80 q0 -60 20 -60 q16 0 18 58 q4 -72 22 -72 q18 0 20 72 q6 -64 24 -62 q18 2 18 66 q10 -44 26 -40 q20 6 10 90 q-12 80 -88 80 q-84 0 -90 -52z" fill="#d9cbb8" stroke="#b09a84" stroke-width="4"/>'+m+
+  '</g>';
+}
+function bombillas(n,val){
+  let s='';
+  for(let i=0;i<n;i++){const on=(val>>(n-1-i))&1;const x=400-((n-1)*46)/2+i*46;
+    s+='<g transform="translate('+x+',250)"><circle r="18" fill="'+(on?'#ffe89a':'#2a3036')+'" stroke="#5a626a" stroke-width="3"/>'+
+       (on?'<circle r="30" fill="#ffe89a" opacity=".28" class="pulso"/>':'')+
+       '<text y="56" font-size="18" text-anchor="middle" fill="'+(on?'#ffe89a':'#5a626a')+'" font-family="monospace">'+(on?'1':'0')+'</text></g>';}
+  return s;
+}
+function marcadorFig(a,b){
+  return '<rect width="800" height="450" fill="#0d1418"/>'+
+    '<g transform="translate(400,240)">'+
+      '<rect x="-300" y="-130" width="600" height="260" rx="12" fill="#14301f" stroke="#3a5a44" stroke-width="8"/>'+
+      '<path d="M0 -110 L0 110" stroke="#3a5a44" stroke-width="4"/>'+
+      '<text x="-150" y="-60" font-size="24" text-anchor="middle" fill="#cfe3d8" font-family="monospace">MISFAR</text>'+
+      '<text x="150" y="-60" font-size="24" text-anchor="middle" fill="#cfe3d8" font-family="monospace">LA MÁQUINA</text>'+
+      '<text x="-150" y="60" font-size="54" text-anchor="middle" fill="#ffe89a" font-family="monospace">'+a+'</text>'+
+      '<text x="150" y="60" font-size="54" text-anchor="middle" fill="#9fd8ff" font-family="monospace">'+b+'</text>'+
+    '</g>';
+}
+
+function releFig(x,y,s,on){
+  return '<g transform="translate('+x+','+y+') scale('+s+')">'+
+    '<rect x="-60" y="-50" width="120" height="100" rx="8" fill="#2a323a" stroke="#5a626a" stroke-width="4"/>'+
+    '<rect x="-40" y="-30" width="26" height="46" rx="4" fill="#8a6a2a"/>'+
+    '<g stroke="#b08a3a" stroke-width="3" fill="none">'+
+      '<path d="M-40 -30 q-10 10 0 20"/><path d="M-40 -14 q-10 10 0 20"/><path d="M-40 2 q-10 10 0 20"/>'+
+    '</g>'+
+    '<path d="M0 -34 L'+(on?'44 -10':'48 -34')+'" stroke="#cfe3f0" stroke-width="7" stroke-linecap="round"/>'+
+    '<circle cx="48" cy="-10" r="6" fill="'+(on?'#4fe0a0':'#5a626a')+'"/>'+
+    '<circle cx="0" cy="-34" r="6" fill="#8a9aa2"/>'+
+  '</g>';
+}
+function tuboFig(x,y,s,on){
+  return '<g transform="translate('+x+','+y+') scale('+s+')">'+
+    '<path d="M-30 40 L-30 -30 q0 -40 30 -40 q30 0 30 40 L30 40 z" fill="#cfe3f0" opacity=".3" stroke="#8a9aa2" stroke-width="4"/>'+
+    '<rect x="-34" y="40" width="68" height="22" rx="6" fill="#3a424a"/>'+
+    (on?'<g class="pulso"><ellipse cy="0" rx="16" ry="30" fill="#ff9a3a" opacity=".85"/><ellipse cy="0" rx="30" ry="46" fill="#ff9a3a" opacity=".25"/></g>':'<ellipse cy="0" rx="14" ry="28" fill="#3a3a42"/>')+
+    '<g stroke="#6a727a" stroke-width="4"><path d="M-16 62 L-16 86"/><path d="M0 62 L0 90"/><path d="M16 62 L16 86"/></g>'+
+  '</g>';
+}
+function tablaVerdad(x,y,s,t,filas){
+  let g='<text x="0" y="-70" font-size="26" text-anchor="middle" fill="#4fe0c0" font-family="monospace">'+t+'</text>';
+  for(let i=0;i<filas.length;i++){
+    g+='<text x="0" y="'+(-20+i*34)+'" font-size="22" text-anchor="middle" fill="#cfe3d8" font-family="monospace">'+filas[i]+'</text>';}
+  return '<g transform="translate('+x+','+y+') scale('+s+')"><rect x="-150" y="-100" width="300" height="'+(60+filas.length*34)+'" rx="10" fill="#0d1a14" stroke="#3a5a44" stroke-width="5"/>'+g+'</g>';
+}
+function bitFig(x,y,s,on){
+  return '<g transform="translate('+x+','+y+') scale('+s+')">'+
+    '<circle r="40" fill="'+(on?'#ffe89a':'#2a3036')+'" stroke="#5a626a" stroke-width="5"/>'+
+    (on?'<circle r="60" fill="#ffe89a" opacity=".25" class="pulso"/>':'')+
+    '<text y="12" font-size="34" text-anchor="middle" fill="'+(on?'#4a3a10':'#5a626a')+'" font-family="monospace">'+(on?'1':'0')+'</text>'+
+  '</g>';
+}
+function reglaCalculo(x,y,s){
+  let m='';
+  const v=[1,2,3,4,5,6,7,8,9,10];
+  for(let i=0;i<v.length;i++){const px=-260+Math.log10(v[i])*520;
+    m+='<path d="M'+px.toFixed(0)+' -26 L'+px.toFixed(0)+' -6" stroke="#4a3a2a" stroke-width="3"/><text x="'+px.toFixed(0)+'" y="-34" font-size="15" text-anchor="middle" fill="#4a3a2a">'+v[i]+'</text>';
+    m+='<path d="M'+px.toFixed(0)+' 6 L'+px.toFixed(0)+' 26" stroke="#4a3a2a" stroke-width="3"/><text x="'+px.toFixed(0)+'" y="46" font-size="15" text-anchor="middle" fill="#4a3a2a">'+v[i]+'</text>';}
+  return '<g transform="translate('+x+','+y+') scale('+s+')">'+
+    '<rect x="-290" y="-60" width="580" height="120" rx="8" fill="#e8dcc0" stroke="#8a7a5a" stroke-width="5"/>'+
+    '<rect x="-290" y="-4" width="580" height="8" fill="#c8b89a"/>'+m+
+  '</g>';
+}
+
+function intercomFig(txt){
+  let g='<rect width="800" height="450" fill="#050a0d"/><g transform="translate(400,240)">';
+  for(let i=1;i<=5;i++) g+='<circle r="'+(i*42)+'" fill="none" stroke="#5af0aa" stroke-width="3" opacity="'+(0.75-i*0.12)+'" class="pulso"/>';
+  g+='<path d="M-60 40 Q-70 -70 0 -80 Q70 -70 60 40 Q40 80 0 82 Q-40 80 -60 40Z" fill="#14201c" stroke="#5af0aa" stroke-width="4"/>';
+  g+='<path d="M-20 -30 q10 -20 20 -4 q10 -16 20 4 q-4 24 -20 30 q-16 -6 -20 -30z" fill="#5af0aa" opacity=".7"/></g>';
+  if(txt) g+='<text x="400" y="420" font-size="18" text-anchor="middle" fill="#7ff0b6" font-family="monospace">'+txt+'</text>';
+  return g;
+}
+function camaFig(x,y,s,sit){
+  return '<g transform="translate('+x+','+y+') scale('+s+')">'+
+    '<rect x="-190" y="-30" width="380" height="40" rx="10" fill="#3a4a52"/>'+
+    '<rect x="-190" y="10" width="14" height="50" fill="#2a323a"/><rect x="176" y="10" width="14" height="50" fill="#2a323a"/>'+
+    '<rect x="-180" y="-56" width="130" height="30" rx="14" fill="#d8e4e8"/>'+
+    (sit?'<g transform="translate(-20,-30)"><path d="M-26 0 L-20 -100 L20 -100 L26 0Z" fill="#e8f2f8"/><circle cy="-126" r="26" fill="#d9cbb8"/><path d="M-26 -134 Q0 -170 26 -134 Q0 -146 -26 -134Z" fill="#1a1410"/></g>':'')+
+  '</g>';
+}
+function escaleraFig(x,y,s,caida){
+  let g='';
+  for(let i=0;i<6;i++) g+='<rect x="'+(-150+i*50)+'" y="'+(-i*34)+'" width="'+(300-i*50)+'" height="34" fill="'+(i%2?'#3a424a':'#2a323a')+'" stroke="#1a2026" stroke-width="3"/>';
+  g+= caida
+    ? '<g transform="translate(-20,-60) rotate(70)"><path d="M-22 0 L-16 -80 L16 -80 L22 0Z" fill="#e8f2f8"/><circle cy="-100" r="22" fill="#d9cbb8"/></g><text x="-80" y="-200" font-size="34" fill="#ffd166">¡PUM!</text>'
+    : '<g transform="translate(-40,-120)"><path d="M-22 0 L-16 -80 L16 -80 L22 0Z" fill="#e8f2f8"/><circle cy="-100" r="22" fill="#d9cbb8"/></g>';
+  return '<g transform="translate('+x+','+y+') scale('+s+')">'+g+'</g>';
+}
+function listaFig(n){
+  let g='<rect width="800" height="450" fill="#140e0a"/><g transform="translate(400,235)"><rect x="-240" y="-170" width="480" height="340" rx="6" fill="#e8dcc0"/><g font-size="19" fill="#3a3028" font-family="monospace">';
+  for(let i=0;i<n;i++) g+='<text x="-210" y="'+(-130+i*34)+'">'+(i+1)+'. ¿?  ✓</text>';
+  g+='</g></g>';
+  return g;
+}
+function huecoFig(){
+  return '<rect width="800" height="450" fill="#07090c"/><g transform="translate(400,240)">'+
+    '<path d="M-130 40 Q-150 -90 0 -110 Q150 -90 130 40 Q100 100 0 104 Q-100 100 -130 40Z" fill="#14201c" stroke="#5af0aa" stroke-width="4"/>'+
+    '<path d="M-50 -40 q30 -34 60 0 q30 34 -10 70 q-50 20 -50 -70z" fill="#050a0d" stroke="#5af0aa" stroke-width="3" stroke-dasharray="8 8"/>'+
+    '<text x="0" y="12" font-size="46" text-anchor="middle" fill="#5af0aa" opacity=".8">?</text></g>';
+}
+function lianFig(x,y,s,flip){
+  const tr=flip?'translate('+x+','+y+') scale(-'+s+','+s+')':'translate('+x+','+y+') scale('+s+','+s+')';
+  return '<g transform="'+tr+'">'+
+    '<path d="M-16 0 L-12 -52 L12 -52 L16 0Z" fill="#3a4a3a"/>'+
+    '<path d="M-22 -52 Q-26 -96 0 -106 Q26 -96 22 -52Z" fill="#6a5a3a"/>'+
+    '<circle cy="-122" r="18" fill="#c89a72"/>'+
+    '<path d="M-19 -128 Q0 -150 19 -128 Q0 -138 -19 -128Z" fill="#1a1410"/>'+
+    '<circle cx="-6" cy="-122" r="2.6" fill="#14140f"/><circle cx="6" cy="-122" r="2.6" fill="#14140f"/>'+
+  '</g>';
+}
+function caraLian(){
+  return '<rect width="800" height="450" fill="#04101c"/><g transform="translate(400,240)">'+
+    '<circle r="140" fill="#c89a72"/>'+
+    '<path d="M-130 -40 Q-90 -140 0 -150 Q90 -140 130 -40 Q90 -96 0 -96 Q-90 -96 -130 -40Z" fill="#1a1410"/>'+
+    '<ellipse cx="-54" cy="-14" rx="22" ry="15" fill="#fff"/><circle cx="-54" cy="-14" r="8" fill="#2a1d12"/>'+
+    '<ellipse cx="54" cy="-14" rx="22" ry="15" fill="#fff"/><circle cx="54" cy="-14" r="8" fill="#2a1d12"/>'+
+    '<path d="M-22 56 Q0 64 22 56" stroke="#6d4a35" stroke-width="6" fill="none"/>'+
+  '</g>';
+}
+
+function maquinaFig(x,y,s,on){
+  let g='<rect x="-300" y="-150" width="600" height="300" rx="14" fill="#2a323a" stroke="#5a626a" stroke-width="6"/>';
+  for(let r=0;r<3;r++)for(let k=0;k<10;k++){
+    const on2=on&&((r*10+k*7)%3===0);
+    g+='<circle cx="'+(-270+k*60)+'" cy="'+(-110+r*48)+'" r="13" fill="'+(on2?'#ffd166':'#1a222a')+'" stroke="#4a525a" stroke-width="3"/>';
+  }
+  g+='<rect x="-280" y="56" width="560" height="74" rx="8" fill="#1a222a" stroke="#4a525a" stroke-width="4"/>';
+  if(on) g+='<g class="pulso" fill="#4fe0a0">'+[0,1,2,3,4,5,6].map(function(i){return '<rect x="'+(-250+i*76)+'" y="76" width="52" height="34" rx="4" opacity=".7"/>';}).join('')+'</g>';
+  return '<g transform="translate('+x+','+y+') scale('+s+')">'+g+'</g>';
+}
+function cintaSalida(x,y,s,txt){
+  let g='<path d="M-70 -150 q0 150 -22 300 l164 0 q22 -150 22 -300z" fill="#e8dcc0" stroke="#b09a84" stroke-width="4"/>';
+  for(let i=0;i<txt.length;i++){
+    g+='<text x="0" y="'+(-110+i*40)+'" font-size="22" text-anchor="middle" fill="#3a3028" font-family="monospace">'+txt[i]+'</text>';
+  }
+  return '<g transform="translate('+x+','+y+') scale('+s+')">'+g+'</g>';
+}
+function humoFig(x,y,s){
+  return '<g transform="translate('+x+','+y+') scale('+s+')" fill="#3a4048" opacity=".75">'+
+    '<ellipse cx="0" cy="0" rx="70" ry="30"/><ellipse cx="-40" cy="-40" rx="50" ry="26"/>'+
+    '<ellipse cx="30" cy="-70" rx="42" ry="22"/><ellipse cx="-10" cy="-104" rx="32" ry="18"/>'+
+  '</g>';
+}
+
+function caraGen(skin,hair,extra,bg){
+  return '<rect width="800" height="450" fill="'+(bg||'#04101c')+'"/><g transform="translate(400,240)">'+
+    '<circle r="145" fill="'+skin+'"/>'+
+    '<path d="M-135 -46 Q-80 -150 0 -158 Q80 -150 135 -46 Q90 -100 0 -100 Q-90 -100 -135 -46Z" fill="'+hair+'"/>'+
+    '<ellipse cx="-54" cy="-14" rx="22" ry="15" fill="#fff"/><circle cx="-54" cy="-14" r="8" fill="#1a1410"/>'+
+    '<ellipse cx="54" cy="-14" rx="22" ry="15" fill="#fff"/><circle cx="54" cy="-14" r="8" fill="#1a1410"/>'+
+    '<path d="M-26 62 Q0 72 26 62" stroke="#5a3a2a" stroke-width="6" fill="none"/>'+(extra||'')+'</g>';
+}
+function caraOma(){ return caraGen('#b88a62','#e8e8e8','<path d="M-70 70 Q0 190 70 70 Q0 110 -70 70Z" fill="#e8e8e8"/>'); }
+function caraEmb(){ return caraGen('#c89a72','#2a2a2a','<path d="M-70 62 Q0 150 70 62 Q0 96 -70 62Z" fill="#5a2a1a" stroke="#3a1a0a" stroke-width="3"/><circle cx="-62" cy="64" r="6" fill="#ff8a8a"/>'); }
+function caraCapataz(){ return caraGen('#c89a72','#3a3a3a','<rect x="-90" y="-120" width="180" height="26" rx="8" fill="#6a5a3a"/>'); }
+function rioFig(){
+  let g='<rect width="800" height="450" fill="#0d1a14"/><rect y="250" width="800" height="200" fill="#16322a"/>';
+  for(let i=0;i<14;i++) g+='<path d="M'+(30+i*58)+' 260 q-6 -90 6 -150" stroke="#3a6a4a" stroke-width="6" fill="none"/>';
+  g+='<g stroke="#2a6a5a" stroke-width="3" fill="none" opacity=".6"><path d="M60 330 q40 -12 80 0 t80 0"/><path d="M400 380 q40 -12 80 0 t80 0"/></g>';
+  return g;
+}
+function cangrejoFig(x,y,s){
+  return '<g transform="translate('+x+','+y+') scale('+s+')"><ellipse rx="34" ry="22" fill="#b0503a"/><circle cx="-14" cy="-24" r="5" fill="#1a1410"/><circle cx="14" cy="-24" r="5" fill="#1a1410"/><path d="M-34 -4 q-30 -20 -16 -40 M34 -4 q30 -20 16 -40" stroke="#b0503a" stroke-width="8" fill="none"/></g>';
+}
+function puertaFig(){
+  return '<rect width="800" height="450" fill="#0b0f14"/><rect y="340" width="800" height="110" fill="#10151b"/><rect x="250" y="90" width="300" height="270" rx="14" fill="#2a323a" stroke="#4a525a" stroke-width="8"/><path d="M400 90 L400 360" stroke="#4a525a" stroke-width="6"/><circle cx="380" cy="230" r="9" fill="#ffd166"/><circle cx="420" cy="230" r="9" fill="#ffd166"/>';
+}
+function calendarioFig(mes,tot,txt){
+  let g='<rect width="800" height="450" fill="#0b0f14"/><g transform="translate(400,225)"><rect x="-300" y="-110" width="600" height="60" rx="10" fill="#1a222a" stroke="#4a525a" stroke-width="4"/>';
+  g+='<rect x="-292" y="-102" width="'+(584*mes/tot)+'" height="44" rx="6" fill="#4fe0a0"/>';
+  g+='<text y="40" font-size="54" text-anchor="middle" fill="#ffd166" font-family="monospace">MES '+mes+' / '+tot+'</text>';
+  if(txt) g+='<text y="100" font-size="22" text-anchor="middle" fill="#9fd8ff">'+txt+'</text>';
+  return g+'</g>';
+}
+function notaFig(lines,bg){
+  let g='<rect width="800" height="450" fill="'+(bg||'#140e0a')+'"/><g transform="translate(400,235)"><rect x="-260" y="-165" width="520" height="330" rx="6" fill="#e8dcc0"/><g font-size="23" fill="#3a3028" font-family="monospace">';
+  for(let i=0;i<lines.length;i++) g+='<text x="-230" y="'+(-95+i*46)+'">'+lines[i]+'</text>';
+  return g+'</g></g>';
+}
+
+const ART = {
+"titulo": baseTaller() + lianFig(400,410,1.50,false) + cap("Lían con la vela y el cartón","#9fd8ff"),
+"cara_lian": caraLian(),
+"cara_miguel": caraMiguel(false),
+"montaje": '<rect width="800" height="450" fill="#050505"/><circle cx="120" cy="230" r="9" fill="#ffd166"/><rect x="360" y="120" width="24" height="210" fill="#8a6a3a"/><rect x="367" y="190" width="10" height="70" fill="#050505"/><rect x="650" y="90" width="20" height="270" fill="#e8e8e8"/>' + cap("la vela, el cartón y la pared","#9fd8ff"),
+"cara_zarek": caraZarek(),
+"una": '<rect width="800" height="450" fill="#050505"/><rect x="560" y="90" width="200" height="270" fill="#e8e8e8"/><rect x="650" y="90" width="18" height="270" fill="#ffd166"/>' + cap("una sola raya de luz","#9fd8ff"),
+"dos": '<rect width="800" height="450" fill="#050505"/><rect x="560" y="90" width="200" height="270" fill="#e8e8e8"/><g fill="#ffd166"><rect x="575" y="90" width="8" height="270"/><rect x="600" y="90" width="12" height="270"/><rect x="630" y="90" width="16" height="270"/><rect x="660" y="90" width="20" height="270"/><rect x="693" y="90" width="16" height="270"/><rect x="724" y="90" width="12" height="270"/></g>' + cap("muchas rayas alternadas","#9fd8ff"),
+"granos": '<rect width="800" height="450" fill="#050505"/><rect x="560" y="90" width="200" height="270" fill="#e8e8e8"/><g fill="#c88a20"><circle cx="660" cy="140" r="3"/><circle cx="650" cy="200" r="3"/><circle cx="668" cy="260" r="3"/><circle cx="600" cy="170" r="3"/><circle cx="632" cy="320" r="3"/><circle cx="690" cy="230" r="3"/><circle cx="705" cy="300" r="3"/><circle cx="578" cy="240" r="3"/></g>' + cap("puntitos uno a uno","#9fd8ff"),
+"shim_voz": intercomFig("") + cap("intercomunicador neural","#7ff0b6"),
+"silencio": '<rect width="800" height="450" fill="#050505"/><rect x="560" y="90" width="200" height="270" fill="#e8e8e8"/><g fill="#c88a20"><circle cx="660" cy="140" r="3"/><circle cx="650" cy="200" r="3"/><circle cx="668" cy="260" r="3"/><circle cx="632" cy="320" r="3"/></g>' + cap("cada punto aparece solo","#9fd8ff"),
+"tapa": baseTaller() + lianFig(170,410,1.15,false) + miguelFig(630,410,1.15,false) + cap("el dedo tapa una rendija","#9fd8ff"),
+"cierre": notaFig(['La luz no es una cosa','o la otra.','Es lo que hace según','cómo la miremos.']) + cap("la frase en el cuaderno","#9fd8ff"),
+"negro": '<rect width="800" height="450" fill="#000"/><text x="400" y="240" font-size="46" text-anchor="middle" fill="#8fa8bb" letter-spacing="6">CONTINUARÁ...</text>'
+};
+
+/* ============================================================
+   MOTOR DEL ANIMATIC
+   ============================================================ */
+const $ = id => document.getElementById(id);
+const artG = $("art"), shotChip = $("shotChip"), whoChip = $("whoChip"),
+      subtitle = $("subtitle"), camline = $("camline"), promptline = $("promptline"),
+      bar = $("bar"), btnPlay = $("btnPlay"), btnVoz = $("btnVoz");
+
+let idx = 0, playing = false, voicesOn = false, timer = null, timer2 = null,
+    speakingNow = false, pendingAdvance = false;
+
+function deUnicode(s){
+  let out = "";
+  for (const ch of s){
+    const cp = ch.codePointAt(0);
+    if (cp >= 0x1D5D4 && cp <= 0x1D5ED) out += String.fromCharCode(65 + cp - 0x1D5D4);
+    else if (cp >= 0x1D5EE && cp <= 0x1D607) out += String.fromCharCode(97 + cp - 0x1D5EE);
+    else if (cp >= 0x1D608 && cp <= 0x1D621) out += String.fromCharCode(65 + cp - 0x1D608);
+    else if (cp >= 0x1D622 && cp <= 0x1D63B) out += String.fromCharCode(97 + cp - 0x1D622);
+    else if (cp >= 0x1D63C && cp <= 0x1D655) out += String.fromCharCode(65 + cp - 0x1D63C);
+    else if (cp >= 0x1D656 && cp <= 0x1D66F) out += String.fromCharCode(97 + cp - 0x1D656);
+    else if (cp >= 0x1D7CE && cp <= 0x1D7D7) out += String.fromCharCode(48 + cp - 0x1D7CE);
+    else if (cp >= 0x1D7EC && cp <= 0x1D7F5) out += String.fromCharCode(48 + cp - 0x1D7EC);
+    else out += ch;
+  }
+  return out;
+}
+
+function fmt(t){
+  return t.replace(/\*\*(.+?)\*\*/g,"<strong>$1</strong>")
+          .replace(/\*(.+?)\*/g,"<em>$1</em>");
+}
+function limpio(t){
+  return deUnicode(t).replace(/\*\*/g,"").replace(/\*/g,"")
+          .replace(/[«»]/g,"").trim();
+}
+
+function paletaPara(q){
+  if (q === "MIGUEL") return "joven con cuerpo nuevo, sin cicatrices, en la Torre";
+  if (q === "SHIMAITÍN") return "ondas verdes concéntricas alrededor de una sien con implante neural";
+  if (q === "SURI") return "niña de overol gris-verde";
+  if (q === "LIAN") return "niño de diez años del pantano, rodillas raspadas";
+  if (q === "DOC") return "cirujano con bata blanca";
+  if (q === "ZAREK") return "escriba joven con pluma y cuaderno";
+  if (q === "KAEL") return "general con armadura";
+  return "salón de la Torre, luz fría"; 
+}
+
+function promptIA(p){
+  const [quien, vin, , plano, dur] = p;
+  return "Prompt IA futuro: " + plano + ". Personaje: " + quien +
+         ". Acción/viñeta: " + vin + ". Paleta: " + paletaPara(quien) +
+         ". Estilo animatic 2D, líneas simples, sin texto en pantalla. Duración " + dur + "s.";
+}
+
+function render(){
+  const p = planes[idx];
+  const [quien, vin, dialogo, plano, dur] = p;
+
+  artG.innerHTML = ART[vin] || ART["titulo"];
+
+  shotChip.textContent = "PLANO " + String(idx + 1).padStart(2, "0") + " · " + vin;
+  whoChip.textContent = quien;
+  const cls = quien === "MIGUEL" ? "miguel"
+    : quien === "SHIMAITÍN" ? "shim"
+    : quien === "ZAREK" ? "zarek"
+    : quien === "SURI" ? "suri"
+    : quien === "VIEJO" ? "viejo"
+    : quien === "PIRO" ? "piro"
+    : quien === "LINA" ? "lina"
+    : quien === "KAEL" ? "kael"
+    : "narr";
+  whoChip.className = "chip " + cls;
+
+  subtitle.innerHTML = fmt(dialogo);
+
+  camline.innerHTML = "<b>Cámara/lente:</b> " + plano + " &nbsp;·&nbsp; <b>Duración:</b> " + dur + "s";
+  promptline.textContent = promptIA(p);
+
+  bar.style.width = ((idx) / (planes.length - 1) * 100) + "%";
+}
+
+let vozES = null;
+function cargarVoces(){
+  if (!("speechSynthesis" in window)) return;
+  const vs = speechSynthesis.getVoices() || [];
+  const es = vs.filter(v => /^es/i.test(v.lang || ""));
+  vozES = es.find(v => /es-(ES|MX|CO|US|AR)/i.test(v.lang)) || es[0] || null;
+}
+if ("speechSynthesis" in window){
+  cargarVoces();
+  speechSynthesis.onvoiceschanged = cargarVoces;
+}
+
+function hablar(texto, quien){
+  if (!("speechSynthesis" in window)) return;
+  try { speechSynthesis.cancel(); } catch(e){}
+  const u = new SpeechSynthesisUtterance(limpio(texto));
+  u.lang = vozES ? vozES.lang : "es-ES";
+  if (vozES) u.voice = vozES;
+
+  if (quien === "LIAN"){ u.rate = 1.05; u.pitch = 1.3; }
+  else if (quien === "OMA"){ u.rate = 0.85; u.pitch = 0.6; }
+  else if (quien === "EMBAJADOR"){ u.rate = 1.0; u.pitch = 0.8; }
+  else if (quien === "MIGUEL"){ u.rate = 0.92; u.pitch = 0.85; }
+  else if (quien === "SURI"){ u.rate = 1.05; u.pitch = 1.35; }
+  else if (quien === "ZAREK"){ u.rate = 1.15; u.pitch = 0.7; }
+  else if (quien === "VIEJO"){ u.rate = 0.88; u.pitch = 0.7; }
+  else if (quien === "PIRO"){ u.rate = 1.02; u.pitch = 0.95; }
+  else if (quien === "LINA"){ u.rate = 0.95; u.pitch = 1.15; }
+  else if (quien === "KAEL"){ u.rate = 0.9; u.pitch = 0.65; }
+  else if (quien === "SHIMAITÍN"){ u.rate = 1.1; u.pitch = 0.55; }
+  else { u.rate = 0.96; u.pitch = 0.9; }
+
+  speakingNow = true;
+  u.onend = () => {
+    speakingNow = false;
+    if (pendingAdvance){ pendingAdvance = false; clearTimeout(timer2); siguiente(); }
+  };
+  u.onerror = () => { speakingNow = false; };
+  try { speechSynthesis.speak(u); } catch(e){ speakingNow = false; }
+}
+
+function programar(){
+  clearTimeout(timer); clearTimeout(timer2);
+  const dur = planes[idx][4];
+  timer = setTimeout(() => {
+    if (!playing) return;
+    if (speakingNow){
+      pendingAdvance = true;
+      timer2 = setTimeout(() => {
+        if (pendingAdvance){
+          pendingAdvance = false; speakingNow = false;
+          try { speechSynthesis.cancel(); } catch(e){}
+          siguiente();
+        }
+      }, 9000);
+    } else {
+      siguiente();
+    }
+  }, dur * 1000);
+}
+
+function lanzarPlano(){
+  render();
+  clearTimeout(timer); clearTimeout(timer2);
+  pendingAdvance = false;
+  if (voicesOn) hablar(planes[idx][2], planes[idx][0]);
+  else speakingNow = false;
+  if (playing) programar();
+}
+
+function siguiente(){
+  idx = (idx + 1) % planes.length;
+  lanzarPlano();
+}
+function anterior(){
+  idx = (idx - 1 + planes.length) % planes.length;
+  lanzarPlano();
+}
+
+btnPlay.addEventListener("click", () => {
+  playing = !playing;
+  btnPlay.textContent = playing ? "⏸ PAUSAR" : "▶ REPRODUCIR";
+  btnPlay.classList.toggle("on", playing);
+  if (playing){
+    if (voicesOn) hablar(planes[idx][2], planes[idx][0]);
+    programar();
+  } else {
+    clearTimeout(timer); clearTimeout(timer2);
+    pendingAdvance = false; speakingNow = false;
+    try { speechSynthesis.cancel(); } catch(e){}
+  }
+});
+
+btnVoz.addEventListener("click", () => {
+  voicesOn = !voicesOn;
+  btnVoz.classList.toggle("on", voicesOn);
+  btnVoz.textContent = voicesOn ? "🔊 VOCES ACTIVADAS" : "🔇 ACTIVAR VOCES";
+  if (!voicesOn){
+    try { speechSynthesis.cancel(); } catch(e){}
+    speakingNow = false; pendingAdvance = false;
+    if (playing) programar();
+  } else {
+    cargarVoces();
+    hablar(planes[idx][2], planes[idx][0]);
+    if (playing) programar();
+  }
+});
+
+$("btnPrev").addEventListener("click", anterior);
+$("btnNext").addEventListener("click", siguiente);
+
+document.addEventListener("keydown", e => {
+  if (e.code === "Space"){ e.preventDefault(); btnPlay.click(); }
+  if (e.code === "ArrowRight") siguiente();
+  if (e.code === "ArrowLeft") anterior();
+});
+
+/* arranque */
+lanzarPlano();
+
+/* ============================================================
+   LISTA DE VERIFICACIÓN DE CONSISTENCIA — NO CAMBIAR NUNCA
+
+   CIENCIA — la luz da franjas de interferencia aunque lleguen fotones sueltos; observar por dónde pasa destruye el patrón. NO afirmar que «la conciencia» colapsa nada.
+   TONO — asombro y humor; Lían lidera.
+   ============================================================ */
+</script>
+</body>
+</html>

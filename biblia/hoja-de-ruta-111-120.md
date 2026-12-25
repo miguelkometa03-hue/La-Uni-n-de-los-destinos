@@ -38,3 +38,6 @@
 
 ## Después del 120 (esbozo)
 121-130: del qubit al procesador (corrección de errores, varios qubits, algoritmo de Shor sin romper el mundo) y la primera «IA que ayuda». Objetivos del plazo: IA útil, cura sin fallo, energía.
+
+## Estado (25-12-2026)
+Caps. 111–120 construidos y subidos. Pequeños ajustes de canon: Oma muere en el Año 20 mes 3; Doc (70 años) usa bastón; el cangrejo de Lían es Don Fermín (con una sola pinza) y Zarek encuentra a Don Fermín Segundo (dos pinzas); primer qubit en el Año 22 mes 2 (diamante N-V, ~4 s). Mercurio: Doc lo prohíbe desde el Cap. 118. Siguiente bloque: 121-130.

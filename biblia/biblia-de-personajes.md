@@ -613,6 +613,46 @@ Shimaitin borra la huella termica de Kepler y concede 45 anos mas hasta completa
 
 Cierre del arco: nuevo ritmo con 45 anos por delante, saltos de 1, 3 y 10 anos. Shimaitin muestra a Milian por encima la forma distinta de calcular (cristal con mota de luz) sin nombre ni construccion. La computacion cuantica se anuncia para el siguiente bloque.
 
+## Cap. Cxi — Continuidad
+
+Ano 20, mes 3. Oma muere en paz junto al rio. Suri (24) gobierna y decreta luto. Shimaitin avisa a Milian que mañana empieza lo anunciado, la forma distinta de calcular.
+
+## Cap. Cxii — Continuidad
+
+Ano 20, mes 4. Lian monta la doble rendija con una vela; una rendija da una raya, dos dan franjas, y con poca luz llegan puntos que forman las franjas. Zarek apuesta y pierde.
+
+## Cap. Cxiii — Continuidad
+
+Ano 20, mes 6. Milian responde y se disculpa por tomar el genoma de Lian sin preguntar. Lian perdona con la mitad de la fuerza y mantiene su postura sobre la ciencia. Zarek anota: pagada, a medias; quedan intereses.
+
+## Cap. Cxiv — Continuidad
+
+Ano 20, mes 8. Efecto fotoelectrico con celda de selenio: la luz roja no mueve la aguja por mucha que haya, la azul si. La luz llega en paquetes cuya energia depende del color. Suri decreta medidores de luz en los faroles.
+
+## Cap. Cxv — Continuidad
+
+Ano 20, mes 10. Superposicion y medida con una caja y el cangrejo Don Fermin Segundo como metafora (Shimaitin aclara que solo funciona con atomos). Doc, de 70 anos, aparece con baston. Milian piensa en su cerebro y concluye que la fisica no habla de el.
+
+## Cap. Cxvi — Continuidad
+
+Ano 20, mes 12. Entrelazamiento con dos monedas de cobre. Shimaitin aclara que no permite mensajes mas rapidos que la luz. Suri se decepciona; Lian lo ve como metafora espiritual y discute con Milian sin pelea.
+
+## Cap. Cxvii — Continuidad
+
+Ano 21, mes 1. Milian explica el qubit con una esfera (polos 0 y 1). El Abaco puede simular unos pocos qubits, pero la tabla crece como 2 elevado a n. Zarek no apuesta sopa y anota la pregunta clave: como fabricar algo que no cabe en ninguna cuenta.
+
+## Cap. Cxviii — Continuidad
+
+Ano 21, mes 5. Primer intento de qubit con una gota de mercurio: dura un segundo, con hielo dos. Decoherencia: el entorno borra el estado. La gota se parte y recuerdan a Misfar. Shimaitin sugiere un cristal perfecto.
+
+## Cap. Cxix — Continuidad
+
+Ano 21, mes 9. Puertas cuanticas: Hadamard con un espejo semitransparente y CNOT; el Abaco simula un par entrelazado de dos qubits. Shimaitin aclara que los algoritmos anulan las respuestas malas por interferencia. Sopa de verdura.
+
+## Cap. Cxx — Continuidad
+
+Ano 22, mes 2. Primer qubit real: un diamante del tamano de un grano de arroz con un defecto de nitrogeno; se lee con laser verde y luz roja y se controla con microondas. Vive unos 4 segundos. Shimaitin dice que lo que viene no depende de ella.
+
 ## Línea de tiempo (planeta Kepler-452b)
 
 Mes 0 = caída de Miguel en el valle del Serpens (Cap. 55). Plazo dado por Baltalaw: 4 años (48 meses). Los meses van tal como los fija cada capítulo.

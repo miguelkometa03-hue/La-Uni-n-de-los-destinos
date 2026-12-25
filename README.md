@@ -134,7 +134,17 @@ herramientas/       Scripts auxiliares (voces)
 | 108 | El Último Día del Plazo | ✅ | ⏳ | pendiente |
 | 109 | La Huella Desaparece | ✅ | ⏳ | pendiente |
 | 110 | Cuarenta y Cinco Años | ✅ | ⏳ | pendiente |
-| 111 a 200 | Por escribir | | | |
+| 111 | Treinta Años por Delante | ✅ | ⏳ | pendiente |
+| 112 | La Luz que no se Decide | ✅ | ⏳ | pendiente |
+| 113 | Lo que Lían Merecía | ✅ | ⏳ | pendiente |
+| 114 | Paquetes de Energía | ✅ | ⏳ | pendiente |
+| 115 | El Gato en la Caja | ✅ | ⏳ | pendiente |
+| 116 | Dos que no se Separan | ✅ | ⏳ | pendiente |
+| 117 | El Qubit | ✅ | ⏳ | pendiente |
+| 118 | El Enemigo es el Ruido | ✅ | ⏳ | pendiente |
+| 119 | Puertas con Luz | ✅ | ⏳ | pendiente |
+| 120 | El Cristal que Respondió | ✅ | ⏳ | pendiente |
+| 121 a 200 | Por escribir | | | |
 
 ✅ listo · ⏳ pendiente.
 
