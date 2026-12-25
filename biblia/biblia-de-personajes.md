@@ -418,6 +418,10 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 
 - Mes 26: Escribas del ADN, base X. Proyecto «Dulce Limosno»: gen de insulina en un Limosno produce un monstruo (cáncer explosivo); sacrificado con cloroformo. Error: la Triple Hélice usa codones de 4 letras y la X es un SEPARADOR. Construye EL TEJEDOR DE DATOS, computadora mecánica de tarjetas perforadas con el Gremio de Tejedores; tarda seis meses. Tulo lo tolera. Miguel quiere hackear la Triple Hélice.
 
+## Cap. Lxxii — Continuidad
+
+- Mes 27, Séptimo Día en la terraza. Tulo encarga el TABULADOR CENSAL (lógica decimal): 60% de los senadores evadían. Insulina recombinante en LEVADURA con bacteriófago, probada en el Viejo. El censo de sangre de 50.000 ciudadanos halla al Paciente Cero: LIAN, niño de 8 años de los Intocables del Pantano (#42-Alpha-Delta). Miguel irá al pantano a pedir su ADN voluntariamente.
+
 ## Reglas De Dirección
 
 - Nunca todo plano y desde lejos: alternar primerísimo plano de manos/ objetos, primer plano de rostro, plano por encima del hombro, detalle, contrapicado, reacciones.
