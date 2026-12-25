@@ -426,6 +426,10 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 
 - Mes 28, Delta del Río Serpens: los HIJOS DEL LODO (patriarca Oma); Lian (8 años) y Suri (6, huérfana, adoptada) con el clan de 30 personas al Piso 3 de la Torre. PCR con «Kepler-Taq» del pantano y TERMOCICLADOR a vapor/amoníaco; millones de copias del genoma de Lian. Siguiente: cultivo celular (37 °C, 5% CO2, pH 7,4; suero de Drakma) e iPSC.
 
+## Cap. Lxxiv — Continuidad
+
+- Mes 30: cáncer por la industria. Quimioterapia con mecloretamina y radioterapia con COBALTO-60 en «El Cíclope» (tres haces). Las legiones de Kael traen el SUDOR ROJO (filovirus tipo Ébola, 90% mortalidad); los Hijos del Lodo son inmunes: suero de gamma-globulinas cura a Lina. Tulo enfermo; el Senado firma la CIUDADANÍA PLENA para los Hijos del Lodo. Siguiente: Proyecto Génesis.
+
 ## Reglas De Dirección
 
 - Nunca todo plano y desde lejos: alternar primerísimo plano de manos/ objetos, primer plano de rostro, plano por encima del hombro, detalle, contrapicado, reacciones.
