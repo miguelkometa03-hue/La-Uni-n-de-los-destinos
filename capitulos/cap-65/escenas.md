@@ -4,7 +4,7 @@ Descripción de escenas, plano por plano. 46 planos · duración estimada 7 min 
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
-| 01 | NARRADOR | `titulo_mes16` | PLANO GENERAL — el Palacio Real a oscuras con las ventanas tapadas, 24 mm | 8 | Mes 16 en Korus. Situación: ley marcial, toque de queda. Estado de Varik: argiria avanzada, piel oscurecida permanentemente, y paranoia. |
+| 01 | NARRADOR | `titulo_mes16` | PLANO GENERAL — el Palacio Real a oscuras con las ventanas tapadas, 24 mm | 8 | Mes 18 en Korus. Situación: ley marcial, toque de queda. Estado de Varik: argiria avanzada, piel oscurecida permanentemente, y paranoia. |
 | 02 | NARRADOR | `palacio_oscuro` | PLANO MEDIO — Varik en la penumbra con las manos grises metálicas, 35 mm | 13 | El Palacio Real estaba oscuro. El Rey Varik había ordenado tapar todas las ventanas. Odiaba la luz del sol, porque la luz revelaba que sus manos y su rostro eran de un color gris metálico, casi negro. |
 | 03 | NARRADOR | `plomo_y_mercurio` | PLANO DETALLE — sanguijuelas y ungüentos de plomo Pb y mercurio Hg sobre una bandeja, 100 mm | 11 | Los sacerdotes le decían que era una maldición de los ancestros. Los médicos reales le aplicaban sanguijuelas y ungüentos de **plomo Pb y mercurio Hg** para intentar «blanquear» su piel. |
 | 04 | NARRADOR | `informes_medicos` | PRIMER PLANO — Miguel leyendo un pergamino robado, 85 mm | 8 | En su Torre, Miguel interceptó los informes médicos gracias a sus espías, criados a los que había curado con penicilina. |

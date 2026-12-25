@@ -4,7 +4,7 @@ Descripción de escenas, plano por plano. 45 planos · duración estimada 7 min 
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
-| 01 | NARRADOR | `titulo_dia3` | PLANO GENERAL — Korus ardiendo en una docena de puntos, 24 mm | 5 | Mes 16, día 3 de los disturbios. Estado de Korus: anarquía controlada. |
+| 01 | NARRADOR | `titulo_dia3` | PLANO GENERAL — Korus ardiendo en una docena de puntos, 24 mm | 5 | Mes 18, día 3 de los disturbios. Estado de Korus: anarquía controlada. |
 | 02 | NARRADOR | `ciudad_ardia` | GRAN PLANO GENERAL — barrios bajos de Korus controlados por el populacho entre incendios, 18 mm | 15 | La ciudad ardía en una docena de puntos. Los linchamientos de la Guardia Real habían cesado, principalmente porque ya no quedaban guardias leales vivos en las calles. El populacho, hambriento y empoderado por la «Logia del Prisma», controlaba los barrios bajos. |
 | 03 | NARRADOR | `centro_de_mando` | PLANO MEDIO — Miguel ante mapas de la ciudad sobre mesas de dibujo, 35 mm | 9 | Miguel estaba en el centro de mando improvisado en el primer piso de su Torre. Mapas de la ciudad estaban extendidos sobre mesas de dibujo. |
 | 04 | NARRADOR | `kael_armadura` | PRIMER PLANO — Kael con armadura de acero al cromo manchada de hollín, 85 mm | 8 | El General Kael entró. Llevaba armadura completa de acero al cromo, inoxidable, manchada de hollín, pero no de sangre. |

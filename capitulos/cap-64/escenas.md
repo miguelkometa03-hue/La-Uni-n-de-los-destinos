@@ -4,7 +4,7 @@ Descripción de escenas, plano por plano. 45 planos · duración estimada 6 min 
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
-| 01 | NARRADOR | `titulo_mes18` | PLANO GENERAL — el sótano-cisterna de piedra iluminado por lámparas de alcohol, 24 mm | 7 | Mes 18 en Korus. Clima social: prerrevolucionario. Ubicación: el sótano oculto bajo la Torre, una antigua cisterna. |
+| 01 | NARRADOR | `titulo_mes18` | PLANO GENERAL — el sótano-cisterna de piedra iluminado por lámparas de alcohol, 24 mm | 7 | Mes 17 en Korus. Clima social: prerrevolucionario. Ubicación: el sótano oculto bajo la Torre, una antigua cisterna. |
 | 02 | NARRADOR | `rey_paranoico` | GRAN PLANO GENERAL — guardias patrullando Korus de noche mientras el pueblo come gachas, 18 mm | 12 | El Rey Varik se había vuelto paranoico. Usaba la nevera robada para mantener sus vinos fríos mientras el pueblo comía gachas de raíz podrida. Los guardias patrullaban las calles confiscando cualquier tecnología no autorizada. |
 | 03 | NARRADOR | `logia_prisma` | PLANO MEDIO — Miguel presidiendo la primera sesión de la Logia del Prisma, 35 mm | 8 | Pero bajo tierra, a la luz de lámparas de alcohol tenue, Miguel presidió la primera sesión de **«La Logia del Prisma»**. |
 | 04 | NARRADOR | `mascaras_cuero` | PLANO GENERAL — veintinueve figuras con máscaras de cuero en la cisterna, 24 mm | 9 | Frente a él estaban sus Nueve Discípulos y veinte nuevos reclutas: líderes gremiales, capitanes descontentos y filósofos locales. Todos llevaban máscaras de cuero sencillas. |

@@ -384,19 +384,19 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 
 ## Cap. Lxiii — Continuidad
 
-- Mes 14 (verano): cultivos y sangre pudridos; Miguel construye una NEVERA DE ABSORCIÓN con amoníaco (NH3) de salmiac (NH4Cl) de las fumarolas del Monte Korus y cal viva (CaO): «El Monstruo de Hielo», -15 °C. Con el espectroscopio descubre que la sangre kepleriana usa COBALTO: el tónico de hierro los asfixió; debe inventar una «Inmortalidad de Cobalto». Varik confisca la nevera; Miguel convertirá la torre en congelador gigante. Borek (silla de ruedas) es asistente de datos.
+- Mes 16 (verano): cultivos y sangre pudridos; Miguel construye una NEVERA DE ABSORCIÓN con amoníaco (NH3) de salmiac (NH4Cl) de las fumarolas del Monte Korus y cal viva (CaO): «El Monstruo de Hielo», -15 °C. Con el espectroscopio descubre que la sangre kepleriana usa COBALTO: el tónico de hierro los asfixió; debe inventar una «Inmortalidad de Cobalto». Varik confisca la nevera; Miguel convertirá la torre en congelador gigante. Borek (silla de ruedas) es asistente de datos.
 
 ## Cap. Lxiv — Continuidad
 
-- Mes 18: la Logia del Prisma (29 enmascarados en la cisterna bajo la Torre) imprime panfletos con LITOGRAFÍA; Sombra rocía NITRATO DE PLATA (AgNO3) en toallas y corona de Varik: argiria visible ante el pueblo; fuego griego y licopodio proyectan el Ojo del Prisma. Pacto con Kael: Senado, presupuesto de guerra al 20%, Varik exiliado, devolver la nevera.
+- Mes 17: la Logia del Prisma (29 enmascarados en la cisterna bajo la Torre) imprime panfletos con LITOGRAFÍA; Sombra rocía NITRATO DE PLATA (AgNO3) en toallas y corona de Varik: argiria visible ante el pueblo; fuego griego y licopodio proyectan el Ojo del Prisma. Pacto con Kael: Senado, presupuesto de guerra al 20%, Varik exiliado, devolver la nevera.
 
 ## Cap. Lxv — Continuidad
 
-- Mes 16 (según numeración del autor): Varik con argiria y eretismo por mercurio, ley marcial. Levadura (Saccharomyces cerevisiae) en biorreactores: «El Maná del Pálido»; carteles de datos y prueba de yodo contra el pan falso. Kael rechaza matar a Miguel; pacto: Primer Senado, Kael Cónsul de Seguridad, Miguel Cónsul de Ciencia. Motín en el Hospital de la Torre, turba linchó a la Guardia Real; la Gorda Berta electrifica las rejas.
+- Mes 18: Varik con argiria y eretismo por mercurio, ley marcial. Levadura (Saccharomyces cerevisiae) en biorreactores: «El Maná del Pálido»; carteles de datos y prueba de yodo contra el pan falso. Kael rechaza matar a Miguel; pacto: Primer Senado, Kael Cónsul de Seguridad, Miguel Cónsul de Ciencia. Motín en el Hospital de la Torre, turba linchó a la Guardia Real; la Gorda Berta electrifica las rejas.
 
 ## Cap. Lxvi — Continuidad
 
-- Mes 16, día 3: anarquía controlada; Kael disuelve la Guardia Real. Varik (eretismo mercurial) declarado incompetente y retirado por Doc y Sombra; el trono se quema. República Tecnocrática, Senado Provisional de 300, Constitución de Emergencia (Derecho a la Caloría, Impuesto de Estabilidad 15%, Monopolio de la Ciencia). Cónsules: Kael (Guerra y Orden), Miguel (Industria y Progreso); Voz del Senado: Tulo. Miguel busca al Paciente Cero entre 30.000 muestras; gravedad 2 G.
+- Mes 18, día 3: anarquía controlada; Kael disuelve la Guardia Real. Varik (eretismo mercurial) declarado incompetente y retirado por Doc y Sombra; el trono se quema. República Tecnocrática, Senado Provisional de 300, Constitución de Emergencia (Derecho a la Caloría, Impuesto de Estabilidad 15%, Monopolio de la Ciencia). Cónsules: Kael (Guerra y Orden), Miguel (Industria y Progreso); Voz del Senado: Tulo. Miguel busca al Paciente Cero entre 30.000 muestras; gravedad 2 G.
 
 ## Cap. Lxvii — Continuidad
 
@@ -407,6 +407,10 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 - Mes 20, Senado: Miguel impone el METRO (Pt-Ir), el LITRO y el KILO; multa 50% por codos/pies. Grunk prueba pipeteo de boca con bilis de Drakma y declara huelga; Lina y el Viejo inventan la MICROPIPETA «La Varita» (latón, cuarzo rosa) con punta desechable. Siguiente: expedición de Topo por WOLFRAMIO (Rayos X), disfrazada de «Metales para Monedas».
 
 ## Cap. Lxx — Continuidad
+
+- Mes 21: apagones; transformadores y aceite dieléctrico (PETRÓLEO). Detector de metales (inducción de equilibrio, Foucault; Grunk lo carga). Expedición al Desierto de Huesos con Topo y un tanque de Kael: crudo y WOLFRAMITA (Fe,Mn)WO4; incendio de metano apagado con arena. Red 2.0 con transformadores en aceite. Tulo quiere vender petróleo; Miguel amenaza con impuesto por «Aire Sucio». Siguiente: Tubo de Rayos X.
+
+## Cap. Lxix — Continuidad
 
 - Mes 21: apagones; transformadores y aceite dieléctrico (PETRÓLEO). Detector de metales (inducción de equilibrio, Foucault; Grunk lo carga). Expedición al Desierto de Huesos con Topo y un tanque de Kael: crudo y WOLFRAMITA (Fe,Mn)WO4; incendio de metano apagado con arena. Red 2.0 con transformadores en aceite. Tulo quiere vender petróleo; Miguel amenaza con impuesto por «Aire Sucio». Siguiente: Tubo de Rayos X.
 
