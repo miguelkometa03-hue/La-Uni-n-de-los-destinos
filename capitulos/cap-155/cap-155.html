@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>La Unión de los destinos — Cap. CLV: El Viaje al Hierro</title>
+<title>La Unión de los destinos — Cap. CLV: La Última Lección</title>
 <style>
   *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
   html,body{margin:0;padding:0;background:#070a0d;color:#e8eef4;
@@ -94,7 +94,7 @@
 
   <header>
     <h1>La Unión de los destinos</h1>
-    <div class="sub">CAP. CLV · EL VIAJE AL HIERRO · ANIMATIC</div>
+    <div class="sub">CAP. CLV · LA ÚLTIMA LECCIÓN · ANIMATIC</div>
   </header>
 
   <div class="stage" id="stage">
@@ -146,7 +146,8 @@
 
   <section class="biblia">
     <h2>Biblia de personajes</h2>
-    <div class="card"><h3>EL VIAJE</h3><p>Cuatro días de tren por el Hierro. La señal de Shimaitín se debilita («mi retiro ha empezado»). Su lección: «la verdad dicha a tiempo cuesta menos que la verdad descubierta».</p></div>
+    <div class="card shim"><h3>REGISTRO COMPARTIDO</h3><p>Copia corregida a tiempo, sin sanción. Hierro y Korus comparten registro con sellos y responsables con nombre. Quedan treinta días para la retirada de Shimaitín.</p></div>
+    <div class="card shim"><h3>LA ÚLTIMA LECCIÓN</h3><p>1) No ser el único que decide. 2) Lo perdido no vuelve; lo que se hace con lo que queda, sí. 3) Los errores no son la última palabra si se reconocen. No promete volver a hablar.</p></div>
   </section>
 
 </div>
@@ -154,30 +155,65 @@
 <script>
 /* ============================================================
    LA UNIÓN DE LOS DESTINOS — CAP. CLV
-   "El Viaje al Hierro"
+   "La Última Lección"
    ARREGLO EDITABLE DE PLANOS:
    [quién habla, viñeta, diálogo exacto, tipo de plano/cámara, duración s]
    ============================================================ */
 const planes = [
-["NARRADOR","titulo",`Año 27, mes 1. El tren tardó cuatro días en cruzar las montañas del Hierro. Cada estación tenía soldados.`,"PLANO MEDIO — cuatro días de tren, 35 mm",8],
-["NARRADOR","vagon",`Milian y Zarek viajaban en el último vagón, entre las barras. Nadie les preguntó nada. Nadie los miró de frente.`,"PLANO MEDIO — entre las barras, 35 mm",8],
-["ZAREK","cara_zarek",`Aquí todo está limpio. Demasiado.`,"PRIMER PLANO — Zarek, 85 mm",3],
-["MIGUEL","cara_miguel",`Es un país que se prepara.`,"PRIMER PLANO — Miguel, 85 mm",3],
-["SHIMAITÍN","shim_voz",`La señal se debilita. Dentro de dos días ya no podré hablarles con claridad.`,"PRIMER PLANO — ondas verdes, 85 mm",6],
+["NARRADOR","titulo",`Año 27, mes 1, de regreso. En el viaje de vuelta, la voz de Shimaitín volvió, tenue, como un hilo que se estira.`,"PLANO MEDIO — titulo, 35 mm",9],
+["SHIMAITÍN","shim_voz",`Milian. La sonda anotó en su registro: «Copia sin sello detectada. Corregida a tiempo. Sin sanción».`,"PRIMER PLANO — ondas verdes, 85 mm",7],
+["MIGUEL","cara_miguel",`Gracias a Dios.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["SHIMAITÍN","shim_voz",`Gracias a Brenn. Y a ti.`,"PRIMER PLANO — ondas verdes, 85 mm",3],
+["ZAREK","cara_zarek",`Yo anoté todo. Por si preguntan.`,"PRIMER PLANO — Zarek, 85 mm",3],
+["NARRADOR","tren",`El tren avanzaba entre montañas peladas. Esta vez nadie los vigilaba. Un soldado les pidió el nombre en cada estación, y lo anotó, sin más.`,"PLANO MEDIO — tren, 35 mm",9],
+["ZAREK","cara_zarek",`Mire eso. Nos anotan. Antes no sabían ni quiénes éramos.`,"PRIMER PLANO — Zarek, 85 mm",5],
+["MIGUEL","cara_miguel",`Eso también es el registro. Va en las dos direcciones.`,"PRIMER PLANO — Miguel, 85 mm",5],
+["NARRADOR","torre",`De vuelta en Korus, Suri los recibió en la puerta de la Torre con los brazos cruzados y los ojos cansados.`,"PLANO MEDIO — torre, 35 mm",8],
+["SURI","cara_suri",`¿Cómo les fue?`,"PRIMER PLANO — Suri, 85 mm",3],
+["MIGUEL","cara_miguel",`Bien. El Hierro entra al registro.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["SURI","cara_suri",`¿Qué quiere decir eso?`,"PRIMER PLANO — Suri, 85 mm",3],
+["MIGUEL","cara_miguel",`Que sus programas se publican en la misma hoja que los nuestros. Cada uno con su sello. Cada uno con su responsable.`,"PRIMER PLANO — Miguel, 85 mm",8],
+["LIAN","cara_lian",`Es un buen comienzo.`,"PRIMER PLANO — Lian, 85 mm",3],
+["SURI","cara_suri",`Es una debilidad. Les damos acceso a lo que sabemos.`,"PRIMER PLANO — Suri, 85 mm",5],
+["MIGUEL","cara_miguel",`Les damos lo que ya copiaron. A cambio, vemos lo que hacen.`,"PRIMER PLANO — Miguel, 85 mm",5],
+["NARRADOR","pausa",`Suri se quedó callada. Después, casi sin querer, soltó un suspiro.`,"PLANO MEDIO — pausa, 35 mm",5],
+["SURI","cara_suri",`Quizás tienes razón.`,"PRIMER PLANO — Suri, 85 mm",3],
+["BOREK","cara_tulo",`¿Y mi navaja? Que la quiero de vuelta, que es de cortar cobre y no de cortar lo que usted cortó.`,"PRIMER PLANO — Tulo, 85 mm",8],
+["MIGUEL","cara_miguel",`Le debo un tablero de cobre, don Borek. Pero funcionó.`,"PRIMER PLANO — Miguel, 85 mm",5],
+["NARRADOR","registro",`Esa tarde, Zarek escribió en el registro común: «Año 27, mes 1. Hierro y Korus comparten registro. Sellos de ambos reinos. Responsables con nombre».`,"PLANO MEDIO — registro, 35 mm",9],
+["SHIMAITÍN","shim_voz",`Quedan treinta días.`,"PRIMER PLANO — ondas verdes, 85 mm",3],
+["MIGUEL","cara_miguel",`Lo sé, don Shimaitín.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["NARRADOR","semana",`Fue una semana de papeles. Se ordenó el registro, se copiaron las hojas del Hierro en dos copias y se repartieron en bibliotecas de ambos reinos. Los escribanos trabajaban hasta tarde, y nadie protestó.`,"PLANO MEDIO — semana, 35 mm",12],
+["NARRADOR","lina",`Lina, la más joven de los aprendices del Ábaco, preguntó si ya podía tocar la palanca. Milian la llevó al sótano, le enseñó el sello, y le pidió que lo saludara.`,"PLANO MEDIO — lina, 35 mm",11],
+["LINA","cara_lina",`¿Para qué?`,"PRIMER PLANO — Lina, 85 mm",3],
+["MIGUEL","cara_miguel",`Porque es de las pocas cosas que nos cuidan sin pedir nada.`,"PRIMER PLANO — Miguel, 85 mm",5],
+["NARRADOR","corte",`Año 27, mes 2, última noche. Milian subió a la terraza más alta de la Torre. Había luna llena, y la niebla se había ido.`,"PLANO MEDIO — corte, 35 mm",9],
+["SHIMAITÍN","shim_voz",`Siéntate. Hoy no habrá lecciones largas.`,"PRIMER PLANO — ondas verdes, 85 mm",3],
+["MIGUEL","cara_miguel",`Como usted diga, don Shimaitín.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["NARRADOR","noche",`Estaban solos. A lo lejos, la ciudad encendía sus lámparas una por una.`,"PLANO MEDIO — noche, 35 mm",6],
+["SHIMAITÍN","shim_voz",`Quiero decirte tres cosas. La primera: no seas el único que decide. Eso es lo que te ha salvado hasta ahora.`,"PRIMER PLANO — ondas verdes, 85 mm",8],
+["MIGUEL","cara_miguel",`Lo recordaré.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["SHIMAITÍN","shim_voz",`La segunda: lo que perdiste no vuelve. Lo que haces con lo que queda, sí.`,"PRIMER PLANO — ondas verdes, 85 mm",6],
+["NARRADOR","pausa2",`Milian apretó los labios. No dijo nada. No hacía falta preguntar a qué se refería.`,"PLANO MEDIO — pausa2, 35 mm",6],
+["SHIMAITÍN","shim_voz",`La tercera: te equivocarás. Habrá errores que dolerán. Ninguno será la última palabra, si los reconoces.`,"PRIMER PLANO — ondas verdes, 85 mm",7],
+["MIGUEL","cara_miguel",`Don Shimaitín, usted ha sido para mí lo más parecido a un padre en este mundo.`,"PRIMER PLANO — Miguel, 85 mm",7],
+["SHIMAITÍN","shim_voz",`Y tú, para mí, lo más parecido a un colega honesto. Es mucho más de lo que esperaba encontrar.`,"PRIMER PLANO — ondas verdes, 85 mm",8],
+["NARRADOR","silencio",`Pasó un largo rato sin palabras. El viento movió las lámparas.`,"PLANO MEDIO — silencio, 35 mm",5],
+["MIGUEL","cara_miguel",`¿Cuántos mundos ha visto usted, don Shimaitín?`,"PRIMER PLANO — Miguel, 85 mm",4],
+["SHIMAITÍN","shim_voz",`Los suficientes para saber que casi todos se parecen en lo importante. Alguien tiene miedo. Alguien enseña. Alguien se equivoca y alguien lo perdona.`,"PRIMER PLANO — ondas verdes, 85 mm",9],
+["MIGUEL","cara_miguel",`¿Y los que no se perdonan?`,"PRIMER PLANO — Miguel, 85 mm",3],
+["SHIMAITÍN","shim_voz",`Esos tienen Auditores.`,"PRIMER PLANO — ondas verdes, 85 mm",3],
+["NARRADOR","risa",`Milian sonrió, por primera vez en toda la noche. La sonrisa le duró un respiro.`,"PLANO MEDIO — risa, 35 mm",6],
+["MIGUEL","cara_miguel",`¿Volveremos a hablar?`,"PRIMER PLANO — Miguel, 85 mm",3],
+["SHIMAITÍN","shim_voz",`No lo sé. No lo prometo. No prometo lo que no controlo.`,"PRIMER PLANO — ondas verdes, 85 mm",5],
+["MIGUEL","cara_miguel",`Ese es el método.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["SHIMAITÍN","shim_voz",`Ese es el método.`,"PRIMER PLANO — ondas verdes, 85 mm",3],
+["NARRADOR","abrazo",`Milian se llevó una mano al pecho, a la altura del corazón, y la dejó allí.`,"PLANO MEDIO — abrazo, 35 mm",7],
+["SHIMAITÍN","shim_voz",`Una cosa más, y no es lección. Gracias.`,"PRIMER PLANO — ondas verdes, 85 mm",4],
 ["MIGUEL","cara_miguel",`¿Por qué?`,"PRIMER PLANO — Miguel, 85 mm",3],
-["SHIMAITÍN","shim_voz",`La distancia. Y mi retiro ha empezado.`,"PRIMER PLANO — ondas verdes, 85 mm",4],
-["NARRADOR","pausa",`Milian se quedó mirando el paisaje por la ventana. Montañas peladas, torres de humo, hileras de mineros que volvían de turno.`,"PLANO MEDIO — montañas peladas, 35 mm",8],
-["MIGUEL","cara_miguel",`Don Shimaitín, dígame una cosa que yo deba recordar si ya no puedo preguntarle.`,"PRIMER PLANO — Miguel, 85 mm",6],
-["SHIMAITÍN","shim_voz",`Una sola cosa.`,"PRIMER PLANO — ondas verdes, 85 mm",3],
-["MIGUEL","cara_miguel",`Una.`,"PRIMER PLANO — Miguel, 85 mm",3],
-["SHIMAITÍN","shim_voz",`Que la verdad dicha a tiempo cuesta menos que la verdad descubierta.`,"PRIMER PLANO — ondas verdes, 85 mm",5],
-["NARRADOR","silencio",`El tren cruzó un puente de hierro sobre un cañón. El eco del traqueteo duró un largo rato.`,"PLANO MEDIO — el puente de hierro, 35 mm",7],
-["ZAREK","cara_zarek",`Lo anoto.`,"PRIMER PLANO — Zarek, 85 mm",3],
-["MIGUEL","cara_miguel",`Anótelo dos veces.`,"PRIMER PLANO — Miguel, 85 mm",3],
-["NARRADOR","llegada",`Al cuarto día, el tren entró a la capital del Hierro bajo una lluvia fina. En el andén esperaban dos guardias y un funcionario con una lista.`,"PLANO MEDIO — la lluvia fina, 35 mm",10],
-["EMBAJADOR","cara_emb",`Bienvenido, señor Milian. El regente lo espera. No sabíamos que vendría tan pronto.`,"PRIMER PLANO — Emb, 85 mm",6],
-["MIGUEL","cara_miguel",`Yo tampoco lo sabía.`,"PRIMER PLANO — Miguel, 85 mm",3],
-["NARRADOR","cierre",`Los guardias los escoltaron hasta un carruaje cerrado. Por la ventana, Milian vio la capital: calles limpias, banderas negras, un silencio de cuartel.`,"PLANO MEDIO — banderas negras, 35 mm",9],
+["SHIMAITÍN","shim_voz",`Por preguntarme siempre el porqué. Casi nadie lo hace.`,"PRIMER PLANO — ondas verdes, 85 mm",4],
+["NARRADOR","amanecer",`Amaneció. La luna se puso por el oeste. En el este, el sol lo encontró de pie, solo, con los ojos secos y el pecho lleno.`,"PLANO MEDIO — amanecer, 35 mm",10],
+["NARRADOR","cierre",`Abajo, en el sótano, alguien había puesto una flor sobre el sello rojo. Nadie dijo quién.`,"PLANO MEDIO — cierre, 35 mm",7],
 ["NARRADOR","negro",`Continuará...`,"PLANO GENERAL — fundido a negro, 24 mm",3]
 ];
 
@@ -831,16 +867,28 @@ function notaFig(lines,bg){
 }
 
 const ART = {
-"titulo": baseTorreNoche() + cap("cuatro días de tren","#9fd8ff"),
-"vagon": baseTaller() + miguelFig(170,410,1.15,false) + zarekFig(630,410,1.15,false) + cap("entre las barras","#9fd8ff"),
-"cara_zarek": caraZarek(),
-"cara_miguel": caraMiguel(false),
+"titulo": baseTorreNoche() + cap("titulo","#9fd8ff"),
 "shim_voz": intercomFig("") + cap("intercomunicador neural","#7ff0b6"),
-"pausa": baseTaller() + miguelFig(400,410,1.50,false) + cap("montañas peladas","#9fd8ff"),
-"silencio": baseTorreNoche() + cap("el puente de hierro","#9fd8ff"),
-"llegada": baseTaller() + miguelFig(170,410,1.15,false) + zarekFig(630,410,1.15,false) + cap("la lluvia fina","#9fd8ff"),
-"cara_emb": caraEmb(),
-"cierre": baseTorreNoche() + cap("banderas negras","#9fd8ff"),
+"cara_miguel": caraMiguel(false),
+"cara_zarek": caraZarek(),
+"tren": baseTorreNoche() + cap("tren","#9fd8ff"),
+"torre": baseTorreNoche() + cap("torre","#9fd8ff"),
+"cara_suri": caraSuri(),
+"cara_lian": caraLian(),
+"pausa": baseTorreNoche() + cap("pausa","#9fd8ff"),
+"cara_tulo": caraTulo(),
+"registro": baseTorreNoche() + cap("registro","#9fd8ff"),
+"semana": baseTorreNoche() + cap("semana","#9fd8ff"),
+"lina": baseTorreNoche() + cap("lina","#9fd8ff"),
+"cara_lina": caraLina(),
+"corte": baseTorreNoche() + cap("corte","#9fd8ff"),
+"noche": baseTorreNoche() + cap("noche","#9fd8ff"),
+"pausa2": baseTorreNoche() + cap("pausa2","#9fd8ff"),
+"silencio": baseTorreNoche() + cap("silencio","#9fd8ff"),
+"risa": baseTorreNoche() + cap("risa","#9fd8ff"),
+"abrazo": baseTorreNoche() + cap("abrazo","#9fd8ff"),
+"amanecer": baseTorreNoche() + cap("amanecer","#9fd8ff"),
+"cierre": baseTorreNoche() + cap("cierre","#9fd8ff"),
 "negro": '<rect width="800" height="450" fill="#000"/><text x="400" y="240" font-size="46" text-anchor="middle" fill="#8fa8bb" letter-spacing="6">CONTINUARÁ...</text>'
 };
 
@@ -1049,7 +1097,7 @@ lanzarPlano();
 /* ============================================================
    LISTA DE VERIFICACIÓN DE CONSISTENCIA — NO CAMBIAR NUNCA
 
-   SHIMAITÍN — solo voz, cada vez más débil.
+   CANON — Shimaitín «él»; no promete volver.
    ============================================================ */
 </script>
 </body>

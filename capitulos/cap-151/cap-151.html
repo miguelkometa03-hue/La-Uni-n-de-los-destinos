@@ -146,7 +146,7 @@
 
   <section class="biblia">
     <h2>Biblia de personajes</h2>
-    <div class="card shim"><h3>PLAN DE ENSEÑANZA</h3><p>Shimaitín (él) enseñará a preguntar, no recetas. Tarea 1: escribir «lo que no sabemos». Tarea 2: Milian será quien hable con los Auditores, con siete pasos.</p></div>
+    <div class="card shim"><h3>PLAN DE ENSEÑANZA</h3><p>Shimaitín (él) enseñará a preguntar, no recetas. Tarea 1: escribir «lo que no sabemos». Una buena pregunta «tiene dientes»: puede equivocarse y se responde con una observación (ejemplo: ¿fallan siempre los mismos tres granos? cien muestras, repetir, comparar). Tarea 2: Milian hablará con los Auditores con siete pasos.</p></div>
   </section>
 
 </div>
@@ -159,28 +159,56 @@
    [quién habla, viñeta, diálogo exacto, tipo de plano/cámara, duración s]
    ============================================================ */
 const planes = [
-["NARRADOR","titulo",`Año 26, mes 9. Quedaban cinco meses. Shimaitín los repartió como quien reparte el agua de un viaje largo.`,"PLANO MEDIO — cinco meses que repartir, 35 mm",8],
+["NARRADOR","titulo",`Año 26, mes 9. Quedaban cinco meses. Shimaitín los repartió como quien reparte el agua de un viaje largo: poco al principio, para que alcance hasta el final.`,"PLANO MEDIO — titulo, 35 mm",10],
+["NARRADOR","amanecer",`La Torre de Korus despertaba despacio. En el patio, los aprendices del Ábaco barrían las hojas secas. Arriba, en el cuarto del intercomunicador, una luz verde parpadeaba con la regularidad de un pulso.`,"PLANO MEDIO — la Torre despierta, el pulso verde, 35 mm",12],
 ["SHIMAITÍN","shim_voz",`No puedo enseñarles todo. Les enseñaré a preguntar. Lo demás lo encontrarán ustedes.`,"PRIMER PLANO — ondas verdes, 85 mm",6],
 ["MIGUEL","cara_miguel",`Entendido, don Shimaitín.`,"PRIMER PLANO — Miguel, 85 mm",3],
-["NARRADOR","mesa",`Se sentaron los cuatro en la mesa grande de la Torre: Milian, Suri, Lían y Zarek. En el centro, una hoja en blanco.`,"PLANO MEDIO — los cuatro, una hoja en blanco, 35 mm",9],
-["SHIMAITÍN","shim_voz",`Primera tarea. Escriban lo que no saben. No lo que saben. Lo que no.`,"PRIMER PLANO — ondas verdes, 85 mm",6],
+["NARRADOR","mesa",`Se sentaron los cuatro en la mesa grande de la Torre: Milian, Suri, Lían y Zarek. En el centro, una hoja en blanco, un tintero y una vela corta.`,"PLANO MEDIO — los cuatro, una hoja en blanco, 35 mm",11],
+["SURI","cara_suri",`¿Solo eso? Esperaba una pizarra llena de ecuaciones.`,"PRIMER PLANO — Suri, 85 mm",4],
+["SHIMAITÍN","shim_voz",`Las ecuaciones se las puede dar cualquiera. Lo que yo les pido es más difícil. Primera tarea: escriban lo que no saben. No lo que saben. Lo que no.`,"PRIMER PLANO — ondas verdes, 85 mm",11],
 ["SURI","cara_suri",`¿Para qué?`,"PRIMER PLANO — Suri, 85 mm",3],
-["SHIMAITÍN","shim_voz",`Porque quien no sabe lo que ignora, tropieza dos veces.`,"PRIMER PLANO — ondas verdes, 85 mm",5],
-["NARRADOR","lista",`Escribieron durante una hora. Zarek llenó dos páginas. Lían, media. Suri, una línea, tachada, y otra.`,"PLANO MEDIO — la lista de ignorancias, 35 mm",7],
+["SHIMAITÍN","shim_voz",`Porque quien no sabe lo que ignora, tropieza dos veces. La primera, al caer. La segunda, al creer que no cayó.`,"PRIMER PLANO — ondas verdes, 85 mm",8],
+["NARRADOR","escribir",`Escribieron durante una hora. Se oía el rasgar de las plumas y, a lo lejos, el golpeteo del Ábaco en el sótano, como un corazón de madera.`,"PLANO MEDIO — el rasgar de las plumas, 35 mm",10],
+["NARRADOR","lista",`Zarek llenó dos páginas. Lían, media. Suri, una línea, tachada, y otra debajo, también tachada. Milian escribió cinco palabras y se quedó mirándolas.`,"PLANO MEDIO — la lista de ignorancias, 35 mm",9],
 ["LIAN","cara_lian",`¿Cómo se sabe que una pregunta está bien hecha?`,"PRIMER PLANO — Lian, 85 mm",4],
 ["SHIMAITÍN","shim_voz",`Cuando la respuesta puede doler y aun así la quieres.`,"PRIMER PLANO — ondas verdes, 85 mm",5],
 ["NARRADOR","zarek",`Zarek anotó la frase en el margen de su cuaderno, con letra menuda.`,"PLANO MEDIO — anota la frase, 35 mm",6],
 ["ZAREK","cara_zarek",`Eso lo guardo.`,"PRIMER PLANO — Zarek, 85 mm",3],
-["SHIMAITÍN","shim_voz",`Segunda tarea. Quién habla con los Auditores cuando yo no esté.`,"PRIMER PLANO — ondas verdes, 85 mm",5],
-["NARRADOR","silencio",`Nadie respondió. Los tres miraron a Milian.`,"PLANO MEDIO — todos miran a Milian, 35 mm",4],
+["SHIMAITÍN","shim_voz",`Ahora léanlas en voz alta. Sin defenderlas, sin explicarlas. Solo léanlas.`,"PRIMER PLANO — ondas verdes, 85 mm",5],
+["ZAREK","cara_zarek",`No sé por qué el clasificador de granos acierta noventa y siete de cien y no cien de cien. No sé si los tres que falla son siempre los mismos.`,"PRIMER PLANO — Zarek, 85 mm",11],
+["LIAN","cara_lian",`No sé si lo que enseñamos en las escuelas del delta sirve a los niños, o solo nos sirve a nosotros para sentirnos útiles.`,"PRIMER PLANO — Lian, 85 mm",9],
+["SURI","cara_suri",`No sé si la regla de las seis reglas alcanzará cuando ustedes ya no estén.`,"PRIMER PLANO — Suri, 85 mm",6],
+["NARRADOR","silencio",`Hubo una pausa. Suri había dicho «ustedes», no «tú», y todos lo notaron.`,"PLANO MEDIO — Suri dijo «ustedes», 35 mm",6],
+["MIGUEL","cara_miguel",`No sé si seré capaz de hablar con los Auditores sin enojarme. No sé si mi cuerpo me aguantará veinte años más. Y no sé qué le pasará a esta gente cuando yo me muera.`,"PRIMER PLANO — Miguel, 85 mm",13],
+["SHIMAITÍN","shim_voz",`Esa última es la mejor de la mesa. Y la que menos tiene que ver con la ciencia.`,"PRIMER PLANO — ondas verdes, 85 mm",7],
+["NARRADOR","metodo",`Shimaitín explicó entonces, con la paciencia de quien ha repetido la misma lección en muchos mundos, qué hace buena a una pregunta. Que se pueda responder con una observación. Que se pueda responder mal sin que nadie se burle. Que, al responderla, deje otra pregunta en pie.`,"PLANO MEDIO — qué hace buena a una pregunta, 35 mm",17],
+["SHIMAITÍN","shim_voz",`Una pregunta que no se puede equivocar no sirve. Es un adorno. Una pregunta que puede equivocarse es una herramienta.`,"PRIMER PLANO — ondas verdes, 85 mm",8],
+["ZAREK","cara_zarek",`Eso es lo que mi maestro llamaba «tener dientes».`,"PRIMER PLANO — Zarek, 85 mm",4],
+["SHIMAITÍN","shim_voz",`Exacto. Una pregunta con dientes muerde. Si no muerde, no sabe nada.`,"PRIMER PLANO — ondas verdes, 85 mm",5],
+["NARRADOR","ejemplo",`Para probarlo, tomaron la lista de Zarek y eligieron una pregunta. ¿Siempre fallan los mismos tres granos? Escribieron cómo responderla: separar cien muestras, marcar las que el clasificador falla, repetir mañana, comparar.`,"PLANO MEDIO — una pregunta puesta a prueba, 35 mm",12],
+["LIAN","cara_lian",`Si fallan siempre los mismos, es un defecto del programa. Si cambian, es un defecto del grano o de la luz.`,"PRIMER PLANO — Lian, 85 mm",8],
+["SHIMAITÍN","shim_voz",`Y si no sabemos distinguir esas dos cosas, no hemos terminado de preguntar.`,"PRIMER PLANO — ondas verdes, 85 mm",6],
+["NARRADOR","tarde",`Pasó la tarde. Los cuatro trabajaron en silencio. Zarek midió granos con una regla de cálculo. Lían dibujó cuadros. Suri discutió dos veces con Zarek y una con su propio cuaderno. Milian, sin saber por qué, se quedó mirando el reloj del intercomunicador.`,"PLANO MEDIO — la tarde de trabajo, 35 mm",15],
+["SHIMAITÍN","shim_voz",`Segunda tarea. Una pregunta para mí, y para los que me escuchan. Quién habla con los Auditores cuando yo no esté.`,"PRIMER PLANO — ondas verdes, 85 mm",8],
+["NARRADOR","silencio2",`Nadie respondió. Los tres miraron a Milian.`,"PLANO MEDIO — todos miran a Milian, 35 mm",4],
 ["MIGUEL","cara_miguel",`Yo, don Shimaitín. Si usted lo permite.`,"PRIMER PLANO — Miguel, 85 mm",4],
 ["SHIMAITÍN","shim_voz",`Yo no lo permito. Lo propongo. Lo permiten ellos.`,"PRIMER PLANO — ondas verdes, 85 mm",4],
 ["SURI","cara_suri",`Lo permito.`,"PRIMER PLANO — Suri, 85 mm",3],
 ["LIAN","cara_lian",`Yo también.`,"PRIMER PLANO — Lian, 85 mm",3],
 ["ZAREK","cara_zarek",`Y yo, que soy viejo y ya no tengo paciencia para otro candidato.`,"PRIMER PLANO — Zarek, 85 mm",6],
-["NARRADOR","nota",`Shimaitín dictó un método de siete pasos para hablar con una sonda: decir la verdad, decir poco, no prometer lo que no controla, no mentir por omisión.`,"PLANO MEDIO — el método, 35 mm",10],
+["NARRADOR","risa",`Hubo una risa corta, la primera de la tarde. Fue más una forma de dejar salir la tensión que de celebrar algo.`,"PLANO MEDIO — una risa corta, 35 mm",8],
+["SHIMAITÍN","shim_voz",`Entonces escuchen cómo se habla con una sonda. Se lo diré una vez, despacio.`,"PRIMER PLANO — ondas verdes, 85 mm",6],
+["NARRADOR","pasos",`Shimaitín dictó un método de siete pasos. Uno: decir la verdad. Dos: decir poco. Tres: no prometer lo que no se controla. Cuatro: no mentir por omisión. Cinco: no adivinar lo que el otro piensa. Seis: responder con un nombre. Siete: guardar todo lo dicho, para que otros lo revisen.`,"PLANO MEDIO — el método, 35 mm",18],
 ["MIGUEL","cara_miguel",`Lo escribiré con mi letra, para aprenderlo de memoria.`,"PRIMER PLANO — Miguel, 85 mm",4],
-["NARRADOR","cierre",`Esa noche, Milian copió los siete pasos en un cuaderno de tapa dura. Era un campesino con el cuerpo de un hombre maduro y la responsabilidad de un mundo. Escribió despacio, para que la mano también lo recordara.`,"PLANO MEDIO — Milian escribe despacio, 35 mm",14],
+["SURI","cara_suri",`¿Y si los Auditores no quieren respuestas, sino obediencia?`,"PRIMER PLANO — Suri, 85 mm",4],
+["SHIMAITÍN","shim_voz",`Entonces se les responde igual. La verdad no depende de que el otro la quiera.`,"PRIMER PLANO — ondas verdes, 85 mm",6],
+["NARRADOR","duda",`Suri apretó los labios. No dijo nada más, pero Milian vio que escribía algo al fondo de su hoja. Una pregunta nueva. Con dientes.`,"PLANO MEDIO — una pregunta nueva, con dientes, 35 mm",9],
+["NARRADOR","anochecer",`Al caer la tarde, los aprendices encendieron las lámparas del patio. En el sótano, el Ábaco seguía contando. Alguien, sin querer, le había dejado un papel sobre la palanca: «No olvides parar».`,"PLANO MEDIO — un papel sobre la palanca, 35 mm",12],
+["LIAN","cara_lian",`Don Shimaitín. ¿Usted tiene miedo?`,"PRIMER PLANO — Lian, 85 mm",3],
+["SHIMAITÍN","shim_voz",`Sí. Pero no de lo que ustedes creen.`,"PRIMER PLANO — ondas verdes, 85 mm",4],
+["LIAN","cara_lian",`¿De qué?`,"PRIMER PLANO — Lian, 85 mm",3],
+["SHIMAITÍN","shim_voz",`De haberles enseñado a depender de mí. Por eso este plan. Cinco meses para que dejen de necesitarme.`,"PRIMER PLANO — ondas verdes, 85 mm",7],
+["NARRADOR","cierre",`Esa noche, Milian copió los siete pasos en un cuaderno de tapa dura. Era un campesino con el cuerpo de un hombre maduro y la responsabilidad de un mundo. Escribió despacio, para que la mano también lo recordara.`,"PLANO MEDIO — copia los siete pasos, 35 mm",14],
 ["NARRADOR","negro",`Continuará...`,"PLANO GENERAL — fundido a negro, 24 mm",3]
 ];
 
@@ -834,18 +862,27 @@ function notaFig(lines,bg){
 }
 
 const ART = {
-"titulo": baseTorreNoche() + cap("cinco meses que repartir","#9fd8ff"),
+"titulo": baseTorreNoche() + cap("titulo","#9fd8ff"),
+"amanecer": baseTorreNoche() + cap("la Torre despierta, el pulso verde","#9fd8ff"),
 "shim_voz": intercomFig("") + cap("intercomunicador neural","#7ff0b6"),
 "cara_miguel": caraMiguel(false),
 "mesa": baseTorreNoche() + cap("los cuatro, una hoja en blanco","#9fd8ff"),
 "cara_suri": caraSuri(),
+"escribir": baseTaller() + miguelFig(170,410,1.15,false) + zarekFig(630,410,1.15,false) + cap("el rasgar de las plumas","#9fd8ff"),
 "lista": notaFig(['Lo que no sabemos:','','1.','2.','3.']) + cap("la lista de ignorancias","#9fd8ff"),
 "cara_lian": caraLian(),
 "zarek": baseTaller() + zarekFig(400,410,1.50,false) + cap("anota la frase","#9fd8ff"),
 "cara_zarek": caraZarek(),
-"silencio": baseTaller() + miguelFig(400,410,1.50,false) + cap("todos miran a Milian","#9fd8ff"),
-"nota": notaFig(['Siete pasos:','Decir la verdad.','Decir poco.','No prometer.','No callar por omisión.']) + cap("el método","#9fd8ff"),
-"cierre": baseTorreNoche() + cap("Milian escribe despacio","#9fd8ff"),
+"silencio": baseTaller() + miguelFig(400,410,1.50,false) + cap("Suri dijo «ustedes»","#9fd8ff"),
+"metodo": notaFig(['Una pregunta con dientes:','se puede responder mal','sin que nadie se burle.']) + cap("qué hace buena a una pregunta","#9fd8ff"),
+"ejemplo": notaFig(['¿Fallan siempre','los mismos tres?','100 muestras, repetir.']) + cap("una pregunta puesta a prueba","#9fd8ff"),
+"tarde": baseTaller() + zarekFig(170,410,1.15,false) + lianFig(630,410,1.15,true) + cap("la tarde de trabajo","#9fd8ff"),
+"silencio2": baseTaller() + miguelFig(400,410,1.50,false) + cap("todos miran a Milian","#9fd8ff"),
+"risa": baseTaller() + zarekFig(400,410,1.50,false) + cap("una risa corta","#9fd8ff"),
+"pasos": notaFig(['Siete pasos:','1 Verdad.  2 Poco.','3 No prometer.','4 No callar por omisión.','5 No adivinar.','6 Un nombre.  7 Guardar.']) + cap("el método","#9fd8ff"),
+"duda": baseTaller() + suriFig(400,410,1.50,false) + cap("una pregunta nueva, con dientes","#9fd8ff"),
+"anochecer": baseTorreNoche() + cap("un papel sobre la palanca","#9fd8ff"),
+"cierre": baseTorreNoche() + cap("copia los siete pasos","#9fd8ff"),
 "negro": '<rect width="800" height="450" fill="#000"/><text x="400" y="240" font-size="46" text-anchor="middle" fill="#8fa8bb" letter-spacing="6">CONTINUARÁ...</text>'
 };
 
@@ -1054,7 +1091,7 @@ lanzarPlano();
 /* ============================================================
    LISTA DE VERIFICACIÓN DE CONSISTENCIA — NO CAMBIAR NUNCA
 
-   MÉTODO — sin recetas técnicas nuevas.
+   MÉTODO — preguntas falsables y plan de observación; sin recetas técnicas nuevas.
    ============================================================ */
 </script>
 </body>

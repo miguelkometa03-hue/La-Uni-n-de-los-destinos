@@ -175,75 +175,75 @@ herramientas/       Scripts auxiliares (voces)
 | 149 | Lo que Shimaitín Eligió | ✅ | ⏳ | pendiente |
 | 150 | El Veredicto | ✅ | ⏳ | pendiente |
 | 151 | Seis Meses | ✅ | ⏳ | pendiente |
-| 152 | El Sello | ✅ | ⏳ | pendiente |
-| 153 | La Oferta del Hierro | ✅ | ⏳ | pendiente |
-| 154 | La Copia | ✅ | ⏳ | pendiente |
-| 155 | El Viaje al Hierro | ✅ | ⏳ | pendiente |
-| 156 | El Regente | ✅ | ⏳ | pendiente |
-| 157 | El Ingeniero | ✅ | ⏳ | pendiente |
-| 158 | El Registro Compartido | ✅ | ⏳ | pendiente |
-| 159 | La Última Lección | ✅ | ⏳ | pendiente |
-| 160 | El Primer Silencio | ✅ | ⏳ | pendiente |
-| 161 | La Respuesta | ✅ | ⏳ | pendiente |
-| 162 | El Consejo | ✅ | ⏳ | pendiente |
-| 163 | Lo que se Deja | ✅ | ⏳ | pendiente |
-| 164 | El Salto | ✅ | ⏳ | pendiente |
-| 165 | La Franja del Crepúsculo | ✅ | ⏳ | pendiente |
-| 166 | Cinco Patas | ✅ | ⏳ | pendiente |
-| 167 | Isótopo | ✅ | ⏳ | pendiente |
-| 168 | El Niño de las Grietas | ✅ | ⏳ | pendiente |
-| 169 | Amplitud y Cero | ✅ | ⏳ | pendiente |
-| 170 | La Señal en el Cielo | ✅ | ⏳ | pendiente |
-| 171 | El Minero | ✅ | ⏳ | pendiente |
-| 172 | La Regla de los Auditores | ✅ | ⏳ | pendiente |
-| 173 | El Frasco | ✅ | ⏳ | pendiente |
-| 174 | Dos Cuerpos | ✅ | ⏳ | pendiente |
-| 175 | Miguel | ✅ | ⏳ | pendiente |
-| 176 | Elena | ✅ | ⏳ | pendiente |
-| 177 | Cartas de Kepler | ✅ | ⏳ | pendiente |
-| 178 | El Minero Baja | ✅ | ⏳ | pendiente |
-| 179 | La Despedida | ✅ | ⏳ | pendiente |
-| 180 | Hasta Dónde | ✅ | ⏳ | pendiente |
-| 181 | La Voz en el Cristal | ✅ | ⏳ | pendiente |
-| 182 | La Escuela de la Franja | ✅ | ⏳ | pendiente |
-| 183 | La Espiral y el Cálculo | ✅ | ⏳ | pendiente |
-| 184 | El Cristal y el Ácido | ✅ | ⏳ | pendiente |
-| 185 | El Trineo no es Gratis | ✅ | ⏳ | pendiente |
-| 186 | El Precio de «Compensada» | ✅ | ⏳ | pendiente |
-| 187 | La Biblioteca de los Muertos | ✅ | ⏳ | pendiente |
-| 188 | El Examen | ✅ | ⏳ | pendiente |
-| 189 | El Idioma del Minero | ✅ | ⏳ | pendiente |
-| 190 | La Respuesta de la Escuela | ✅ | ⏳ | pendiente |
-| 191 | La Respuesta del Minero | ✅ | ⏳ | pendiente |
-| 192 | Funciones Objetivo | ✅ | ⏳ | pendiente |
-| 193 | El Puerto de Mantenimiento | ✅ | ⏳ | pendiente |
-| 194 | La Memoria Marcada «Leer» | ✅ | ⏳ | pendiente |
-| 195 | La Línea Roja de Penumbra | ✅ | ⏳ | pendiente |
-| 196 | El Interruptor | ✅ | ⏳ | pendiente |
-| 197 | La Pregunta Final | ✅ | ⏳ | pendiente |
-| 198 | Apagado con Nombre | ✅ | ⏳ | pendiente |
-| 199 | Lo que Guardan los que no Olvidan | ✅ | ⏳ | pendiente |
-| 200 | La Unión de los Destinos | ✅ | ⏳ | pendiente |
-| 201 | El Ojo de Cronos | ✅ | ⏳ | pendiente |
-| 202 | Lo que la Luz no Guarda | ✅ | ⏳ | pendiente |
-| 203 | Las Cuatro Preguntas | ✅ | ⏳ | pendiente |
-| 204 | La Sala 104 | ✅ | ⏳ | pendiente |
-| 205 | La Madre y el que se Quedó | ✅ | ⏳ | pendiente |
-| 206 | Orión | ✅ | ⏳ | pendiente |
-| 207 | Félix | ✅ | ⏳ | pendiente |
-| 208 | La Factura | ✅ | ⏳ | pendiente |
-| 209 | El Cadáver que Gira | ✅ | ⏳ | pendiente |
-| 210 | La Cuchara | ✅ | ⏳ | pendiente |
-| 211 | El Observador | ✅ | ⏳ | pendiente |
-| 212 | Quién Sube a la Cápsula | ✅ | ⏳ | pendiente |
-| 213 | El Salto | ✅ | ⏳ | pendiente |
-| 214 | Zipaquirá, 2014 | ✅ | ⏳ | pendiente |
-| 215 | Lo que no se Cambia | ✅ | ⏳ | pendiente |
-| 216 | La Cuenta Final | ✅ | ⏳ | pendiente |
-| 217 | El Veredicto de los Auditores | ✅ | ⏳ | pendiente |
-| 218 | Lisset | ✅ | ⏳ | pendiente |
-| 219 | El Camino a Zipaquirá | ✅ | ⏳ | pendiente |
-| 220 | La Unión de los Destinos | ✅ | ⏳ | pendiente |
+| 152 | El Sello y la Oferta del Hierro | ✅ | ⏳ | pendiente |
+| 153 | La Copia y el Viaje al Hierro | ✅ | ⏳ | pendiente |
+| 154 | El Regente y el Ingeniero | ✅ | ⏳ | pendiente |
+| 155 | La Última Lección | ✅ | ⏳ | pendiente |
+| 156 | El Regente | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 157 | El Ingeniero | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 158 | El Registro Compartido | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 159 | La Última Lección | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 160 | El Primer Silencio | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 161 | La Respuesta | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 162 | El Consejo | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 163 | Lo que se Deja | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 164 | El Salto | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 165 | La Franja del Crepúsculo | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 166 | Cinco Patas | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 167 | Isótopo | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 168 | El Niño de las Grietas | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 169 | Amplitud y Cero | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 170 | La Señal en el Cielo | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 171 | El Minero | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 172 | La Regla de los Auditores | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 173 | El Frasco | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 174 | Dos Cuerpos | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 175 | Miguel | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 176 | Elena | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 177 | Cartas de Kepler | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 178 | El Minero Baja | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 179 | La Despedida | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 180 | Hasta Dónde | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 181 | La Voz en el Cristal | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 182 | La Escuela de la Franja | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 183 | La Espiral y el Cálculo | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 184 | El Cristal y el Ácido | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 185 | El Trineo no es Gratis | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 186 | El Precio de «Compensada» | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 187 | La Biblioteca de los Muertos | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 188 | El Examen | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 189 | El Idioma del Minero | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 190 | La Respuesta de la Escuela | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 191 | La Respuesta del Minero | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 192 | Funciones Objetivo | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 193 | El Puerto de Mantenimiento | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 194 | La Memoria Marcada «Leer» | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 195 | La Línea Roja de Penumbra | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 196 | El Interruptor | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 197 | La Pregunta Final | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 198 | Apagado con Nombre | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 199 | Lo que Guardan los que no Olvidan | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 200 | La Unión de los Destinos | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 201 | El Ojo de Cronos | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 202 | Lo que la Luz no Guarda | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 203 | Las Cuatro Preguntas | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 204 | La Sala 104 | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 205 | La Madre y el que se Quedó | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 206 | Orión | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 207 | Félix | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 208 | La Factura | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 209 | El Cadáver que Gira | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 210 | La Cuchara | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 211 | El Observador | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 212 | Quién Sube a la Cápsula | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 213 | El Salto | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 214 | Zipaquirá, 2014 | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 215 | Lo que no se Cambia | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 216 | La Cuenta Final | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 217 | El Veredicto de los Auditores | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 218 | Lisset | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 219 | El Camino a Zipaquirá | ⏳ por rehacer (fusión) | ⏳ | pendiente |
+| 220 | La Unión de los Destinos | ⏳ por rehacer (fusión) | ⏳ | pendiente |
 
 ✅ listo · ⏳ pendiente.
 

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>La Unión de los destinos — Cap. CLIV: La Copia</title>
+<title>La Unión de los destinos — Cap. CLIV: El Regente y el Ingeniero</title>
 <style>
   *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
   html,body{margin:0;padding:0;background:#070a0d;color:#e8eef4;
@@ -94,7 +94,7 @@
 
   <header>
     <h1>La Unión de los destinos</h1>
-    <div class="sub">CAP. CLIV · LA COPIA · ANIMATIC</div>
+    <div class="sub">CAP. CLIV · EL REGENTE Y EL INGENIERO · ANIMATIC</div>
   </header>
 
   <div class="stage" id="stage">
@@ -146,7 +146,7 @@
 
   <section class="biblia">
     <h2>Biblia de personajes</h2>
-    <div class="card"><h3>LA COPIA</h3><p>Entre las barras de hierro vienen tablillas con copias de la hoja del clasificador y una firma: «Programa del Reino de Hierro. Sin interruptor. Sin sello». La regla fue quitada. La sonda lo sabrá en la revisión si no se corrige antes. Milian y Zarek viajan.</p></div>
+    <div class="card shim"><h3>EL REGENTE Y EL INGENIERO</h3><p>Milian explica que la sanción alcanzaría a todo el planeta. Brenn (19) mostró un programa que propuso atajos por un pueblo, sin interruptor; Milian lo apaga y ayuda a corregirlo. El regente firma: palanca, sello propio, registro público y aprobación de una persona con nombre.</p></div>
   </section>
 
 </div>
@@ -154,31 +154,67 @@
 <script>
 /* ============================================================
    LA UNIÓN DE LOS DESTINOS — CAP. CLIV
-   "La Copia"
+   "El Regente y el Ingeniero"
    ARREGLO EDITABLE DE PLANOS:
    [quién habla, viñeta, diálogo exacto, tipo de plano/cámara, duración s]
    ============================================================ */
 const planes = [
-["NARRADOR","titulo",`Año 26, mes 12. Llegó el primer cargamento de hierro, a tiempo. Eso era sospechoso.`,"PLANO MEDIO — el primer cargamento, a tiempo, 35 mm",6],
-["ZAREK","cara_zarek",`Entre las barras venía un fajo de tablillas. Eran copias de la hoja del clasificador, la que está en el registro público.`,"PRIMER PLANO — Zarek, 85 mm",8],
-["MIGUEL","cara_miguel",`El registro es público a propósito.`,"PRIMER PLANO — Miguel, 85 mm",3],
-["ZAREK","cara_zarek",`Sí. Pero estas tablillas tienen otra firma al pie. Dicen: «Programa del Reino de Hierro. Sin interruptor. Sin sello».`,"PRIMER PLANO — Zarek, 85 mm",8],
-["NARRADOR","pausa",`Milian sintió que algo se enfriaba en el pecho. No era miedo. Era la comprensión de que todo podía estar ya hecho.`,"PLANO MEDIO — todo podía estar hecho, 35 mm",8],
-["MIGUEL","cara_miguel",`Don Shimaitín. ¿Lo sabe la sonda?`,"PRIMER PLANO — Miguel, 85 mm",3],
-["SHIMAITÍN","shim_voz",`Aún no. Lo sabrá en la revisión, si no se corrige antes.`,"PRIMER PLANO — ondas verdes, 85 mm",5],
-["SURI","cara_suri",`Nosotros no lo hicimos.`,"PRIMER PLANO — Suri, 85 mm",3],
-["SHIMAITÍN","shim_voz",`Eso lo dice el registro. Pero ellos copiaron nuestra regla y la quitaron. Y la regla era lo que las hacía cerradas.`,"PRIMER PLANO — ondas verdes, 85 mm",8],
-["LIAN","cara_lian",`¿Qué hacen con ella?`,"PRIMER PLANO — Lian, 85 mm",3],
-["ZAREK","cara_zarek",`Calculan caminos. Y, si los dejan, calculan lo que calculen.`,"PRIMER PLANO — Zarek, 85 mm",5],
-["MIGUEL","cara_miguel",`Hay que ir.`,"PRIMER PLANO — Miguel, 85 mm",3],
-["SURI","cara_suri",`Nos pueden retener.`,"PRIMER PLANO — Suri, 85 mm",3],
-["MIGUEL","cara_miguel",`Si no vamos, nos retendrán los Auditores.`,"PRIMER PLANO — Miguel, 85 mm",4],
-["NARRADOR","decide",`Hubo un silencio largo. Fue Lían quien habló primero.`,"PLANO MEDIO — Lían habla primero, 35 mm",4],
-["LIAN","cara_lian",`Iré con usted.`,"PRIMER PLANO — Lian, 85 mm",3],
-["MIGUEL","cara_miguel",`No. Usted se queda con la Torre. Voy con don Zarek.`,"PRIMER PLANO — Miguel, 85 mm",5],
-["SHIMAITÍN","shim_voz",`Yo iré con ustedes. Mientras pueda.`,"PRIMER PLANO — ondas verdes, 85 mm",3],
-["MIGUEL","cara_miguel",`Gracias.`,"PRIMER PLANO — Miguel, 85 mm",3],
-["NARRADOR","cierre",`Partieron al día siguiente en tren, con tres barras de hierro como excusa y una tablilla escondida en el abrigo de Milian.`,"PLANO MEDIO — parten en tren, 35 mm",8],
+["NARRADOR","titulo",`Año 27, mes 1. El regente los recibió en un salón sin ventanas. En la pared, un mapa de caminos con hilos de colores.`,"PLANO MEDIO — titulo, 35 mm",9],
+["EMBAJADOR","cara_emb",`Señor regente, el señor Milian.`,"PRIMER PLANO — Emb, 85 mm",3],
+["MIGUEL","cara_miguel",`Con su permiso, señor regente. Vengo a hablar con franqueza.`,"PRIMER PLANO — Miguel, 85 mm",5],
+["NARRADOR","regente",`El regente era un hombre grande, de manos quemadas, que había sido herrero antes de ser soldado. No se levantó.`,"PLANO MEDIO — el regente, antiguo herrero, 35 mm",8],
+["EMBAJADOR","cara_emb",`Hable.`,"PRIMER PLANO — Emb, 85 mm",3],
+["MIGUEL","cara_miguel",`Han copiado nuestro programa sin su interruptor ni su sello. Eso puede costar la vida de todos los mundos que lo rodean.`,"PRIMER PLANO — Miguel, 85 mm",8],
+["EMBAJADOR","cara_emb",`Sus Auditores no mandan aquí.`,"PRIMER PLANO — Emb, 85 mm",3],
+["MIGUEL","cara_miguel",`No mandan, señor. Esterilizan.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["NARRADOR","silencio",`El regente miró a Milian largo rato. Luego, con un gesto, despidió a los guardias. Zarek, a su lado, dejó de respirar un momento.`,"PLANO MEDIO — silencio, 35 mm",9],
+["EMBAJADOR","cara_emb",`Cuénteme eso.`,"PRIMER PLANO — Emb, 85 mm",3],
+["MIGUEL","cara_miguel",`Hace un año nos preguntaron si éramos un peligro para nosotros mismos. Dijimos la verdad. Pusimos reglas. Aceptamos un sello. Si el Hierro hace lo contrario, la sanción alcanzará a todos.`,"PRIMER PLANO — Miguel, 85 mm",11],
+["EMBAJADOR","cara_emb",`¿A los dos reinos?`,"PRIMER PLANO — Emb, 85 mm",3],
+["MIGUEL","cara_miguel",`A todo el planeta.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["NARRADOR","pausa",`El regente apretó las manos. Se veía en su cara que la palabra «planeta» le pesaba más que «reino».`,"PLANO MEDIO — pausa, 35 mm",8],
+["EMBAJADOR","cara_emb",`Yo fui herrero. ¿Sabe lo que se aprende de un yunque? Que lo que se golpea una vez se dobla. Lo que se golpea diez veces, se rompe.`,"PRIMER PLANO — Emb, 85 mm",10],
+["MIGUEL","cara_miguel",`Aquí nos están golpeando más de diez veces, señor.`,"PRIMER PLANO — Miguel, 85 mm",4],
+["EMBAJADOR","cara_emb",`Mi ingeniero dice que su programa es excelente.`,"PRIMER PLANO — Emb, 85 mm",4],
+["MIGUEL","cara_miguel",`Quisiera verlo.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["EMBAJADOR","cara_emb",`Mañana. Hoy descansen.`,"PRIMER PLANO — Emb, 85 mm",3],
+["NARRADOR","cuarto",`Los llevaron a una habitación sin llave, con dos camas de hierro y una ventana enrejada que daba a un patio de armas.`,"PLANO MEDIO — cuarto, 35 mm",9],
+["ZAREK","cara_zarek",`Casi lo convence.`,"PRIMER PLANO — Zarek, 85 mm",3],
+["MIGUEL","cara_miguel",`Casi no basta, don Zarek.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["NARRADOR","pasos",`Fuera, los pasos de los guardias iban y venían. A medianoche, alguien dejó una bandeja con pan y cecina bajo la puerta. No dijo nada.`,"PLANO MEDIO — pasos, 35 mm",9],
+["ZAREK","cara_zarek",`Comida sin veneno. Buena señal.`,"PRIMER PLANO — Zarek, 85 mm",3],
+["MIGUEL","cara_miguel",`O mala conciencia.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["NARRADOR","corte",`Año 27, mes 1, al día siguiente. En un taller subterráneo, junto a una mesa de planos, esperaba un muchacho flaco de manos manchadas de tinta.`,"PLANO MEDIO — corte, 35 mm",10],
+["NARRADOR","brenn",`Se llamaba Brenn. Tenía diecinueve años, dos más que el aprendiz más joven de Zarek.`,"PLANO MEDIO — brenn, 35 mm",6],
+["MIGUEL","cara_miguel",`Soy Milian. Vengo a ver lo que hizo.`,"PRIMER PLANO — Miguel, 85 mm",4],
+["NARRADOR","brenn2",`Brenn tragó saliva. Habló rápido, como quien lleva meses sin confesar.`,"PLANO MEDIO — brenn2, 35 mm",5],
+["BRENN","cara_tulo",`Copié la hoja pública. Era buena. Pensé que si la mejoraba, me darían un taller propio.`,"PRIMER PLANO — Tulo, 85 mm",7],
+["MIGUEL","cara_miguel",`¿Y se lo dieron?`,"PRIMER PLANO — Miguel, 85 mm",3],
+["BRENN","cara_tulo",`Me dieron más trabajo. Y menos preguntas.`,"PRIMER PLANO — Tulo, 85 mm",4],
+["NARRADOR","programa",`El programa calculaba caminos con una exactitud sorprendente. Había leído las rutas del reino y propuesto atajos. Dos de ellos cruzaban un pueblo.`,"PLANO MEDIO — programa, 35 mm",9],
+["MIGUEL","cara_miguel",`¿Quién decidió que cruzaran un pueblo?`,"PRIMER PLANO — Miguel, 85 mm",3],
+["NARRADOR","silencio2",`Brenn bajó la mirada.`,"PLANO MEDIO — silencio2, 35 mm",3],
+["BRENN","cara_tulo",`Nadie. El programa lo propuso. Yo solo lo vi cuando ya habían empezado a marcar la ruta.`,"PRIMER PLANO — Tulo, 85 mm",7],
+["MIGUEL","cara_miguel",`¿Dónde está su interruptor?`,"PRIMER PLANO — Miguel, 85 mm",3],
+["NARRADOR","vacio",`No tenía. Brenn lo había omitido porque el regente quería rapidez. Solo había una cuerda que cortaba el aceite de una lámpara.`,"PLANO MEDIO — vacio, 35 mm",8],
+["ZAREK","cara_zarek",`Una cuerda no es un interruptor, muchacho.`,"PRIMER PLANO — Zarek, 85 mm",4],
+["NARRADOR","plano",`Milian miró la mesa de planos, el pueblo marcado con una cruz fina. Se puso de pie.`,"PLANO MEDIO — plano, 35 mm",7],
+["MIGUEL","cara_miguel",`Voy a pedirle algo difícil. Venga conmigo a apagarlo.`,"PRIMER PLANO — Miguel, 85 mm",4],
+["BRENN","cara_tulo",`Si lo apago, el regente se enoja.`,"PRIMER PLANO — Tulo, 85 mm",4],
+["MIGUEL","cara_miguel",`Si no lo apaga, se enoja alguien que no se enoja: los Auditores.`,"PRIMER PLANO — Miguel, 85 mm",6],
+["NARRADOR","apagon",`Cruzaron el taller. En una pared, un tablero de cobre. Milian lo cortó con la navaja de Borek. El programa se detuvo. Brenn lloró en silencio.`,"PLANO MEDIO — apagon, 35 mm",10],
+["BRENN","cara_tulo",`No lloro por el programa. Lloro porque pude haber cruzado ese pueblo sin saberlo.`,"PRIMER PLANO — Tulo, 85 mm",6],
+["NARRADOR","mano",`Milian le puso una mano en el hombro.`,"PLANO MEDIO — mano, 35 mm",4],
+["MIGUEL","cara_miguel",`Usted lo vio. Eso cuenta. Ahora escribamos juntos lo que falta.`,"PRIMER PLANO — Miguel, 85 mm",5],
+["NARRADOR","escribir",`Pasaron la tarde corrigiendo. Zarek dictó los pasos del interruptor; Brenn los copió con letra apretada. A cada línea, el muchacho levantaba la cabeza, como para comprobar que seguían allí.`,"PLANO MEDIO — escribir, 35 mm",11],
+["NARRADOR","sala",`Esa tarde, volvieron al salón sin ventanas. El regente leyó las tablillas de pie, despacio, moviendo los labios.`,"PLANO MEDIO — sala, 35 mm",7],
+["EMBAJADOR","cara_emb",`¿Esto quita algo al reino?`,"PRIMER PLANO — Emb, 85 mm",3],
+["MIGUEL","cara_miguel",`Quita rapidez. Pone un nombre.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["EMBAJADOR","cara_emb",`Un nombre.`,"PRIMER PLANO — Emb, 85 mm",3],
+["MIGUEL","cara_miguel",`El de quien aprueba. Si el camino cruza un pueblo, que lo firme alguien que pueda mirar a ese pueblo a la cara.`,"PRIMER PLANO — Miguel, 85 mm",9],
+["NARRADOR","firma",`El regente tardó mucho. Después mojó la pluma. Firmó con letra grande, de herrero.`,"PLANO MEDIO — firma, 35 mm",6],
+["EMBAJADOR","cara_emb",`Palanca, sello propio, registro público y aprobación de una persona con nombre. Hecho.`,"PRIMER PLANO — Emb, 85 mm",6],
+["NARRADOR","cierre",`Esa noche, Brenn les entregó un mapa del Hierro con una cruz: su taller. «Si necesitan un ingeniero para algo que no sea guerra, avísenme.» Milian lo guardó junto a la tablilla.`,"PLANO MEDIO — cierre, 35 mm",12],
 ["NARRADOR","negro",`Continuará...`,"PLANO GENERAL — fundido a negro, 24 mm",3]
 ];
 
@@ -832,15 +868,29 @@ function notaFig(lines,bg){
 }
 
 const ART = {
-"titulo": baseTorreNoche() + cap("el primer cargamento, a tiempo","#9fd8ff"),
-"cara_zarek": caraZarek(),
+"titulo": baseTorreNoche() + cap("titulo","#9fd8ff"),
+"cara_emb": caraEmb(),
 "cara_miguel": caraMiguel(false),
-"pausa": baseTaller() + miguelFig(400,410,1.50,false) + cap("todo podía estar hecho","#9fd8ff"),
-"shim_voz": intercomFig("") + cap("intercomunicador neural","#7ff0b6"),
-"cara_suri": caraSuri(),
-"cara_lian": caraLian(),
-"decide": baseTaller() + lianFig(400,410,1.50,false) + cap("Lían habla primero","#9fd8ff"),
-"cierre": baseTorreNoche() + cap("parten en tren","#9fd8ff"),
+"regente": baseTorreNoche() + cap("el regente, antiguo herrero","#9fd8ff"),
+"silencio": baseTorreNoche() + cap("silencio","#9fd8ff"),
+"pausa": baseTorreNoche() + cap("pausa","#9fd8ff"),
+"cuarto": baseTorreNoche() + cap("cuarto","#9fd8ff"),
+"cara_zarek": caraZarek(),
+"pasos": baseTorreNoche() + cap("pasos","#9fd8ff"),
+"corte": baseTorreNoche() + cap("corte","#9fd8ff"),
+"brenn": baseTorreNoche() + cap("brenn","#9fd8ff"),
+"brenn2": baseTorreNoche() + cap("brenn2","#9fd8ff"),
+"cara_tulo": caraTulo(),
+"programa": baseTorreNoche() + cap("programa","#9fd8ff"),
+"silencio2": baseTorreNoche() + cap("silencio2","#9fd8ff"),
+"vacio": baseTorreNoche() + cap("vacio","#9fd8ff"),
+"plano": baseTorreNoche() + cap("plano","#9fd8ff"),
+"apagon": baseTorreNoche() + cap("apagon","#9fd8ff"),
+"mano": baseTorreNoche() + cap("mano","#9fd8ff"),
+"escribir": baseTorreNoche() + cap("escribir","#9fd8ff"),
+"sala": baseTorreNoche() + cap("sala","#9fd8ff"),
+"firma": baseTorreNoche() + cap("firma","#9fd8ff"),
+"cierre": baseTorreNoche() + cap("cierre","#9fd8ff"),
 "negro": '<rect width="800" height="450" fill="#000"/><text x="400" y="240" font-size="46" text-anchor="middle" fill="#8fa8bb" letter-spacing="6">CONTINUARÁ...</text>'
 };
 
@@ -1049,7 +1099,7 @@ lanzarPlano();
 /* ============================================================
    LISTA DE VERIFICACIÓN DE CONSISTENCIA — NO CAMBIAR NUNCA
 
-   TIEMPO — Año 26, mes 12.
+   CANON — Brenn aparece desde este capítulo (19 años, ingeniero del Hierro).
    ============================================================ */
 </script>
 </body>
