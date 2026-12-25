@@ -549,6 +549,10 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 
 - Mes 39, semana 5: capítulo de teoría. Miguel explica la máquina universal de Turing con la receta del pan del cocinero (mirar, hacer, decidir si se sigue). Al pedirle a Misfar que describa en voz alta cómo suma, el viejo descubre que él mismo es el procedimiento: «computador» era un oficio humano antes de la máquina. Desde aquí deja de competir con ella y empieza a corregirla. Gag central: programan a Grunk con cuatro tarjetas y da media hora de vueltas a la mesa porque Suri olvidó escribir la tarjeta de parar; queda en la pared «lo que no está escrito, no pasa; y lo que está escrito, pasa aunque sea idiota». De noche, con Zarek, Miguel llega por primera vez a la consecuencia que evitaba: si la mente es una cinta, una cinta se copia, y la copia estará igual de convencida de ser la original. El capítulo NO lo resuelve.
 
+## Cap. Xcv — Continuidad
+
+- Mes 39, semana 6: cambiar el programa costaba dos días de cortar cartón, así que Miguel propone guardar las órdenes en la misma memoria que los números, porque una orden también es un número. Juego de ocho órdenes (sumar, restar, guardar, traer, comparar, saltar, saltar si cero, parar). Riesgo asumido: la máquina no distingue dato de orden, lo decide quien lo coloca. El primer programa útil del planeta lo escribe MISFAR: la tabla del impuesto del grano en diecinueve órdenes; comprueba a mano las 140 cuentas y no halla ni un error - «cuarenta años de mi vida caben en diecinueve órdenes». Nace la palabra «bichos»: Grunk encuentra un insecto del pantano aplastado entre dos contactos haciendo de puente. Miguel demuestra el problema de la parada con el Oráculo que se contradice a sí mismo, y a Zarek es lo primero que le hace gracia en todo el arco. Kael pierde otra apuesta. Al final Misfar añade por su cuenta una orden: los mayores de setenta no pagan. Marcador: Misfar 2 - La Máquina 3.
+
 ## Línea de tiempo (planeta Kepler-452b)
 
 Mes 0 = caída de Miguel en el valle del Serpens (Cap. 55). Plazo dado por Baltalaw: 4 años (48 meses). Los meses van tal como los fija cada capítulo.

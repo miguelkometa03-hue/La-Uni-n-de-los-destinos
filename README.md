@@ -118,7 +118,7 @@ herramientas/       Scripts auxiliares (voces)
 | 92 | El Acarreo y la Regla de Calculo | ✅ | ⏳ | pendiente |
 | 93 | Donde Duerme un Numero | ✅ | ⏳ | pendiente |
 | 94 | La Cinta Infinita | ✅ | ⏳ | pendiente |
-| 95 | El Programa Almacenado | ⏳ | — | arco de computación |
+| 95 | El Programa Almacenado | ✅ | ⏳ | pendiente |
 | 96 | El Primer Algoritmo | ⏳ | — | arco de computación |
 | 97 | La Maquina que Esperara a Miguel | ⏳ | — | arco de computación |
 | 98 | El Oraculo de los SQUID y el Muro de Fuego | — | — | lo escribe el autor |
