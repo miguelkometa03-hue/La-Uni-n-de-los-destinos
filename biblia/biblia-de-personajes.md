@@ -277,6 +277,10 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 - Trato con Grak-Tul en Puerto Seguro: acero, penicilina y espejos por guías a las Islas Muertas (bauxita) y a las Rocas Sangrantes (petróleo). Miguel tiene 17 años.
 - Revelación: no llamar a la Prometeo (ancho de banda y sigilo; la señal sería un faro para los Auditores). Plan: Sneakernet, un cohete taxi orbital de 400 km que se acople y conecte un cable. Tapadera: Estación de Investigación Submarina (Operación Ícaro Submarino).
 
+## Cap. Xxxvii — Continuidad
+
+- Biolixiviación en las Islas Muertas: la cepa Acidithiobacillus-Sumi-01 (Sumi, jefa de Biología, con Koro, joven Thalassiano genio de la geometría). Universidad Flotante mixta en el Calipso. 200 t de lodo de bauxita. Shimaitín: Ahora eres el Decano. Plan: vender la Estación Submarina al Senado con el miedo a las tormentas.
+
 ## Reglas De Dirección
 
 - Nunca todo plano y desde lejos: alternar primerísimo plano de manos/ objetos, primer plano de rostro, plano por encima del hombro, detalle, contrapicado, reacciones.
