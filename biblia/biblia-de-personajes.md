@@ -394,6 +394,18 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 
 - Mes 16 (según numeración del autor): Varik con argiria y eretismo por mercurio, ley marcial. Levadura (Saccharomyces cerevisiae) en biorreactores: «El Maná del Pálido»; carteles de datos y prueba de yodo contra el pan falso. Kael rechaza matar a Miguel; pacto: Primer Senado, Kael Cónsul de Seguridad, Miguel Cónsul de Ciencia. Motín en el Hospital de la Torre, turba linchó a la Guardia Real; la Gorda Berta electrifica las rejas.
 
+## Cap. Lxvi — Continuidad
+
+- Mes 16, día 3: anarquía controlada; Kael disuelve la Guardia Real. Varik (eretismo mercurial) declarado incompetente y retirado por Doc y Sombra; el trono se quema. República Tecnocrática, Senado Provisional de 300, Constitución de Emergencia (Derecho a la Caloría, Impuesto de Estabilidad 15%, Monopolio de la Ciencia). Cónsules: Kael (Guerra y Orden), Miguel (Industria y Progreso); Voz del Senado: Tulo. Miguel busca al Paciente Cero entre 30.000 muestras; gravedad 2 G.
+
+## Cap. Lxvii — Continuidad
+
+- Mes 19: Hospital La Mano Blanca; Doc cirujano; emisario de Marfil operado con xilocaína. Ultracentrifugadora descontrolada por resonancia; el Viejo propone el COJINETE DE AIRE (10 atm): 60.000 RPM. Borek con temblor por arsénico. Miguel: «Tengo un gremio».
+
+## Cap. Lxviii — Continuidad
+
+- Mes 20, Senado: Miguel impone el METRO (Pt-Ir), el LITRO y el KILO; multa 50% por codos/pies. Grunk prueba pipeteo de boca con bilis de Drakma y declara huelga; Lina y el Viejo inventan la MICROPIPETA «La Varita» (latón, cuarzo rosa) con punta desechable. Siguiente: expedición de Topo por WOLFRAMIO (Rayos X), disfrazada de «Metales para Monedas».
+
 ## Reglas De Dirección
 
 - Nunca todo plano y desde lejos: alternar primerísimo plano de manos/ objetos, primer plano de rostro, plano por encima del hombro, detalle, contrapicado, reacciones.

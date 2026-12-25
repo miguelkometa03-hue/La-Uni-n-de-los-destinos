@@ -89,7 +89,10 @@ herramientas/       Scripts auxiliares (voces)
 | 63 | La Nevera de Amoniaco y la Sangre de Cobalto | ✅ | ⏳ | pendiente |
 | 64 | La Logia del Prisma y el Rey Manchado | ✅ | ⏳ | pendiente |
 | 65 | El Mana del Palido y el Primer Senado | ✅ | ⏳ | pendiente |
-| 66 a 200 | Por escribir | | | |
+| 66 | La Republica Tecnocratica y el Paciente Cero | ✅ | ⏳ | pendiente |
+| 67 | La Batidora del Diablo y el Cojinete de Aire | ✅ | ⏳ | pendiente |
+| 68 | El Metro y la Micropipeta | ✅ | ⏳ | pendiente |
+| 69 a 200 | Por escribir | | | |
 
 ✅ listo · ⏳ pendiente.
 
