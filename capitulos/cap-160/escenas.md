@@ -4,7 +4,7 @@ Descripción de escenas, plano por plano. 24 planos · duración estimada 2 min 
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
-| 01 | NARRADOR | `titulo` | PLANO MEDIO — un sonido desconocido, 35 mm | 12 | Año 27, mes 2, el día de la retirada. El intercomunicador, que durante tres años y medio había sido una voz dentro de la cabeza, hizo un sonido que Milian no conocía. |
+| 01 | NARRADOR | `titulo` | PLANO MEDIO — un sonido desconocido, 35 mm | 12 | Año 27, mes 2, el día de la retirada. El intercomunicador, que durante más de veinte años había sido una voz dentro de la cabeza, hizo un sonido que Milian no conocía. |
 | 02 | SHIMAITÍN | `shim_voz` | PRIMER PLANO — ondas verdes, 85 mm | 3 | Es el cierre. Treinta segundos. |
 | 03 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Entendido. |
 | 04 | SHIMAITÍN | `shim_voz` | PRIMER PLANO — ondas verdes, 85 mm | 3 | Veinte. |

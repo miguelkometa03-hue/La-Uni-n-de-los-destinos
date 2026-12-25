@@ -184,7 +184,17 @@ herramientas/       Scripts auxiliares (voces)
 | 158 | El Registro Compartido | ✅ | ⏳ | pendiente |
 | 159 | La Última Lección | ✅ | ⏳ | pendiente |
 | 160 | El Primer Silencio | ✅ | ⏳ | pendiente |
-| 161 a 200 | Por escribir | | | |
+| 161 | La Respuesta | ✅ | ⏳ | pendiente |
+| 162 | El Consejo | ✅ | ⏳ | pendiente |
+| 163 | Lo que se Deja | ✅ | ⏳ | pendiente |
+| 164 | El Salto | ✅ | ⏳ | pendiente |
+| 165 | La Franja del Crepúsculo | ✅ | ⏳ | pendiente |
+| 166 | Cinco Patas | ✅ | ⏳ | pendiente |
+| 167 | Isótopo | ✅ | ⏳ | pendiente |
+| 168 | El Niño de las Grietas | ✅ | ⏳ | pendiente |
+| 169 | Amplitud y Cero | ✅ | ⏳ | pendiente |
+| 170 | La Señal en el Cielo | ✅ | ⏳ | pendiente |
+| 171 a 200 | Por escribir | | | |
 
 ✅ listo · ⏳ pendiente.
 

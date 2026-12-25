@@ -693,3 +693,43 @@ Ano 27, mes 2. Ultima noche de Shimaitin en la terraza. Tres cosas: no ser el un
 ## Cap. Clx — Continuidad
 
 Ano 27, mes 2. Se cierra el intercomunicador de Shimaitin. Milian decide solo: ensenar la regla del interruptor antes que la maquina. Llega una tablilla hexagonal sin remitente: Responda cuando este listo.
+
+## Cap. Clxi — Continuidad
+
+Ano 27, mes 3. Milian responde a los Auditores. Ellos envian un mapa: una enana roja a 1.400 anos luz y la pregunta: puede ensenar sin construir? Sin regreso ni mensajes. Lian quiere ir.
+
+## Cap. Clxii — Continuidad
+
+Ano 27, mes 4. El Consejo vota el viaje. Suri gobernara y hablara con los Auditores. Milian reconoce sus primeros errores: la polvora y el ritmo. Viajaran Milian, Lian y Brenn.
+
+## Cap. Clxiii — Continuidad
+
+Ano 27, mes 5. Traspaso: registro revisado, Zarek entrega su cuaderno 47, Lina ensena primero la palanca, Suri inscribe Se ensena en la Torre. Milian firma su carta. Tres viajeros suben al hexagono.
+
+## Cap. Clxiv — Continuidad
+
+Ano 27, mes 6. Nueve dias en la nave hexagonal sin radio. Hipotesis de Alcubierre. Llegan a TRAPPIST-1e: planeta bloqueado por marea con la franja del crepusculo. No hay comunicacion posible con Kepler.
+
+## Cap. Clxv — Continuidad
+
+Penumbra, dia 1. TRAPPIST-1e, franja del crepusculo, luz roja fija. Contacto por vibracion: patron 3-2-5. Aparece el primer Kimati, pentapodo de cristal.
+
+## Cap. Clxvi — Continuidad
+
+Penumbra, dia 9. Lian descifra el lenguaje vibracional: sin pasado ni futuro. Caparazon que guarda memoria. Coros. Grietas de Silencio: uno de cada diez; mueren jovenes. Milian ve al primer enfermo.
+
+## Cap. Clxviii — Continuidad
+
+Penumbra, mes 3. Un nino Kimati se apaga. Lian quiere tratarlo; Milian pide primero el permiso del Coro y de Isotopo. Segunda discusion sobre consentimiento. Preguntan al Coro.
+
+## Cap. Clxix — Continuidad
+
+Penumbra, mes 3 y medio. Isotopo trata al nino con su filtro; sobrevive con secuelas. Otro joven muere y el Coro lo llama biblioteca. Surgen Amplitud y Cero. El Primer Circulo pregunta hasta donde llega la ensenanza.
+
+## Cap. Clxx — Continuidad
+
+Penumbra, mes 5. Amplitud construye el trineo de resonancia; Cero inventa la espiral del tiempo. La sonda de los Auditores observa. Una nave desconocida de reactor se acerca a las lunas exteriores. Fin del bloque.
+
+## Cap. Clxvii — Continuidad
+
+Penumbra, mes 2. Hipotesis: el oxido de hierro contamina el cristal Kimati. Experimento de electrolisis sobre un caparazon muerto. Milian no lo aplica: ensena el porque; Isotopo construye su filtro de musgo.

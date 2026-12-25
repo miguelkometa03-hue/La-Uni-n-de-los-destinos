@@ -1,6 +1,6 @@
 # Capítulo 151: Seis Meses
 
-Descripción de escenas, plano por plano. 23 planos · duración estimada 2 min 4 s (la real depende de las voces).
+Descripción de escenas, plano por plano. 23 planos · duración estimada 2 min 5 s (la real depende de las voces).
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
@@ -25,5 +25,5 @@ Descripción de escenas, plano por plano. 23 planos · duración estimada 2 min 
 | 19 | ZAREK | `cara_zarek` | PRIMER PLANO — Zarek, 85 mm | 6 | Y yo, que soy viejo y ya no tengo paciencia para otro candidato. |
 | 20 | NARRADOR | `nota` | PLANO MEDIO — el método, 35 mm | 10 | Shimaitín dictó un método de siete pasos para hablar con una sonda: decir la verdad, decir poco, no prometer lo que no controla, no mentir por omisión. |
 | 21 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Lo escribiré con mi letra, para aprenderlo de memoria. |
-| 22 | NARRADOR | `cierre` | PLANO MEDIO — Milian escribe despacio, 35 mm | 13 | Esa noche, Milian copió los siete pasos en un cuaderno de tapa dura. Era un campesino con el cuerpo de un muchacho y la responsabilidad de un mundo. Escribió despacio, para que la mano también lo recordara. |
+| 22 | NARRADOR | `cierre` | PLANO MEDIO — Milian escribe despacio, 35 mm | 14 | Esa noche, Milian copió los siete pasos en un cuaderno de tapa dura. Era un campesino con el cuerpo de un hombre maduro y la responsabilidad de un mundo. Escribió despacio, para que la mano también lo recordara. |
 | 23 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |

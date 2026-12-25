@@ -26,7 +26,7 @@ Descripción de escenas, plano por plano. 30 planos · duración estimada 3 min 
 | 20 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Doc. |
 | 21 | DOC | `cara_doc` | PRIMER PLANO — Doc, 85 mm | 3 | No te acerques. Ya sabes. |
 | 22 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Doc, deje que le ayude. |
-| 23 | DOC | `cara_doc` | PRIMER PLANO — Doc, 85 mm | 5 | Me has ayudado cuarenta años, muchacho. Ahora hazme un favor: sigue. |
+| 23 | DOC | `cara_doc` | PRIMER PLANO — Doc, 85 mm | 5 | Me has ayudado veinte años, muchacho. Ahora hazme un favor: sigue. |
 | 24 | NARRADOR | `pausa` | PLANO MEDIO — Doc se recuesta, 35 mm | 8 | Doc se recostó en la silla. Se le notaba el cansancio de toda una vida de cuidar a otros. |
 | 25 | DOC | `cara_doc` | PRIMER PLANO — Doc, 85 mm | 9 | Mi oficio es raro. A cada enfermo le pongo un nombre al lado del número. Cuando me toque a mí, pon el mío. |
 | 26 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Lo pondré, Doc. |

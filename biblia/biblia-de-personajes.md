@@ -178,7 +178,7 @@ Mes 0 = caída de Miguel en el valle del Serpens (Cap. 55). Plazo dado por Balta
 | 96 | 39 (sem. 7) | Búsqueda por mitades (logaritmo), «Método de Misfar» para ordenar y compresión sin pérdida; aun así el cerebro NO cabe |
 | 97 | 39 (sem. 8) | Prueba final (9.000 operaciones en 4 min 20 s); once números que nadie programó, sin explicación elegida; MUERE MISFAR; la máquina se llama EL ÁBACO y el lenguaje MISFAR; humo del Reino de Hierro en el horizonte |
 
-**Edades:** Miguel 14 al inicio de la serie (mental); cuerpo nuevo de ~18 desde el Cap. 99. Suri 8 en el Mes 28, 9 en el Mes 33, 10 hacia el Mes 42. Lían 8 en el Mes 28, 9 en el Mes 31, 10 en el Mes 40. En el Año 20 ambos rondan los 24; en el Año 25, los 25.
+**Edades:** Miguel 14 al inicio de la serie (mental); cuerpo nuevo de ~18 desde el Cap. 99. Suri 8 en el Mes 28, 9 en el Mes 33, 10 hacia el Mes 42. Lían 8 en el Mes 28, 9 en el Mes 31, 10 en el Mes 40. CORREGIDO (26-12-2026): como las edades parten del Mes 40 (Año ≈3), en el Año 20 Suri y Lían rondan los 27; en el Año 26-27, unos 33-34. El cuerpo de Milian envejece con normalidad: ~18 en el Año 5, ~33 en el Año 20, ~40 en el Año 27 (canas leves en las sienes desde el Año 25). Shimaitín lo acompañó por el intercomunicador más de veinte años (Cap. 98 → Año 27).
 
 **Resuelto el 25-12-2026:** meses de los Caps. 55, 57, 59 y 75; orden 80 → 81 (prototipo, luego tubo definitivo) → 82 (imagen nítida); gravedad 2 G también en el Cap. 54; plazo de 48 meses (en el Mes 32 quedan 16); Tulo asciende de Voz del Senado a Cónsul Mercader en el Mes 20.
 
@@ -227,7 +227,7 @@ Mes 0 = caída de Miguel en el valle del Serpens (Cap. 55). Plazo dado por Balta
 - Cabecera: la biblia estaba «actualizada hasta el Cap. 89»; ahora llega al 110.
 - Cap. 88 (continuidad): decía «genética de Suri»; el canon es LIAN. Corregido arriba.
 - **Plazo:** las notas del arco de computación hablaban de 48 meses de los Auditores. El plazo vigente es el que propuso Shimaitín: **5 años (60 meses)**, vencido sin objetivos en el Cap. 108 (Mes 60). En el Cap. 109 se borra la huella térmica y se conceden **45 años más (total 50)**. Los «48 meses» quedan como una estimación anterior, superada.
-- **Edades:** Lían cumple 10 en el Mes 40 (así aparece en el Cap. 100) y Suri 10 hacia el Mes 42. Ambos son NIÑOS hasta los saltos del Cap. 110 (+1, +3 y +10 años, aprox. Año 20 de 50). Al final del Cap. 110 Lían y Suri rondan los 24-25 años y Milian (cuerpo de unos 18 al nacer) unos 32.
+- **Edades:** Lían cumple 10 en el Mes 40 (así aparece en el Cap. 100) y Suri 10 hacia el Mes 42. Ambos son NIÑOS hasta los saltos del Cap. 110 (+1, +3 y +10 años, aprox. Año 20 de 50). Al final del Cap. 110 (≈ Año 20) Lían y Suri rondan los 27 y Milian (cuerpo de unos 18 al nacer) unos 33. (Corrección posterior: antes decía 24-25.)
 - Meses: Cap. 99 = Mes 40; 100 = 40-41; 102 = 42-43; 103 = 44; 104 = 46; 105 = 48; 106 = 50; 107 = 57; 108 = 60; 109 = 60 (00:01); 110 = Mes 61 y saltos.
 - **Lína/Lina:** Lina (maestra de Suri, inventora de la regla de cálculo) y Lían (niño del pantano) son personas distintas. En el texto se escribe «Lían» con tilde.
 
@@ -319,3 +319,20 @@ Sacada de los Caps. 1-8. Con el paso de los años se había vuelto más ocurrent
 - **Milian** es quien habla con los Auditores (método de siete pasos: decir la verdad, decir poco, no prometer lo que no controla, no callar por omisión).
 - **Shimaitín se retira en Año 27, mes 2** (Cap. 160): intercomunicador cerrado; última frase «Cuida a Kepler». No promete volver. Sus tres lecciones: no decidir solo; lo perdido no vuelve; los errores no son la última palabra si se reconocen.
 - **Abierto:** tablilla hexagonal sin remitente a Milian («Responda cuando esté listo»); próxima revisión anual: Año 27, mes 8; los maestros enseñarán la regla del interruptor antes que la máquina.
+
+## Auditoría de coherencia (26-12-2026, tras el Cap. 160)
+Corregido: Doc ayudó a Milian «veinte años» (no cuarenta; Cap. 125); la voz del intercomunicador duró «más de veinte años» (no tres y medio; Cap. 160); Milian ya no es «cuerpo de muchacho» en el Año 26 (Cap. 151); edades de Lían/Suri y Milian (arriba). Comprobado por script en los Caps. 99-160: Shimaitín nunca en femenino ni en cuerpo físico; Oma no habla tras el Cap. 111; «Misfar» solo como nombre del lenguaje; sin fórmulas de termita.
+Pendiente para la fase de imágenes: dibujar a Milian como hombre de ~40 (no de 18) desde el Año 20; Lían y Suri de ~34. El regente del Hierro (Caps. 156-157) usa la cara del Embajador por falta de cara propia.
+
+## Canon Kimati y Penumbra (tomado del borrador previo del autor en Drive; ver «Canon de los Caps. 161-170»)
+- **Kimati** (también «Kymati»; se escribe Kimati): pentápodos de cristal/silicio, cinco ojos, caparazón de cristal que guarda memoria (cada cicatriz es un dato); lenguaje vibracional (golpes, zumbidos, espinas), sin tiempos verbales de pasado/futuro («Eterno Ahora»); alimentación mineral; sociedad en **Coros** de 10-20 por afinidad de frecuencia, sin divorcios, solo «re-sintonización»; amistad = «resonar juntos».
+- **Penumbra** = TRAPPIST-1e: planeta bloqueado por marea con la enana roja; Lado Día (magma), Lado Noche (hielo de nitrógeno) y Franja del Crepúsculo, donde vive la civilización. Se mide en «ciclos planetarios».
+- **Genios nativos** (surgen enseñándoles, no construyéndoles): Isótopo (química, caparazón con cicatrices de ácido), Amplitud (ingeniería; Trineo de Resonancia), Cero (matemáticas; espiral logarítmica). Primer Círculo: Resonancia-Profunda.
+- **Regla Número Uno del Exilio:** no construyas la máquina; enseña al nativo por qué la máquina funciona.
+- Descartado de ese borrador (no es canon aquí): resurrección de los padres, humor de vestuario, Elena en Penumbra y todo contenido sexual (el «Rito de Fusión» se alude solo como reproducción, sin escena).
+
+## Canon de los Caps. 161-170 (hoja de ruta completada; fin de la era de Kepler)
+- **Cap. 161:** Milian responde a los Auditores; ellos contestan con un mapa a TRAPPIST-1e y la pregunta «¿Puede enseñar sin construir?». **Caps. 162-163:** el Consejo vota; Suri gobierna Kepler; Zarek entrega el cuaderno 47 (abrir al año); la Torre dice «Se enseña»; viajan Milian, Lían y Brenn (≈20).
+- **Cap. 164:** nave hexagonal; nueve días; sin comunicación posible con Kepler (1.402 años luz). **La era de Kepler termina aquí**: Kepler queda gobernada por Suri, con sello y registro.
+- **Caps. 165-170 (Penumbra, TRAPPIST-1e):** contacto por vibración (3-2-5); Kimati; Grietas de Silencio (óxido de hierro; electrólisis con pila Cu-Zn); el permiso del Coro como regla; Isótopo trata a un niño (sobrevive con secuelas) y muere otro; nacen Amplitud (Trineo de Resonancia) y Cero (espiral del tiempo); una nave de reactor desconocida se acerca a las lunas exteriores (hipótesis: mineros); la sonda de los Auditores observa.
+- **Abierto:** quién es la nave; Resonancia-Profunda (Primer Círculo) pide «hasta dónde»; la regla «enseñar, no construir» será puesta a prueba por la amenaza.
