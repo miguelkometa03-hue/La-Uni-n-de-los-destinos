@@ -101,7 +101,8 @@ herramientas/       Scripts auxiliares (voces)
 | 75 | Zarek y la Guerra Quimica | ✅ | ⏳ | pendiente |
 | 76 | El Viento Verde y la Orina de la Salvacion | ✅ | ⏳ | pendiente |
 | 77 | El Globo de Hidrogeno y el Ojo Infrarrojo | ✅ | ⏳ | pendiente |
-| 78 a 200 | Por escribir | | | |
+| 78 | El Ojo del Fantasma y el Globo Negro | ✅ | ⏳ | pendiente |
+| 79 a 200 | Por escribir | | | |
 
 ✅ listo · ⏳ pendiente.
 

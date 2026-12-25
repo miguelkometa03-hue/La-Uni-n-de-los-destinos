@@ -454,6 +454,10 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 
 - Mes 31, día 3 tras el ataque químico: Sala de Guerra; Kael pide napalm, Miguel elige el desarme táctico («castrar» a Zarek). Globo de hidrógeno H2 (electrólisis) con cámara infrarroja (cianina): Sombra la pilota y fotografía una mancha negra en el Valle de la Serpiente (Sector 4). Operación Caballo de Troya con gadgets; Suri (7 años) le da veneno de pez globo; Miguel parte con los Fantasmas de Kael.
 
+## Cap. Lxxviii — Continuidad
+
+- Mes 31, semana 2: Hangar Secreto. Globo H2 con seda de arácnido tejedor y caucho vulcanizado (azufre S); paracaídas parafoil; visión nocturna Gen-0 (tubo 1P25, fotocátodo Ag-Cs, 20.000 V). Suri advierte contra capturar a Zarek («víbora en tu cama»); orden: captura con halotano C2HBrClF3. Despega el equipo: Miguel, Sombra, Piro y 4 Fantasmas en el globo «La Sombra».
+
 ## Reglas De Dirección
 
 - Nunca todo plano y desde lejos: alternar primerísimo plano de manos/ objetos, primer plano de rostro, plano por encima del hombro, detalle, contrapicado, reacciones.
