@@ -1,6 +1,6 @@
 # Capítulo 119: Puertas con Luz
 
-Descripción de escenas, plano por plano. 28 planos · duración estimada 2 min 36 s (la real depende de las voces).
+Descripción de escenas, plano por plano. 28 planos · duración estimada 2 min 35 s (la real depende de las voces).
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
@@ -8,7 +8,7 @@ Descripción de escenas, plano por plano. 28 planos · duración estimada 2 min 
 | 02 | ZAREK | `cara_zarek` | PRIMER PLANO — Zarek, 85 mm | 5 | Otra vez las puertas. Y, O, NO. Ya me las sé. |
 | 03 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Estas son distintas. Una se llama Hadamard. |
 | 04 | ZAREK | `cara_zarek` | PRIMER PLANO — Zarek, 85 mm | 3 | Suena a apellido de panadero. |
-| 05 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 6 | Mejor. Convierte un qubit definido en uno que está mitad cero, mitad uno. |
+| 05 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | Convierte un qubit definido en uno que está mitad cero, mitad uno. |
 | 06 | NARRADOR | `espejo` | PLANO MEDIO — el espejo semitransparente, 35 mm | 8 | En la mesa pusieron un espejo semitransparente que dejaba pasar la mitad de la luz y reflejaba la otra mitad. |
 | 07 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | Un fotón entra y sale por los dos caminos a la vez. |
 | 08 | ZAREK | `cara_zarek` | PRIMER PLANO — Zarek, 85 mm | 3 | Eso otra vez. |

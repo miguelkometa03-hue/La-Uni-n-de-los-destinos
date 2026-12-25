@@ -1,6 +1,6 @@
 # Capítulo 108: El Ultimo Dia del Plazo
 
-Descripción de escenas, plano por plano. 35 planos · duración estimada 3 min 4 s (la real depende de las voces).
+Descripción de escenas, plano por plano. 35 planos · duración estimada 3 min 5 s (la real depende de las voces).
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
@@ -22,11 +22,11 @@ Descripción de escenas, plano por plano. 35 planos · duración estimada 3 min 
 | 16 | SURI | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 3 | Yo sí. |
 | 17 | NARRADOR | `lian` | PLANO MEDIO — Lían en un rincón con su cangrejo, 35 mm | 8 | Al atardecer, Lían apareció en la puerta con su cangrejo y se sentó en un rincón sin decir nada. |
 | 18 | LIAN | `cara_lian` | PRIMER PLANO — Lian, 85 mm | 4 | Quiero estar aquí. Si pasa algo, quiero verlo. |
-| 19 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | No te voy a decir que no. |
+| 19 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | No le voy a decir que no, Lían. |
 | 20 | NARRADOR | `noche` | PLANO MEDIO — candiles en penumbra, 35 mm | 9 | Anocheció. Los candiles se encendieron uno a uno y el taller quedó en una penumbra amarilla que hacía parecer a todos más viejos. |
 | 21 | NARRADOR | `cuenta` | PLANO MEDIO — la pluma contra la mesa, 35 mm | 5 | Zarek hacía tic con la pluma contra la mesa. Tic. Tic. Tic. |
 | 22 | KAEL | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 4 | ¿Quiere que monte guardia en la azotea? |
-| 23 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | No sirve de nada. Si vienen, no los vas a ver. |
+| 23 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | No sirve de nada, general. Si vienen, no los va a ver. |
 | 24 | KAEL | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 4 | Pues entonces monto guardia en la cocina. |
 | 25 | NARRADOR | `reloj` | PLANO MEDIO — el reloj corre, 35 mm | 6 | Las once de la noche. Las once y media. Las once y cuarenta y cinco. |
 | 26 | SHIMAITÍN | `shim_voz` | PRIMER PLANO — ondas verdes, 85 mm | 3 | Quince minutos, Miguel. |
@@ -35,7 +35,7 @@ Descripción de escenas, plano por plano. 35 planos · duración estimada 3 min 
 | 29 | NARRADOR | `nada` | PLANO MEDIO — no pasa nada, 35 mm | 8 | No pasó nada. Ni luz, ni sonido, ni sombra. Solo el crujido de un mueble y el humo de la última chimenea. |
 | 30 | ZAREK | `cara_zarek` | PRIMER PLANO — Zarek, 85 mm | 3 | ¿Ya? |
 | 31 | SHIMAITÍN | `shim_voz` | PRIMER PLANO — ondas verdes, 85 mm | 5 | El plazo ha vencido. Ninguno de los tres objetivos está completo. |
-| 32 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Eso ya lo sé. ¿Y ahora? |
+| 32 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Eso ya lo sé, don Shimaitín. ¿Y ahora? |
 | 33 | SHIMAITÍN | `shim_voz` | PRIMER PLANO — ondas verdes, 85 mm | 5 | Ahora, espera. Tengo que hacer una cosa antes de contestarte. |
 | 34 | NARRADOR | `cierre` | PLANO MEDIO — el silencio de Shimaitín, 35 mm | 8 | Y la voz de Shimaitín se calló. Fue el silencio más largo que Miguel había oído desde que la conoció. |
 | 35 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |

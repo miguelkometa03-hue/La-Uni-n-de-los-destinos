@@ -5,7 +5,7 @@ Descripción de escenas, plano por plano. 33 planos · duración estimada 2 min 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
 | 01 | NARRADOR | `titulo` | PLANO MEDIO — la gota de mercurio, 35 mm | 9 | Año 21, mes 5. Intentaron fabricar el primer qubit con lo que tenían a mano: una gota de mercurio, una bobina y mucho entusiasmo. |
-| 02 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 6 | Que nadie se acerque a la gota sin guantes. Eso es una orden. |
+| 02 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 7 | Les pido que nadie se acerque a la gota sin guantes. Es por la salud de todos. |
 | 03 | KAEL | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 4 | Ya se lo dije al señor Zarek tres veces. |
 | 04 | ZAREK | `cara_zarek` | PRIMER PLANO — Zarek, 85 mm | 3 | Y las tres, obedecí. |
 | 05 | NARRADOR | `montaje` | PLANO MEDIO — la gota en su cuenco con la bobina, 35 mm | 9 | En la mesa, la gota de mercurio descansaba en un cuenco de vidrio, rodeada por una bobina de cobre y un hilo de plata. |
@@ -20,17 +20,17 @@ Descripción de escenas, plano por plano. 33 planos · duración estimada 2 min 
 | 14 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | También. |
 | 15 | NARRADOR | `hielo` | PLANO MEDIO — el mercurio rodeado de hielo, 35 mm | 8 | Cargaron un cubo con hielo de la cámara fría y rodearon el mercurio. Con el frío, la aguja aguantó dos segundos. |
 | 16 | ZAREK | `cara_zarek` | PRIMER PLANO — Zarek, 85 mm | 3 | Dos. |
-| 17 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Dos. Ya es una mejora del cien por cien. |
+| 17 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Dos. Ya es una mejora. |
 | 18 | NARRADOR | `fallo` | PLANO MEDIO — la gota se parte en dos, 35 mm | 7 | Entonces el hielo se derritió, el cuenco se movió y la gota se partió en dos. Todos retrocedieron. |
-| 19 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Atrás. Nadie respira cerca. |
+| 19 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Atrás, por favor. Nadie respire cerca. |
 | 20 | KAEL | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 3 | Nadie respira. |
 | 21 | NARRADOR | `silencio` | PLANO MEDIO — el nombre que se atasca, 35 mm | 9 | El taller se quedó en pie y en apnea. Un nombre pasó por la cabeza de Milian y se quedó atascado en la garganta. |
-| 22 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Misfar. |
+| 22 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Don Misfar. |
 | 23 | ZAREK | `cara_zarek` | PRIMER PLANO — Zarek, 85 mm | 3 | Dijiste que nadie volvía a nombrarlo. |
-| 24 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | No lo nombré. Lo recordé. |
+| 24 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | No lo nombré. Solo lo recordé. |
 | 25 | NARRADOR | `limpia` | PLANO MEDIO — tres horas de lavado, 35 mm | 8 | Limpiaron la gota con arena fina, guantes dobles y trapos húmedos. Doc, desde la puerta, supervisó con su bastón. |
 | 26 | DOC | `cara_doc` | PRIMER PLANO — Doc, 85 mm | 7 | Tres horas de lavado. Y nadie toca nada más con mercurio. Se lo prohíbo como médico. |
-| 27 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Entendido. |
+| 27 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Entendido, Doc. |
 | 28 | DOC | `cara_doc` | PRIMER PLANO — Doc, 85 mm | 3 | Y como amigo. |
 | 29 | SHIMAITÍN | `shim_voz` | PRIMER PLANO — ondas verdes, 85 mm | 8 | La conclusión es clara. Necesitáis aislarlo mucho más, enfriarlo mucho más y usar un material que no se desordene fácilmente. |
 | 30 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | ¿Cuál? |

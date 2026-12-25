@@ -28,6 +28,6 @@ Descripción de escenas, plano por plano. 27 planos · duración estimada 2 min 
 | 22 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 7 | Ese es el punto. Un solo qubit de verdad tendría más memoria que cualquier máquina que podamos fabricar. |
 | 23 | NARRADOR | `silencio` | PLANO MEDIO — Zarek no apuesta, 35 mm | 6 | Zarek se quedó mirando la pizarra, sin escribir nada. Era un silencio raro en él. |
 | 24 | ZAREK | `cara_zarek` | PRIMER PLANO — Zarek, 85 mm | 4 | Por primera vez, no apuesto una sopa. |
-| 25 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Hace bien. |
+| 25 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Hace bien, don Zarek. |
 | 26 | NARRADOR | `cierre` | PLANO MEDIO — la pregunta bajo la esfera, 35 mm | 8 | En el cuaderno, bajo la esfera dibujada, quedó una pregunta: «¿Cómo se fabrica algo que no cabe en ninguna cuenta?» |
 | 27 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |

@@ -6,7 +6,7 @@ Descripción de escenas, plano por plano. 27 planos · duración estimada 2 min 
 |---:|---|---|---|---:|---|
 | 01 | NARRADOR | `titulo` | PLANO MEDIO — un cangrejo con dos pinzas, 35 mm | 10 | Año 20, mes 10. Zarek encontró en el pantano a un cangrejo pequeño, idéntico a Don Fermín pero con las dos pinzas. Lo llamó Don Fermín Segundo. |
 | 02 | ZAREK | `cara_zarek` | PRIMER PLANO — Zarek, 85 mm | 6 | Propongo una caja. Un cangrejo dentro, un mecanismo de azar y una tapa cerrada. |
-| 03 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | ¿Para qué? |
+| 03 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | ¿Para qué, don Zarek? |
 | 04 | ZAREK | `cara_zarek` | PRIMER PLANO — Zarek, 85 mm | 5 | Para que Milian me explique qué hay dentro sin abrirla. |
 | 05 | NARRADOR | `caja` | PLANO MEDIO — la caja cerrada, 35 mm | 8 | Montaron una caja de madera con un cangrejo, una palanca y una campanilla que sonaba con probabilidad de cincuenta por ciento. |
 | 06 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Sin abrir, ¿qué diríamos que hay dentro? |

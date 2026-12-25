@@ -24,13 +24,13 @@ Descripción de escenas, plano por plano. 30 planos · duración estimada 2 min 
 | 18 | SURI | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 3 | Es un préstamo. |
 | 19 | OMA | `cara_oma` | PRIMER PLANO — Oma, 85 mm | 4 | El río no presta. El río guarda. |
 | 20 | NARRADOR | `plan` | PLANO MEDIO — plan de evacuación para treinta personas, 35 mm | 7 | Acabaron con un plan de evacuación para treinta personas, los cuadernos y un mapa con tres rutas. |
-| 21 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | Si no sale bien, me quedo yo y os vais todos. |
+| 21 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | Si no sale bien, me quedo yo y ustedes se van. |
 | 22 | KAEL | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 3 | Ni lo sueñe. |
 | 23 | SURI | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 3 | No se queda nadie solo. |
 | 24 | LIAN | `cara_lian` | PRIMER PLANO — Lian, 85 mm | 5 | Yo tampoco me voy. Alguien tiene que cuidar a Don Fermín. |
 | 25 | NARRADOR | `risa` | PLANO MEDIO — la primera risa sin nervios, 35 mm | 6 | Y esa fue la primera risa de la reunión que no sonó a nervios. |
 | 26 | SHIMAITÍN | `shim_voz` | PRIMER PLANO — ondas verdes, 85 mm | 4 | Anotado. Si todo sale mal, el cangrejo se queda. |
 | 27 | NARRADOR | `noche` | PLANO MEDIO — Miguel a solas con la lista, 35 mm | 8 | Esa noche, a solas, Miguel releyó el reparto de herencias. Todos habían dejado algo, y ninguno se había quedado con nada. |
-| 28 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | No son herencias. Es una forma educada de decir que se quedan. |
+| 28 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | No son herencias. Es la manera de decir que se quedan. |
 | 29 | NARRADOR | `cierre` | PLANO MEDIO — apaga la luz, 35 mm | 5 | Cerró el cuaderno y apagó la luz. Faltaban tres meses. |
 | 30 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |

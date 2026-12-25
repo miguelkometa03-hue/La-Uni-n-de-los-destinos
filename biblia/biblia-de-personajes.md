@@ -848,3 +848,13 @@ Sacada de los Caps. 1-8. Con el paso de los años se había vuelto más ocurrent
 - **Con Shimaitín:** mentor-discípulo, respeto y confianza, algo de ironía; lo llama por su nombre.
 - **Después de 100:** se llama Milian y es maestro más que estrella, pero conserva todo lo anterior. En la epidemia (121-130) debe verse más grave, más callado y más humano que en el bloque cuántico.
 - **Evitar:** chistes de situación seguidos, frases largas de manual, sarcasmo moderno.
+
+
+## Canon resumido de los Caps. 99-130 (hojas de ruta completadas, archivadas aquí)
+- **Plazo:** 5 años (60 meses) vencen en el Cap. 108 sin objetivos completos; en el 109 Shimaitín borra la huella térmica y concede 45 años más (50 en total). Año 20 ≈ Cap. 111; Año 24, mes 2 ≈ Cap. 130.
+- **Gobierno:** Suri gobierna Korus (Senado disuelto, Consejo de Gremios con voz sin voto, Cap. 102). Tulo se fue en el Cap. 123. Marfil rompió la alianza. Reino de Hierro: ruptura pública, comercio nocturno; su bloqueo (Cap. 129) se levantó tras la muerte de Kael.
+- **Muertes:** Oma (Año 20, Cap. 111, de viejo); Doc (Cap. 125, de la Fiebre Gris, «número ciento tres»); Kael (Cap. 129; Suri hereda su catalejo). Misfar murió en el Cap. 97. Nadie resucita.
+- **Lían:** adulto de ~24. Deuda del genoma respondida y disculpada en el Cap. 113 (perdón «con la mitad de la fuerza»); dio su sangre con consentimiento y tres condiciones en el Cap. 124. Rompió con Suri en el 127 (cerco del delta) y la acompaña «con el tres» en el 130 sin perdonarla aún. Su cangrejo Don Fermín (una pinza) y Don Fermín Segundo (dos pinzas).
+- **Ciencia:** doble rendija (112), fotoeléctrico (114), superposición (115), entrelazamiento sin mensajes (116), qubit y esfera (117), decoherencia (118), puertas Hadamard y CNOT (119), primer qubit de diamante N-V de ~4 s (120), ocho qubits (128) y la «llave 17» (130).
+- **Fiebre Gris:** brote Año 22-24. Suero con anticuerpos del pantano (124-125), cuarentena (122, 127), «llave 17» cura 19 de cada 20 (130). Gobierno asume la responsabilidad de las muertes. Origen: abierto al final del 130.
+- **Milian:** tono canónico restaurado (cortés, serio, de «usted», sin chistes de salón); trata a Shimaitín de «don Shimaitín».

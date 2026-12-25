@@ -34,5 +34,5 @@ Descripción de escenas, plano por plano. 32 planos · duración estimada 2 min 
 | 28 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Shimaitín. |
 | 29 | SHIMAITÍN | `shim_voz` | PRIMER PLANO — ondas verdes, 85 mm | 8 | Estoy aquí. Pero lo que viene no depende de mí. Depende de lo que hagáis con un grano de arroz. |
 | 30 | NARRADOR | `cierre` | PLANO MEDIO — el taller en pie, 35 mm | 9 | Milian miró el diamante una vez más. Por primera vez en veintidós años, algo del universo había respondido a lo que había diseñado. |
-| 31 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Entonces, a trabajar. |
+| 31 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Entonces, a trabajar. Con cuidado. |
 | 32 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Fin del bloque. Continuará... |
