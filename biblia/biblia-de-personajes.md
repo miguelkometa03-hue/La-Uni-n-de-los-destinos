@@ -537,6 +537,10 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 
 - Mes 39, semana 2: con relés de las centrales y tubos de vacío montan la lógica física. Y en serie, O en paralelo, NO invertido. Misfar no entiende de electricidad pero traduce las tres reglas a artículos de la ley de impuestos y se vuelve insoportable. Suri suelda la primera sumadora de un bit: 1+1 da cero y se lleva una, igual que en el ábaco. Zarek: «una máquina no piensa, abre y cierra puertas». El biestable (dos relés que se sostienen el uno al otro) guarda un uno ocho horas; a las 2:10 el reactor baja a mantenimiento y medio segundo de apagón lo borra. Misfar: «mi ábaco no necesita carbón». Queda escrito en la pared: la memoria que se borra no es memoria. Marcador: Misfar 1 - La Máquina 0.
 
+## Cap. Xcii — Continuidad
+
+- Mes 39, semana 3: el acarreo encadena ocho bandejas y la máquina suma números de ocho bits (187+43=230). Lina enseña su regla de cálculo para la artillería: las marcas van por logaritmos, así que sumar distancias es multiplicar; Misfar la llama trampa. Carrera pública con apuestas en el patio: Misfar gana veinte sumas por casi un minuto e invita a cerveza agria; Kael apuesta a la máquina y pierde. Al día siguiente, mil multiplicaciones sin descanso: Misfar falla en la 364 tras nueve horas y la máquina termina a las siete sin un error. Miguel: no la construimos porque sea rápida, sino porque no se cansa. Misfar vuelve de madrugada con una vela a mirarla trabajar. Marcador: Misfar 2 - La Máquina 1.
+
 ## Línea de tiempo (planeta Kepler-452b)
 
 Mes 0 = caída de Miguel en el valle del Serpens (Cap. 55). Plazo dado por Baltalaw: 4 años (48 meses). Los meses van tal como los fija cada capítulo.
