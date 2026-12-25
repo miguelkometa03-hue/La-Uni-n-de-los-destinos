@@ -350,6 +350,34 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 
 - Shimaitín rompe el frasco; Ley de la Inmunidad al Genio de Baltalaw; Miguel enviado al planeta Yunque (Kepler-186f) en un cuerpo kepleriano, 4 años de plazo.
 
+## Cap. Lv — Continuidad
+
+- Kepler-452b (2 G): Miguel cae en el valle del Serpens, esclavo en la cantera de Korus; descubre la antracita, horno de tiro, Maestro Herrero Boro; Buscador de la Forja.
+
+## Cap. Lvi — Continuidad
+
+- Pólvora (nitrato de potasio con silvita), cañón ante el Rey Varik; flashback del acero inoxidable; Tratado de Korus: enclave Boca del Diablo, petróleo exclusivo, patentes.
+
+## Cap. Lvii — Continuidad
+
+- Microscopio, jabón, penicilina en cataplasma (príncipe), pila de Volta, telégrafo Morse; Borek primer asistente.
+
+## Cap. Lviii — Continuidad
+
+- Victoria con artillería; General Kael humillado; conspiración de nobles y sacerdotes; sabotaje con ácido al Gran Puente de Hierro; duelo de ingenio.
+
+## Cap. Lix — Continuidad
+
+- Esferas de vacío vencen a Kael; las minas de carbón del ejército pasan al Ministerio de Ciencia; alianza con Kael y plan de la máquina de vapor; disección del Drakma.
+
+## Cap. Lx — Continuidad
+
+- Los Diez discípulos; máquina de vapor Gorda Berta y alternador de 110 V; lámparas de arco; centrífuga y secuenciador analógico por venir.
+
+## Cap. Lxi — Continuidad
+
+- Miguel y tres discípulos se envenenan con arsénico (conicalcita) y mercurio; sangre kepleriana de hemoglobina-cobalto; quelación con huevo y leche; regla de tres pruebas y espectroscopio.
+
 ## Reglas De Dirección
 
 - Nunca todo plano y desde lejos: alternar primerísimo plano de manos/ objetos, primer plano de rostro, plano por encima del hombro, detalle, contrapicado, reacciones.

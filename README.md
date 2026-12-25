@@ -78,7 +78,14 @@ herramientas/       Scripts auxiliares (voces)
 | 52 | La Antena sobre la Colina | ✅ | ⏳ | pendiente |
 | 53 | La Prometeo y el Regreso al Cuerpo | ✅ | ⏳ | pendiente |
 | 54 | La Leccion del Frasco Roto y el Planeta Yunque | ✅ | ⏳ | pendiente |
-| 55 a 200 | Por escribir | | | |
+| 55 | El Hombre de Plomo y las Piedras que Arden | ✅ | ⏳ | pendiente |
+| 56 | La Polvora, el Acero Inoxidable y el Tratado de Korus | ✅ | ⏳ | pendiente |
+| 57 | El Microscopio, el Jabon y la Pila de Volta | ✅ | ⏳ | pendiente |
+| 58 | El Muro de Hierro y el Puente Sabotado | ✅ | ⏳ | pendiente |
+| 59 | El Duelo de las Esferas | ✅ | ⏳ | pendiente |
+| 60 | La Gorda Berta y Los Diez | ✅ | ⏳ | pendiente |
+| 61 | El Tonico Envenenado | ✅ | ⏳ | pendiente |
+| 62 a 200 | Por escribir | | | |
 
 ✅ listo · ⏳ pendiente.
 
