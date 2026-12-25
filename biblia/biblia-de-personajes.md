@@ -281,6 +281,14 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 
 - Biolixiviación en las Islas Muertas: la cepa Acidithiobacillus-Sumi-01 (Sumi, jefa de Biología, con Koro, joven Thalassiano genio de la geometría). Universidad Flotante mixta en el Calipso. 200 t de lodo de bauxita. Shimaitín: Ahora eres el Decano. Plan: vender la Estación Submarina al Senado con el miedo a las tormentas.
 
+## Cap. Xxxviii — Continuidad
+
+- Termómetro de mercurio (cinabrio), brújula, molino de bolas y receta del caldo de cultivo de Sumi. Falta la celda electrolítica en la base secreta submarina.
+
+## Cap. Xxxix — Continuidad
+
+- El Senado aprueba 6 a 4 el Refugio submarino (tapadera de la fábrica de cohetes). Hormigón romano, módulos flotantes de 500 t hundidos a 400 m en la Fosa (hogar del Krakem, que será eliminado con termita). Fumarola de 300 grados: 50 MW. Seis meses después: cinco módulos; el Módulo D oculta el esqueleto de un cohete.
+
 ## Reglas De Dirección
 
 - Nunca todo plano y desde lejos: alternar primerísimo plano de manos/ objetos, primer plano de rostro, plano por encima del hombro, detalle, contrapicado, reacciones.

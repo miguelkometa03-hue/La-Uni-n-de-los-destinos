@@ -61,7 +61,9 @@ herramientas/       Scripts auxiliares (voces)
 | 35 | La Alquimia de la Vanidad | ✅ | ⏳ | pendiente |
 | 36 | El Mapa de la Tierra Muerta y la Paradoja del Ancho de Banda | ✅ | ⏳ | pendiente |
 | 37 | Las Islas Muertas y la Biolixiviacion | ✅ | ⏳ | pendiente |
-| 38 a 200 | Por escribir | | | |
+| 38 | La Sangre Plateada y el Molino de Bolas | ✅ | ⏳ | pendiente |
+| 39 | La Atlantida de Hormigon y la Mentira del Senado | ✅ | ⏳ | pendiente |
+| 40 a 200 | Por escribir | | | |
 
 ✅ listo · ⏳ pendiente.
 
