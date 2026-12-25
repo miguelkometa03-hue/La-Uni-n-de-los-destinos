@@ -326,6 +326,30 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 - Prueba estática: explota por una junta de caucho natural (transición vítrea a -70 °C) en contacto con el LOX; faltan teflón y silicona; prueban juntas de cobre recocido. El radar Ojo de Cíclope detecta una Sonda Auditora clase Vigilante (intercepción en 62 días).
 - Sumi, Koro y nueve estudiantes (Hijos de la Ciencia) piden el Codex Drako; Miguel y Shimaitín lo dictan de noche. El cohete «Dientes-Chuecos» es monoplaza; Sumi será Guardiana del Codex y promete una tumba para Miguel.
 
+## Cap. Xlix — Continuidad
+
+- Borak bloquea el puerto y corta el aire; Miguel usa el miedo (la lanza como pararrayos) y logra una tregua. Cohete terminado. Miguel confiesa a Sumi que su cuerpo Draken es remoto y pide una tumba con antena. Sumi prepara la distracción.
+
+## Cap. L — Continuidad
+
+- Periscopio Ojo de Cíclope, manómetro de Bourdon, Tsiolkovsky, RP-1 y LOX, lanzamiento frío con catapulta de vapor, gravity turn.
+
+## Cap. Li — Continuidad
+
+- Lanzamiento frío: el cohete sale del mar, ignición en el aire, Max Q, Pogo, MECO. Órbita 180x420 km.
+
+## Cap. Lii — Continuidad
+
+- Borak se rinde; Sumi, Matriarca. Luto, cairn con antena Yagi apuntando a la Prometeo; Sumi asume el mando de la Atlántida.
+
+## Cap. Liii — Continuidad
+
+- Acoplamiento con la Prometeo, transferencia a los cuerpos originales, cuerpos Draken en estasis, suero dorado, láser ciega la Sonda Auditora.
+
+## Cap. Liv — Continuidad
+
+- Shimaitín rompe el frasco; Ley de la Inmunidad al Genio de Baltalaw; Miguel enviado al planeta Yunque (Kepler-186f) en un cuerpo kepleriano, 4 años de plazo.
+
 ## Reglas De Dirección
 
 - Nunca todo plano y desde lejos: alternar primerísimo plano de manos/ objetos, primer plano de rostro, plano por encima del hombro, detalle, contrapicado, reacciones.

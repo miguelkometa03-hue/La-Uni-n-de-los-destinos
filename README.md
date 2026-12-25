@@ -72,7 +72,13 @@ herramientas/       Scripts auxiliares (voces)
 | 46 | La Escala Industrial y la Fundicion Submarina | ✅ | ⏳ | pendiente |
 | 47 | La Nevera, Caballo de Troya del Cohete | ✅ | ⏳ | pendiente |
 | 48 | La Junta Maldita y el Codex Drako | ✅ | ⏳ | pendiente |
-| 49 a 200 | Por escribir | | | |
+| 49 | El Bloqueo de Borak y la Confesion de Miguel | ✅ | ⏳ | pendiente |
+| 50 | El Ojo de Ciclope y el Corcho de Vapor | ✅ | ⏳ | pendiente |
+| 51 | El Lanzamiento Frio y la Orbita | ✅ | ⏳ | pendiente |
+| 52 | La Antena sobre la Colina | ✅ | ⏳ | pendiente |
+| 53 | La Prometeo y el Regreso al Cuerpo | ✅ | ⏳ | pendiente |
+| 54 | La Leccion del Frasco Roto y el Planeta Yunque | ✅ | ⏳ | pendiente |
+| 55 a 200 | Por escribir | | | |
 
 ✅ listo · ⏳ pendiente.
 
