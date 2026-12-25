@@ -422,6 +422,10 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 
 - Mes 27, Séptimo Día en la terraza. Tulo encarga el TABULADOR CENSAL (lógica decimal): 60% de los senadores evadían. Insulina recombinante en LEVADURA con bacteriófago, probada en el Viejo. El censo de sangre de 50.000 ciudadanos halla al Paciente Cero: LIAN, niño de 8 años de los Intocables del Pantano (#42-Alpha-Delta). Miguel irá al pantano a pedir su ADN voluntariamente.
 
+## Cap. Lxxiii — Continuidad
+
+- Mes 28, Delta del Río Serpens: los HIJOS DEL LODO (patriarca Oma); Lian (8 años) y Suri (6, huérfana, adoptada) con el clan de 30 personas al Piso 3 de la Torre. PCR con «Kepler-Taq» del pantano y TERMOCICLADOR a vapor/amoníaco; millones de copias del genoma de Lian. Siguiente: cultivo celular (37 °C, 5% CO2, pH 7,4; suero de Drakma) e iPSC.
+
 ## Reglas De Dirección
 
 - Nunca todo plano y desde lejos: alternar primerísimo plano de manos/ objetos, primer plano de rostro, plano por encima del hombro, detalle, contrapicado, reacciones.

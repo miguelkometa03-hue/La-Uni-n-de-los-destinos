@@ -96,7 +96,8 @@ herramientas/       Scripts auxiliares (voces)
 | 70 | La Triple Helice y el Imperio de la Salud | ✅ | ⏳ | pendiente |
 | 71 | El Tejedor de Datos y el Monstruo del Limosno | ✅ | ⏳ | pendiente |
 | 72 | Insulina sin Monstruos y el Paciente Cero | ✅ | ⏳ | pendiente |
-| 73 a 200 | Por escribir | | | |
+| 73 | El Delta de los Hijos del Lodo y la PCR | ✅ | ⏳ | pendiente |
+| 74 a 200 | Por escribir | | | |
 
 ✅ listo · ⏳ pendiente.
 
