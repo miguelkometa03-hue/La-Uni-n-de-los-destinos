@@ -29,7 +29,7 @@ Descripción de escenas, plano por plano. 74 planos · duración estimada 6 min 
 | 23 | NARRADOR | `enriquecimiento` | PLANO DETALLE — indicadores de concentración, 100 mm | 6 | En cada etapa, el Uranio-235 (ligeramente más liviano) se concentraba un poco más. 0,7%... 1,2%... 3%... |
 | 24 | NARRADOR | `zarek_producto` | PLANO MEDIO — Zarek con las pastillas negras, fórmula visible: UO₂, 35 mm | 8 | Al final de la línea, en una cámara fría, Zarek recogió el producto. Ya no era un polvo amarillo sucio. Zarek precipitó el gas y lo horneó para crear pequeñas pastillas cerámicas de color negro metálico. Dióxido de uranio enriquecido, UO₂. |
 | 25 | NARRADOR | `zarek_pinzas` | PRIMERÍSIMO PLANO — pinzas con la pastilla negra, 100 mm | 4 | Zarek sostuvo una pastilla con unas pinzas largas. |
-| 26 | ZAREK | `zarek_pesa` | PRIMER PLANO — Zarek, 85 mm | 4 | Pesa —dijo—. Es densa como el oro. |
+| 26 | ZAREK | `zarek_pesa` | PRIMER PLANO — Zarek, 85 mm | 4 | Pesa —dijo—. Es densa como el plomo. |
 | 27 | ZAREK | `zarek_insulto` | PLANO MEDIO CORTO — Zarek, 50 mm | 7 | Y pensar que en esta cosita hay tanta energía como en una tonelada de carbón... es un insulto a la química clásica. |
 | 28 | NARRADOR | `miguel_zirconio` | PLANO MEDIO — Miguel con guantes de plomo y tubo de zirconio, 35 mm | 6 | Miguel tomó la pastilla con guantes de plomo y la metió en un tubo de aleación de Zirconio (que dejaba pasar los neutrones). |
 | 29 | MIGUEL | `miguel_piscina` | PRIMER PLANO — Miguel, 85 mm | 4 | Tenemos combustible. Llenemos la piscina. |
