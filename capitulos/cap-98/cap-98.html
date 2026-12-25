@@ -1,0 +1,1346 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>La Unión de los destinos — Cap. 98: El Oráculo de los SQUIDs y el Muro de Fuego</title>
+<style>
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0;background:#070a0d;color:#e8eef4;
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  body{padding:10px 10px 34px}
+  .wrap{max-width:860px;margin:0 auto}
+  header{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:8px;flex-wrap:wrap}
+  h1{font-size:14px;letter-spacing:.12em;text-transform:uppercase;margin:0;color:#7fd4c1;font-weight:800}
+  .sub{font-size:11px;color:#7d8c99;letter-spacing:.06em}
+
+  .stage{position:relative;width:100%;aspect-ratio:16/9;background:#000;border-radius:12px;
+    overflow:hidden;border:1px solid #1b2730;box-shadow:0 0 0 1px #0d1418 inset}
+  .stage svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+
+  .chip{position:absolute;font-size:11px;font-weight:800;letter-spacing:.08em;
+    padding:4px 8px;border-radius:6px;background:rgba(4,8,11,.72);border:1px solid rgba(120,170,190,.35);
+    color:#bfe8ff;text-transform:uppercase;backdrop-filter:blur(2px)}
+  #shotChip{top:8px;left:8px}
+  #whoChip{top:8px;right:8px;color:#ffd98a;border-color:rgba(255,200,110,.4)}
+  #whoChip.miguel{color:#8ec5ff;border-color:rgba(90,160,255,.5)}
+  #whoChip.shim{color:#7ff0b6;border-color:rgba(90,240,170,.5)}
+  #whoChip.zarek{color:#ffb3b3;border-color:rgba(255,120,120,.5)}
+  #whoChip.suri{color:#9fe8ff;border-color:rgba(120,220,255,.5)}
+  #whoChip.kael{color:#d0d8c8;border-color:rgba(200,210,190,.45)}
+  #whoChip.lina{color:#ffb3d9;border-color:rgba(255,150,210,.45)}
+  #whoChip.senador{color:#ffb347;border-color:rgba(255,170,70,.5)}
+  #whoChip.clon{color:#c77dff;border-color:rgba(200,120,255,.55)}
+  #whoChip.narr{color:#c9b28a;border-color:rgba(200,170,120,.4)}
+
+  .subtitle{position:absolute;left:0;right:0;bottom:0;padding:10px 14px 14px;
+    background:linear-gradient(to top,rgba(0,0,0,.92),rgba(0,0,0,.55) 70%,transparent);
+    font-size:clamp(14px,4.1vw,21px);line-height:1.28;font-weight:700;text-align:center;
+    color:#fff;text-shadow:0 2px 6px #000;min-height:56px;display:flex;align-items:flex-end;justify-content:center}
+  .subtitle strong{color:#ffe89a}
+  .subtitle em{color:#9fd8ff;font-style:italic}
+
+  .metaline{margin-top:8px;font-size:11.5px;color:#7d8c99;line-height:1.45;word-break:break-word}
+  .metaline b{color:#a9d7e8;font-weight:700}
+  .promptline{margin-top:4px;font-size:11px;color:#5f7484;line-height:1.4;font-style:italic;word-break:break-word}
+
+  .controls{display:flex;gap:8px;margin-top:12px}
+  button{flex:1;padding:13px 8px;border-radius:10px;border:1px solid #22313c;background:#101a21;
+    color:#d8e8f2;font-size:13px;font-weight:800;letter-spacing:.04em;cursor:pointer;transition:.12s}
+  button:active{transform:scale(.97);background:#17252f}
+  #btnPlay{background:#12414a;border-color:#1d6b78;color:#9ff0ff;flex:1.4}
+  #btnPlay.on{background:#4a1f1f;border-color:#8a3a3a;color:#ffb3b3}
+  #btnVoz{margin-top:8px;width:100%;flex:none;background:#1b2a17;border-color:#3a6b34;color:#9df08a}
+  #btnVoz.on{background:#2f6b3a;border-color:#6fe08a;color:#eaffea}
+
+  .bar{height:5px;background:#12202a;border-radius:99px;margin-top:10px;overflow:hidden}
+  .bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#2f8f7a,#7fd4c1);transition:width .3s}
+
+  .biblia{margin-top:22px;border-top:1px solid #16232c;padding-top:14px}
+  .biblia h2{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#7fd4c1;margin:0 0 10px}
+  .refs{display:flex;gap:8px;margin-bottom:10px;flex-wrap:wrap}
+  .ref{flex:1 1 220px;background:#0c1419;border:1px solid #17242d;border-radius:8px;overflow:hidden}
+  .ref svg{display:block;width:100%;height:auto}
+  .ref span{display:block;font-size:10.5px;padding:6px 8px;color:#93a6b3;letter-spacing:.05em}
+  .card{background:#0c1419;border:1px solid #17242d;border-left:3px solid #2a4d86;
+    border-radius:8px;padding:10px 12px;margin-bottom:8px}
+  .card::after{content:"";display:block;clear:both}
+  .card.shim{border-left-color:#2f6b3a}
+  .card.clon{border-left-color:#7a4a9a}
+  .card.madre{border-left-color:#c98a1e}
+  .card.aud{border-left-color:#c0392b}
+  .card.zarek{border-left-color:#c0392b}
+  .card.suri{border-left-color:#2f9a8a}
+  .card.viejo{border-left-color:#5a7a9a}
+  .card.lina{border-left-color:#b04a7a}
+  .card.kael{border-left-color:#8a9a7a}
+  .card.senador{border-left-color:#b8862a}
+  .card.torre{border-left-color:#3a7bd8}
+  .card.reino{border-left-color:#6a2a2a}
+  .card.ciencia{border-left-color:#4fe0c0}
+  .card h3{margin:0 0 5px;font-size:12.5px;letter-spacing:.05em;color:#dff0ff}
+  .card p{margin:0;font-size:11.5px;line-height:1.5;color:#93a6b3}
+  .card p b{color:#cfe3f0}
+  .thumb{float:left;margin:2px 10px 6px 0;border-radius:8px;border:1px solid #1b2730}
+  .nota{font-size:10.5px;color:#7d8c99;margin-top:6px;line-height:1.45;font-style:italic}
+  .fórmula{font-family:monospace;color:#4fe0c0;font-size:11px}
+
+  .pulso{animation:pulso 1s infinite}
+  @keyframes pulso{0%,100%{opacity:1}50%{opacity:.35}}
+  .temblor{animation:temblor .28s infinite}
+  @keyframes temblor{0%,100%{transform:translate(0,0)}25%{transform:translate(-1.5px,1px)}75%{transform:translate(1.5px,-1px)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <h1>La Unión de los destinos</h1>
+    <div class="sub">CAP. XCVIII · EL ORÁCULO DE LOS SQUIDs Y EL MURO DE FUEGO · ANIMATIC</div>
+  </header>
+
+  <div class="stage" id="stage">
+    <svg id="svg" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs>
+        <pattern id="rain" width="26" height="60" patternUnits="userSpaceOnUse">
+          <line x1="14" y1="0" x2="8" y2="46" stroke="#cfe3f0" stroke-width="1.6" opacity=".55"/>
+        </pattern>
+        <pattern id="stars" width="90" height="90" patternUnits="userSpaceOnUse">
+          <circle cx="10" cy="20" r="1.4" fill="#fff" opacity=".9"/>
+          <circle cx="55" cy="62" r="1.1" fill="#fff" opacity=".6"/>
+          <circle cx="76" cy="14" r="1.6" fill="#cfe0ff" opacity=".8"/>
+          <circle cx="32" cy="80" r="1" fill="#fff" opacity=".5"/>
+        </pattern>
+        <radialGradient id="halo">
+          <stop offset="0" stop-color="#ffe9a3" stop-opacity=".9"/>
+          <stop offset="1" stop-color="#ffe9a3" stop-opacity="0"/>
+        </radialGradient>
+        <radialGradient id="zafiro">
+          <stop offset="0" stop-color="#eaf8ff" stop-opacity=".95"/>
+          <stop offset=".45" stop-color="#3a8aff" stop-opacity=".8"/>
+          <stop offset="1" stop-color="#0a2a7a" stop-opacity="0"/>
+        </radialGradient>
+        <radialGradient id="fuego">
+          <stop offset="0" stop-color="#fff0b0" stop-opacity="1"/>
+          <stop offset=".5" stop-color="#ffb84d" stop-opacity=".8"/>
+          <stop offset="1" stop-color="#ff6b1c" stop-opacity="0"/>
+        </radialGradient>
+        <radialGradient id="termita">
+          <stop offset="0" stop-color="#ffffff" stop-opacity="1"/>
+          <stop offset=".35" stop-color="#fff6c8" stop-opacity=".95"/>
+          <stop offset=".7" stop-color="#ffb84d" stop-opacity=".7"/>
+          <stop offset="1" stop-color="#ff6b1c" stop-opacity="0"/>
+        </radialGradient>
+        <linearGradient id="vapor" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#eaf8ff" stop-opacity=".85"/>
+          <stop offset="1" stop-color="#eaf8ff" stop-opacity="0"/>
+        </linearGradient>
+      </defs>
+      <g id="art"></g>
+    </svg>
+
+    <div class="chip" id="shotChip">PLANO 01</div>
+    <div class="chip" id="whoChip">NARRADOR</div>
+    <div class="subtitle" id="subtitle">Cargando…</div>
+  </div>
+
+  <div class="metaline" id="camline"></div>
+  <div class="promptline" id="promptline"></div>
+
+  <div class="controls">
+    <button id="btnPrev">◀ ANTERIOR</button>
+    <button id="btnPlay">▶ REPRODUCIR</button>
+    <button id="btnNext">SIGUIENTE ▶</button>
+  </div>
+  <button id="btnVoz">🔊 ACTIVAR VOCES</button>
+
+  <div class="bar"><i id="bar"></i></div>
+
+  <section class="biblia">
+    <h2>Biblia de personajes</h2>
+
+    <div class="refs">
+      <div class="ref">
+        <svg viewBox="0 0 320 180">
+          <rect width="320" height="180" fill="#3a2a1a"/>
+          <rect x="14" y="18" width="120" height="100" fill="#7e8e9c" stroke="#4a3a28" stroke-width="4"/>
+          <rect x="26" y="34" width="42" height="70" fill="#e6e2d8" opacity=".8"/>
+          <rect x="78" y="40" width="44" height="64" fill="#ece8de" opacity=".8"/>
+          <rect width="320" height="180" fill="url(#rain)" opacity=".6"/>
+          <circle cx="180" cy="26" r="5" fill="#ffcf7a"/><circle cx="215" cy="34" r="4" fill="#ffcf7a"/>
+          <rect x="130" y="118" width="170" height="12" rx="4" fill="#6b4a2e"/>
+          <rect x="160" y="130" width="8" height="50" fill="#4a3320"/><rect x="270" y="130" width="8" height="50" fill="#4a3320"/>
+          <circle cx="182" cy="78" r="15" fill="#d7a97c"/>
+          <path d="M167 74 q15 -20 30 0 q-6 -14 -15 -14 q-9 0 -15 14z" fill="#1c1713"/>
+          <rect x="164" y="94" width="36" height="34" rx="6" fill="#1e2a3a"/>
+          <rect x="204" y="104" width="22" height="12" rx="3" fill="#111"/><ellipse cx="215" cy="104" rx="11" ry="2.5" fill="#3a2a1a"/>
+          <rect x="250" y="40" width="42" height="120" rx="8" fill="#1b2420"/>
+          <circle cx="271" cy="46" r="13" fill="#d8b08c"/>
+          <path d="M258 42 q13 -18 26 0 q-6 -12 -13 -12 q-7 0 -13 12z" fill="#9a9a9a"/>
+          <path d="M264 58 l7 10 l7 -10 l-4 -3 l-6 0z" fill="#f0f0ec"/>
+          <path d="M266 62 l5 8 l5 -8 l-3 -2 l-4 0z" fill="#0c0c0c"/>
+          <rect x="254" y="146" width="14" height="30" rx="3" fill="#2f6b3a"/>
+          <rect x="272" y="146" width="14" height="30" rx="3" fill="#2f6b3a"/>
+          <ellipse cx="246" cy="122" rx="11" ry="4" fill="#5a4a38"/>
+        </svg>
+        <span>CAP. I — Cafetería de Cundinamarca. Miguel con buzo azul noche; Shimaitín empapado.</span>
+      </div>
+      <div class="ref">
+        <svg viewBox="0 0 320 180">
+          <rect width="320" height="180" fill="#dfe6ec"/>
+          <path d="M0 0 L150 0 L150 180 L0 180 Z" fill="#b9c6d0"/>
+          <path d="M22 30 Q90 20 128 46 L128 140 Q70 150 22 150 Z" fill="#0a1220"/>
+          <circle cx="70" cy="86" r="17" fill="#2f6bd8"/>
+          <path d="M54 78 q16 -9 32 0 q-4 8 -16 8 q-12 0 -16 -8z" fill="#4a9a5e" opacity=".85"/>
+          <path d="M40 40 Q100 34 140 60" stroke="#cfe3f0" stroke-width="3" fill="none" opacity=".7"/>
+          <path d="M120 180 L150 110 L220 110 L200 180 Z" fill="#cfd8df"/>
+          <rect x="160" y="130" width="40" height="18" rx="3" fill="#12303a"/>
+          <circle cx="178" cy="74" r="16" fill="#d7a97c"/>
+          <path d="M162 70 q16 -22 32 0 q-6 -15 -16 -15 q-10 0 -16 15z" fill="#1c1713"/>
+          <path d="M158 98 q20 8 40 0 l10 46 l-62 0z" fill="#1e2a3a"/>
+          <path d="M164 104 q14 -10 28 0" stroke="#33475e" stroke-width="4" fill="none"/>
+          <path d="M162 112 q-16 10 -22 28" stroke="#1e2a3a" stroke-width="10" fill="none" stroke-linecap="round"/>
+          <circle cx="238" cy="62" r="16" fill="#d8b08c"/>
+          <path d="M222 58 q16 -22 32 0 q-6 -15 -16 -15 q-10 0 -16 15z" fill="#9a9a9a"/>
+          <path d="M222 86 q20 8 40 0 l8 46 l-56 0z" fill="#16181a"/>
+          <path d="M226 84 l14 10 l14 -10 l-6 -5 l-16 0z" fill="#f0f0ec"/>
+          <path d="M234 92 l6 7 l6 -7 l-4 -3 l-4 0z" fill="#0c0c0c"/>
+          <path d="M220 104 q-14 14 -16 32" stroke="#16181a" stroke-width="10" fill="none" stroke-linecap="round"/>
+          <circle cx="201" cy="134" r="7" fill="#d8b08c"/>
+          <rect x="260" y="20" width="46" height="34" rx="4" fill="#12303a" stroke="#9fb2bd" stroke-width="2"/>
+          <rect x="264" y="90" width="40" height="26" rx="4" fill="#12303a" stroke="#9fb2bd" stroke-width="2"/>
+        </svg>
+        <span>CAP. II — Interior de la nave. Miguel ante el ventanal; Shimaitín con la mano en su hombro.</span>
+      </div>
+      <div class="ref">
+        <svg viewBox="0 0 320 180">
+          <rect width="320" height="180" fill="#0d1218"/>
+          <rect y="120" width="320" height="60" fill="#141a20"/>
+          <rect x="130" y="30" width="60" height="110" rx="6" fill="#2a323a"/>
+          <rect x="136" y="4" width="12" height="30" fill="#3a424a"/>
+          <rect x="154" y="4" width="12" height="30" fill="#3a424a"/>
+          <rect x="172" y="4" width="12" height="30" fill="#3a424a"/>
+          <g class="pulso" fill="#ffd166" opacity=".6"><circle cx="142" cy="14" r="10"/></g>
+          <g class="pulso" fill="#e8f2f8" opacity=".6"><circle cx="160" cy="12" r="10"/><circle cx="178" cy="12" r="10"/></g>
+          <circle cx="160" cy="96" r="20" fill="#3a8aff" opacity=".7"/>
+          <rect x="40" y="132" width="34" height="40" fill="#1a2026"/>
+          <rect x="246" y="128" width="34" height="44" fill="#1a2026"/>
+          <g fill="#ffcf7a" opacity=".8"><rect x="46" y="140" width="6" height="8"/><rect x="58" y="146" width="6" height="8"/><rect x="252" y="136" width="6" height="8"/><rect x="264" y="144" width="6" height="8"/></g>
+        </svg>
+        <span>CAP. 35–87 — Torre Soberana: tres chimeneas, reactor azul, ciudad de Korus.</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>MIGUEL ÁNGEL · “EL PÁLIDO” · cuerpo original → identidad transferida</h3>
+      <svg class="thumb" viewBox="0 0 120 120" width="86" height="86">
+        <rect width="120" height="120" rx="10" fill="#101a22"/>
+        <circle cx="60" cy="52" r="30" fill="#d9cbb8"/>
+        <path d="M30 46 q30 -42 60 0 q-10 -26 -30 -26 q-20 0 -30 26z" fill="#1a1410"/>
+        <ellipse cx="48" cy="54" rx="5" ry="3.4" fill="#fff"/><circle cx="49" cy="54.4" r="1.8" fill="#1f2a30"/>
+        <ellipse cx="72" cy="54" rx="5" ry="3.4" fill="#fff"/><circle cx="71" cy="54.4" r="1.8" fill="#1f2a30"/>
+        <path d="M52 70 q8 4 16 0" stroke="#6d5a45" stroke-width="2.2" fill="none"/>
+        <path d="M28 120 q6 -32 32 -36 l0 0 q26 4 32 36z" fill="#1d3a6b"/>
+        <circle cx="60" cy="28" r="6" fill="none" stroke="#cfe3f0" stroke-width="2" opacity=".8"/>
+      </svg>
+      <p><b>14 años al inicio de la serie; en Mes 39 es “El Pálido”, líder de la Torre Soberana.</b> Campesino de Cundinamarca. Piel pálida, cabello oscuro, mirada serena, cicatriz en la barba. Abrigo/buzo azul noche, cinturón con contador Geiger. <b>Cap. 98:</b> conectado a la silla de transferencia, casco de nitrógeno líquido, vapor blanco sobre los hombros, inmóvil (40 lpm, 22% de transferencia). Su voz sale por el intercomunicador de la Torre, metálica y distante. <b>Nunca sexualizarlo ni romantizarlo.</b> Relación con Suri: estrictamente mentor–protector (ella es una niña). Relación con Shimaitín: mentor–discípulo.</p>
+      <p class="nota">Cuerpo original fallece al final del capítulo por el esfuerzo de dirigir la batalla mientras el escáner le destruye las neuronas. Su identidad se transfiere al 100% a un nuevo cuerpo biológico mejorado (MASCULINO, con el genoma de Lian, mitad cultivado con hormonas de Drakma y mitad impreso), operativo, fuerte y libre de la gravedad de 2G.</p>
+    </div>
+
+    <div class="card shim">
+      <h3>SHIMAITÍN · verde oscuro / negro · iridiscente</h3>
+      <p><b>NO es humano.</b> Baltalawiano, clase cefalópoda superior. Forma verdadera: cilindro de carne iridiscente, húmedo y musculoso, corona de tentáculos finos, sin ojos, bandas fotosensibles, cromatóforos. Collar traductor → voz sintética plana. <b>No tiene cuerdas vocales.</b> Forma terrestre: científico tipo Einstein, cabello grisáceo alborotado, traje negro, corbatín negro, gabardina oscura, botas pantaneras verdes, sombrero en la mano. Robot biológico manejado desde adentro: torpe con objetos humanos. <b>Su torpeza NO es vejez, es interfaz con un cuerpo ajeno.</b> Voz humana grave y acelerada; voz verdadera sintética, sin respiración. Color: verde oscuro/negro e iridiscente. Cap. 98: fuera de escena; el clon lo invoca al despertar.</p>
+    </div>
+
+    <div class="card zarek">
+      <h3>ZAREK · el alquimista prohibido</h3>
+      <p>Científico/ingeniero con permiso bajo escolta armada. Delgado, bata gris, gafas, sonrisa maníaca. Cap. 98: en el laboratorio químico, sudando, prepara la termita siguiendo instrucciones que Miguel se niega a decir en voz alta. “¡Es Termita, Pálido! ¡Esa mierda arde a 2.500 grados! ¡Fundirá hasta el suelo!”. Al final entra corriendo con el cubo de termita: “¡El escáner ha terminado! ¡Transferencia al 100%!”</p>
+    </div>
+
+    <div class="card suri">
+      <h3>SURI · la niña del dosímetro</h3>
+      <p>Niña/joven adolescente, cabello oscuro trenzado, overol gris-verde, <b>dosímetro en el pecho</b>, vial de veneno de pez globo al cinturón. Oído agudo; lee los libros antiguos de la Tierra. Voz infantil, precisa, serena. <b>Nunca sexualizarla ni romantizarla; relación estrictamente mentor–protegida.</b> Cap. 98: vigila los monitores de vida de Miguel; “Miguel, tu corazón se está parando”; al final se sube a la silla desesperada y retrocede al ver despertar al clon, que tiene los rasgos de un Lian adulto: el genoma del nuevo cuerpo es el de su amigo, no el suyo.</p>
+    </div>
+
+    <div class="card kael">
+      <h3>GENERAL KAEL · el guerrero que teme a lo invisible</h3>
+      <p>Guerrero fornido, armadura abollada, cubierto de barro. Cap. 98: por radio, jadeando: “Los tanques están a dos kilómetros. El ruido es como el fin del mundo.” Al final: “¡Lo hemos logrado! ¡Miguel, están huyendo!” Voz grave, marcial.</p>
+    </div>
+
+    <div class="card senador">
+      <h3>EL GRAN SENADOR DE KORUS</h3>
+      <p>Llega a la entrada de la Torre escoltado por soldados del Reino de Hierro, con megáfono. “¡Miguel Ángel! ¡Entrega los secretos de la energía atómica y te garantizamos una muerte rápida! ¡Tus 'juguetes' han fallado! ¡El petróleo es el nuevo rey!” Voz engolada, traicionera.</p>
+    </div>
+
+    <div class="card clon">
+      <h3>EL NUEVO CUERPO DE MIGUEL · el clon adulto</h3>
+      <p><b>Cuerpo biológico mejorado, MASCULINO, con el genoma de Lian (Caps. 88-89).</b> Flota en el tanque de cristal con líquido amniótico; rostro de un Lian adulto, al que nadie había visto nunca porque Lian sigue siendo un niño. Al 100% de transferencia: dedos se contraen, ojos se abren bajo el agua con carga eléctrica azul, mirada profunda, analítica, fatiga de siglos. Pone la mano sobre el cristal con la calma de un físico. Habla con voz nueva, más joven y algo más grave, pero con la cadencia exacta y pausada de Miguel. Fuerte y libre de la gravedad de 2G.</p>
+      <p class="nota"><b>Deuda abierta:</b> Lian nunca dio su consentimiento formal. Miguel tomó su genoma con la aprobación del equipo, del gobierno y de la familia del niño, pero no la suya, porque siendo menor su opinión no se tuvo en cuenta. Ese conflicto queda sin resolver y debe estallar más adelante.</p>
+      <p class="nota"><b>Suspenso:</b> ¿es realmente Miguel o una simulación perfecta que cree ser él? La guerra no ha terminado: ahora tiene un cuerpo que puede luchar en primera línea.</p>
+    </div>
+
+    <div class="card torre">
+      <h3>LA TORRE SOBERANA · MES 39 · DÍA 1 DEL GRAN ASEDIO</h3>
+      <p><b>Cámara de transferencia:</b> silla con casco de nitrógeno líquido (77 K / −196 °C), vapor blanco, matriz de <b>SQUIDs</b> (Superconducting Quantum Interference Devices) que leen campos magnéticos cerebrales del orden de 10⁻¹⁵ T. Miguel inmóvil, 40 lpm, transferencia al 22%.<br>
+      <b>Termita:</b> arde a unos 2500 °C con luz blanca cegadora y no detona: funde el acero y produce hierro líquido. <b>La composición, las proporciones, la preparación y el modo de encenderla NO aparecen en el capítulo y no deben añadirse nunca.</b> Dentro de la historia, Miguel se niega a dictarlas por los altavoces; fuera de ella, la serie es un recurso académico y no un manual.<br>
+      <b>Erizos checos:</b> vigas de acero en cruz, enterradas a 45°, para trabar orugas de tanques (ingeniería del siglo XX vs. la del XIX).<br>
+      <b>Altavoz exterior:</b> la voz de Miguel sale como trueno desde la cúspide de la Torre.</p>
+    </div>
+
+    <div class="card reino">
+      <h3>EL REINO DE HIERRO · TANQUES DE QUEROSENO</h3>
+      <p>Tanques con motores de queroseno, orugas rígidas sin suspensión para obstáculos rígidos, blindaje de acero cementado. Quedan atrapados en los Erizos Checos; la termita funde el blindaje a 2500 °C y alcanza los depósitos de queroseno. Las “Bestias de Hierro” arden; los soldados huyen en desbandada.</p>
+    </div>
+
+    <div class="card ciencia">
+      <h3>NOTAS CIENTÍFICAS · VERIFICACIÓN Y FÓRMULAS</h3>
+      <p><b>Termita:</b> en la Tierra es una reacción conocida desde el siglo XIX y su primer uso fue industrial, para soldar raíles de ferrocarril. Lo que el capítulo usa de ella es únicamente lo observable: arde sin detonar, con luz blanca cegadora, a unos 2500 °C, y deja hierro fundido capaz de atravesar acero. <b>Composición, proporciones, preparación e ignición quedan deliberadamente fuera del texto y de las viñetas.</b><br>
+      <b>SQUIDs:</b> Superconducting Quantum Interference Devices, basados en el efecto Josephson y la cuantización del flujo. Operan a 4.2 K (He líquido) o 77 K (N₂ líquido con superconductores de alta Tc). Miden campos magnéticos cerebrales ~10⁻¹⁵ T (MEG). El “casco de nitrógeno líquido” es coherente con SQUIDs de alta Tc. Verificado.<br>
+      <b>Nitrogeno líquido:</b> punto de ebullición 77 K (−196 °C). Verificado.<br>
+      <b>Bradicardia:</b> 40 lpm. En hipotermia/criogenia puede ser fisiológica; aquí se presenta como crítico por el robo de energía del escáner. Verificado como recurso dramático.<br>
+      <b>Petróleo:</b> energía solar fósil almacenada por fotosíntesis antigua. La frase de Miguel es científicamente correcta. Verificado.<br>
+      <b>Entrelazamiento cuántico en neuronas:</b> hipótesis especulativa (Orch-OR), no establecida experimentalmente. En la ficción es la base de la transferencia; se presenta como tecnología baltalawiana, no como ciencia actual.<br>
+      <b>Erizos checos:</b> obstáculos antitanque de vigas de acero en cruz, usados en la Segunda Guerra Mundial. Verificado.<br>
+      <b>2G:</b> gravedad doble; el nuevo cuerpo está adaptado. Información nueva del capítulo.</p>
+    </div>
+
+    <div class="card aud">
+      <h3>LOS AUDITORES · EL CLON ANTIGUO · LA MADRE</h3>
+      <p><b>LOS AUDITORES:</b> policía sanitaria de Baltalaw, sin rostro, hexágono perfecto, luz roja, alarma silenciosa; orden de esterilización.<br>
+      <b>EL CLON ANTIGUO DE MIGUEL:</b> el que se quedó en la Tierra; piensa que es el original; la historia no vuelve a tratarlo.<br>
+      <b>LA MADRE:</b> viuda, razón moral de la renuncia; aparece en los recuerdos de Miguel durante el escaneo.</p>
+    </div>
+  </section>
+
+</div>
+
+<script>
+/* ============================================================
+   LA UNIÓN DE LOS DESTINOS — CAP. 98
+   "El Oráculo de los SQUIDs y el Muro de Fuego"
+   ARREGLO EDITABLE DE PLANOS:
+   [quién habla, viñeta, diálogo exacto, tipo de plano/cámara, duración s]
+   ============================================================ */
+const planes = [
+["NARRADOR","intro_cryo",`Mes 39, Día 1 del Gran Asedio. Estado de Miguel: Inmóvil. Frecuencia cardíaca: 40 lpm (Crítico). Progreso de la Transferencia: 22%.`,"GRAN PLANO GENERAL — cámara de transferencia, 18 mm",7],
+["NARRADOR","cryo_detail",`Miguel estaba conectado. El casco de nitrógeno líquido soltaba un vapor blanco que le cubría los hombros, pareciendo un sudario frío.`,"PLANO MEDIO — casco de nitrógeno líquido y vapor, 35 mm",6],
+["NARRADOR","cryo_detail",`No podía mover un músculo; cualquier vibración arruinaría el entrelazamiento cuántico de las neuronas.`,"PRIMERÍSIMO PLANO — red de SQUIDs y neuronas, 100 mm",5],
+["NARRADOR","intercom_voz",`Solo podía hablar a través del sistema de intercomunicación de la Torre, con una voz que sonaba metálica y distante, como si ya no perteneciera a este mundo.`,"PLANO DETALLE — altavoz de la Torre con ondas de voz, 85 mm",6],
+["MIGUEL","intercom_voz",`Zarek... Kael... escuchadme bien —susurró Miguel. Su voz resonaba en los altavoces de toda la Torre—.`,"PLANO MEDIO — altavoces de la Torre resonando, 35 mm",7],
+["MIGUEL","intercom_voz",`No puedo levantarme. Si lo hago, mi corazón se detendrá y la información de mi mente se perderá en el vacío.`,"PRIMER PLANO — rostro de Miguel en trance, 85 mm",6],
+["MIGUEL","intercom_voz",`Pero mi cerebro sigue siendo el mejor procesador de este planeta. Yo seré vuestros ojos.`,"PRIMER PLANO — rostro de Miguel en trance, 85 mm",5],
+["NARRADOR","termite_title",`1. La Alquimia del Defensor: Termita y Obstáculos`,"PLANO DETALLE — título sobre laboratorio químico, 85 mm",3],
+["NARRADOR","zarek_termite",`Zarek estaba en el laboratorio químico, con el sudor corriéndole por la cara. A través de los altavoces, Miguel le daba instrucciones cortas y secas, sin decir en voz alta ni una sola cantidad.`,"PLANO MEDIO — Zarek sudando en el laboratorio, 35 mm",6],
+["MIGUEL","termite_formula",`Zarek... olvida la pólvora. Necesitamos algo que no explote, sino que devore el hierro. Tú ya sabes cuál es. Prepárala, y no me hagas decir cómo por los altavoces de toda la Torre.`,"PLANO DETALLE — pizarra con la palabra TERMITA y el resto borrado, 100 mm",8],
+["ZAREK","zarek_termite",`¡Es Termita, Pálido! —gritó Zarek mientras volcaba los sacos—. ¡Esa mierda arde a 2.500 grados! ¡Fundirá hasta el suelo!`,"PLANO MEDIO CORTO — Zarek volcando sacos, 50 mm",7],
+["MIGUEL","termite_formula",`Exacto. Y no se lanza con cañones: se deja caer desde arriba, cuando ya no puedan moverse. Kael, ¿estás ahí?`,"PLANO MEDIO CORTO — Miguel en la silla, 50 mm",6],
+["NARRADOR","kael_radio",`Kael, con la armadura abollada y jadeando, respondió por radio:`,"PLANO MEDIO — Kael con radio, 35 mm",4],
+["KAEL","kael_radio",`Dime, Miguel. Los tanques están a dos kilómetros. El ruido es como el fin del mundo.`,"PRIMER PLANO — Kael, 85 mm",5],
+["MIGUEL","erizos_checos",`Usa a los Hijos del Lodo. Enterrad vigas de acero en ángulo de 45 grados en el camino principal. "Erizos Checos", Kael.`,"PLANO DETALLE — erizos checos de vigas de acero en el camino, 100 mm",7],
+["MIGUEL","erizos_checos",`La ingeniería del siglo XX contra la del XIX. Esos tanques no tienen suspensión para superar obstáculos rígidos. Se quedarán panza arriba.`,"PLANO MEDIO CORTO — Miguel, 50 mm",7],
+["MIGUEL","erizos_checos",`Y cuando se detengan... que les caiga encima.`,"PRIMER PLANO — Miguel, 85 mm",4],
+["NARRADOR","suri_monitor_title",`2. El Suspenso de la Silla: El Umbral de la Muerte`,"PLANO DETALLE — título sobre monitores de vida, 85 mm",3],
+["NARRADOR","suri_monitor",`Dentro de la cámara, el aire era gélido. Suri vigilaba los monitores de vida de Miguel. El pulso del científico caía cada vez que el reactor nuclear daba un pico de energía para alimentar el escáner.`,"PLANO MEDIO — Suri vigilando monitores, 35 mm",8],
+["SURI","suri_monitor",`Miguel, tu corazón se está parando —sollozó Suri, apretando la mano fría del físico—. La máquina está robando la energía que tu cuerpo necesita para latir.`,"PRIMER PLANO — rostro de Suri llorando, 85 mm",8],
+["MIGUEL","miguel_trance",`Sigue... escaneando... —respondió Miguel en un susurro.`,"PRIMER PLANO — rostro de Miguel en trance, 85 mm",3],
+["NARRADOR","miguel_trance",`En su visión interna, veía trillones de puntos de luz: sus recuerdos, el rostro de su madre en la Tierra, las fórmulas de la relatividad, el sabor del café.`,"PRIMER PLANO — visión interna: puntos de luz, 85 mm",7],
+["NARRADOR","miguel_trance",`Todo se estaba convirtiendo en código binario y viajando por los cables hacia el clon en el tanque.`,"PLANO DETALLE — cables con datos hacia el tanque, 85 mm",6],
+["NARRADOR","miguel_trance",`Cada explosión de los tanques enemigos fuera de la Torre hacía vibrar el edificio. Si una sola bomba golpeaba el reactor, el entrelazamiento se rompería y Miguel quedaría "partido": una mitad muerta en la silla y la otra mitad un vegetal en el tanque.`,"PLANO MEDIO — Torre vibrando por explosiones, 35 mm",9],
+["NARRADOR","senador_traicion_title",`3. La Traición en las Puertas`,"PLANO DETALLE — título sobre puertas de la Torre, 85 mm",3],
+["NARRADOR","senador_traicion",`El Gran Senador de Korus llegó a la entrada de la Torre escoltado por soldados del Reino de Hierro.`,"PLANO MEDIO — Senador y soldados del Reino de Hierro, 35 mm",6],
+["SENADOR","senador_traicion",`¡Miguel Ángel! ¡Entrega los secretos de la energía atómica y te garantizamos una muerte rápida! —gritó por un megáfono—. ¡Tus "juguetes" han fallado! ¡El petróleo es el nuevo rey!`,"PLANO MEDIO CORTO — Senador con megáfono, 50 mm",8],
+["NARRADOR","miguel_trueno",`Miguel, desde su trance, activó el altavoz externo. Su voz salió como un trueno divino desde la cúspide de la Torre.`,"PLANO GENERAL — Torre con altavoz y ondas de trueno, 24 mm",5],
+["MIGUEL","miguel_trueno",`Senador... el petróleo es solo energía solar almacenada por plantas muertas. Yo manejo el fuego que hace brillar a las estrellas. Kael... ahora.`,"PLANO MEDIO CORTO — Miguel, 50 mm",8],
+["NARRADOR","tanques_erizos_title",`4. La Batalla de los Erizos y el Fuego Blanco`,"PLANO DETALLE — título sobre campo de batalla, 85 mm",3],
+["NARRADOR","tanques_erizos",`Los tanques del Reino de Hierro, confiados, cargaron contra la línea de defensa. Pero sus orugas se engancharon en los Erizos Checos de acero que Kael había enterrado profundamente. Los motores de queroseno rugieron, echando humo negro, pero no podían avanzar. Estaban atrapados.`,"PLANO MEDIO — tanques atrapados en erizos checos, 35 mm",9],
+["NARRADOR","termite_fuego",`Entonces, desde las almenas, los hombres de Lina dejaron caer los botes. La termita prendió al primer intento. No hubo explosión, solo una luz blanca cegadora, más brillante que el sol.`,"GRAN PLANO GENERAL — botes cayendo, luz blanca, 18 mm",8],
+["NARRADOR","termite_fuego",`El hierro fundido a 2.500 grados goteó sobre las cubiertas de los tanques. El blindaje de acero, por muy grueso que fuera, se deshizo como cera. El fuego llegó a los depósitos de queroseno.`,"PLANO DETALLE — hierro fundido goteando sobre tanques, 100 mm",7],
+["NARRADOR","tanques_arden",`¡BOOM! ¡BOOM! ¡BOOM!`,"PLANO MEDIO — tres explosiones, 35 mm",3],
+["NARRADOR","tanques_arden",`Las "Bestias de Hierro" se convirtieron en piras funerarias. El olor a petróleo quemado y metal fundido inundó el valle. Los soldados enemigos, viendo a sus máquinas invencibles derretirse, huyeron en desbandada.`,"GRAN PLANO GENERAL — tanques en llamas y soldados huyendo, 24 mm",8],
+["NARRADOR","colapso_title",`5. El Colapso Final`,"PLANO DETALLE — título sobre sala de transferencia, 85 mm",3],
+["KAEL","kael_victoria",`¡Lo hemos logrado! —gritó Kael por la radio—. ¡Miguel, están huyendo!`,"PLANO MEDIO CORTO — Kael con radio, 50 mm",4],
+["NARRADOR","monitor_pitido",`Pero en la sala de transferencia, el silencio era absoluto. El monitor cardíaco de Miguel emitió un pitido largo y constante: ________________________`,"PLANO DETALLE — monitor cardíaco en línea plana, 100 mm",7],
+["SURI","suri_desesperada",`¡Miguel! —gritó Suri, desesperada, subiéndose a la silla.`,"PLANO MEDIO — Suri subiéndose a la silla, 35 mm",4],
+["NARRADOR","suri_desesperada",`El cuerpo viejo de Miguel estaba flácido. Sus ojos, antes brillantes de inteligencia, estaban nublados y fijos. Había muerto. El esfuerzo de dirigir la batalla mientras el escáner le destruía las neuronas había sido demasiado.`,"PRIMER PLANO — rostro de Miguel sin vida, 85 mm",8],
+["NARRADOR","zarek_cubo",`Zarek entró corriendo, soltando el cubo de termita.`,"PLANO MEDIO — Zarek entrando con cubo, 35 mm",4],
+["ZAREK","zarek_cubo",`¡El escáner ha terminado! —gritó, mirando la pantalla—. ¡Transferencia al 100%!`,"PLANO MEDIO CORTO — Zarek mirando pantalla, 50 mm",5],
+["NARRADOR","tanque_clon",`Todos los ojos se volvieron hacia el tanque de cristal. El clon adulto, con los rasgos de un Lian adulto, flotaba en el líquido amniótico.`,"GRAN PLANO GENERAL — tanque de cristal con clon flotando, 24 mm",7],
+["NARRADOR","tanque_clon",`Durante un minuto eterno, nada ocurrió. Solo el burbujeo del oxígeno.`,"PLANO DETALLE — burbujas en el tanque, 85 mm",4],
+["NARRADOR","clone_abre_ojos",`De repente, los dedos del clon se contrajeron. Los ojos se abrieron de golpe bajo el agua. No eran los ojos vacíos de un vegetal. Eran ojos llenos de una carga eléctrica azul, una mirada profunda, analítica y cargada de una fatiga de siglos.`,"PRIMERÍSIMO PLANO — ojos azules abriéndose bajo el agua, 100 mm",8],
+["NARRADOR","clone_mano_vidrio",`El clon puso la mano sobre el cristal. No golpeó con desesperación infantil. Lo hizo con la calma de un físico que conoce la tensión superficial del vidrio.`,"PLANO MEDIO — mano del clon sobre el cristal, 35 mm",6],
+["CLON","clone_habla",`Shimaitín... —dijo una voz nueva, más joven y algo más grave, pero con la cadencia exacta y pausada de Miguel—. Shimaitín, dime que los sensores de termita funcionaron. Mi última lectura de temperatura... fue fascinante.`,"PLANO MEDIO CORTO — clon hablando desde el tanque, 50 mm",9],
+["NARRADOR","suri_retrocede",`Suri retrocedió, tapándose la boca.`,"PLANO MEDIO — Suri retrocediendo, 35 mm",3],
+["SURI","suri_retrocede",`¿Miguel?`,"PRIMER PLANO — rostro de Suri, 85 mm",2],
+["NARRADOR","clone_manos",`El nuevo cuerpo de Miguel se inclinó hacia el cristal, mirándose las manos nuevas, fuertes y libres de la gravedad de 2G.`,"PLANO MEDIO — clon mirándose las manos, 35 mm",6],
+["CLON","clone_salir",`Dile a Kael que recoja el hierro fundido. Podemos reciclarlo para el próximo paso. Y Suri... por favor, sácame de este frasco. Tenemos un Senado que disolver.`,"PLANO MEDIO CORTO — clon, 50 mm",8],
+["NARRADOR","inventario_final",`Estado de la Batalla: Enemigo: Flota de tanques destruida por termita. Retirada masiva. Política: El Senado de Korus ha quedado expuesto como traidor. Miguel: Identidad transferida con éxito. Cuerpo original fallecido. Nuevo cuerpo biológico mejorado (masculino, genoma de Lian) operativo. Suspenso: Miguel ha sobrevivido, pero ¿es realmente él, o una simulación perfecta que cree ser él? La guerra no ha terminado, ahora Miguel tiene un cuerpo que puede luchar en primera línea.`,"GRAN PLANO GENERAL — pantalla de estado de batalla, 18 mm",12],
+["NARRADOR","negro",`Continuará...`,"PLANO GENERAL — fundido a negro, 24 mm",3]
+];
+
+/* ============================================================
+   HELPERS DE ARTE — bases y personajes
+   ============================================================ */
+function baseCryo(){
+  return '<rect width="800" height="450" fill="#0a1014"/>' +
+    '<rect y="360" width="800" height="90" fill="#141a20"/>' +
+    '<g stroke="#2a323a" stroke-width="3" fill="none" opacity=".6">' +
+      '<path d="M0 360 L800 360"/><path d="M160 0 L160 360"/><path d="M640 0 L640 360"/>' +
+    '</g>' +
+    /* silla */
+    '<path d="M320 360 L320 220 Q320 180 360 180 L440 180 Q480 180 480 220 L480 360 Z" fill="#2a323a"/>' +
+    '<rect x="300" y="200" width="200" height="40" rx="10" fill="#3a424a"/>' +
+    '<rect x="280" y="360" width="240" height="16" rx="6" fill="#1a2026"/>' +
+    /* monitores */
+    '<rect x="60" y="120" width="130" height="90" rx="8" fill="#0a1014" stroke="#4fe0c0" stroke-width="3"/>' +
+    '<path d="M76 180 l18 -14 l16 10 l18 -22 l18 12 l18 -16" stroke="#4fe0c0" stroke-width="3" fill="none"/>' +
+    '<text x="125" y="144" font-size="15" text-anchor="middle" fill="#9fd8ff" font-family="monospace">40 lpm</text>' +
+    '<text x="125" y="164" font-size="11" text-anchor="middle" fill="#ff8a8a">BRADICARDIA</text>' +
+    '<rect x="610" y="120" width="130" height="90" rx="8" fill="#0a1014" stroke="#ffd166" stroke-width="3"/>' +
+    '<text x="675" y="146" font-size="13" text-anchor="middle" fill="#ffd166" font-family="monospace">TRANSF.</text>' +
+    '<text x="675" y="182" font-size="26" text-anchor="middle" fill="#ffd166" font-family="monospace">22%</text>' +
+    '<text x="400" y="420" font-size="15" text-anchor="middle" fill="#7d8c99" font-family="monospace">CÁMARA DE TRANSFERENCIA · N₂ LÍQUIDO 77 K</text>';
+}
+
+function baseLab(){
+  return '<rect width="800" height="450" fill="#14181d"/>' +
+    '<rect y="340" width="800" height="110" fill="#0c1014"/>' +
+    '<g stroke="#2a323a" stroke-width="3" fill="none" opacity=".6">' +
+      '<path d="M0 340 L800 340"/><path d="M200 0 L200 340"/><path d="M600 0 L600 340"/>' +
+    '</g>' +
+    '<rect x="100" y="270" width="600" height="24" rx="6" fill="#3a424a"/>' +
+    '<rect x="120" y="294" width="16" height="80" fill="#2a323a"/>' +
+    '<rect x="664" y="294" width="16" height="80" fill="#2a323a"/>' +
+    '<text x="400" y="46" font-size="18" text-anchor="middle" fill="#9fd8ff" font-family="monospace">LABORATORIO QUÍMICO</text>';
+}
+
+function basePizarra(){
+  return '<rect width="800" height="450" fill="#0b1218"/>' +
+    '<rect x="60" y="50" width="680" height="350" rx="8" fill="#0d1a14" stroke="#3a424a" stroke-width="8"/>' +
+    '<g stroke="#2a4a3a" stroke-width="2" opacity=".5">' +
+      '<path d="M80 150 L720 150"/><path d="M80 250 L720 250"/><path d="M80 350 L720 350"/>' +
+    '</g>';
+}
+
+function baseRoad(){
+  return '<rect width="800" height="450" fill="#12181e"/>' +
+    '<rect y="280" width="800" height="170" fill="#1a2026"/>' +
+    '<path d="M0 280 L800 280" stroke="#2a323a" stroke-width="3"/>' +
+    '<g stroke="#2a323a" stroke-width="2" opacity=".5">' +
+      '<path d="M100 300 L160 300"/><path d="M260 320 L320 320"/><path d="M420 300 L480 300"/><path d="M580 320 L640 320"/>' +
+    '</g>' +
+    '<text x="400" y="46" font-size="18" text-anchor="middle" fill="#9fd8ff" font-family="monospace">CAMINO PRINCIPAL · ERIZOS CHECOS</text>';
+}
+
+function baseGate(){
+  return '<rect width="800" height="450" fill="#0a0e14"/>' +
+    '<rect x="250" y="70" width="300" height="380" fill="#2a323a"/>' +
+    '<rect x="280" y="200" width="100" height="250" rx="8" fill="#141a20"/>' +
+    '<rect x="420" y="200" width="100" height="250" rx="8" fill="#141a20"/>' +
+    '<path d="M250 70 L550 70 L520 30 L280 30 Z" fill="#3a424a"/>' +
+    '<text x="400" y="26" font-size="18" text-anchor="middle" fill="#ffd166" font-family="monospace">PUERTAS DE LA TORRE</text>';
+}
+
+function baseTransfer(){
+  return '<rect width="800" height="450" fill="#0a1014"/>' +
+    '<rect y="360" width="800" height="90" fill="#141a20"/>' +
+    '<path d="M180 360 L180 220 Q180 180 220 180 L300 180 Q340 180 340 220 L340 360 Z" fill="#2a323a"/>' +
+    '<rect x="470" y="70" width="200" height="320" rx="30" fill="#0a1a2a" stroke="#4fe0c0" stroke-width="4"/>' +
+    '<rect x="495" y="95" width="150" height="270" rx="24" fill="#12303a"/>' +
+    '<rect x="640" y="400" width="140" height="40" rx="6" fill="#0a1014" stroke="#4fe0c0" stroke-width="2"/>' +
+    '<text x="400" y="420" font-size="15" text-anchor="middle" fill="#7d8c99" font-family="monospace">SALA DE TRANSFERENCIA · TANQUE DE CRISTAL</text>';
+}
+
+function baseTank(){
+  return '<rect width="800" height="450" fill="#04101c"/>' +
+    '<rect x="250" y="30" width="300" height="400" rx="150" fill="#0a1a2a" stroke="#4fe0c0" stroke-width="6"/>' +
+    '<rect x="280" y="60" width="240" height="340" rx="120" fill="#12303a"/>' +
+    '<g class="pulso" fill="#cfe3f0" opacity=".5">' +
+      '<circle cx="320" cy="120" r="6"/><circle cx="460" cy="160" r="5"/><circle cx="380" cy="220" r="7"/><circle cx="430" cy="300" r="5"/>' +
+    '</g>' +
+    '<text x="400" y="430" font-size="15" text-anchor="middle" fill="#9fd8ff" font-family="monospace">TANQUE DE CRISTAL · LÍQUIDO AMNIÓTICO</text>';
+}
+
+function baseBattle(){
+  return '<rect width="800" height="450" fill="#0a0e14"/>' +
+    '<rect y="300" width="800" height="150" fill="#1a2026"/>' +
+    '<path d="M0 300 L800 300" stroke="#2a323a" stroke-width="3"/>' +
+    '<text x="400" y="46" font-size="18" text-anchor="middle" fill="#ff8a8a" font-family="monospace">CAMPO DE BATALLA · FUERA DE LA TORRE</text>';
+}
+
+function baseTorreNoche(){
+  return '<rect width="800" height="450" fill="#04070d"/>' +
+    '<rect width="800" height="450" fill="url(#stars)"/>' +
+    '<rect y="310" width="800" height="140" fill="#0c1014"/>' +
+    '<rect x="350" y="100" width="100" height="260" rx="8" fill="#2a323a"/>' +
+    '<rect x="380" y="70" width="40" height="36" rx="6" fill="#3a424a"/>' +
+    '<g fill="#ffd166"><rect x="366" y="130" width="12" height="18"/><rect x="392" y="130" width="12" height="18"/><rect x="418" y="130" width="12" height="18"/></g>' +
+    '<text x="400" y="36" font-size="18" text-anchor="middle" fill="#9fd8ff" font-family="monospace">TORRE SOBERANA · NOCHE DEL ASEDIO</text>';
+}
+
+function baseStatus(){
+  return '<rect width="800" height="450" fill="#04101c"/>' +
+    '<rect x="80" y="60" width="640" height="330" rx="12" fill="#0a1014" stroke="#4fe0c0" stroke-width="3"/>' +
+    '<text x="400" y="100" font-size="20" text-anchor="middle" fill="#4fe0c0" font-family="monospace">ESTADO DE LA BATALLA</text>';
+}
+
+/* Personajes */
+function miguelCryoFig(x,y,s){
+  return '<g transform="translate('+x+','+y+') scale('+s+','+s+')">' +
+    '<path d="M-34 -96 Q-40 -160 0 -176 Q40 -160 34 -96 Z" fill="#1d3a6b"/>' +
+    '<circle cx="0" cy="-196" r="26" fill="#d9cbb8"/>' +
+    '<path d="M-26 -204 Q-18 -232 0 -234 Q18 -232 26 -204 Q12 -216 0 -214 Q-12 -216 -26 -204 Z" fill="#1a1410"/>' +
+    '<ellipse cx="-10" cy="-196" rx="5" ry="3" fill="#fff"/><circle cx="-10" cy="-196" r="2" fill="#1a2a3a"/>' +
+    '<ellipse cx="10" cy="-196" rx="5" ry="3" fill="#fff"/><circle cx="10" cy="-196" r="2" fill="#1a2a3a"/>' +
+    '<path d="M-8 -182 Q0 -176 8 -182" stroke="#6d5a45" stroke-width="2" fill="none"/>' +
+    /* casco de nitrógeno */
+    '<circle cx="0" cy="-198" r="36" fill="none" stroke="#8a9aa2" stroke-width="8" opacity=".9"/>' +
+    '<circle cx="0" cy="-198" r="30" fill="none" stroke="#cfe3f0" stroke-width="3" opacity=".7"/>' +
+    /* vapor */
+    '<g class="pulso" fill="#eaf8ff" opacity=".6">' +
+      '<circle cx="-40" cy="-170" r="26"/><circle cx="40" cy="-170" r="26"/><circle cx="0" cy="-150" r="30"/>' +
+    '</g>' +
+  '</g>';
+}
+
+function suriFig(x,y,s,flip){
+  const tr = flip ? 'translate('+x+','+y+') scale(-'+s+','+s+')' : 'translate('+x+','+y+') scale('+s+','+s+')';
+  return '<g transform="'+tr+'">' +
+    '<path d="M-18 0 L-14 -58 L14 -58 L18 0 Z" fill="#243a32"/>' +
+    '<path d="M-24 -58 Q-28 -108 0 -120 Q28 -108 24 -58 Z" fill="#3a5a4a"/>' +
+    '<path d="M-24 -58 L-32 -28 L-26 -24 L-18 -52 Z" fill="#3a5a4a"/>' +
+    '<path d="M24 -58 L32 -28 L26 -24 L18 -52 Z" fill="#3a5a4a"/>' +
+    '<circle cx="0" cy="-136" r="18" fill="#d7b08a"/>' +
+    '<path d="M-18 -142 Q-12 -166 0 -168 Q12 -166 18 -142 Q10 -154 0 -152 Q-10 -154 -18 -142 Z" fill="#1a1410"/>' +
+    '<path d="M16 -138 Q34 -126 26 -98" stroke="#1a1410" stroke-width="6" fill="none" stroke-linecap="round"/>' +
+    '<ellipse cx="-7" cy="-136" rx="4" ry="2.6" fill="#fff"/><circle cx="-7" cy="-136" r="1.6" fill="#14140f"/>' +
+    '<ellipse cx="7" cy="-136" rx="4" ry="2.6" fill="#fff"/><circle cx="7" cy="-136" r="1.6" fill="#14140f"/>' +
+    '<circle cx="0" cy="-98" r="8" fill="#9fd8ff" stroke="#2a6a8a" stroke-width="2"/>' +
+    '<rect x="-22" y="-68" width="8" height="16" rx="2" fill="#3fd0b0"/>' +
+  '</g>';
+}
+
+function zarekFig(x,y,s,flip){
+  const tr = flip ? 'translate('+x+','+y+') scale(-'+s+','+s+')' : 'translate('+x+','+y+') scale('+s+','+s+')';
+  return '<g transform="'+tr+'">' +
+    '<path d="M-24 0 L-18 -92 L18 -92 L24 0 Z" fill="#2a3036"/>' +
+    '<path d="M-30 -92 Q-36 -160 0 -174 Q36 -160 30 -92 Z" fill="#8a9aa2"/>' +
+    '<path d="M-30 -92 L-42 -44 L-34 -40 L-22 -84 Z" fill="#8a9aa2"/>' +
+    '<path d="M30 -92 L42 -44 L34 -40 L22 -84 Z" fill="#8a9aa2"/>' +
+    '<circle cx="0" cy="-194" r="22" fill="#d8b08c"/>' +
+    '<path d="M-22 -202 Q-18 -228 0 -230 Q18 -228 22 -202 Q12 -212 0 -210 Q-12 -212 -22 -202 Z" fill="#6a6a6a"/>' +
+    '<path d="M-18 -228 l-10 -18 l14 10 z"/><path d="M18 -228 l10 -18 l-14 10 z"/>' +
+    '<rect x="-14" y="-198" width="10" height="7" rx="2" fill="#0a0a0a"/>' +
+    '<rect x="4" y="-198" width="10" height="7" rx="2" fill="#0a0a0a"/>' +
+    '<path d="M-10 -178 Q0 -168 10 -178" stroke="#4a2a2a" stroke-width="3" fill="none"/>' +
+  '</g>';
+}
+
+function kaelArmorFig(x,y,s,flip){
+  const tr = flip ? 'translate('+x+','+y+') scale(-'+s+','+s+')' : 'translate('+x+','+y+') scale('+s+','+s+')';
+  return '<g transform="'+tr+'">' +
+    '<path d="M-40 0 L-32 -104 L32 -104 L40 0 Z" fill="#2a2f38"/>' +
+    '<path d="M-52 -104 Q-64 -184 0 -202 Q64 -184 52 -104 Z" fill="#5a626a"/>' +
+    '<path d="M-52 -104 L-78 -46 L-64 -38 L-34 -92 Z" fill="#4a525a"/>' +
+    '<path d="M52 -104 L78 -46 L64 -38 L34 -92 Z" fill="#4a525a"/>' +
+    '<circle cx="0" cy="-222" r="28" fill="#c89a72"/>' +
+    '<path d="M-28 -230 Q0 -256 28 -230 L28 -214 Q0 -234 -28 -214 Z" fill="#3a424a"/>' +
+    '<ellipse cx="-9" cy="-222" rx="5" ry="3.4" fill="#fff"/><circle cx="-9" cy="-222" r="2" fill="#14140f"/>' +
+    '<ellipse cx="9" cy="-222" rx="5" ry="3.4" fill="#fff"/><circle cx="9" cy="-222" r="2" fill="#14140f"/>' +
+    '<path d="M-10 -206 Q0 -198 10 -206" stroke="#5a3a2a" stroke-width="3" fill="none"/>' +
+    '<g fill="#4a3a22" opacity=".8"><ellipse cx="-34" cy="-90" rx="18" ry="8"/><ellipse cx="28" cy="-60" rx="22" ry="9"/><ellipse cx="-20" cy="-30" rx="20" ry="8"/></g>' +
+    '<path d="M-52 -160 L52 -160" stroke="#3a424a" stroke-width="6"/>' +
+  '</g>';
+}
+
+function senadorFig(x,y,s,flip){
+  const tr = flip ? 'translate('+x+','+y+') scale(-'+s+','+s+')' : 'translate('+x+','+y+') scale('+s+','+s+')';
+  return '<g transform="'+tr+'">' +
+    '<path d="M-30 0 L-22 -100 L22 -100 L30 0 Z" fill="#3a2a1e"/>' +
+    '<path d="M-40 -100 Q-50 -180 0 -196 Q50 -180 40 -100 Z" fill="#6a4a2a"/>' +
+    '<path d="M-40 -100 L-66 -44 L-52 -36 L-26 -88 Z" fill="#6a4a2a"/>' +
+    '<path d="M40 -100 L66 -44 L52 -36 L26 -88 Z" fill="#6a4a2a"/>' +
+    '<circle cx="0" cy="-216" r="24" fill="#d8b08c"/>' +
+    '<path d="M-24 -224 Q0 -248 24 -224 L24 -210 Q0 -228 -24 -210 Z" fill="#2a1e18"/>' +
+    '<ellipse cx="-8" cy="-216" rx="5" ry="3" fill="#fff"/><circle cx="-8" cy="-216" r="2" fill="#14140f"/>' +
+    '<ellipse cx="8" cy="-216" rx="5" ry="3" fill="#fff"/><circle cx="8" cy="-216" r="2" fill="#14140f"/>' +
+    '<path d="M-10 -198 Q0 -190 10 -198" stroke="#5a3a2a" stroke-width="3" fill="none"/>' +
+    /* megáfono */
+    '<path d="M-100 -160 L-160 -190 L-160 -130 Z" fill="#5a626a"/>' +
+    '<rect x="-100" y="-172" width="34" height="24" rx="4" fill="#3a424a"/>' +
+    '<g class="pulso" stroke="#ffb347" stroke-width="3" fill="none">' +
+      '<path d="M-170 -190 q-20 30 0 60"/><path d="M-190 -200 q-30 40 0 80"/>' +
+    '</g>' +
+  '</g>';
+}
+
+function soldadoFig(x,y,s,flip){
+  const tr = flip ? 'translate('+x+','+y+') scale(-'+s+','+s+')' : 'translate('+x+','+y+') scale('+s+','+s+')';
+  return '<g transform="'+tr+'">' +
+    '<path d="M-20 0 L-16 -80 L16 -80 L20 0 Z" fill="#1a1d22"/>' +
+    '<path d="M-26 -80 Q-32 -140 0 -152 Q32 -140 26 -80 Z" fill="#2a2f38"/>' +
+    '<circle cx="0" cy="-168" r="18" fill="#c89a72"/>' +
+    '<path d="M-20 -174 Q0 -196 20 -174 L20 -162 Q0 -178 -20 -162 Z" fill="#3a424a"/>' +
+    '<path d="M40 -120 L100 -160" stroke="#3a424a" stroke-width="6" stroke-linecap="round"/>' +
+    '<path d="M100 -160 L116 -170" stroke="#8a9aa2" stroke-width="3"/>' +
+  '</g>';
+}
+
+function cloneFig(x,y,s){
+  return '<g transform="translate('+x+','+y+') scale('+s+','+s+')">' +
+    /* cuerpo flotando */
+    '<path d="M-46 90 Q-56 -20 0 -70 Q56 -20 46 90 Q26 130 -26 130 Z" fill="#d7b08a"/>' +
+    /* brazos */
+    '<path d="M-46 -10 Q-70 30 -58 70" stroke="#d7b08a" stroke-width="16" fill="none" stroke-linecap="round"/>' +
+    '<path d="M46 -10 Q70 30 58 70" stroke="#d7b08a" stroke-width="16" fill="none" stroke-linecap="round"/>' +
+    /* cabeza */
+    '<circle cx="0" cy="-100" r="34" fill="#d7b08a"/>' +
+    /* cabello */
+    '<path d="M-34 -112 Q-24 -150 0 -152 Q24 -150 34 -112 Q18 -128 0 -128 Q-18 -128 -34 -112 Z" fill="#1a1410"/>' +
+    /* ojos */
+    '<ellipse cx="-11" cy="-100" rx="7" ry="5" fill="#fff"/><circle cx="-11" cy="-100" r="3" fill="#3a8aff"/>' +
+    '<ellipse cx="11" cy="-100" rx="7" ry="5" fill="#fff"/><circle cx="11" cy="-100" r="3" fill="#3a8aff"/>' +
+    /* nariz y boca */
+    '<path d="M-6 -84 Q0 -78 6 -84" stroke="#7a4a3a" stroke-width="2.4" fill="none"/>' +
+    /* dosímetro / detalle */
+    '<circle cx="0" cy="-30" r="8" fill="#9fd8ff" opacity=".7"/>' +
+  '</g>';
+}
+
+function tanqueFig(x,y,s,flip,burning){
+  const tr = flip ? 'translate('+x+','+y+') scale(-'+s+','+s+')' : 'translate('+x+','+y+') scale('+s+','+s+')';
+  return '<g transform="'+tr+'">' +
+    /* cuerpo */
+    '<path d="M-140 60 L-120 -50 L120 -50 L140 60 Z" fill="#3a3230"/>' +
+    '<path d="M-120 -50 L-140 -80 L-110 -80 L-100 -50 Z" fill="#2a2220"/>' +
+    /* torreta */
+    '<rect x="-40" y="-100" width="80" height="40" rx="6" fill="#2a2220"/>' +
+    '<path d="M-30 -100 L-110 -120 L-110 -104 L-30 -88 Z" fill="#3a3230"/>' +
+    '<circle cx="0" cy="-60" r="16" fill="#1a1410"/>' +
+    /* orugas */
+    '<rect x="-150" y="50" width="300" height="34" rx="16" fill="#1a1410"/>' +
+    '<g fill="#3a3230"><circle cx="-120" cy="67" r="10"/><circle cx="-60" cy="67" r="10"/><circle cx="0" cy="67" r="10"/><circle cx="60" cy="67" r="10"/><circle cx="120" cy="67" r="10"/></g>' +
+    /* humo */
+    burning
+      ? '<g class="pulso" fill="#ffb84d" opacity=".8"><circle cx="-40" cy="-140" r="26"/><circle cx="20" cy="-160" r="30"/><circle cx="60" cy="-130" r="22"/></g>' +
+        '<g class="pulso" fill="#cfe3f0" opacity=".7"><circle cx="0" cy="-200" r="34"/><circle cx="40" cy="-230" r="30"/></g>'
+      : '<g class="pulso" fill="#8a9aa2" opacity=".55"><circle cx="-30" cy="-130" r="24"/><circle cx="20" cy="-150" r="26"/></g>' +
+    '</g>';
+}
+
+function erizo(x,y,s){
+  return '<g transform="translate('+x+','+y+') scale('+s+','+s+')">' +
+    '<path d="M-60 0 L60 0" stroke="#5a626a" stroke-width="12" stroke-linecap="round"/>' +
+    '<path d="M0 -60 L0 60" stroke="#5a626a" stroke-width="12" stroke-linecap="round"/>' +
+    '<path d="M-42 -42 L42 42" stroke="#4a525a" stroke-width="10" stroke-linecap="round"/>' +
+    '<path d="M42 -42 L-42 42" stroke="#4a525a" stroke-width="10" stroke-linecap="round"/>' +
+    '<circle cx="0" cy="0" r="10" fill="#2a323a"/>' +
+  '</g>';
+}
+
+function caraMiguel(shout, lifeless){
+  const boca = shout
+    ? '<path d="M-34 54 Q0 88 34 54 Q0 68 -34 54 Z" fill="#3a1a1a"/>'
+    : '<path d="M-24 54 Q0 66 24 54" stroke="#6d5a45" stroke-width="6" fill="none"/>';
+  const ojos = lifeless
+    ? '<ellipse cx="-58" cy="-18" rx="22" ry="14" fill="#e8d8c0"/><circle cx="-58" cy="-18" r="5" fill="#5a5a5a"/>' +
+      '<ellipse cx="58" cy="-18" rx="22" ry="14" fill="#e8d8c0"/><circle cx="58" cy="-18" r="5" fill="#5a5a5a"/>'
+    : '<ellipse cx="-58" cy="-18" rx="22" ry="14" fill="#fff"/><circle cx="-58" cy="-18" r="7" fill="#1a2a3a"/>' +
+      '<ellipse cx="58" cy="-18" rx="22" ry="14" fill="#fff"/><circle cx="58" cy="-18" r="7" fill="#1a2a3a"/>';
+  return '<rect width="800" height="450" fill="#04101c"/>' +
+    '<g transform="translate(400,240)">' +
+      '<circle r="150" fill="#d9cbb8"/>' +
+      '<path d="M-130 -40 Q-90 -140 0 -150 Q90 -140 130 -40 Q90 -96 0 -96 Q-90 -96 -130 -40 Z" fill="#1a1410"/>' +
+      ojos +
+      boca +
+      '<path d="M46 78 l10 12" stroke="#c98a6a" stroke-width="4"/>' +
+    '</g>';
+}
+
+function caraSuri(){
+  return '<rect width="800" height="450" fill="#04101c"/>' +
+    '<g transform="translate(400,240)">' +
+      '<circle r="145" fill="#d7b08a"/>' +
+      '<path d="M-135 -46 Q-80 -150 0 -158 Q80 -150 135 -46 Q90 -100 0 -100 Q-90 -100 -135 -46 Z" fill="#1a1410"/>' +
+      '<path d="M116 -130 Q160 -70 136 10" stroke="#1a1410" stroke-width="26" fill="none" stroke-linecap="round"/>' +
+      '<ellipse cx="-54" cy="-16" rx="24" ry="16" fill="#fff"/><circle cx="-54" cy="-16" r="8" fill="#2a1d12"/>' +
+      '<ellipse cx="54" cy="-16" rx="24" ry="16" fill="#fff"/><circle cx="54" cy="-16" r="8" fill="#2a1d12"/>' +
+      '<path d="M-22 62 Q0 74 22 62" stroke="#7a4a3a" stroke-width="5" fill="none"/>' +
+      '<circle cx="0" cy="118" r="26" fill="#9fd8ff" stroke="#2a6a8a" stroke-width="5"/>' +
+    '</g>';
+}
+
+function caraZarek(){
+  return '<rect width="800" height="450" fill="#04101c"/>' +
+    '<g transform="translate(400,240)">' +
+      '<circle r="150" fill="#d8b08c"/>' +
+      '<path d="M-140 -50 Q-90 -160 0 -168 Q90 -160 140 -50 Q90 -110 0 -110 Q-90 -110 -140 -50 Z" fill="#6a6a6a"/>' +
+      '<path d="M-120 -150 l-30 -40 l44 22 z"/><path d="M120 -150 l30 -40 l-44 22 z"/>' +
+      '<rect x="-86" y="-30" width="58" height="32" rx="8" fill="#0a0a0a"/>' +
+      '<rect x="28" y="-30" width="58" height="32" rx="8" fill="#0a0a0a"/>' +
+      '<path d="M-28 -14 L28 -14" stroke="#0a0a0a" stroke-width="5"/>' +
+      '<circle cx="-58" cy="-14" r="8" fill="#ffd166"/><circle cx="58" cy="-14" r="8" fill="#ffd166"/>' +
+      '<path d="M-40 56 Q0 100 40 56 Q0 72 -40 56 Z" fill="#3a1a1a"/>' +
+      '<g fill="#f0f0e0"><path d="M-26 62 l8 12 l8 -12 z"/><path d="M-4 68 l8 12 l8 -12 z"/><path d="M18 62 l8 12 l8 -12 z"/></g>' +
+    '</g>';
+}
+
+function caraKael(){
+  return '<rect width="800" height="450" fill="#04101c"/>' +
+    '<g transform="translate(400,240)">' +
+      '<circle r="150" fill="#c89a72"/>' +
+      '<path d="M-140 -50 Q-80 -160 0 -168 Q80 -160 140 -50 Q90 -106 0 -106 Q-90 -106 -140 -50 Z" fill="#3a424a"/>' +
+      '<ellipse cx="-58" cy="-18" rx="22" ry="14" fill="#fff"/><circle cx="-58" cy="-18" r="7" fill="#14140f"/>' +
+      '<ellipse cx="58" cy="-18" rx="22" ry="14" fill="#fff"/><circle cx="58" cy="-18" r="7" fill="#14140f"/>' +
+      '<path d="M-26 58 Q0 70 26 58" stroke="#5a3a2a" stroke-width="7" fill="none"/>' +
+      '<g fill="#4a3a22" opacity=".85"><ellipse cx="-90" cy="80" rx="30" ry="12"/><ellipse cx="70" cy="110" rx="36" ry="14"/></g>' +
+    '</g>';
+}
+
+function caraSenador(){
+  return '<rect width="800" height="450" fill="#04101c"/>' +
+    '<g transform="translate(400,240)">' +
+      '<circle r="150" fill="#d8b08c"/>' +
+      '<path d="M-140 -50 Q-90 -160 0 -168 Q90 -160 140 -50 Q90 -110 0 -110 Q-90 -110 -140 -50 Z" fill="#2a1e18"/>' +
+      '<ellipse cx="-58" cy="-18" rx="22" ry="14" fill="#fff"/><circle cx="-58" cy="-18" r="7" fill="#14140f"/>' +
+      '<ellipse cx="58" cy="-18" rx="22" ry="14" fill="#fff"/><circle cx="58" cy="-18" r="7" fill="#14140f"/>' +
+      '<path d="M-30 56 Q0 84 30 56 Q0 68 -30 56 Z" fill="#3a1a1a"/>' +
+      '<path d="M-90 40 L-180 0 L-180 60 Z" fill="#5a626a"/>' +
+      '<g class="pulso" stroke="#ffb347" stroke-width="3" fill="none"><path d="M-190 0 q-20 30 0 60"/></g>' +
+    '</g>';
+}
+
+function caraClon(){
+  return '<rect width="800" height="450" fill="#04101c"/>' +
+    '<g transform="translate(400,240)">' +
+      '<circle r="150" fill="#d7b08a"/>' +
+      '<path d="M-135 -46 Q-80 -150 0 -158 Q80 -150 135 -46 Q90 -100 0 -100 Q-90 -100 -135 -46 Z" fill="#1a1410"/>' +
+      '<ellipse cx="-54" cy="-16" rx="24" ry="16" fill="#fff"/><circle cx="-54" cy="-16" r="9" fill="#3a8aff"/>' +
+      '<ellipse cx="54" cy="-16" rx="24" ry="16" fill="#fff"/><circle cx="54" cy="-16" r="9" fill="#3a8aff"/>' +
+      '<path d="M-22 62 Q0 70 22 62" stroke="#7a4a3a" stroke-width="5" fill="none"/>' +
+      '<g class="pulso" fill="#3a8aff" opacity=".25"><circle cx="0" cy="-16" r="80"/></g>' +
+    '</g>';
+}
+
+/* ============================================================
+   ARTE — viñetas pobres a propósito (SVG / emojis grandes)
+   ============================================================ */
+const ART = {
+
+"intro_cryo": baseCryo() + miguelCryoFig(400,360,1.1) +
+  '<text x="400" y="400" font-size="14" text-anchor="middle" fill="#eaf8ff">DÍA 1 DEL GRAN ASEDIO · 22%</text>',
+
+"cryo_detail": '<rect width="800" height="450" fill="#04101c"/>' +
+  '<g transform="translate(400,260)">' +
+    '<circle r="150" fill="#d9cbb8"/>' +
+    '<path d="M-130 -40 Q-90 -140 0 -150 Q90 -140 130 -40 Q90 -96 0 -96 Q-90 -96 -130 -40 Z" fill="#1a1410"/>' +
+    '<ellipse cx="-58" cy="-18" rx="22" ry="14" fill="#fff"/><circle cx="-58" cy="-18" r="7" fill="#1a2a3a"/>' +
+    '<ellipse cx="58" cy="-18" rx="22" ry="14" fill="#fff"/><circle cx="58" cy="-18" r="7" fill="#1a2a3a"/>' +
+    '<path d="M-24 54 Q0 66 24 54" stroke="#6d5a45" stroke-width="6" fill="none"/>' +
+    /* casco */
+    '<circle r="170" fill="none" stroke="#8a9aa2" stroke-width="12"/>' +
+    '<circle r="150" fill="none" stroke="#cfe3f0" stroke-width="4" opacity=".7"/>' +
+    /* SQUID ring */
+    '<g fill="#4fe0c0">' +
+      '<circle cx="-140" cy="-70" r="9"/><circle cx="-160" cy="0" r="9"/><circle cx="-140" cy="70" r="9"/>' +
+      '<circle cx="140" cy="-70" r="9"/><circle cx="160" cy="0" r="9"/><circle cx="140" cy="70" r="9"/>' +
+      '<circle cx="0" cy="-160" r="9"/><circle cx="0" cy="160" r="9"/>' +
+    '</g>' +
+    '<g class="pulso" stroke="#4fe0c0" stroke-width="2" fill="none" opacity=".7">' +
+      '<circle r="200"/><circle r="230" opacity=".5"/>' +
+    '</g>' +
+    /* vapor */
+    '<g class="pulso" fill="#eaf8ff" opacity=".5">' +
+      '<circle cx="-90" cy="120" r="50"/><circle cx="90" cy="120" r="50"/><circle cx="0" cy="160" r="60"/>' +
+    '</g>' +
+  '</g>' +
+  '<text x="400" y="430" font-size="16" text-anchor="middle" fill="#9fd8ff" font-family="monospace">SQUID · 10⁻¹⁵ T · 77 K</text>',
+
+"intercom_voz": baseTorreNoche() +
+  '<g class="pulso" stroke="#9fd8ff" stroke-width="4" fill="none">' +
+    '<path d="M380 120 q-40 20 -80 20"/><path d="M380 120 q40 20 80 20"/>' +
+    '<path d="M360 100 q-60 30 -120 30"/><path d="M360 100 q60 30 120 30"/>' +
+    '<path d="M340 80 q-80 40 -160 40"/><path d="M340 80 q80 40 160 40"/>' +
+  '</g>' +
+  '<text x="400" y="430" font-size="16" text-anchor="middle" fill="#9fd8ff">voz metálica y distante</text>',
+
+"termite_title": baseLab() +
+  '<rect x="120" y="100" width="560" height="150" rx="12" fill="rgba(0,0,0,.65)"/>' +
+  '<text x="400" y="160" font-size="22" text-anchor="middle" fill="#ffb347" font-family="monospace">1. LA ALQUIMIA DEL DEFENSOR</text>' +
+  '<text x="400" y="200" font-size="18" text-anchor="middle" fill="#9fd8ff">Termita y Obstáculos</text>' +
+  '<g transform="translate(560,300)"><circle r="30" fill="#8a3a1a"/><circle r="18" fill="#c87a3a" opacity=".8"/></g>' +
+  '<g transform="translate(220,300)"><circle r="26" fill="#5a626a"/><circle r="14" fill="#cfe3f0"/></g>',
+
+"zarek_termite": baseLab() +
+  zarekFig(300,430,1.25,false) +
+  '<g transform="translate(560,300)">' +
+    '<path d="M-80 0 L-40 -90 L80 -90 L120 0 Z" fill="#5a4a3a"/>' +
+    '<path d="M-40 -90 L-20 -110 L60 -110 L80 -90 Z" fill="#3a2a1e"/>' +
+    '<g fill="#c87a3a"><circle cx="0" cy="-70" r="14"/><circle cx="50" cy="-80" r="12"/></g>' +
+    '<g fill="#cfe3f0"><circle cx="-40" cy="-60" r="8"/><circle cx="20" cy="-40" r="9"/></g>' +
+  '</g>' +
+  '<g fill="#9fd8ff" opacity=".6"><path d="M340 280 q10 20 0 40" stroke="#9fd8ff" stroke-width="4" fill="none"/></g>' +
+  '<text x="400" y="420" font-size="18" text-anchor="middle" fill="#ffb3b3">sudor · sacos de termita</text>',
+
+"termite_formula": basePizarra() +
+  '<text x="400" y="140" font-size="30" text-anchor="middle" fill="#4fe0c0" font-family="monospace" letter-spacing="4">TERMITA</text>' +
+  '<g opacity=".35">' +
+    '<rect x="150" y="185" width="500" height="34" rx="6" fill="#2a4a3a"/>' +
+    '<rect x="200" y="235" width="400" height="34" rx="6" fill="#2a4a3a"/>' +
+    '<rect x="240" y="285" width="320" height="34" rx="6" fill="#2a4a3a"/>' +
+  '</g>' +
+  '<g stroke="#4a6a5a" stroke-width="10" stroke-linecap="round" opacity=".8">' +
+    '<path d="M170 202 q130 14 260 -4 q90 -12 200 6"/><path d="M220 252 q140 16 240 -6 q70 -10 130 4"/>' +
+  '</g>' +
+  '<text x="400" y="370" font-size="17" text-anchor="middle" fill="#7d8c99">“esto no se escribe en ninguna pizarra”</text>',
+
+"kael_radio": baseRoad() +
+  kaelArmorFig(300,430,0.8,false) +
+  '<g transform="translate(520,300)">' +
+    '<rect x="-40" y="-60" width="80" height="120" rx="10" fill="#2a323a" stroke="#4fe0c0" stroke-width="3"/>' +
+    '<rect x="-30" y="-40" width="60" height="20" rx="4" fill="#0a1014"/>' +
+    '<circle cx="0" cy="-10" r="14" fill="#c0392b" class="pulso"/>' +
+    '<path d="M0 -50 L-40 -90 L-40 -110" stroke="#4fe0c0" stroke-width="4" fill="none"/>' +
+  '</g>' +
+  '<text x="400" y="420" font-size="18" text-anchor="middle" fill="#d0d8c8">radio de campaña</text>',
+
+"erizos_checos": baseRoad() +
+  erizo(160,320,1.0) + erizo(340,360,1.1) + erizo(540,330,1.0) + erizo(700,370,1.0) +
+  '<g stroke="#ffd166" stroke-width="4" fill="none">' +
+    '<path d="M340 240 L340 200"/><path d="M300 240 L300 200"/><path d="M380 240 L380 200"/>' +
+  '</g>' +
+  '<text x="400" y="60" font-size="18" text-anchor="middle" fill="#ffd166" font-family="monospace">45° · vigas de acero en cruz</text>',
+
+"suri_monitor_title": baseCryo() +
+  '<rect x="120" y="100" width="560" height="150" rx="12" fill="rgba(0,0,0,.65)"/>' +
+  '<text x="400" y="160" font-size="20" text-anchor="middle" fill="#ff8a8a" font-family="monospace">2. EL SUSPENSO DE LA SILLA</text>' +
+  '<text x="400" y="200" font-size="18" text-anchor="middle" fill="#9fd8ff">El Umbral de la Muerte</text>',
+
+"suri_monitor": baseCryo() +
+  suriFig(280,430,1.3,false) +
+  '<g transform="translate(520,260)">' +
+    '<rect x="-90" y="-70" width="180" height="140" rx="10" fill="#0a1014" stroke="#4fe0c0" stroke-width="3"/>' +
+    '<path d="M-70 40 L-50 30 L-30 40 L-10 30 L10 40 L30 30 L50 40 L70 30" stroke="#4fe0c0" stroke-width="3" fill="none"/>' +
+    '<text x="0" y="-10" font-size="26" text-anchor="middle" fill="#ff8a8a" font-family="monospace">40</text>' +
+    '<text x="0" y="14" font-size="12" text-anchor="middle" fill="#9fd8ff" font-family="monospace">lpm</text>' +
+    '<text x="0" y="-40" font-size="12" text-anchor="middle" fill="#9fd8ff">ECG</text>' +
+  '</g>' +
+  '<text x="400" y="420" font-size="18" text-anchor="middle" fill="#9fe8ff">monitores de vida</text>',
+
+"miguel_trance": baseCryo() +
+  miguelCryoFig(400,360,1.1) +
+  '<g class="pulso" fill="#9fd8ff">' +
+    '<circle cx="220" cy="140" r="6"/><circle cx="250" cy="200" r="5"/><circle cx="300" cy="120" r="7"/>' +
+    '<circle cx="560" cy="150" r="6"/><circle cx="600" cy="220" r="5"/><circle cx="520" cy="100" r="7"/>' +
+  '</g>' +
+  '<g class="pulso" fill="#4fe0c0" opacity=".8">' +
+    '<circle cx="230" cy="360" r="5"/><circle cx="570" cy="360" r="5"/><circle cx="300" cy="390" r="4"/>' +
+  '</g>' +
+  '<text x="400" y="420" font-size="16" text-anchor="middle" fill="#9fd8ff">trillones de puntos de luz</text>',
+
+"senador_traicion_title": baseGate() +
+  '<rect x="150" y="150" width="500" height="120" rx="12" fill="rgba(0,0,0,.65)"/>' +
+  '<text x="400" y="210" font-size="24" text-anchor="middle" fill="#ffb347" font-family="monospace">3. LA TRAICIÓN EN LAS PUERTAS</text>',
+
+"senador_traicion": baseGate() +
+  senadorFig(300,430,1.1,false) +
+  soldadoFig(540,430,1.1,true) + soldadoFig(620,430,1.1,true) +
+  '<text x="400" y="420" font-size="18" text-anchor="middle" fill="#ffb347">Senador escoltado</text>',
+
+"miguel_trueno": baseTorreNoche() +
+  '<g class="pulso" stroke="#9fd8ff" stroke-width="5" fill="none">' +
+    '<path d="M400 100 q-80 40 -160 40"/><path d="M400 100 q80 40 160 40"/>' +
+    '<path d="M400 100 q-120 80 -240 80"/><path d="M400 100 q120 80 240 80"/>' +
+    '<path d="M400 100 q-160 120 -320 120"/><path d="M400 100 q160 120 320 120"/>' +
+  '</g>' +
+  '<text x="400" y="430" font-size="18" text-anchor="middle" fill="#9fd8ff">trueno desde la cúspide</text>',
+
+"tanques_erizos_title": baseBattle() +
+  '<rect x="150" y="120" width="500" height="150" rx="12" fill="rgba(0,0,0,.65)"/>' +
+  '<text x="400" y="180" font-size="22" text-anchor="middle" fill="#ff8a8a" font-family="monospace">4. LA BATALLA DE LOS ERIZOS</text>' +
+  '<text x="400" y="220" font-size="18" text-anchor="middle" fill="#9fd8ff">y el Fuego Blanco</text>',
+
+"tanques_erizos": baseBattle() +
+  erizo(220,360,0.9) + erizo(440,380,0.9) + erizo(640,360,0.9) +
+  tanqueFig(300,300,1.0,false,false) +
+  tanqueFig(600,320,0.9,true,false) +
+  '<g fill="#5a626a"><path d="M280 340 L260 320 L270 300 L290 320 Z"/><path d="M320 340 L340 320 L330 300 L310 320 Z"/></g>' +
+  '<text x="400" y="420" font-size="18" text-anchor="middle" fill="#ffb3b3">orugas atrapadas · motores rugiendo</text>',
+
+"termite_fuego": baseBattle() +
+  '<g class="pulso">' +
+    '<circle cx="400" cy="240" r="200" fill="url(#termita)" opacity=".95"/>' +
+    '<circle cx="400" cy="240" r="120" fill="#ffffff" opacity=".7"/>' +
+  '</g>' +
+  '<g fill="#c87a3a"><circle cx="200" cy="140" r="18"/><circle cx="340" cy="110" r="16"/><circle cx="470" cy="130" r="18"/><circle cx="600" cy="150" r="16"/></g>' +
+  '<g stroke="#ffd166" stroke-width="3" fill="none"><path d="M200 160 L200 220"/><path d="M340 130 L340 210"/><path d="M470 150 L470 220"/><path d="M600 170 L600 230"/></g>' +
+  '<text x="400" y="420" font-size="20" text-anchor="middle" fill="#fff6c8" font-family="monospace" class="pulso">2500 °C</text>',
+
+"tanques_arden": baseBattle() +
+  tanqueFig(220,320,0.85,false,true) +
+  tanqueFig(430,340,0.85,false,true) +
+  tanqueFig(630,310,0.85,true,true) +
+  '<g class="pulso" fill="#ffb84d" opacity=".9">' +
+    '<circle cx="220" cy="220" r="36"/><circle cx="430" cy="240" r="40"/><circle cx="630" cy="210" r="34"/>' +
+  '</g>' +
+  '<text x="400" y="100" font-size="30" text-anchor="middle" fill="#ff6b6b" font-family="monospace" class="pulso">¡BOOM! ¡BOOM! ¡BOOM!</text>' +
+  soldadoFig(120,430,0.8,true) + soldadoFig(680,430,0.8,false) +
+  '<text x="400" y="420" font-size="18" text-anchor="middle" fill="#ffb3b3">piras funerarias · huida</text>',
+
+"colapso_title": baseTransfer() +
+  '<rect x="150" y="120" width="500" height="120" rx="12" fill="rgba(0,0,0,.65)"/>' +
+  '<text x="400" y="170" font-size="24" text-anchor="middle" fill="#ff8a8a" font-family="monospace">5. EL COLAPSO FINAL</text>' +
+  '<text x="400" y="205" font-size="16" text-anchor="middle" fill="#9fd8ff">silencio absoluto</text>',
+
+"kael_victoria": baseRoad() +
+  kaelArmorFig(400,430,0.85,false) +
+  '<g class="pulso" stroke="#4fe0c0" stroke-width="4" fill="none">' +
+    '<path d="M340 180 q30 -30 60 0"/><path d="M380 150 q40 -40 80 0"/><path d="M420 120 q50 -50 100 0"/>' +
+  '</g>' +
+  '<text x="400" y="420" font-size="20" text-anchor="middle" fill="#d0d8c8">“¡Lo hemos logrado!”</text>',
+
+"monitor_pitido": baseTransfer() +
+  '<g transform="translate(400,220)">' +
+    '<rect x="-180" y="-80" width="360" height="160" rx="12" fill="#0a1014" stroke="#ff8a8a" stroke-width="4"/>' +
+    '<text x="0" y="-40" font-size="18" text-anchor="middle" fill="#ff8a8a" font-family="monospace">MONITOR CARDÍACO</text>' +
+    '<path d="M-160 10 L160 10" stroke="#ff8a8a" stroke-width="4" class="pulso"/>' +
+    '<text x="0" y="50" font-size="20" text-anchor="middle" fill="#ff8a8a" font-family="monospace">─────</text>' +
+  '</g>' +
+  '<text x="400" y="400" font-size="20" text-anchor="middle" fill="#ff8a8a" class="pulso">PITIDO LARGO Y CONSTANTE</text>',
+
+"suri_desesperada": baseTransfer() +
+  suriFig(340,430,1.3,false) +
+  '<path d="M280 360 q-20 -60 60 -80" stroke="#9fe8ff" stroke-width="4" fill="none" opacity=".6"/>' +
+  '<text x="400" y="420" font-size="18" text-anchor="middle" fill="#9fe8ff">Suri desesperada</text>',
+
+"zarek_cubo": baseTransfer() +
+  zarekFig(280,430,1.25,false) +
+  '<g transform="translate(540,380)">' +
+    '<rect x="-50" y="-50" width="100" height="100" rx="10" fill="#5a4a3a" stroke="#3a2a1e" stroke-width="4"/>' +
+    '<g fill="#ffb84d" opacity=".8"><circle cx="0" cy="-20" r="14"/><circle cx="20" cy="20" r="12"/></g>' +
+    '<g class="pulso" fill="#fff6c8" opacity=".7"><circle cx="0" cy="-60" r="16"/><circle cx="20" cy="-90" r="14"/></g>' +
+  '</g>' +
+  '<text x="400" y="420" font-size="18" text-anchor="middle" fill="#ffb3b3">cubo de termita · “¡100%!”</text>',
+
+"tanque_clon": baseTank() +
+  cloneFig(400,260,1.0) +
+  '<text x="400" y="100" font-size="18" text-anchor="middle" fill="#c77dff">El clon adulto</text>',
+
+"clone_abre_ojos": '<rect width="800" height="450" fill="#04101c"/>' +
+  '<g transform="translate(400,240)">' +
+    '<circle r="160" fill="#d7b08a"/>' +
+    '<path d="M-140 -46 Q-80 -156 0 -164 Q80 -156 140 -46 Q90 -104 0 -104 Q-90 -104 -140 -46 Z" fill="#1a1410"/>' +
+    '<ellipse cx="-58" cy="-18" rx="26" ry="18" fill="#fff"/><circle cx="-58" cy="-18" r="10" fill="#3a8aff" class="pulso"/>' +
+    '<ellipse cx="58" cy="-18" rx="26" ry="18" fill="#fff"/><circle cx="58" cy="-18" r="10" fill="#3a8aff" class="pulso"/>' +
+    '<g class="pulso" fill="#3a8aff" opacity=".25"><circle r="180"/></g>' +
+  '</g>' +
+  '<text x="400" y="420" font-size="18" text-anchor="middle" fill="#c77dff">ojos con carga eléctrica azul</text>',
+
+"clone_mano_vidrio": baseTank() +
+  cloneFig(400,260,1.0) +
+  '<g transform="translate(400,260)">' +
+    '<path d="M-46 -10 Q-80 30 -58 70" stroke="#d7b08a" stroke-width="18" fill="none" stroke-linecap="round"/>' +
+    '<circle cx="-58" cy="70" r="16" fill="#d7b08a"/>' +
+  '</g>' +
+  '<g class="pulso" stroke="#cfe3f0" stroke-width="2" fill="none" opacity=".6"><circle cx="342" cy="330" r="24"/></g>' +
+  '<text x="400" y="100" font-size="16" text-anchor="middle" fill="#9fd8ff">calma · mano sobre el cristal</text>',
+
+"clone_habla": '<rect width="800" height="450" fill="#04101c"/>' +
+  caraClon() +
+  '<g class="pulso" stroke="#c77dff" stroke-width="3" fill="none">' +
+    '<path d="M160 200 q30 -40 60 0"/><path d="M640 200 q-30 -40 -60 0"/>' +
+  '</g>' +
+  '<text x="400" y="420" font-size="18" text-anchor="middle" fill="#c77dff">voz nueva · cadencia de Miguel</text>',
+
+"suri_retrocede": baseTank() +
+  suriFig(240,430,1.3,false) +
+  '<path d="M280 330 q20 -30 60 -30" stroke="#9fe8ff" stroke-width="4" fill="none" opacity=".6"/>' +
+  '<text x="400" y="420" font-size="18" text-anchor="middle" fill="#9fe8ff">Suri retrocede</text>',
+
+"clone_manos": baseTank() +
+  cloneFig(400,240,1.0) +
+  '<g fill="#c77dff" opacity=".8">' +
+    '<text x="400" y="120" font-size="22" text-anchor="middle">2G</text>' +
+  '</g>' +
+  '<g class="pulso" stroke="#cfe3f0" stroke-width="3" fill="none">' +
+    '<circle cx="330" cy="300" r="20"/><circle cx="470" cy="300" r="20"/>' +
+  '</g>' +
+  '<text x="400" y="430" font-size="16" text-anchor="middle" fill="#c77dff">manos nuevas · fuertes · libres de 2G</text>',
+
+"clone_salir": '<rect width="800" height="450" fill="#04101c"/>' +
+  caraClon() +
+  '<g stroke="#4fe0c0" stroke-width="3" fill="none" opacity=".6">' +
+    '<rect x="620" y="260" width="80" height="120" rx="10"/><path d="M620 260 L660 220 L700 260"/>' +
+  '</g>' +
+  '<text x="400" y="420" font-size="18" text-anchor="middle" fill="#c77dff">“sácame de este frasco”</text>',
+
+"inventario_final": baseStatus() +
+  '<text x="400" y="140" font-size="16" text-anchor="start" fill="#ff8a8a">ENEMIGO:</text>' +
+  '<text x="400" y="160" font-size="15" text-anchor="start" fill="#dff6ff">Flota de tanques destruida por termita.</text>' +
+  '<text x="400" y="180" font-size="15" text-anchor="start" fill="#dff6ff">Retirada masiva.</text>' +
+  '<text x="400" y="210" font-size="16" text-anchor="start" fill="#ffd166">POLÍTICA:</text>' +
+  '<text x="400" y="230" font-size="15" text-anchor="start" fill="#dff6ff">El Senado de Korus ha quedado expuesto como traidor.</text>' +
+  '<text x="400" y="260" font-size="16" text-anchor="start" fill="#4fe0c0">MIGUEL:</text>' +
+  '<text x="400" y="280" font-size="15" text-anchor="start" fill="#dff6ff">Identidad transferida con éxito.</text>' +
+  '<text x="400" y="300" font-size="15" text-anchor="start" fill="#dff6ff">Cuerpo original fallecido.</text>' +
+  '<text x="400" y="320" font-size="15" text-anchor="start" fill="#dff6ff">Nuevo cuerpo biológico mejorado (masculino,</text>' +
+  '<text x="400" y="340" font-size="15" text-anchor="start" fill="#dff6ff">genoma de Lian) operativo.</text>' +
+  '<text x="400" y="370" font-size="16" text-anchor="start" fill="#c77dff">SUSPENSO:</text>' +
+  '<text x="400" y="390" font-size="14" text-anchor="start" fill="#dff6ff">¿es realmente él, o una simulación perfecta</text>' +
+  '<text x="400" y="405" font-size="14" text-anchor="start" fill="#dff6ff">que cree ser él? La guerra no ha terminado.</text>' +
+  '<text x="400" y="430" font-size="14" text-anchor="middle" fill="#c77dff">ahora Miguel tiene un cuerpo que puede luchar en primera línea</text>',
+
+"negro": '<rect width="800" height="450" fill="#000"/>' +
+  '<text x="400" y="240" font-size="46" text-anchor="middle" fill="#8fa8bb" letter-spacing="6">CONTINUARÁ...</text>'
+};
+
+/* ============================================================
+   MOTOR DEL ANIMATIC
+   ============================================================ */
+const $ = id => document.getElementById(id);
+const artG = $("art"), shotChip = $("shotChip"), whoChip = $("whoChip"),
+      subtitle = $("subtitle"), camline = $("camline"), promptline = $("promptline"),
+      bar = $("bar"), btnPlay = $("btnPlay"), btnVoz = $("btnVoz");
+
+let idx = 0, playing = false, voicesOn = false, timer = null, timer2 = null,
+    speakingNow = false, pendingAdvance = false;
+
+function deUnicode(s){
+  let out = "";
+  for (const ch of s){
+    const cp = ch.codePointAt(0);
+    if (cp >= 0x1D5D4 && cp <= 0x1D5ED) out += String.fromCharCode(65 + cp - 0x1D5D4);
+    else if (cp >= 0x1D5EE && cp <= 0x1D607) out += String.fromCharCode(97 + cp - 0x1D5EE);
+    else if (cp >= 0x1D608 && cp <= 0x1D621) out += String.fromCharCode(65 + cp - 0x1D608);
+    else if (cp >= 0x1D622 && cp <= 0x1D63B) out += String.fromCharCode(97 + cp - 0x1D622);
+    else if (cp >= 0x1D63C && cp <= 0x1D655) out += String.fromCharCode(65 + cp - 0x1D63C);
+    else if (cp >= 0x1D656 && cp <= 0x1D66F) out += String.fromCharCode(97 + cp - 0x1D656);
+    else if (cp >= 0x1D7CE && cp <= 0x1D7D7) out += String.fromCharCode(48 + cp - 0x1D7CE);
+    else if (cp >= 0x1D7EC && cp <= 0x1D7F5) out += String.fromCharCode(48 + cp - 0x1D7EC);
+    else out += ch;
+  }
+  return out;
+}
+
+function fmt(t){
+  return t.replace(/\*\*(.+?)\*\*/g,"<strong>$1</strong>")
+          .replace(/\*(.+?)\*/g,"<em>$1</em>");
+}
+function limpio(t){
+  return deUnicode(t).replace(/\*\*/g,"").replace(/\*/g,"")
+          .replace(/[«»]/g,"").trim();
+}
+
+function paletaPara(q){
+  if (q === "MIGUEL") return "El Pálido: piel pálida, abrigo azul noche, casco de nitrógeno líquido con vapor blanco; cámara de transferencia azul fría";
+  if (q === "ZAREK") return "bata gris, gafas, laboratorio químico, sacos y termita naranja-roja";
+  if (q === "SURI") return "niña/joven, overol gris-verde, dosímetro azul en el pecho; monitores cian";
+  if (q === "KAEL") return "armadura abollada y barro, radio de campaña, camino exterior gris";
+  if (q === "SENADOR") return "togas oscuras, megáfono, puertas de la Torre, soldados del Reino de Hierro";
+  if (q === "CLON") return "tanque de cristal verde-azul, líquido amniótico, hombre joven de rasgos del pantano, pelo oscuro corto, ojos azul eléctrico";
+  return "cámara de transferencia, laboratorio químico, camino con erizos checos, campo de batalla con termita blanca, tanque de cristal";
+}
+
+function promptIA(p){
+  const [quien, vin, , plano, dur] = p;
+  return "Prompt IA futuro: " + plano + ". Personaje: " + quien +
+         ". Acción/viñeta: " + vin + ". Paleta: " + paletaPara(quien) +
+         ". Estilo animatic 2D, líneas simples, sin texto en pantalla. Duración " + dur + "s.";
+}
+
+function render(){
+  const p = planes[idx];
+  const [quien, vin, dialogo, plano, dur] = p;
+
+  artG.innerHTML = ART[vin] || ART["intro_cryo"];
+
+  shotChip.textContent = "PLANO " + String(idx + 1).padStart(2, "0") + " · " + vin;
+  whoChip.textContent = quien;
+  const cls = quien === "MIGUEL" ? "miguel"
+    : quien === "SHIMAITÍN" ? "shim"
+    : quien === "ZAREK" ? "zarek"
+    : quien === "SURI" ? "suri"
+    : quien === "KAEL" ? "kael"
+    : quien === "LINA" ? "lina"
+    : quien === "SENADOR" ? "senador"
+    : quien === "CLON" ? "clon"
+    : "narr";
+  whoChip.className = "chip " + cls;
+
+  subtitle.innerHTML = fmt(dialogo);
+
+  camline.innerHTML = "<b>Cámara/lente:</b> " + plano + " &nbsp;·&nbsp; <b>Duración:</b> " + dur + "s";
+  promptline.textContent = promptIA(p);
+
+  bar.style.width = ((idx) / (planes.length - 1) * 100) + "%";
+}
+
+let vozES = null;
+function cargarVoces(){
+  if (!("speechSynthesis" in window)) return;
+  const vs = speechSynthesis.getVoices() || [];
+  const es = vs.filter(v => /^es/i.test(v.lang || ""));
+  vozES = es.find(v => /es-(ES|MX|CO|US|AR)/i.test(v.lang)) || es[0] || null;
+}
+if ("speechSynthesis" in window){
+  cargarVoces();
+  speechSynthesis.onvoiceschanged = cargarVoces;
+}
+
+function hablar(texto, quien){
+  if (!("speechSynthesis" in window)) return;
+  try { speechSynthesis.cancel(); } catch(e){}
+  const u = new SpeechSynthesisUtterance(limpio(texto));
+  u.lang = vozES ? vozES.lang : "es-ES";
+  if (vozES) u.voice = vozES;
+
+  if (quien === "MIGUEL"){ u.rate = 0.9; u.pitch = 0.8; }
+  else if (quien === "SURI"){ u.rate = 1.05; u.pitch = 1.35; }
+  else if (quien === "ZAREK"){ u.rate = 1.15; u.pitch = 0.7; }
+  else if (quien === "KAEL"){ u.rate = 0.9; u.pitch = 0.65; }
+  else if (quien === "SENADOR"){ u.rate = 0.95; u.pitch = 0.75; }
+  else if (quien === "CLON"){ u.rate = 0.9; u.pitch = 0.95; }
+  else if (quien === "SHIMAITÍN"){ u.rate = 1.1; u.pitch = 0.55; }
+  else { u.rate = 0.96; u.pitch = 0.9; }
+
+  speakingNow = true;
+  u.onend = () => {
+    speakingNow = false;
+    if (pendingAdvance){ pendingAdvance = false; clearTimeout(timer2); siguiente(); }
+  };
+  u.onerror = () => { speakingNow = false; };
+  try { speechSynthesis.speak(u); } catch(e){ speakingNow = false; }
+}
+
+function programar(){
+  clearTimeout(timer); clearTimeout(timer2);
+  const dur = planes[idx][4];
+  timer = setTimeout(() => {
+    if (!playing) return;
+    if (speakingNow){
+      pendingAdvance = true;
+      timer2 = setTimeout(() => {
+        if (pendingAdvance){
+          pendingAdvance = false; speakingNow = false;
+          try { speechSynthesis.cancel(); } catch(e){}
+          siguiente();
+        }
+      }, 9000);
+    } else {
+      siguiente();
+    }
+  }, dur * 1000);
+}
+
+function lanzarPlano(){
+  render();
+  clearTimeout(timer); clearTimeout(timer2);
+  pendingAdvance = false;
+  if (voicesOn) hablar(planes[idx][2], planes[idx][0]);
+  else speakingNow = false;
+  if (playing) programar();
+}
+
+function siguiente(){
+  idx = (idx + 1) % planes.length;
+  lanzarPlano();
+}
+function anterior(){
+  idx = (idx - 1 + planes.length) % planes.length;
+  lanzarPlano();
+}
+
+btnPlay.addEventListener("click", () => {
+  playing = !playing;
+  btnPlay.textContent = playing ? "⏸ PAUSAR" : "▶ REPRODUCIR";
+  btnPlay.classList.toggle("on", playing);
+  if (playing){
+    if (voicesOn) hablar(planes[idx][2], planes[idx][0]);
+    programar();
+  } else {
+    clearTimeout(timer); clearTimeout(timer2);
+    pendingAdvance = false; speakingNow = false;
+    try { speechSynthesis.cancel(); } catch(e){}
+  }
+});
+
+btnVoz.addEventListener("click", () => {
+  voicesOn = !voicesOn;
+  btnVoz.classList.toggle("on", voicesOn);
+  btnVoz.textContent = voicesOn ? "🔊 VOCES ACTIVADAS" : "🔇 ACTIVAR VOCES";
+  if (!voicesOn){
+    try { speechSynthesis.cancel(); } catch(e){}
+    speakingNow = false; pendingAdvance = false;
+    if (playing) programar();
+  } else {
+    cargarVoces();
+    hablar(planes[idx][2], planes[idx][0]);
+    if (playing) programar();
+  }
+});
+
+$("btnPrev").addEventListener("click", anterior);
+$("btnNext").addEventListener("click", siguiente);
+
+document.addEventListener("keydown", e => {
+  if (e.code === "Space"){ e.preventDefault(); btnPlay.click(); }
+  if (e.code === "ArrowRight") siguiente();
+  if (e.code === "ArrowLeft") anterior();
+});
+
+/* arranque */
+lanzarPlano();
+
+/* ============================================================
+   LISTA DE VERIFICACIÓN DE CONSISTENCIA — NO CAMBIAR NUNCA
+
+   MIGUEL ÁNGEL — “EL PÁLIDO”
+   - 14 años al inicio de la serie; Mes 39 en la Torre Soberana.
+   - Piel pálida por el encierro, cabello oscuro, mirada serena,
+     cicatriz en la barba. Abrigo/buzo azul noche, cinturón con
+     contador Geiger.
+   - Sereno, idealista, busca justicia. Cámara fija y serena.
+     Voz pausada; en el intercomunicador suena metálica y distante.
+   - NUNCA sexualizarlo ni romantizarlo.
+   - Relación con Suri: estrictamente mentor–protector (ella es niña).
+   - Relación con Shimaitín: mentor–discípulo.
+   - Cap. 98: conectado a la silla de transferencia, casco de
+     nitrógeno líquido (77 K / −196 °C), vapor blanco sobre los hombros,
+     inmóvil, 40 lpm (bradicardia crítica), 22% de transferencia.
+     Su cerebro es “el mejor procesador del planeta”; dirige la
+     defensa por intercomunicador. Su cuerpo original muere al final
+     por el esfuerzo; su identidad se transfiere al 100%.
+
+   SHIMAITÍN
+   - NO es humano. Baltalawiano, clase cefalópoda superior.
+   - Forma verdadera: cilindro de carne iridiscente, húmedo, musculoso,
+     corona de tentáculos finos, sin ojos, bandas fotosensibles,
+     cromatóforos. Collar traductor → voz sintética plana.
+   - NO tiene cuerdas vocales.
+   - Forma terrestre: científico tipo Einstein, cabello grisáceo
+     alborotado, traje negro, corbatín negro, gabardina oscura,
+     botas verdes, sombrero en la mano.
+   - Robot biológico manejado desde adentro, como títere: torpe con
+     objetos humanos. Su torpeza NO es vejez: es interfaz con cuerpo ajeno.
+   - Color: verde oscuro / negro e iridiscente.
+   - Voz humana: grave, acelerada; voz verdadera: sintética, sin respiración.
+   - Cap. 98: fuera de escena; el clon lo invoca al despertar.
+
+   ZAREK
+   - Científico/ingeniero con permiso bajo escolta armada.
+   - Bata gris, gafas, sonrisa maníaca, sudor en el laboratorio.
+   - Cap. 98: prepara la termita con instrucciones que Miguel se niega
+     a dictar en voz alta. “¡Es Termita, Pálido! ¡Esa mierda
+     arde a 2.500 grados! ¡Fundirá hasta el suelo!”
+   - Entra corriendo al final con el cubo de termita:
+     “¡El escáner ha terminado! ¡Transferencia al 100%!”
+
+   SURI
+   - Niña/joven adolescente, cabello oscuro trenzado, overol gris-verde,
+     dosímetro en el pecho, vial de veneno de pez globo al cinturón.
+   - Oído agudo; lee libros antiguos de la Tierra.
+   - Voz infantil, precisa, serena. NUNCA sexualizarla ni romantizarla.
+   - Relación con Miguel: mentor–protegida.
+   - Cap. 98: vigila los monitores de vida; “Miguel, tu corazón se está
+     parando”; al final se sube a la silla desesperada y retrocede al
+     ver despertar al clon, que tiene los rasgos de un Lian adulto.
+
+   GENERAL KAEL
+   - Guerrero fornido, armadura abollada, cubierto de barro.
+   - Cap. 98: por radio, jadeando: “Los tanques están a dos kilómetros.
+     El ruido es como el fin del mundo.”
+   - Al final: “¡Lo hemos logrado! ¡Miguel, están huyendo!”
+
+   EL GRAN SENADOR DE KORUS
+   - Llega a la entrada de la Torre escoltado por soldados del Reino
+     de Hierro, con megáfono.
+   - “¡Miguel Ángel! ¡Entrega los secretos de la energía atómica y te
+     garantizamos una muerte rápida! ¡Tus 'juguetes' han fallado!
+     ¡El petróleo es el nuevo rey!”
+
+   EL NUEVO CUERPO DE MIGUEL — EL CLON ADULTO
+   - Cuerpo biológico mejorado, MASCULINO, con el genoma de LIAN
+     (decidido por el autor; el hilo del cuerpo femenino queda FUERA
+     DEL CANON y no se adapta nunca).
+   - Mitad cultivado con hormonas de Drakma, mitad impreso (Caps. 88-89).
+   - Flota en el tanque de cristal con líquido amniótico; rostro de
+     un Lian adulto.
+   - Lian NUNCA dio su consentimiento formal: deuda abierta de la serie.
+   - Al 100% de transferencia: dedos se contraen, ojos se abren bajo
+     el agua con carga eléctrica azul, mirada profunda, analítica,
+     fatiga de siglos.
+   - Pone la mano sobre el cristal con la calma de un físico que
+     conoce la tensión superficial del vidrio.
+   - Habla con voz nueva, más joven y algo más grave, pero con la
+     cadencia exacta y pausada de Miguel.
+   - Fuerte y libre de la gravedad de 2G.
+   - Suspenso: ¿es realmente Miguel o una simulación perfecta que cree
+     ser él? La guerra no ha terminado: ahora tiene un cuerpo que
+     puede luchar en primera línea.
+
+   LA TORRE SOBERANA — MES 39
+   - Cámara de transferencia: silla con casco de nitrógeno líquido
+     (77 K / −196 °C), vapor blanco, matriz de SQUIDs
+     (Superconducting Quantum Interference Devices) que leen campos
+     magnéticos cerebrales del orden de 10⁻¹⁵ T.
+   - Miguel inmóvil, 40 lpm, transferencia al 22%.
+   - Termita: arde a unos 2500 °C, con luz blanca y sin detonar, y
+     funde el acero. PROHIBIDO AÑADIR composición, proporciones,
+     preparación o forma de encenderla, en el texto o en las viñetas.
+     Dentro de la historia, Miguel se niega a dictarlas por los
+     altavoces.
+   - Erizos checos: vigas de acero en cruz, enterradas a 45°, para
+     trabar orugas de tanques (ingeniería del siglo XX vs. la del XIX).
+   - Altavoz exterior: la voz de Miguel sale como trueno desde la
+     cúspide de la Torre.
+
+   EL REINO DE HIERRO — TANQUES DE QUEROSENO
+   - Tanques con motores de queroseno, orugas rígidas sin suspensión
+     para obstáculos rígidos, blindaje de acero cementado.
+   - Quedan atrapados en los Erizos Checos; la termita funde el
+     blindaje a 2500 °C y alcanza los depósitos de queroseno.
+   - Las “Bestias de Hierro” arden; los soldados huyen en desbandada.
+
+   NOTAS CIENTÍFICAS VERIFICADAS
+   - Termita: conocida en la Tierra desde el siglo XIX; su primer uso
+     fue soldar raíles de ferrocarril. Del capítulo solo se usa lo
+     observable: no detona, luz blanca, ~2500 °C, hierro fundido.
+   - SQUIDs: efecto Josephson y cuantización del flujo; operan a 4.2 K
+     (He líquido) o 77 K (N₂ líquido con alta Tc); miden campos
+     magnéticos cerebrales ~10⁻¹⁵ T (MEG).
+   - Nitrógeno líquido: punto de ebullición 77 K (−196 °C).
+   - Bradicardia: 40 lpm; en hipotermia/criogenia puede ser fisiológica;
+     aquí se presenta como crítico por el robo de energía del escáner.
+   - Petróleo: energía solar fósil almacenada por fotosíntesis antigua;
+     la frase de Miguel es científica.
+   - Entrelazamiento cuántico en neuronas: hipótesis especulativa
+     (Orch-OR), no establecida experimentalmente; en la ficción es la
+     base de la transferencia.
+   - Erizos checos: obstáculos antitanque de vigas de acero en cruz,
+     usados en la Segunda Guerra Mundial.
+   - 2G: gravedad doble; el nuevo cuerpo está adaptado.
+
+   PALETA GLOBAL
+   - Miguel: azul noche; piel pálida; casco de nitrógeno con vapor blanco.
+   - Suri: overol gris-verde, dosímetro azul.
+   - Zarek: bata gris, termita naranja-roja.
+   - Kael: armadura gris, barro marrón.
+   - Senador: togas oscuras, megáfono, soldados gris oscuro.
+   - Termita: blanco cegador → naranja; tanques ardiendo.
+   - Tanque del clon: verde-azul, piel morena, ojos azul eléctrico.
+
+   REGLAS DE DIRECCIÓN
+   - Alternar primerísimos planos de objetos (SQUIDs, casco, termita,
+     ecógrafo, erizos, tanque), primeros planos de rostro, planos
+     medios, detalles y contrapicados; gran plano general solo para
+     escala (Torre, campo de batalla, tanque).
+   - Diálogos largos divididos en dos o tres planos, nunca recortados.
+   - No cambiar el sentido: Miguel rechaza la bomba; la energía es
+     para el láser y el escáner; Suri es niña y su relación con Miguel
+     es mentor–protegida; Kael trae la amenaza externa; el cuerpo
+     original de Miguel muere y la identidad se transfiere al clon;
+     el nuevo cuerpo es MASCULINO y lleva el genoma de LIAN; el suspenso
+     final es si realmente es Miguel o una simulación perfecta.
+   ============================================================ */
+</script>
+</body>
+</html>
