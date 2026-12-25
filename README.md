@@ -103,7 +103,8 @@ herramientas/       Scripts auxiliares (voces)
 | 77 | El Globo de Hidrogeno y el Ojo Infrarrojo | ✅ | ⏳ | pendiente |
 | 78 | El Ojo del Fantasma y el Globo Negro | ✅ | ⏳ | pendiente |
 | 79 | La Captura de Zarek | ✅ | ⏳ | pendiente |
-| 80 a 200 | Por escribir | | | |
+| 80 | El Ojo de Sauron y la Escritura de la Vida | ✅ | ⏳ | pendiente |
+| 81 a 200 | Por escribir | | | |
 
 ✅ listo · ⏳ pendiente.
 
