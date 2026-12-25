@@ -650,3 +650,14 @@ Mes 0 = caída de Miguel en el valle del Serpens (Cap. 55). Plazo dado por Balta
 - Nunca todo plano y desde lejos: alternar primerísimo plano de manos/ objetos, primer plano de rostro, plano por encima del hombro, detalle, contrapicado, reacciones.
 - Gran plano general SOLO para revelar escala (nave, Dyson, Big Bang, cordillera, cima con océano de selva, noche en la cueva).
 - Diálogos largos: divididos en dos planos, NUNCA recortados.
+
+## Decisiones de canon (tras el Cap. 98)
+
+- **Nombre:** desde ahora Miguel se llama **Milian** (mezcla de Miguel y Lían). «El Pálido» queda como apodo del pasado.
+- **Punto de vista:** la historia viaja donde está Milian. Lo que él no sabe (Shimaitín, el clon anterior) no se narra.
+- **Cerebro:** una parte no se copió y se perdió para siempre. Nadie puede saber cuál, solo que falta.
+- **Plazo de los Auditores:** vence sin que Milian haya logrado sus objetivos.
+- **Reino de Hierro:** separación diplomática de Milian, dependencia económica de él.
+- **Lían (futuro):** más idealista y filósofo, como lo fue Miguel, pero no cree que la ciencia sea buena para todos; su mirada es espiritual.
+- **El Ábaco:** con programas bien construidos las máquinas parecen pensar por sí mismas (explica los once números sin programar).
+- **Suri:** muy inteligente, pero sus dotes se inclinan a la política y la dirección más que a la ciencia; aún es demasiado joven para desarrollarlas.
