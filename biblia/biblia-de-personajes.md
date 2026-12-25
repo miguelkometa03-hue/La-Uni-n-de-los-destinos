@@ -92,7 +92,8 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 - REGLA: no habla, no mira, no reacciona; nunca dibujarlo despierto, desnudo ni sexualizado: siempre sumergido, en silueta y a contraluz.
 - REGLA FIJA: el cuerpo NO es femenino y NO lleva el genoma de Suri. Cuando Miguel despierte en él sigue siendo Miguel, varón, y la historia NUNCA usa su cuerpo como objeto de deseo ni para el humor de vestuario.
 - Suri lo llama «mi hermano» y «un golem»; ha amenazado con romper el tanque si al abrir los ojos no hay nadie dentro.
-- CONFLICTO ABIERTO: Lian se negó a dar su sangre en el Cap. 76. Usar su genoma para fabricar el cuerpo está sin resolver con él.
+- EL CONSENTIMIENTO DE LIAN (canon fijo): Miguel tomó el genoma de Lian con la aprobación general de su equipo, del gobierno de Korus y de la familia del niño. LIAN NUNCA DIO SU APROBACIÓN FORMAL. Por ser menor de edad, su opinión no se tuvo en cuenta en ese momento, y nadie se la pidió. Ya se había negado a dar su sangre en el Cap. 76.
+- Esto queda como DEUDA ABIERTA de la serie: no se resuelve ni se justifica en el momento de la transferencia, y debe volver más adelante como conflicto.
 
 ## Fuera del canon
 - Los capítulos del hilo «Mila» (el cuerpo femenino de Miguel, el humor de vestuario y las reacciones de los hombres) quedan ELIMINADOS del canon y no se adaptan.
