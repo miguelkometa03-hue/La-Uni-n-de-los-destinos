@@ -348,7 +348,7 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 
 ## Cap. Liv — Continuidad
 
-- Shimaitín rompe el frasco; Ley de la Inmunidad al Genio de Baltalaw; Miguel enviado al planeta Yunque (Kepler-186f) en un cuerpo kepleriano, 4 años de plazo.
+- Shimaitín rompe el frasco; Ley de la Inmunidad al Genio de Baltalaw; Miguel enviado al planeta Kepler-452b en un cuerpo kepleriano, 4 años de plazo.
 
 ## Cap. Lv — Continuidad
 

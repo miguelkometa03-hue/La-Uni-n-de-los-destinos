@@ -77,7 +77,7 @@ herramientas/       Scripts auxiliares (voces)
 | 51 | El Lanzamiento Frio y la Orbita | ✅ | ⏳ | pendiente |
 | 52 | La Antena sobre la Colina | ✅ | ⏳ | pendiente |
 | 53 | La Prometeo y el Regreso al Cuerpo | ✅ | ⏳ | pendiente |
-| 54 | La Leccion del Frasco Roto y el Planeta Yunque | ✅ | ⏳ | pendiente |
+| 54 | La Leccion del Frasco Roto y Kepler-452b | ✅ | ⏳ | pendiente |
 | 55 | El Hombre de Plomo y las Piedras que Arden | ✅ | ⏳ | pendiente |
 | 56 | La Polvora, el Acero Inoxidable y el Tratado de Korus | ✅ | ⏳ | pendiente |
 | 57 | El Microscopio, el Jabon y la Pila de Volta | ✅ | ⏳ | pendiente |
