@@ -86,7 +86,7 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 - REGLA: Suri es la niña intelectual; sangre inmune, genoma y células madre son de LIAN.
 
 ## El cuerpo nuevo (clon de Miguel)
-- Cuerpo femenino adulto (unos 18 años) con la genética y las células madre de SURI. Nunca ha tenido un pensamiento: la corteza se bloqueó mientras se formaba («Tábula Rasa», EEG en línea plana). Tiene tronco encefálico: respira, late, regula su temperatura.
+- Cuerpo femenino adulto (unos 18 años) con la genética y las células madre de SURI; mitad cultivado con hormonas de Drakma en el tanque, mitad impreso en 3D e implantado. Nunca ha tenido un pensamiento: la corteza se bloqueó mientras se formaba («Tábula Rasa», EEG en línea plana). Tiene tronco encefálico: respira, late, regula su temperatura.
 - Sin ombligo; cicatriz en el esternón. Esqueleto de hidroxiapatita con titanio; músculos con miostatina editada; corazón con válvulas de polímero-zirconio.
 - REGLA: no habla, no mira, no reacciona; nunca dibujarla despierta, desnuda ni sexualizada: siempre sumergida, en silueta y a contraluz.
 - Suri lo llama «mi hermana» y «un golem»; ha amenazado con romper el tanque si al abrir los ojos no hay nadie dentro.
@@ -514,7 +514,7 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 
 ## Cap. Lxxxix — Continuidad
 
-- Mes 38, sala estéril del nivel 1: los órganos impresos se necrosan por hipoxia. Suri da la clave: el oxígeno solo difunde 200 micras desde un capilar, así que hay que imprimir primero los vasos. Miguel abandona la clonación acelerada y pasa a la bioimpresión capa por capa con TINTA DE SACRIFICIO (hilos de azúcar que luego se lavan). Esqueleto de hidroxiapatita con varillas de titanio por los 2 G; músculos con miostatina editada por CRISPR-Cas9 y triple hélice nativa; corazón híbrido con válvulas de polímero-zirconio que late a la primera descarga; cerebro impreso con bloqueadores NMDA y tetrodotoxina: EEG en línea plana. Cuatro meses de impresión. Suri: «Está viva, pero no hay nadie en casa. Es un golem».
+- Mes 39, días antes del asedio, sala estéril del nivel 1: los órganos impresos se necrosan por hipoxia. Suri da la clave: el oxígeno solo difunde 200 micras desde un capilar, así que hay que imprimir primero los vasos. Miguel abandona la clonación acelerada y pasa a la bioimpresión capa por capa con TINTA DE SACRIFICIO (hilos de azúcar que luego se lavan). Esqueleto de hidroxiapatita con varillas de titanio por los 2 G; músculos con miostatina editada por CRISPR-Cas9 y triple hélice nativa; corazón híbrido con válvulas de polímero-zirconio que late a la primera descarga; cerebro impreso con bloqueadores NMDA y tetrodotoxina: EEG en línea plana. Cuatro meses de impresión. Suri: «Está viva, pero no hay nadie en casa. Es un golem».
 
 ## Línea de tiempo (planeta Kepler-452b)
 
@@ -557,13 +557,13 @@ Mes 0 = caída de Miguel en el valle del Serpens (Cap. 55). Plazo dado por Balta
 | 86 | 36 | ENCENDIDO DEL REACTOR (único en la serie), espejo de molibdeno, flota a 10 km |
 | 87 | 36 (día del asedio) | El láser invisible hunde dos acorazados; SCRAM y envenenamiento por xenón; culpa de Miguel |
 | 88 | 38 | Arritmia de Miguel; el clon del tanque; YBCO, levitación y «El Cartógrafo» (200 SQUID) |
-| 89 | 38 | Bioimpresión del cuerpo: tinta de sacrificio, esqueleto, corazón y cerebro sin sinapsis |
+| 89 | 39 (días antes del asedio) | Bioimpresión: los órganos del tanque se necrosan; se imprimen e implantan, con hormonas para madurarlos |
 
 **Edades:** Miguel 14 al inicio de la serie. Suri 8 en el Mes 28, 9 en el Mes 33. Lian 8 en el Mes 28, 9 en el Mes 31.
 
 **Resuelto el 25-12-2026:** meses de los Caps. 55, 57, 59 y 75; orden 80 → 81 (prototipo, luego tubo definitivo) → 82 (imagen nítida); gravedad 2 G también en el Cap. 54; plazo de 48 meses (en el Mes 32 quedan 16); Tulo asciende de Voz del Senado a Cónsul Mercader en el Mes 20.
 
-**Decidido por el autor el 25-12-2026:** el reactor se enciende SOLO en el Cap. 86; el cojinete de aire no se usa en el Cap. 85 porque el único compresor capaz mueve la centrífuga de sangre del hospital; la leche para Grunk es un error de Miguel que Zarek corrige.
+**Decidido por el autor el 25-12-2026:** el reactor se enciende SOLO en el Cap. 86; los Caps. 88 y 89 se ordenan así: en el 88 (Mes 38) el cuerpo ya ha crecido en el tanque y en el 89 (Mes 39) se le imprimen e implantan los órganos; el cuerpo es MITAD CULTIVADO (células y hormonas de Drakma) Y MITAD IMPRESO. El cojinete de aire no se usa en el Cap. 85 porque el único compresor capaz mueve la centrífuga de sangre del hospital; la leche para Grunk es un error de Miguel que Zarek corrige.
 
 ### Antes de Kepler (Caps. 1-53, sin meses fijados en el texto)
 

@@ -1,10 +1,10 @@
 # Capítulo 89: El Telar de Carne
 
-Descripción de escenas, plano por plano. 102 planos · duración estimada 8 min 42 s (la real depende de las voces).
+Descripción de escenas, plano por plano. 102 planos · duración estimada 8 min 55 s (la real depende de las voces).
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
-| 01 | NARRADOR | `titulo_tejidos` | GRAN PLANO GENERAL — sala estéril blanca con biorreactores, 18 mm | 9 | Mes 38 en la Torre Soberana. Lugar: Laboratorio de Ingeniería de Tejidos, sala estéril del nivel 1. Estado del proyecto: fallo sistémico por necrosis. |
+| 01 | NARRADOR | `titulo_tejidos` | GRAN PLANO GENERAL — sala estéril blanca con biorreactores, 18 mm | 10 | Mes 39 en la Torre Soberana, días antes del asedio. Lugar: Laboratorio de Ingeniería de Tejidos, sala estéril del nivel 1. Estado del proyecto: fallo sistémico por necrosis. |
 | 02 | NARRADOR | `olor` | PLANO DETALLE — vapor saliendo de un biorreactor abierto, 100 mm | 4 | El olor era inconfundible. Olía a carnicería rancia. |
 | 03 | NARRADOR | `biorreactor4` | PLANO DETALLE — el hígado con el centro gris, 100 mm | 10 | Miguel abrió el biorreactor número 4. Dentro, lo que debería haber sido un hígado funcional a escala era una masa grisácea y podrida en el centro. |
 | 04 | MIGUEL | `hipoxia` | PLANO MEDIO CORTO — Miguel tirando el órgano, 50 mm | 6 | Muerte por hipoxia —dijo Miguel, tirando el órgano a la basura de residuos biológicos—. |
@@ -17,8 +17,8 @@ Descripción de escenas, plano por plano. 102 planos · duración estimada 8 min
 | 11 | SURI | `kilometros` | PRIMER PLANO — Suri levantando la vista del microscopio, 85 mm | 7 | Si quieres imprimir un cuerpo entero, Miguel, tienes que imprimir primero los vasos sanguíneos. Kilómetros de ellos. |
 | 12 | NARRADOR | `titulo_tinta` | PLANO DETALLE — título sobre la pizarra, 85 mm | 3 | La Tinta de Sacrificio |
 | 13 | NARRADOR | `borro` | PLANO MEDIO — Miguel borrando la pizarra, 35 mm | 5 | Miguel fue a la pizarra. Borró los esquemas de clonación acelerada. |
-| 14 | MIGUEL | `paradigma` | PRIMER PLANO — Miguel ante la pizarra, 85 mm | 6 | Cambio de paradigma. No vamos a hacer crecer un feto. Tardaría dieciocho años. |
-| 15 | MIGUEL | `imprimir` | PLANO MEDIO CORTO — Miguel dibujando capas, 50 mm | 4 | Vamos a imprimir un cuerpo adulto. Capa por capa. |
+| 14 | MIGUEL | `paradigma` | PRIMER PLANO — Miguel ante la pizarra, 85 mm | 10 | Cambio de paradigma. No basta con dejar que el cuerpo del tanque crezca solo: así tardaría dieciocho años, y sus órganos se nos mueren por dentro. |
+| 15 | MIGUEL | `imprimir` | PLANO MEDIO CORTO — Miguel dibujando capas, 50 mm | 8 | Vamos a imprimirlos capa por capa, con sus propias células, y que las hormonas de Drakma maduren lo impreso dentro del tanque. |
 | 16 | MIGUEL | `colapsan` | PLANO DETALLE — un tubo impreso colapsándose, 85 mm | 7 | Pero la impresora no puede imprimir tubos huecos tan finos, los capilares, sin que se colapsen. |
 | 17 | NARRADOR | `dibujo_red` | PLANO DETALLE — red vascular dibujada con tiza, 100 mm | 3 | Miguel dibujó una red. |
 | 18 | MIGUEL | `tinta_sacrificio` | PRIMER PLANO — Miguel, 85 mm | 3 | Usaremos tinta de sacrificio. |
@@ -28,7 +28,7 @@ Descripción de escenas, plano por plano. 102 planos · duración estimada 8 min
 | 22 | MIGUEL | `colageno` | PLANO DETALLE — gel de colágeno cubriendo los hilos, 85 mm | 4 | Luego verteremos las células y el colágeno alrededor. |
 | 23 | MIGUEL | `tuneles` | PLANO DETALLE — túneles huecos tras disolver el azúcar, 85 mm | 8 | Cuando el tejido se endurezca, lavamos con agua. El azúcar se disuelve y nos quedan túneles huecos perfectos dentro de la carne. |
 | 24 | NARRADOR | `titulo_chasis` | PLANO DETALLE — título sobre la mesa de operaciones, 85 mm | 3 | La Construcción del Chasis |
-| 25 | NARRADOR | `esqueleto_primero` | PLANO MEDIO — mesa de operaciones vacía, 35 mm | 3 | Empezaron por el esqueleto. |
+| 25 | NARRADOR | `esqueleto_primero` | PLANO MEDIO — mesa de operaciones junto al tanque, 35 mm | 3 | Empezaron por el chasis. |
 | 26 | NARRADOR | `hueso_tarda` | PLANO DETALLE — muestras de material óseo, 100 mm | 5 | Imprimir hueso real tarda demasiado. Miguel optó por materiales compuestos. |
 | 27 | MIGUEL | `hidroxiapatita` | PLANO DETALLE — polvo blanco de hidroxiapatita, 100 mm, fórmula visible: Ca₅(PO₄)₃(OH) | 5 | Usaremos hidroxiapatita, el mineral natural del hueso, mezclada con resina epoxi biocompatible. |
 | 28 | MIGUEL | `titanio` | PLANO DETALLE — varillas de titanio junto a un fémur, 85 mm, fórmula visible: Ti | 8 | Y reforzaremos los huesos largos, fémur y tibia, con varillas de titanio extraído y purificado por Grunk en la fundición. |
@@ -36,7 +36,7 @@ Descripción de escenas, plano por plano. 102 planos · duración estimada 8 min
 | 30 | NARRADOR | `impresora_zumba` | PLANO MEDIO — brazos mecánicos de la impresora, 35 mm | 6 | La impresora robótica, brazos mecánicos controlados por tarjetas perforadas, zumbaba día y noche. |
 | 31 | NARRADOR | `zzzt` | PRIMERÍSIMO PLANO — la boquilla depositando polvo, 100 mm | 3 | Zzzzt... Zzzzt... |
 | 32 | NARRADOR | `capas` | PLANO DETALLE — capas de polvo blanco, 85 mm | 4 | Depositaba capas de polvo blanco y un aglutinante. |
-| 33 | NARRADOR | `una_semana` | GRAN PLANO GENERAL — el esqueleto completo sobre la mesa, 18 mm | 7 | En una semana, tenían un esqueleto blanco, brillante y perfecto, tendido sobre la mesa de operaciones. |
+| 33 | NARRADOR | `una_semana` | GRAN PLANO GENERAL — el esqueleto completo sobre la mesa, 18 mm | 9 | En una semana tenían los huesos nuevos, blancos y brillantes, tendidos sobre la mesa de operaciones, listos para sustituir a los del tanque. |
 | 34 | NARRADOR | `gorila` | PLANO DETALLE — corte de un fémur con varilla de titanio, 85 mm | 8 | Era el esqueleto de una mujer, basado en el ADN de Suri, pero con la densidad de un gorila. |
 | 35 | NARRADOR | `titulo_telar` | PLANO DETALLE — título sobre la impresora, 85 mm | 3 | El Telar de Músculos |
 | 36 | NARRADOR | `magia_kepler` | PLANO DETALLE — hélice de ADN de tres hebras, 85 mm | 3 | Aquí venía la magia de Kepler-452b. |
@@ -95,7 +95,7 @@ Descripción de escenas, plano por plano. 102 planos · duración estimada 8 min
 | 89 | SURI | `esta_viva` | PRIMER PLANO — rostro de Suri contra el cristal, 85 mm | 4 | Está viva —dijo—. Pero no hay nadie en casa. |
 | 90 | SURI | `golem` | PRIMER PLANO — Suri, 85 mm | 3 | Da miedo, Miguel. Es un golem. |
 | 91 | NARRADOR | `miro_creacion` | PLANO MEDIO — Miguel ante el tanque, 35 mm | 3 | Miguel miró su creación. |
-| 92 | NARRADOR | `cuatro_meses` | PLANO DETALLE — registro de cuatro meses de turnos, 100 mm | 4 | Había tardado cuatro meses de impresión continua. |
+| 92 | NARRADOR | `cuatro_meses` | PLANO DETALLE — registro de cuatro meses de turnos, 100 mm | 6 | Entre el cultivo en el tanque y la impresión continua, habían pasado cuatro meses. |
 | 93 | NARRADOR | `usado` | PLANO DETALLE — las cuatro disciplinas en la pizarra, 85 mm | 6 | Había usado química avanzada, genética CRISPR, ingeniería de tejidos y física de fluidos. |
 | 94 | NARRADOR | `no_magia` | PRIMER PLANO — Miguel, 85 mm | 3 | No era magia. Era fabricación avanzada. |
 | 95 | MIGUEL | `bote` | PRIMER PLANO — Miguel junto a Suri, 85 mm | 4 | No es un golem, Suri. Es mi bote salvavidas. |
@@ -104,5 +104,5 @@ Descripción de escenas, plano por plano. 102 planos · duración estimada 8 min
 | 98 | NARRADOR | `inv_materiales` | PLANO DETALLE — ficha de materiales, 85 mm | 5 | Materiales: hidroxiapatita para el hueso, colágeno reforzado, células madre iPSC. |
 | 99 | NARRADOR | `inv_genetica` | PLANO DETALLE — ficha de genética, 85 mm | 7 | Genética: edición de la miostatina para la fuerza y ADN de triple hélice para la estabilidad. |
 | 100 | NARRADOR | `inv_neuro` | PLANO DETALLE — ficha de neurociencia, 85 mm | 6 | Neurociencia: inhibición química del desarrollo sináptico para evitar que se forme una conciencia previa. |
-| 101 | NARRADOR | `cierre` | GRAN PLANO GENERAL — el tanque iluminado en la sala a oscuras, 18 mm | 8 | Ahora había un cuerpo construido con dolor y ciencia, no cultivado por arte de magia. El escenario estaba listo para la transferencia. |
+| 101 | NARRADOR | `cierre` | GRAN PLANO GENERAL — el tanque iluminado en la sala a oscuras, 18 mm | 8 | Ahora había un cuerpo construido con dolor y ciencia, mitad cultivado y mitad impreso. El escenario estaba listo para la transferencia. |
 | 102 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |
