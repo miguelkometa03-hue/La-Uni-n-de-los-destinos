@@ -67,7 +67,8 @@ herramientas/       Scripts auxiliares (voces)
 | 41 | El Radar y la Muerte del Krakem | ✅ | ⏳ | pendiente |
 | 42 | La Alquimia del Concreto y el Domo del Abismo | ✅ | ⏳ | pendiente |
 | 43 | La Criogenia y el Terror del Fluor | ✅ | ⏳ | pendiente |
-| 44 a 200 | Por escribir | | | |
+| 44 | La Batisfera y el Ascensor del Abismo | ✅ | ⏳ | pendiente |
+| 45 a 200 | Por escribir | | | |
 
 ✅ listo · ⏳ pendiente.
 

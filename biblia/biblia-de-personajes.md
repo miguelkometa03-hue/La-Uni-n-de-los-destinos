@@ -305,6 +305,10 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 
 - Aire líquido por ciclo de Linde (oxígeno líquido y argón); titanio fundido en caja de guantes con argón; criolita sintética con ácido fluorhídrico (Sumi). Se descarta la fisión nuclear por los rayos gamma; el cohete usará RP-1 y oxígeno líquido. El Senado sospecha del módulo con forma de bala.
 
+## Cap. Xliv — Continuidad
+
+- Transporte a la Atlántida: batisfera «la Perla» (acero fundido, ventanas de cuarzo, guiada por cables) y plataforma «la Mula», con cabrestante a vapor en el Calipso. Primer descenso con Miguel, Shimaitín y Koro; acople en el Módulo B. Flujo horario de bauxita, ilmenita y rutilo; el cable es el punto débil.
+
 ## Reglas De Dirección
 
 - Nunca todo plano y desde lejos: alternar primerísimo plano de manos/ objetos, primer plano de rostro, plano por encima del hombro, detalle, contrapicado, reacciones.
