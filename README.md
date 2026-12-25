@@ -54,7 +54,9 @@ herramientas/       Scripts auxiliares (voces)
 | 28 | La Sinfonia de las Valvulas y el Rugido del Alcohol | ✅ | ⏳ | pendiente |
 | 29 | El Silencio de la Huelga y la Voz del Cielo | ✅ | ⏳ | pendiente |
 | 30 | La Carta Magna de la Selva y las Olimpiadas de Acero | ✅ | ⏳ | pendiente |
-| 31 a 200 | Por escribir | | | |
+| 31 | El Plastico Eterno y los Atletas del Barro | ✅ | ⏳ | pendiente |
+| 32 | El Parlamento del Miedo y el Leviatan de Hierro | ✅ | ⏳ | pendiente |
+| 33 a 200 | Por escribir | | | |
 
 ✅ listo · ⏳ pendiente.
 

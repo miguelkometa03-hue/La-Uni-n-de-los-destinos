@@ -249,6 +249,17 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 - Juegos Olímpicos de Drako cada siete días (día de descanso, medallas de oro, banquete); en secreto, selección física de pilotos y astronautas. Senado de diez; el Alfa sigue como líder de guerra.
 - Miguel: Les di una jaula de oro. Sumi: Un buen líder cuida a su gente, incluso si les miente.
 
+## Cap. Xxxi — Continuidad
+
+- Primeras Olimpiadas Draken en un campo de maíz aplanado. Flashback: PVC (cloro más etileno; tubería gris ligera y lisa).
+- Ganadores: Rayo (100 m), el Alfa (lanzamiento: la roca casi alcanza a Shimaitín), Dientes-Chuecos (garrocha, candidato a Fuerza G) y un Cocinero gigante (lucha en barro, vencido por Miguel con judo).
+- Tripulación en ciernes: Piloto, Artillero, Ingeniero de EVA, Soporte Vital. Solo Shimaitín y Sumi entienden la indirecta de ir al espacio.
+
+## Cap. Xxxii — Continuidad
+
+- El Senado aprueba construir el Calipso (Proyecto de Honor; el Alfa vota sí por el tablón azul). Soldadura de arco, bidón como burbuja de acero, hélice de bronce, caja reductora.
+- Calipso: 25 m x 8 m, acero de 20 mm, 80 t, naranja de minio; botadura con rodillos, Hércules y cien Draken. Gorko en silla de ruedas. Miguel: mañana buscamos a los dueños de la madera azul.
+
 ## Reglas De Dirección
 
 - Nunca todo plano y desde lejos: alternar primerísimo plano de manos/ objetos, primer plano de rostro, plano por encima del hombro, detalle, contrapicado, reacciones.
