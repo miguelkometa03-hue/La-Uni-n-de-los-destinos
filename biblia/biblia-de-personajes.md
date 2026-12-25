@@ -177,6 +177,12 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 - Desde el aire Miguel descubre que están en una ISLA grande; el río gira al Este hacia montañas grises y detrás hay mar.
 - Consejo de la Balanza: anciana, Dientes-Chuecos y un artesano; Balanza de Cobre; el Alfa solo caza y defiende. Próximo: expedición a la costa con máscaras de gas.
 
+## Cap. Xix — Continuidad
+
+- Viaje en el camión Hércules hacia la costa; primera expedición lejos de la Presa. Linterna Primitiva (seis celdas de ácido y plomo y reflector de auto). Océano de Drako.
+- Flashback: arco voltaico de carbón, filamento de bambú carbonizado, Trompa de Agua (Bernoulli) para el vacío, Dientes-Chuecos sella la bombilla; primera bombilla de 40 horas. Hoy usan tungsteno y argón.
+- Shimaitín llama a Miguel cachorro y conduce con gafas de aviador.
+
 ## Reglas De Dirección
 
 - Nunca todo plano y desde lejos: alternar primerísimo plano de manos/ objetos, primer plano de rostro, plano por encima del hombro, detalle, contrapicado, reacciones.

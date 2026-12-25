@@ -42,7 +42,8 @@ herramientas/       Scripts auxiliares (voces)
 | 16 | El Puente, la Aspirina y el Gran Sharmu | ✅ | ⏳ | pendiente |
 | 17 | El Juez de la Piedra y el Test de los Oficios | ✅ | ⏳ | pendiente |
 | 18 | El Ala Delta de Bambu | ✅ | ⏳ | pendiente |
-| 19 a 200 | Por escribir | | | |
+| 19 | El Relampago en la Botella | ✅ | ⏳ | pendiente |
+| 20 a 200 | Por escribir | | | |
 
 ✅ listo · ⏳ pendiente.
 
