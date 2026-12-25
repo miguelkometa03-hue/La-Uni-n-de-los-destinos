@@ -541,6 +541,10 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 
 - Mes 39, semana 3: el acarreo encadena ocho bandejas y la máquina suma números de ocho bits (187+43=230). Lina enseña su regla de cálculo para la artillería: las marcas van por logaritmos, así que sumar distancias es multiplicar; Misfar la llama trampa. Carrera pública con apuestas en el patio: Misfar gana veinte sumas por casi un minuto e invita a cerveza agria; Kael apuesta a la máquina y pierde. Al día siguiente, mil multiplicaciones sin descanso: Misfar falla en la 364 tras nueve horas y la máquina termina a las siete sin un error. Miguel: no la construimos porque sea rápida, sino porque no se cansa. Misfar vuelve de madrugada con una vela a mirarla trabajar. Marcador: Misfar 2 - La Máquina 1.
 
+## Cap. Xciii — Continuidad
+
+- Mes 39, semana 4: hace falta memoria que no se borre. Lina propone la línea de retardo de mercurio (el número existe mientras da vueltas por el tubo) y falla al calentarse el taller. Misfar, mirando una cuenta de su ábaco que se queda arriba sin gastar nada, da con la solución: ANILLOS DE FERRITA que conservan la imantación. Suri explica el direccionamiento: media corriente por fila y media por columna, solo cambia el anillo del cruce. Escriben el 42, Miguel manda cortar la luz del taller y a las once el 42 sigue ahí: el primer dato que sobrevive a la oscuridad. Al vaciar el tubo, Misfar manipula el mercurio con las manos desnudas; Doc le riñe recordándole al Rey Varik y deja unos guantes que Misfar no usa jamás (siembra de su muerte en el 97). Marcador: Misfar 2 - La Máquina 2.
+
 ## Línea de tiempo (planeta Kepler-452b)
 
 Mes 0 = caída de Miguel en el valle del Serpens (Cap. 55). Plazo dado por Baltalaw: 4 años (48 meses). Los meses van tal como los fija cada capítulo.

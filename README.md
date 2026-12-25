@@ -116,7 +116,7 @@ herramientas/       Scripts auxiliares (voces)
 | 90 | El Fin del Decimal | ✅ | ⏳ | pendiente |
 | 91 | Las Compuertas | ✅ | ⏳ | pendiente |
 | 92 | El Acarreo y la Regla de Calculo | ✅ | ⏳ | pendiente |
-| 93 | Donde Duerme un Numero | ⏳ | — | arco de computación |
+| 93 | Donde Duerme un Numero | ✅ | ⏳ | pendiente |
 | 94 | La Cinta Infinita | ⏳ | — | arco de computación |
 | 95 | El Programa Almacenado | ⏳ | — | arco de computación |
 | 96 | El Primer Algoritmo | ⏳ | — | arco de computación |
