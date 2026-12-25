@@ -573,6 +573,46 @@ Miguel despierta en el cuerpo nuevo (genoma de Lian). Shimaitin le habla por int
 
 El nombre Milian (Miguel + Lian) se adopta oficialmente; Zarek lo anota. Lian (10 anos) descubre que usaron su genoma sin preguntarle; no esta furioso todavia, exige una respuesta y una disculpa. Deuda abierta sin fecha. Shimaitin lo anota como acreedor.
 
+## Cap. Ci — Continuidad
+
+Los once numeros del Abaco se explican: un descuido del programa, no una decision. Con buenos programas las maquinas parecen pensar. Sin avance de computacion; el siguiente salto sera cuantico. Lian bromea con Miguel.
+
+## Cap. Cii — Continuidad
+
+Suri negocia con el Senado encerrado y firma el decreto uno: Senado disuelto, Consejo de Gremios con voz y sin voto, los senadores devuelven el oro del Reino de Hierro. Su vocacion se inclina a la politica y la direccion.
+
+## Cap. Ciii — Continuidad
+
+El Reino de Hierro rompe relaciones con Korus en publico y compra a escondidas medicinas, motores y calentadores. Suri cobra un tercio mas por aparecer en secreto. Dependencia economica del Reino de Hierro respecto a Milian.
+
+## Cap. Civ — Continuidad
+
+Lian lleva a Miguel al pantano con su abuelo Oma. Lian cree que la ciencia no es buena para todos, su vision es espiritual. Oma lo resume en un cuenco de agua. Sin pelea; Lian discrepa y Miguel lo acepta.
+
+## Cap. Cv — Continuidad
+
+Milian busca lo que perdio con listas de recuerdos y musica; no encuentra ningun hueco. La musica ya no lo emociona igual, sin poder atribuirlo. Nadie puede saber que parte falta, solo que se perdio para siempre. Se resigna a seguir buscando.
+
+## Cap. Cvi — Continuidad
+
+Mes 50 de 60: la cura va a la mitad, la energia sin humo va bien, la IA util no avanza. Shimaitin avisa que falta una forma distinta de calcular, sin explicar cual. El equipo sigue trabajando.
+
+## Cap. Cvii — Continuidad
+
+Mes 57: reunion de herencias por si todo falla. Kael reparte catalejo y espada, Zarek esconde cuadernos, plan de evacuacion para treinta personas, y nadie deja a Miguel quedarse solo. Humor negro suave.
+
+## Cap. Cviii — Continuidad
+
+Mes 60, ultimo dia del plazo. Cura al 90 por ciento, energia al 100, IA util a 0. Vence a medianoche sin que pase nada visible. Shimaitin se calla porque tiene que hacer algo antes de contestar.
+
+## Cap. Cix — Continuidad
+
+Shimaitin borra la huella termica de Kepler y concede 45 anos mas hasta completar 50, porque la ciencia crece de forma exponencial y el plazo de 5 anos era corto. Quedan 540 meses. Miguel solo percibe el silencio y su voz por intercomunicador.
+
+## Cap. Cx — Continuidad
+
+Cierre del arco: nuevo ritmo con 45 anos por delante, saltos de 1, 3 y 10 anos. Shimaitin muestra a Milian por encima la forma distinta de calcular (cristal con mota de luz) sin nombre ni construccion. La computacion cuantica se anuncia para el siguiente bloque.
+
 ## Línea de tiempo (planeta Kepler-452b)
 
 Mes 0 = caída de Miguel en el valle del Serpens (Cap. 55). Plazo dado por Baltalaw: 4 años (48 meses). Los meses van tal como los fija cada capítulo.

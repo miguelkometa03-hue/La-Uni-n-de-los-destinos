@@ -24,3 +24,7 @@ Reglas: narración desde Milian. Shimaitín habla por intercomunicador cerebral 
 - **108 El último día del plazo:** sin éxito; Milian se prepara a lo peor.
 - **109 La huella desaparece:** Shimaitín borra el calor de Kepler y concede 45 años. Milian solo nota el silencio.
 - **110 Cuarenta y cinco años:** nuevo ritmo, saltos de tiempo cortos. Cierre del arco.
+
+## Actualización (tras el Cap. 110)
+- La computación/IA permanece detenida hasta el arco de computación cuántica. El Cap. 101 explica los once números como un descuido, sin avance informático.
+- Caps. 99–110 construidos. El Cap. 110 cierra el arco y anuncia la computación cuántica (cristal con mota de luz) sin nombrarla.

@@ -124,7 +124,17 @@ herramientas/       Scripts auxiliares (voces)
 | 98 | El Oraculo de los SQUID y el Muro de Fuego | ✅ | ⏳ | pendiente |
 | 99 | Despertar sin un Pedazo | ✅ | ⏳ | pendiente |
 | 100 | Milian | ✅ | ⏳ | pendiente |
-| 101 a 200 | Por escribir | | | |
+| 101 | El Programa que Parece Pensar | ✅ | ⏳ | pendiente |
+| 102 | La Pequeña Gobernadora | ✅ | ⏳ | pendiente |
+| 103 | Hierro con Mostrador | ✅ | ⏳ | pendiente |
+| 104 | Lían y la Pregunta | ✅ | ⏳ | pendiente |
+| 105 | Lo que se Perdió | ✅ | ⏳ | pendiente |
+| 106 | Medio Camino | ✅ | ⏳ | pendiente |
+| 107 | Ensayo de Despedida | ✅ | ⏳ | pendiente |
+| 108 | El Último Día del Plazo | ✅ | ⏳ | pendiente |
+| 109 | La Huella Desaparece | ✅ | ⏳ | pendiente |
+| 110 | Cuarenta y Cinco Años | ✅ | ⏳ | pendiente |
+| 111 a 200 | Por escribir | | | |
 
 ✅ listo · ⏳ pendiente.
 
