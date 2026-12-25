@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>La Unión de los destinos — Cap. CXCIII: Quién Sube a la Cápsula</title>
+<title>La Unión de los destinos — Cap. CXCIII: La Ecuación de la Soledad y el Retorno de la Masa Crítica</title>
 <style>
   *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
   html,body{margin:0;padding:0;background:#070a0d;color:#e8eef4;
@@ -94,7 +94,7 @@
 
   <header>
     <h1>La Unión de los destinos</h1>
-    <div class="sub">CAP. CXCIII · QUIÉN SUBE A LA CÁPSULA · ANIMATIC</div>
+    <div class="sub">CAP. CXCIII · LA ECUACIÓN DE LA SOLEDAD Y EL RETORNO DE LA MASA CRÍTICA · ANIMATIC</div>
   </header>
 
   <div class="stage" id="stage">
@@ -146,7 +146,7 @@
 
   <section class="biblia">
     <h2>Biblia de personajes</h2>
-    <div class="card shim"><h3>REGLAS DEL SALTO</h3><p>Una hora. Se observa; no se toca nada que no se fuera a tocar de todos modos. Se firma el consentimiento. Y la quinta, de los Auditores: nadie sale de su tiempo.</p></div>
+    <div class="card shim"><h3>FUENTE ORIGINAL</h3><p>Ubicación: Zipaquirá, Cundinamarca (2014) / Estación Esculapio (Futuro). Estado: Aborto de Extracción de la Variable Lisset. Causa: Insuficiencia Energética para Doble Transporte.</p></div>
   </section>
 
 </div>
@@ -154,42 +154,152 @@
 <script>
 /* ============================================================
    LA UNIÓN DE LOS DESTINOS — CAP. CXCIII
-   "Quién Sube a la Cápsula"
+   "La Ecuación de la Soledad y el Retorno de la Masa Crítica"
    ARREGLO EDITABLE DE PLANOS:
    [quién habla, viñeta, diálogo exacto, tipo de plano/cámara, duración s]
    ============================================================ */
 const planes = [
-["NARRADOR","titulo",`Penumbra, mes 24. La noche antes del salto, en la sala 104, Jorge pidió algo que Miguel ya sabía que le iba a pedir.`,"PLANO MEDIO — titulo, 35 mm",9],
-["JORGE","cara_tulo",`Tío, tengo diecisiete años en un mes. Déjame ir en tu lugar.`,"PRIMER PLANO — Tulo, 85 mm",5],
-["MIGUEL","cara_miguel",`No.`,"PRIMER PLANO — Miguel, 85 mm",3],
-["JORGE","cara_tulo",`¿Por qué no?`,"PRIMER PLANO — Tulo, 85 mm",3],
-["MIGUEL","cara_miguel",`Porque yo quiero ir, y no voy a mandar a un muchacho a pagar una cuenta mía.`,"PRIMER PLANO — Miguel, 85 mm",7],
-["JORGE","cara_tulo",`Tú tampoco tienes catorce años.`,"PRIMER PLANO — Tulo, 85 mm",3],
-["MIGUEL","cara_miguel",`Voy a tenerlos una hora.`,"PRIMER PLANO — Miguel, 85 mm",3],
-["NARRADOR","arturo",`Arturo escuchaba desde la puerta. Se sentó junto al hijo y le puso la mano en el hombro, áspera y tibia.`,"PLANO MEDIO — arturo, 35 mm",8],
-["ARTURO","cara_capataz",`Eso es lo que yo te quise enseñar sin saber cómo decirlo: que hay cosas que se hacen uno mismo.`,"PRIMER PLANO — Capataz, 85 mm",8],
-["NARRADOR","jorge",`Jorge bajó la cabeza. Emilio le tocó el brazo. No era una derrota. Era la primera vez que Jorge entendía que decir no también es una forma de cuidar.`,"PLANO MEDIO — jorge, 35 mm",11],
-["JORGE","cara_tulo",`Entonces voy contigo hasta la puerta. Y te espero ahí.`,"PRIMER PLANO — Tulo, 85 mm",5],
-["MIGUEL","cara_miguel",`Ahí sí.`,"PRIMER PLANO — Miguel, 85 mm",3],
-["NARRADOR","reglas",`Revisaron las reglas una última vez, en voz alta. Una hora. Se observa. No se toca ninguna cosa que no se vaya a tocar de todos modos. Y la quinta: nadie sale de su tiempo. Ni Lisset, ni el niño, ni nadie.`,"PLANO MEDIO — reglas, 35 mm",15],
-["LYRA","cara_suri",`Esa última la agregaron los Auditores.`,"PRIMER PLANO — Suri, 85 mm",3],
-["MIGUEL","cara_miguel",`Es la mejor de todas.`,"PRIMER PLANO — Miguel, 85 mm",3],
-["NARRADOR","lisset",`Hubo un silencio incómodo. Lyra lo rompió.`,"PLANO MEDIO — lisset, 35 mm",4],
-["LYRA","cara_suri",`Abuelo, ¿qué le vas a decir a Lisset?`,"PRIMER PLANO — Suri, 85 mm",4],
-["MIGUEL","cara_miguel",`No sé.`,"PRIMER PLANO — Miguel, 85 mm",3],
-["LYRA","cara_suri",`¿No sabes?`,"PRIMER PLANO — Suri, 85 mm",3],
-["MIGUEL","cara_miguel",`Voy a escucharla primero. Siempre hay que escuchar primero.`,"PRIMER PLANO — Miguel, 85 mm",4],
-["JAX","cara_capataz",`Eso me lo enseñó un capataz. Pero tenía más barba.`,"PRIMER PLANO — Capataz, 85 mm",5],
-["NARRADOR","consentimiento",`Miguel firmó el consentimiento con su nombre completo, ante los Auditores, ante la familia y ante la Escuela. Cero lo guardó en su caparazón.`,"PLANO MEDIO — consentimiento, 35 mm",9],
-["NARRADOR","ancla",`Cero y Lyra comprobaron el ancla por última vez. El cristal de Cero registró todo en su cuarta cifra pálida: la posición, la hora y lo que no sabía.`,"PLANO MEDIO — ancla, 35 mm",11],
-["LIAN","cara_lian",`Cero dice: «El margen de error es del tres por ciento. Eso significa que hay tres posibilidades en cien de que yo no pueda traerte».`,"PRIMER PLANO — Lian, 85 mm",9],
-["MIGUEL","cara_miguel",`Anótelo.`,"PRIMER PLANO — Miguel, 85 mm",3],
-["NARRADOR","despedida",`Esperanza se acercó con una cobija de lana. Era la que había tejido en su cama, esa noche, sin saber que era para esto.`,"PLANO MEDIO — despedida, 35 mm",9],
-["ESPERANZA","cara_lina",`Para que no tengas frío.`,"PRIMER PLANO — Lina, 85 mm",3],
-["MIGUEL","cara_miguel",`No hará frío, mamá.`,"PRIMER PLANO — Miguel, 85 mm",3],
-["ESPERANZA","cara_lina",`Para que lo lleves igual.`,"PRIMER PLANO — Lina, 85 mm",3],
-["NARRADOR","cuenta",`Brenn hizo el último cálculo en voz alta. La ventana de salto estaba abierta. El anillo había tomado la energía. Faltaba que el hombre subiera a la cápsula.`,"PLANO MEDIO — cuenta, 35 mm",10],
-["NARRADOR","sube",`Miguel miró a su padre. Le sonrió. Le dijo, con la voz más sencilla que tenía: «Vuelvo para la cena».`,"PLANO MEDIO — sube, 35 mm",8],
+["NARRADOR","c193_0",`Ubicación: Zipaquirá, Cundinamarca (2014) / Estación Esculapio (Futuro). Estado: Aborto de Extracción de la Variable Lisset. Causa: Insuficiencia Energética para Doble Transporte.`,"PLANO MEDIO — c193·0, 35 mm",8],
+["NARRADOR","c193_0",`Miguel caminó por la Calle 5ta sin mirar atrás.`,"PLANO MEDIO — c193·0, 35 mm",4],
+["NARRADOR","c193_0",`Cada paso le pesaba como si la gravedad hubiera aumentado a 5G.`,"PLANO MEDIO — c193·0, 35 mm",5],
+["NARRADOR","c193_0",`Sentía la mirada de Lisset clavada en su nuca. Sentía su confusión y su rabia.`,"PLANO MEDIO — c193·0, 35 mm",6],
+["MIGUEL","cara_miguel",`Cero`,"PRIMER PLANO — Miguel, 85 mm",3],
+["MIGUEL","cara_miguel",`Dime los números. Dímelos otra vez. Convénceme de que no soy un cobarde.`,"PRIMER PLANO — Miguel, 85 mm",6],
+["CERO","cero_ia",`CÁLCULO DE MASA-ENERGÍA: LA RESERVA DE NEUTRONIO ESTÁ AL 51%.`,"PLANO MEDIO — cero·ia, 35 mm",5],
+["CERO","cero_ia",`COSTO DE RETORNO PARA MASA ACTUAL (55 KG): 49%.`,"PLANO MEDIO — cero·ia, 35 mm",4],
+["CERO","cero_ia",`COSTO DE RETORNO PARA MASA CONJUNTA (105 KG): 98%.`,"PLANO MEDIO — cero·ia, 35 mm",4],
+["CERO","cero_ia",`MARGEN DE ERROR: 2%.`,"PLANO MEDIO — cero·ia, 35 mm",3],
+["CERO","cero_ia",`CONCLUSIÓN: SI LA LLEVABAS, LA PROBABILIDAD DE QUE AMBOS SE DESINTEGRARAN EN EL VÓRTICE ERA DEL 94.6%. NO LA ESTÁS ABANDONANDO. LA ESTÁS SALVANDO DE LA ATOMIZACIÓN.`,"PLANO MEDIO — cero·ia, 35 mm",10],
+["NARRADOR","c193_0",`Miguel apretó los dientes hasta que le dolió la mandíbula adolescente.`,"PLANO MEDIO — c193·0, 35 mm",5],
+["CERO","c193_0",`La estoy salvando para que viva una vida mortal y aburrida, mientras yo juego a ser dios en las estrellas.`,"PLANO MEDIO — c193·0, 35 mm",8],
+["CERO","c193_0",`Es la decisión lógica. Pero se siente como una traición.`,"PLANO MEDIO — c193·0, 35 mm",5],
+["NARRADOR","c193_0",`Llegó a la esquina. La lluvia había cesado, dejando ese olor a ladrillo mojado y eucalipto que tanto le dolía.`,"PLANO MEDIO — c193·0, 35 mm",8],
+["NARRADOR","c193_0",`Metió las manos en los bolsillos de la sudadera.`,"PLANO MEDIO — c193·0, 35 mm",4],
+["CERO","c193_0",`Espérame, Lisset`,"PLANO MEDIO — c193·0, 35 mm",3],
+["CERO","c193_0",`No tengo la energía hoy.`,"PLANO MEDIO — c193·0, 35 mm",3],
+["CERO","c193_0",`Pero voy a construir una batería más grande.`,"PLANO MEDIO — c193·0, 35 mm",4],
+["CERO","c193_0",`Voy a envolver una estrella entera si hace falta.`,"PLANO MEDIO — c193·0, 35 mm",4],
+["CERO","c193_0",`Y volveré. No en 100 años. Volveré el día después de hoy.`,"PLANO MEDIO — c193·0, 35 mm",5],
+["NARRADOR","c193_1",`Miguel corrió hacia la montaña. No podía perder tiempo. El "Efecto Mariposa" aumentaba con cada segundo que pasaba respirando el aire de 2014.`,"PLANO MEDIO — El Ascenso al Páramo (La Huida), 35 mm",9],
+["NARRADOR","c193_1",`Llegó a la zona de los frailejones donde la cápsula invisible lo esperaba.`,"PLANO MEDIO — El Ascenso al Páramo (La Huida), 35 mm",6],
+["NARRADOR","c193_1",`Se metió dentro. El interior de Unbihexio estaba helado.`,"PLANO MEDIO — El Ascenso al Páramo (La Huida), 35 mm",4],
+["NARRADOR","c193_1",`Cerró la escotilla. El silencio fue absoluto.`,"PLANO MEDIO — El Ascenso al Páramo (La Huida), 35 mm",4],
+["MIGUEL","cara_miguel",`Iniciando Secuencia de Retorno`,"PRIMER PLANO — Miguel, 85 mm",3],
+["NARRADOR","c193_1",`Conectó su interfaz neuronal al núcleo de la cápsula.`,"PLANO MEDIO — El Ascenso al Páramo (La Huida), 35 mm",4],
+["NARRADOR","c193_1",`Vio la batería de Materia Degenerada (Neutronio). Brillaba con un pulso inestable.`,"PLANO MEDIO — El Ascenso al Páramo (La Huida), 35 mm",5],
+["NARRADOR","c193_1",`La esfera minada de la estrella de neutrones estaba "sudando" radiación. Se estaba desestabilizando.`,"PLANO MEDIO — El Ascenso al Páramo (La Huida), 35 mm",6],
+["MIGUEL","cara_miguel",`¡Arranca ya!`,"PRIMER PLANO — Miguel, 85 mm",3],
+["MIGUEL","cara_miguel",`¡Antes de que la batería colapse aquí y borre Zipaquirá del mapa!`,"PRIMER PLANO — Miguel, 85 mm",5],
+["NARRADOR","c193_2",`El dispositivo se activó.`,"PLANO MEDIO — El Túnel de la Entropía, 35 mm",3],
+["NARRADOR","c193_2",`No hubo luz violeta esta vez. Hubo Negrura.`,"PLANO MEDIO — El Túnel de la Entropía, 35 mm",4],
+["NARRADOR","c193_2",`La cápsula fue arrancada del tejido del espacio-tiempo de 2014.`,"PLANO MEDIO — El Túnel de la Entropía, 35 mm",5],
+["NARRADOR","c193_2",`Miguel sintió cómo su cuerpo adolescente era estirado.`,"PLANO MEDIO — El Túnel de la Entropía, 35 mm",4],
+["NARRADOR","c193_2",`Sintió el Arrastre Cronológico.`,"PLANO MEDIO — El Túnel de la Entropía, 35 mm",3],
+["NARRADOR","c193_2",`Al no tener suficiente energía para un "salto limpio", el viaje fue sucio.`,"PLANO MEDIO — El Túnel de la Entropía, 35 mm",6],
+["NARRADOR","c193_2",`Era como ser arrastrado por un río de grava.`,"PLANO MEDIO — El Túnel de la Entropía, 35 mm",4],
+["NARRADOR","c193_2",`Vio pasar décadas en flashes estroboscópicos fuera de la ventanilla (que en realidad era una pantalla de sensores).`,"PLANO MEDIO — El Túnel de la Entropía, 35 mm",7],
+["NARRADOR","c193_2",`Vio la Tierra cambiar. Vio ciudades crecer y caer. Vio el momento en que la humanidad abandonó el planeta.`,"PLANO MEDIO — El Túnel de la Entropía, 35 mm",8],
+["NARRADOR","c193_2",`Vio la llegada del Sínodo.`,"PLANO MEDIO — El Túnel de la Entropía, 35 mm",3],
+["CERO","c193_2",`¡Alerta!`,"PLANO MEDIO — El Túnel de la Entropía, 35 mm",3],
+["CERO","c193_2",`Turbulencia en el Sector 2100. La Entropía está intentando colapsar la burbuja.`,"PLANO MEDIO — El Túnel de la Entropía, 35 mm",5],
+["MIGUEL","cara_miguel",`Mantén la concentración en el Vector de Destino. Si dudas, nos quedamos atrapados en el vacío.`,"PRIMER PLANO — Miguel, 85 mm",7],
+["NARRADOR","c193_2",`Miguel cerró los ojos y se concentró en una sola imagen: La Estación Esculapio. Su hogar.`,"PLANO MEDIO — El Túnel de la Entropía, 35 mm",7],
+["NARRADOR","c193_2",`Usó su mente cuántica para "anclar" la realidad.`,"PLANO MEDIO — El Túnel de la Entropía, 35 mm",4],
+["NARRADOR","c193_2",`Yo existo en el Futuro. Yo soy Miguel Ángel de 115 años. Este cuerpo es un traje.`,"PLANO MEDIO — El Túnel de la Entropía, 35 mm",7],
+["NARRADOR","c193_3",`En el laboratorio de Penumbra, las alarmas aullaban.`,"PLANO MEDIO — El Aterrizaje Forzoso (Regreso al Presente), 35 mm",4],
+["LYRA","cara_suri",`¡Pico de energía detectado!`,"PRIMER PLANO — Suri, 85 mm",3],
+["LYRA","cara_suri",`¡Viene muy rápido!`,"PRIMER PLANO — Suri, 85 mm",3],
+["MIGUEL","cara_miguel",`¡Está entrando con demasiada inercia!`,"PRIMER PLANO — Miguel, 85 mm",3],
+["NARRADOR","c193_3",`¡BOOOOM!`,"PLANO MEDIO — El Aterrizaje Forzoso (Regreso al Presente), 35 mm",3],
+["NARRADOR","c193_3",`El aire del laboratorio se desplazó violentamente. Cristales de las vitrinas estallaron.`,"PLANO MEDIO — El Aterrizaje Forzoso (Regreso al Presente), 35 mm",5],
+["NARRADOR","c193_3",`La cápsula apareció de la nada en la plataforma, pero no aterrizó suavemente.`,"PLANO MEDIO — El Aterrizaje Forzoso (Regreso al Presente), 35 mm",6],
+["NARRADOR","c193_3",`Cayó desde dos metros de altura, rebotó contra el suelo blindado y se deslizó, soltando chispas y humo de radiación temporal, hasta chocar contra la pared de Space-dark.`,"PLANO MEDIO — El Aterrizaje Forzoso (Regreso al Presente), 35 mm",10],
+["NARRADOR","c193_3",`Arturo y Lyra corrieron hacia la máquina humeante.`,"PLANO MEDIO — El Aterrizaje Forzoso (Regreso al Presente), 35 mm",4],
+["NARRADOR","c193_3",`El metal violeta estaba al rojo vivo en los bordes.`,"PLANO MEDIO — El Aterrizaje Forzoso (Regreso al Presente), 35 mm",5],
+["NARRADOR","c193_3",`Jax (el ciborg) arrancó la puerta con sus brazos hidráulicos.`,"PLANO MEDIO — El Aterrizaje Forzoso (Regreso al Presente), 35 mm",5],
+["NARRADOR","c193_3",`Dentro, Miguel (el adolescente) estaba inconsciente.`,"PLANO MEDIO — El Aterrizaje Forzoso (Regreso al Presente), 35 mm",3],
+["NARRADOR","c193_3",`Sangraba por la nariz. Su piel estaba gris.`,"PLANO MEDIO — El Aterrizaje Forzoso (Regreso al Presente), 35 mm",4],
+["NARRADOR","c193_3",`La batería de Neutronio estaba negra, inerte. Agotada hasta el último electrón.`,"PLANO MEDIO — El Aterrizaje Forzoso (Regreso al Presente), 35 mm",5],
+["LYRA","cara_suri",`¡Rápido!`,"PRIMER PLANO — Suri, 85 mm",3],
+["LYRA","cara_suri",`¡El cuerpo clon está fallando! ¡Tiene daño celular masivo por radiación cronal!`,"PRIMER PLANO — Suri, 85 mm",5],
+["MIGUEL","cara_miguel",`¡Hay que sacar su conciencia antes de que el cerebro biológico muera!`,"PRIMER PLANO — Miguel, 85 mm",5],
+["NARRADOR","c193_4",`Llevaron al chico a la camilla, junto al cuerpo original (el de 115 años) que yacía en estasis.`,"PLANO MEDIO — La Transferencia Dolorosa, 35 mm",7],
+["NARRADOR","c193_4",`Conectaron los cables de fibra óptica.`,"PLANO MEDIO — La Transferencia Dolorosa, 35 mm",3],
+["NARRADOR","c193_4",`Lyra inició el protocolo de Inversión.`,"PLANO MEDIO — La Transferencia Dolorosa, 35 mm",3],
+["NARRADOR","c193_4",`Fue brutal.`,"PLANO MEDIO — La Transferencia Dolorosa, 35 mm",3],
+["NARRADOR","c193_4",`Miguel sintió cómo era arrancado de la carne joven y frágil, y empujado de vuelta a su cuerpo denso, mejorado y poderoso.`,"PLANO MEDIO — La Transferencia Dolorosa, 35 mm",8],
+["NARRADOR","c193_4",`Fue como pasar de manejar una bicicleta a manejar un tanque de guerra.`,"PLANO MEDIO — La Transferencia Dolorosa, 35 mm",6],
+["NARRADOR","c193_4",`El peso de la inmortalidad cayó sobre él de nuevo.`,"PLANO MEDIO — La Transferencia Dolorosa, 35 mm",5],
+["NARRADOR","c193_4",`El cuerpo de 115 años (con apariencia de 40) dio una bocanada de aire.`,"PLANO MEDIO — La Transferencia Dolorosa, 35 mm",6],
+["NARRADOR","c193_4",`Los ojos se abrieron. El brillo violeta de Cero se estabilizó en sus pupilas.`,"PLANO MEDIO — La Transferencia Dolorosa, 35 mm",6],
+["NARRADOR","c193_4",`Miguel se incorporó, arrancándose los cables.`,"PLANO MEDIO — La Transferencia Dolorosa, 35 mm",3],
+["NARRADOR","c193_4",`Miró a la otra camilla.`,"PLANO MEDIO — La Transferencia Dolorosa, 35 mm",3],
+["NARRADOR","c193_4",`El cuerpo adolescente, su clon, estaba quieto. Muerto.`,"PLANO MEDIO — La Transferencia Dolorosa, 35 mm",4],
+["NARRADOR","c193_4",`Había servido su propósito. Un traje desechable para un viaje imposible.`,"PLANO MEDIO — La Transferencia Dolorosa, 35 mm",5],
+["ARTURO","cara_viejo",`Miguel...`,"PRIMER PLANO — Viejo, 85 mm",3],
+["ARTURO","cara_viejo",`Arturo lo miró con miedo`,"PRIMER PLANO — Viejo, 85 mm",3],
+["ARTURO","cara_viejo",`¿Lo lograste? ¿La viste?`,"PRIMER PLANO — Viejo, 85 mm",3],
+["NARRADOR","c193_4",`Miguel se miró las manos. Manos fuertes. Manos que podían doblar acero.`,"PLANO MEDIO — La Transferencia Dolorosa, 35 mm",5],
+["NARRADOR","c193_4",`Pero sentía el fantasma del tacto de Lisset en ellas.`,"PLANO MEDIO — La Transferencia Dolorosa, 35 mm",5],
+["MIGUEL","cara_miguel",`La vi, padre.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["ARTURO","cara_viejo",`Hablé con ella.`,"PRIMER PLANO — Viejo, 85 mm",3],
+["MIGUEL","cara_miguel",`Le di la fórmula.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["JORGE","cara_zarek",`¿Y por qué no la trajiste?`,"PRIMER PLANO — Zarek, 85 mm",3],
+["JORGE","cara_zarek",`Dijiste que ibas a...`,"PRIMER PLANO — Zarek, 85 mm",3],
+["NARRADOR","c193_4",`Miguel golpeó la camilla de metal, abollándola con su puño desnudo.`,"PLANO MEDIO — La Transferencia Dolorosa, 35 mm",5],
+["MIGUEL","cara_miguel",`¡Porque no cabía!`,"PRIMER PLANO — Miguel, 85 mm",3],
+["MIGUEL","cara_miguel",`¡La física me ganó esta vez!`,"PRIMER PLANO — Miguel, 85 mm",3],
+["JORGE","cara_zarek",`¡Me faltaron Julios! ¡Me faltó potencia!`,"PRIMER PLANO — Zarek, 85 mm",3],
+["MIGUEL","cara_miguel",`Si la traía, la mataba.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["NARRADOR","c193_4",`Se pasó la mano por el pelo, frustrado. La lógica de Cero intentaba calmarlo, pero la emoción humana estaba desbordada.`,"PLANO MEDIO — La Transferencia Dolorosa, 35 mm",8],
+["JORGE","cara_zarek",`La dejé ahí. En esa mesa de plástico.`,"PRIMER PLANO — Zarek, 85 mm",4],
+["MIGUEL","cara_miguel",`Pensando que soy un loco o un sueño.`,"PRIMER PLANO — Miguel, 85 mm",4],
+["NARRADOR","c193_5",`Lyra estaba revisando los monitores de causalidad.`,"PLANO MEDIO — La Semilla del Caos (El Efecto Mariposa), 35 mm",4],
+["JORGE","cara_zarek",`Abuelo... cálmate.`,"PRIMER PLANO — Zarek, 85 mm",3],
+["MIGUEL","cara_miguel",`Tienes que ver esto.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["JORGE","cara_zarek",`El viaje... cambió algo.`,"PRIMER PLANO — Zarek, 85 mm",3],
+["NARRADOR","c193_5",`Miguel se acercó a la pantalla.`,"PLANO MEDIO — La Semilla del Caos (El Efecto Mariposa), 35 mm",3],
+["MIGUEL","cara_miguel",`¿Qué cambió? ¿La guerra? ¿El Sínodo?`,"PRIMER PLANO — Miguel, 85 mm",3],
+["LYRA","cara_suri",`No`,"PRIMER PLANO — Suri, 85 mm",3],
+["LYRA","cara_suri",`La historia macro sigue igual.`,"PRIMER PLANO — Suri, 85 mm",3],
+["MIGUEL","cara_miguel",`Pero mira los registros de la Biblioteca Histórica de la Tierra (recuperados por los Eruditos de Ross).`,"PRIMER PLANO — Miguel, 85 mm",7],
+["NARRADOR","c193_5",`En la pantalla, apareció una entrada de una enciclopedia antigua.`,"PLANO MEDIO — La Semilla del Caos (El Efecto Mariposa), 35 mm",5],
+["NARRADOR","c193_5",`Buscaban a Lisset.`,"PLANO MEDIO — La Semilla del Caos (El Efecto Mariposa), 35 mm",3],
+["NARRADOR","c193_5",`En la línea de tiempo original, Lisset se casaba con un contador, tenía dos hijos y moría de vejez en Zipaquirá en 2085.`,"PLANO MEDIO — La Semilla del Caos (El Efecto Mariposa), 35 mm",9],
+["NARRADOR","c193_5",`Pero ahora, el registro había cambiado.`,"PLANO MEDIO — La Semilla del Caos (El Efecto Mariposa), 35 mm",3],
+["NARRADOR","c193_5",`Nombre: Lisset N.`,"PLANO MEDIO — La Semilla del Caos (El Efecto Mariposa), 35 mm",3],
+["NARRADOR","c193_5",`Biografía: Destacada física teórica y matemática colombiana. Desapareció de la vida pública en 2020 tras publicar el controvertido tratado "Teoría de la Unificación por Resonancia Gravitatoria".`,"PLANO MEDIO — La Semilla del Caos (El Efecto Mariposa), 35 mm",10],
+["NARRADOR","c193_5",`Sus papeles, encontrados décadas después, contenían ecuaciones que la ciencia de la época no pudo descifrar hasta la llegada de la Era Espacial. Se le conoce como "La Profeta de la Física". Nunca se casó.`,"PLANO MEDIO — La Semilla del Caos (El Efecto Mariposa), 35 mm",13],
+["NARRADOR","c193_5",`Sus diarios mencionan una obsesión con "La espera del Viajero".`,"PLANO MEDIO — La Semilla del Caos (El Efecto Mariposa), 35 mm",5],
+["NARRADOR","c193_5",`Miguel leyó el texto. Se le cortó la respiración.`,"PLANO MEDIO — La Semilla del Caos (El Efecto Mariposa), 35 mm",4],
+["MIGUEL","cara_miguel",`Ella no olvidó`,"PRIMER PLANO — Miguel, 85 mm",3],
+["MIGUEL","cara_miguel",`Ella usó el papelito.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["LYRA","cara_suri",`Se convirtió en científica.`,"PRIMER PLANO — Suri, 85 mm",3],
+["MIGUEL","cara_miguel",`Me esperó.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["LYRA","cara_suri",`Dedicó su vida a entender lo que yo le mostré.`,"PRIMER PLANO — Suri, 85 mm",5],
+["NARRADOR","c193_5",`Arturo puso una mano en el hombro de su hijo.`,"PLANO MEDIO — La Semilla del Caos (El Efecto Mariposa), 35 mm",5],
+["MIGUEL","cara_miguel",`No la condenaste a una vida aburrida, Miguel.`,"PRIMER PLANO — Miguel, 85 mm",4],
+["LYRA","cara_suri",`Le diste un propósito.`,"PRIMER PLANO — Suri, 85 mm",3],
+["MIGUEL","cara_miguel",`Pero ahora... ahora tienes una deuda más grande.`,"PRIMER PLANO — Miguel, 85 mm",4],
+["NARRADOR","c193_5",`Miguel asintió. Su mirada se endureció. El dolor desapareció, reemplazado por una determinación fría, de ingeniería pura.`,"PLANO MEDIO — La Semilla del Caos (El Efecto Mariposa), 35 mm",7],
+["LYRA","cara_suri",`Ella hizo su parte. Estudió. Esperó.`,"PRIMER PLANO — Suri, 85 mm",3],
+["MIGUEL","cara_miguel",`Ahora me toca a mí.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["NARRADOR","c193_5",`Se giró hacia su equipo.`,"PLANO MEDIO — La Semilla del Caos (El Efecto Mariposa), 35 mm",3],
+["LYRA","cara_suri",`Se acabó el juego de las baterías robadas.`,"PRIMER PLANO — Suri, 85 mm",4],
+["MIGUEL","cara_miguel",`Se acabaron las sondas y los clones.`,"PRIMER PLANO — Miguel, 85 mm",4],
+["LYRA","cara_suri",`La próxima vez que vaya, no iré en una cápsula pequeña.`,"PRIMER PLANO — Suri, 85 mm",5],
+["MIGUEL","cara_miguel",`Necesito energía estelar total.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["LYRA","cara_suri",`Necesito una Esfera de Dyson.`,"PRIMER PLANO — Suri, 85 mm",3],
+["MIGUEL","cara_miguel",`Vamos a desmantelar el sistema solar de Wolf 1061 si es necesario.`,"PRIMER PLANO — Miguel, 85 mm",5],
+["LYRA","cara_suri",`Voy a construir un puente tan ancho y tan estable que podré traerla caminando de la mano.`,"PRIMER PLANO — Suri, 85 mm",7],
+["NARRADOR","c193_5",`Miguel miró al cielo, hacia donde las estrellas brillaban.`,"PLANO MEDIO — La Semilla del Caos (El Efecto Mariposa), 35 mm",4],
+["MIGUEL","cara_miguel",`No fue un adiós, Lisset. Fue una pausa.`,"PRIMER PLANO — Miguel, 85 mm",4],
+["LYRA","cara_suri",`Empieza el Proyecto: Éxodo.`,"PRIMER PLANO — Suri, 85 mm",3],
+["NARRADOR","c193_5",`Análisis Científico y Narrativo:`,"PLANO MEDIO — La Semilla del Caos (El Efecto Mariposa), 35 mm",3],
+["NARRADOR","c193_5",`1. Integridad Energética: Al retractarse, validamos la regla de que la energía no es gratis. El Unbihexio resiste, pero el combustible (Neutronio) se agota. Esto hace que el universo se sienta real y restrictivo. 2.`,"PLANO MEDIO — La Semilla del Caos (El Efecto Mariposa), 35 mm",13],
+["NARRADOR","c193_5",`El Efecto Mariposa Sutil: En lugar de cambiar guerras o presidentes, el cambio es personal. Lisset cambia su destino por decisión propia basada en la información recibida.`,"PLANO MEDIO — La Semilla del Caos (El Efecto Mariposa), 35 mm",10],
+["NARRADOR","c193_5",`Esto empodera al personaje femenino: no es una damisela en apuros, es una genio que solo necesitaba un empujón. 3. Nueva Motivación: El objetivo de Miguel escala. Ya no es "visitar". Ahora es "rescatar a la mujer que dedicó su vida a esperarlo".`,"PLANO MEDIO — La Semilla del Caos (El Efecto Mariposa), 35 mm",15],
+["NARRADOR","c193_5",`La culpa y la admiración se mezclan para impulsar la trama hacia la Mega-Ingeniería.`,"PLANO MEDIO — La Semilla del Caos (El Efecto Mariposa), 35 mm",6],
 ["NARRADOR","plegaria",`Esa noche Esperanza rezó una oración corta, de las que se dicen sin pedir nada. Arturo la acompañó con la cabeza gacha.`,"PLANO MEDIO — plegaria, 35 mm",8],
 ["ESPERANZA","cara_lina",`Que vuelva.`,"PRIMER PLANO — Lina, 85 mm",3],
 ["ARTURO","cara_capataz",`Que vuelva con hambre.`,"PRIMER PLANO — Capataz, 85 mm",3],
@@ -199,7 +309,6 @@ const planes = [
 ["LIAN","cara_lian",`Papá, ¿estás seguro?`,"PRIMER PLANO — Lian, 85 mm",3],
 ["MIGUEL","cara_miguel",`No. Pero estoy decidido, que es otra cosa.`,"PRIMER PLANO — Miguel, 85 mm",4],
 ["NARRADOR","ultima",`Esperanza dejó sobre el tanque una pequeña flor del Jardín. Nadie dijo quién la había traído.`,"PLANO MEDIO — ultima, 35 mm",7],
-["NARRADOR","cierre",`Arturo no respondió. Le apretó el brazo, y le dijo que no se demorara.`,"PLANO MEDIO — cierre, 35 mm",6],
 ["NARRADOR","negro",`Continuará...`,"PLANO GENERAL — fundido a negro, 24 mm",3]
 ];
 
@@ -853,27 +962,24 @@ function notaFig(lines,bg){
 }
 
 const ART = {
-"titulo": baseTorreNoche() + cap("titulo","#9fd8ff"),
-"cara_tulo": caraTulo(),
+"c193_0": baseTorreNoche() + cap("c193·0","#9fd8ff"),
 "cara_miguel": caraMiguel(false),
-"arturo": baseTorreNoche() + cap("arturo","#9fd8ff"),
-"cara_capataz": caraCapataz(),
-"jorge": baseTorreNoche() + cap("jorge","#9fd8ff"),
-"reglas": baseTorreNoche() + cap("reglas","#9fd8ff"),
+"cero_ia": baseTorreNoche() + cap("cero·ia","#9fd8ff"),
+"c193_1": baseTorreNoche() + cap("El Ascenso al Páramo (La Huida)","#9fd8ff"),
+"c193_2": baseTorreNoche() + cap("El Túnel de la Entropía","#9fd8ff"),
+"c193_3": baseTorreNoche() + cap("El Aterrizaje Forzoso (Regreso al Presente)","#9fd8ff"),
 "cara_suri": caraSuri(),
-"lisset": baseTorreNoche() + cap("lisset","#9fd8ff"),
-"consentimiento": baseTorreNoche() + cap("consentimiento","#9fd8ff"),
-"ancla": baseTorreNoche() + cap("ancla","#9fd8ff"),
-"cara_lian": caraLian(),
-"despedida": baseTorreNoche() + cap("despedida","#9fd8ff"),
-"cara_lina": caraLina(),
-"cuenta": baseTorreNoche() + cap("cuenta","#9fd8ff"),
-"sube": baseTorreNoche() + cap("sube","#9fd8ff"),
+"c193_4": baseTorreNoche() + cap("La Transferencia Dolorosa","#9fd8ff"),
+"cara_viejo": caraViejo(),
+"cara_zarek": caraZarek(),
+"c193_5": baseTorreNoche() + cap("La Semilla del Caos (El Efecto Mariposa)","#9fd8ff"),
 "plegaria": baseTorreNoche() + cap("plegaria","#9fd8ff"),
+"cara_lina": caraLina(),
+"cara_capataz": caraCapataz(),
 "jardin": baseTorreNoche() + cap("jardin","#9fd8ff"),
 "silencio": baseTorreNoche() + cap("silencio","#9fd8ff"),
+"cara_lian": caraLian(),
 "ultima": baseTorreNoche() + cap("ultima","#9fd8ff"),
-"cierre": baseTorreNoche() + cap("cierre","#9fd8ff"),
 "negro": '<rect width="800" height="450" fill="#000"/><text x="400" y="240" font-size="46" text-anchor="middle" fill="#8fa8bb" letter-spacing="6">CONTINUARÁ...</text>'
 };
 
@@ -936,7 +1042,7 @@ function render(){
   const p = planes[idx];
   const [quien, vin, dialogo, plano, dur] = p;
 
-  artG.innerHTML = ART[vin] || ART["titulo"];
+  artG.innerHTML = ART[vin] || ART["c193_0"];
 
   shotChip.textContent = "PLANO " + String(idx + 1).padStart(2, "0") + " · " + vin;
   whoChip.textContent = quien;
@@ -1082,7 +1188,7 @@ lanzarPlano();
 /* ============================================================
    LISTA DE VERIFICACIÓN DE CONSISTENCIA — NO CAMBIAR NUNCA
 
-   CANON — Jorge pide ir; Miguel dice no y se lo explica; el cuerpo de 14 años es el que viaja.
+   CANON — texto íntegro del Drive original (06_cab40758.txt); sin resumir.
    ============================================================ */
 </script>
 </body>

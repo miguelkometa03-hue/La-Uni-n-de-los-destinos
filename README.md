@@ -1,6 +1,6 @@
 # La Unión de los destinos
 
-Serie de ciencia ficción de **200 capítulos**, creada como animatics en HTML (viñetas, cámara animada, diálogos, música y voces).
+Serie de ciencia ficción de **207 capítulos (y abierta)**, creada como animatics en HTML (viñetas, cámara animada, diálogos, música y voces).
 
 **Personajes principales:** Miguel Ángel (14 años) y Shimaitín, una cefalópoda alienígena que también tiene cuerpo humano.
 
@@ -214,16 +214,23 @@ herramientas/       Scripts auxiliares (voces)
 | 188 | La Factura | ✅ | ⏳ | pendiente |
 | 189 | El Cadáver que Gira | ✅ | ⏳ | pendiente |
 | 190 | La Cuchara | ✅ | ⏳ | pendiente |
-| 191 | El Cuerpo de Catorce | ✅ | ⏳ | pendiente |
-| 192 | El Observador | ✅ | ⏳ | pendiente |
-| 193 | Quién Sube a la Cápsula | ✅ | ⏳ | pendiente |
-| 194 | El Salto | ✅ | ⏳ | pendiente |
-| 195 | Zipaquirá, 2014 | ✅ | ⏳ | pendiente |
-| 196 | Lo que no se Cambia | ✅ | ⏳ | pendiente |
-| 197 | La Cuenta Final | ✅ | ⏳ | pendiente |
-| 198 | El Veredicto de los Auditores | ✅ | ⏳ | pendiente |
-| 199 | Lisset y el Camino a Zipaquirá | ✅ | ⏳ | pendiente |
-| 200 | La Unión de los Destinos (FIN) | ✅ | ⏳ | pendiente |
+| 191 | La Ecuación del Peso Muerto y la Tiranía de los Julios | ✅ | ⏳ | pendiente |
+| 192 | El Olor de la Tierra Mojada y la Sudadera Oscura | ✅ | ⏳ | pendiente |
+| 193 | La Ecuación de la Soledad y el Retorno de la Masa Crítica | ✅ | ⏳ | pendiente |
+| 194 | El Juicio del Despilfarrador y la Censura Cósmica | ✅ | ⏳ | pendiente |
+| 195 | La Cantera Planetaria y la Minería de Sangre Estelar | ✅ | ⏳ | pendiente |
+| 196 | Los Hombres de Gris y el Silencio de Bogotá | ✅ | ⏳ | pendiente |
+| 197 | La Aguja de Zafiro y el Francotirador Temporal | ✅ | ⏳ | pendiente |
+| 198 | Anatomía de un Milagro (Lección de Física en un Callejón) | ✅ | ⏳ | pendiente |
+| 199 | El Abrazo Líquido y la Tormenta de Ruido Blanco | ✅ | ⏳ | pendiente |
+| 200 | La Jaula de Ceniza y el Pararrayos de Dios | ✅ | ⏳ | pendiente |
+| 201 | La Medalla de la Entropía y el Costo de la Carne | ✅ | ⏳ | pendiente |
+| 202 | La Arquitectura de la Abundancia y los Gigantes Pequeños | ✅ | ⏳ | pendiente |
+| 203 | El Procesador de Lágrimas y la Última Visita a la Gravedad | ✅ | ⏳ | pendiente |
+| 204 | El Becario de Dios y la Placa de Petri | ✅ | ⏳ | pendiente |
+| 205 | El Alegato de la Carne y el Derecho de Usucapión Cósmica | ✅ | ⏳ | pendiente |
+| 206 | El Juego de la Vida y la Paradoja del Dios Estéril | ✅ | ⏳ | pendiente |
+| 207 | Epílogo: La Última Ecuación y el Primer Día del Infinito (FIN) | ✅ | ⏳ | pendiente |
 
 ✅ listo · ⏳ pendiente.
 

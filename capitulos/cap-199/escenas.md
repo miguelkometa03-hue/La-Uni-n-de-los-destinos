@@ -1,48 +1,118 @@
-# Capítulo 199: Lisset y el Camino a Zipaquirá
+# Capítulo 199: El Abrazo Líquido y la Tormenta de Ruido Blanco
 
-Descripción de escenas, plano por plano. 42 planos · duración estimada 5 min 23 s (la real depende de las voces).
+Descripción de escenas, plano por plano. 112 planos · duración estimada 8 min 55 s (la real depende de las voces).
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
-| 01 | NARRADOR | `titulo` | PLANO MEDIO — tres semanas, sin sentir aceleración, 35 mm | 11 | Camino a la Tierra, Peregrino. Año 31 de Kepler; 2056 en la Tierra. El viaje duró tres semanas, y nadie en la nave sintió un solo segundo de aceleración. |
-| 02 | NARRADOR | `nave` | PLANO MEDIO — seis a bordo, 35 mm | 9 | Iban Miguel, Arturo, Jorge, Emilio, Lían, Lyra, Jax y Cero. Brenn había quedado al frente de la Escuela. Amplitud e Isótopo se quedaron con él. |
-| 03 | SHIMAITÍN | `shim_voz` | PRIMER PLANO — ondas verdes, 85 mm | 9 | Miguel, una última aclaración. Este viaje usa el recurso de los Baltalawianos. No es la relatividad de las tablas. Es ficción, y la rotulamos aquí. |
-| 04 | NARRADOR | `tierra` | PLANO MEDIO — una esfera azul y blanca, sin pretensiones, 35 mm | 12 | Una noche, Jorge lo llamó al puente. Frente a ellos, una esfera azul y blanca, pequeña y sin pretensiones. La Tierra, tal como la recordaba, aunque con luces nuevas en la zona nocturna. |
-| 05 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Cuarenta y dos años. |
-| 06 | NARRADOR | `nombres` | PLANO MEDIO — busca un nombre, 35 mm | 11 | Entraron en órbita sin que nadie los viera. En el puente, la voz de Shimaitín hizo una última cosa por Miguel: buscar, en los registros públicos de la Tierra, un nombre. |
-| 07 | SHIMAITÍN | `shim_voz` | PRIMER PLANO — ondas verdes, 85 mm | 11 | Lisset. Cincuenta y seis años. Maestra de escuela en una vereda de Zipaquirá, desde hace treinta y cuatro años. Nunca se casó. Vive sola en una casa con huerta. |
-| 08 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | ¿Nunca se casó? |
-| 09 | SHIMAITÍN | `shim_voz` | PRIMER PLANO — ondas verdes, 85 mm | 9 | No es asunto mío. Pero tampoco es asunto de los registros. Lo que sé es lo que ella ha escrito. Y hay algo más. |
-| 10 | NARRADOR | `carta` | PLANO MEDIO — la hoja de un cuaderno azul, 35 mm | 10 | Shimaitín proyectó una página escaneada: la hoja de un cuaderno azul, fechada en 2014. Tenía una sola frase, escrita por una niña de catorce años con letra cuidadosa. |
-| 11 | SHIMAITÍN | `shim_voz` | PRIMER PLANO — ondas verdes, 85 mm | 5 | «Si algún día vuelve, que me encuentre en el mismo lugar». |
-| 12 | NARRADOR | `miguel` | PLANO MEDIO — tarda mucho en hablar, 35 mm | 10 | Miguel tardó mucho en hablar. Jorge y Emilio se miraron. Arturo se levantó, se acercó a él, y se quedó a su lado sin decir nada. |
-| 13 | ARTURO | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 6 | Hijo. A veces los que esperan no es porque no pudieron. Es porque quisieron. |
-| 14 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Quiero llegar de a pie. |
-| 15 | NARRADOR | `descenso` | PLANO MEDIO — tierra mojada y eucalipto, 35 mm | 13 | El Peregrino bajó en un valle apartado, sin que nadie lo notara. Se abrió una escotilla. El aire olía a tierra mojada y a eucalipto, como el recuerdo que Miguel había guardado cuarenta y dos años. |
-| 16 | NARRADOR | `cierre` | PLANO MEDIO — toca la tierra, y es la misma, 35 mm | 9 | Salió el primero. Dio un paso sobre el pasto. Se agachó. Tocó la tierra con la mano. Estaba fría, y era la misma. |
-| 17 | NARRADOR | `esperanza` | PLANO MEDIO — esperanza, 35 mm | 11 | Antes de partir, Esperanza se quedó en la Escuela. Dijo que prefería que el otro hijo la conociera por la carta antes que por la cara. Miguel no discutió. |
-| 18 | ESPERANZA | `cara_lina` | PRIMER PLANO — Lina, 85 mm | 5 | Dile que no se preocupe por mí. Que comió bien. |
-| 19 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Se lo diré. |
-| 20 | NARRADOR | `equipo` | PLANO MEDIO — equipo, 35 mm | 9 | Borek y las Gemelas despidieron la nave desde la plaza. Borek levantó el martillo en el aire como quien saluda con una bandera. |
-| 21 | NARRADOR | `titulo_1` | PLANO MEDIO — el camino, más estrecho, 35 mm | 10 | Zipaquirá, 2056. El camino de tierra estaba más estrecho que en su memoria. Las casas, más bajas. Miguel caminaba despacio, con la familia unos pasos atrás. |
-| 22 | NARRADOR | `capitan_1` | PLANO MEDIO — un nieto de Capitán, 35 mm | 10 | En la esquina, un perro viejo levantó la cabeza. No era Capitán; era un nieto suyo, con las mismas manchas. Lo miró, lo olfateó, y siguió su camino. |
-| 23 | NARRADOR | `casa_1` | PLANO MEDIO — un hombre riega tomates, 35 mm | 11 | Llegaron a una finca con un portón de madera. En el jardín, un hombre de cincuenta y seis años, con barba corta y una cicatriz pequeña en la barbilla, regaba tomates. |
-| 24 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Buenas tardes. |
-| 25 | NARRADOR | `otro_1` | PLANO MEDIO — la misma cicatriz, 35 mm | 9 | El hombre levantó la vista. No dijo nada durante un momento largo. Soltó la manguera. Se secó las manos en el pantalón. Se acercó despacio. |
-| 26 | OTRO | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | Yo te he visto. Un martes, junto a la cerca del colegio. |
-| 27 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Era yo. |
-| 28 | NARRADOR | `cuenta_1` | PLANO MEDIO — la verdad, sin adornos, 35 mm | 15 | Miguel le dijo la verdad, sin adornos, en el idioma más sencillo que tenía. Que él era el que se había ido. Que su madre, antes de morir, había pedido que él lo supiera. Que no había sido idea de nadie hacer daño. |
-| 29 | OTRO | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 8 | Mi mamá me dijo, al final: «Tu hermano va a volver, y hay que recibirlo con café». Yo creí que desvariaba. |
-| 30 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | No desvariaba. |
-| 31 | NARRADOR | `cafe_1` | PLANO MEDIO — dos tazas, un corredor, 35 mm | 14 | Se sentaron en el corredor, los dos, con dos tazas. Eran dos hombres con la misma cicatriz y la misma forma de callar. Llegaron a la conclusión, sin decirlo, de que no hacía falta saber cuál era cuál. |
-| 32 | OTRO | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 7 | Te presento una cosa. Hay una caja de zapatos, en el altillo. Tiene una piedra violeta. |
-| 33 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | La conozco. |
-| 34 | NARRADOR | `familia_1` | PLANO MEDIO — gracias por haberla cuidado, 35 mm | 12 | Arturo se acercó con cuidado. Miró al hombre que había criado a su otro hijo, o quizá a sí mismo. Le puso una mano en el hombro. Dijo una sola cosa, y fue suficiente. |
-| 35 | ARTURO | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 3 | Gracias por haberla cuidado. |
-| 36 | NARRADOR | `despedida_1` | PLANO MEDIO — la dirección, 35 mm | 11 | Antes de que cayera la tarde, el hombre le dio a Miguel una dirección. Una escuela, a diez minutos a pie. No dijo más. Los dos sabían qué había allí. |
-| 37 | NARRADOR | `cierre_1` | PLANO MEDIO — la última parte del camino es suya, 35 mm | 9 | Miguel se puso de pie. La familia no lo siguió. Entendieron, sin que nadie les dijera, que esa última parte del camino era suya. |
-| 38 | NARRADOR | `lyra` | PLANO MEDIO — lyra, 35 mm | 10 | En la nave, Lyra no soltaba el cuaderno de notas. Había copiado cada cifra del trayecto. Cuando vio por la ventana la esfera azul, lo cerró. |
-| 39 | LYRA | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 6 | Abuelo, ¿qué se hace cuando se llega a un lugar que ya no es tuyo? |
-| 40 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Se llega igual. |
-| 41 | JAX | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 3 | Y se saluda con respeto. |
-| 42 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |
+| 01 | NARRADOR | `c199_0` | PLANO MEDIO — c199·0, 35 mm | 10 | Ubicación: Terraza del Edificio Colpatria, Bogotá (Punto más alto disponible). Tiempo: 14 de Noviembre de 2024. 8:00 PM. Estado de la Misión: Extracción Exitosa. Inicio de Retorno Fallido. |
+| 02 | NARRADOR | `c199_0` | PLANO MEDIO — c199·0, 35 mm | 7 | La lluvia en Bogotá había parado, pero el cielo seguía siendo una masa gris y opresiva. |
+| 03 | NARRADOR | `c199_0` | PLANO MEDIO — c199·0, 35 mm | 7 | En la azotea del rascacielos, lejos de las miradas de la calle, el aire se distorsionó. |
+| 04 | NARRADOR | `c199_0` | PLANO MEDIO — c199·0, 35 mm | 3 | La Cronos-II descendió. |
+| 05 | NARRADOR | `c199_0` | PLANO MEDIO — c199·0, 35 mm | 10 | Gracias a su camuflaje de refracción negativa, Lisset solo vio cómo las gotas de lluvia se desviaban en el aire, dibujando la silueta de una aguja invisible. |
+| 06 | NARRADOR | `c199_0` | PLANO MEDIO — c199·0, 35 mm | 4 | La escotilla se abrió con un siseo. |
+| 07 | NARRADOR | `c199_0` | PLANO MEDIO — c199·0, 35 mm | 6 | No salió vapor. Salió un olor extraño, químico, como a hospital nuevo y menta. |
+| 08 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Entra |
+| 09 | NARRADOR | `c199_0` | PLANO MEDIO — c199·0, 35 mm | 7 | Lisset, con el brazo roto pegado al cuerpo y tiritando de frío y shock, se acercó al borde. |
+| 10 | NARRADOR | `c199_0` | PLANO MEDIO — c199·0, 35 mm | 3 | Miró hacia adentro. |
+| 11 | NARRADOR | `c199_0` | PLANO MEDIO — c199·0, 35 mm | 5 | Vio el líquido ámbar (LCL) llenando la cabina hasta el borde. |
+| 12 | NARRADOR | `c199_0` | PLANO MEDIO — c199·0, 35 mm | 3 | Vio a Miguel flotando dentro. |
+| 13 | NARRADOR | `c199_0` | PLANO MEDIO — c199·0, 35 mm | 3 | No era el adolescente que recordaba. |
+| 14 | NARRADOR | `c199_0` | PLANO MEDIO — c199·0, 35 mm | 11 | Era un hombre joven (aparentemente de 30 años, gracias a la biogénesis), desnudo, con cables de fibra óptica conectados a la base de su cráneo. Su cuerpo era perfecto, fibroso, diseñado. |
+| 15 | NARRADOR | `c199_0` | PLANO MEDIO — c199·0, 35 mm | 6 | Pero cuando abrió los ojos dentro del líquido, Lisset vio el abismo violeta. |
+| 16 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Tienes que sumergirte |
+| 17 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 6 | El líquido oxigenará tu sangre y protegerá tus huesos rotos durante la aceleración. |
+| 18 | NARRADOR | `c199_1` | PLANO MEDIO — El Pánico del Ahogado, 35 mm | 3 | Lisset dudó. |
+| 19 | NARRADOR | `c199_1` | PLANO MEDIO — El Pánico del Ahogado, 35 mm | 4 | Su mente científica entendía el Principio de Pascal. |
+| 20 | NARRADOR | `c199_1` | PLANO MEDIO — El Pánico del Ahogado, 35 mm | 6 | Pero su cerebro de mamífero gritaba: ¡No te metas ahí! ¡Te vas a ahogar! |
+| 21 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | No puedo... |
+| 22 | NARRADOR | `c199_1` | PLANO MEDIO — El Pánico del Ahogado, 35 mm | 6 | La nave hizo un movimiento brusco. Una sirena silenciosa vibró en el aire. |
+| 23 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | ¡Vienen! |
+| 24 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | ¡Los Auditores están triangulando la posición! ¡Entra o morimos los dos! |
+| 25 | NARRADOR | `c199_1` | PLANO MEDIO — El Pánico del Ahogado, 35 mm | 6 | Lisset cerró los ojos, tomó aire y saltó dentro de la escotilla abierta. |
+| 26 | NARRADOR | `c199_1` | PLANO MEDIO — El Pánico del Ahogado, 35 mm | 3 | El líquido estaba tibio. |
+| 27 | NARRADOR | `c199_1` | PLANO MEDIO — El Pánico del Ahogado, 35 mm | 3 | Se hundió. |
+| 28 | NARRADOR | `c199_1` | PLANO MEDIO — El Pánico del Ahogado, 35 mm | 5 | El instinto de pánico la golpeó. Intentó aguantar la respiración. |
+| 29 | NARRADOR | `c199_1` | PLANO MEDIO — El Pánico del Ahogado, 35 mm | 4 | Sus pulmones ardían por la falta de aire. |
+| 30 | NARRADOR | `c199_1` | PLANO MEDIO — El Pánico del Ahogado, 35 mm | 6 | Miguel se soltó de sus anclajes y nadó hacia ella. La agarró de los hombros. |
+| 31 | NARRADOR | `c199_1` | PLANO MEDIO — El Pánico del Ahogado, 35 mm | 5 | La miró a los ojos a través del líquido ámbar. |
+| 32 | NARRADOR | `c199_1` | PLANO MEDIO — El Pánico del Ahogado, 35 mm | 4 | Respira, le dijo mentalmente. Confía en mí. |
+| 33 | NARRADOR | `c199_1` | PLANO MEDIO — El Pánico del Ahogado, 35 mm | 4 | Lisset abrió la boca y aspiró el líquido. |
+| 34 | NARRADOR | `c199_1` | PLANO MEDIO — El Pánico del Ahogado, 35 mm | 7 | Sintió un frío helado invadir su garganta, sus bronquios. Tosió violentamente, pero no salió aire, solo burbujas. |
+| 35 | NARRADOR | `c199_1` | PLANO MEDIO — El Pánico del Ahogado, 35 mm | 3 | Y entonces... el frío pasó. |
+| 36 | NARRADOR | `c199_1` | PLANO MEDIO — El Pánico del Ahogado, 35 mm | 4 | Sintió el oxígeno llegar a su cerebro. |
+| 37 | NARRADOR | `c199_1` | PLANO MEDIO — El Pánico del Ahogado, 35 mm | 8 | No respiraba aire, pero estaba viva. Flotaba. El dolor de su brazo desapareció, amortiguado por la presión hidrostática uniforme. |
+| 38 | NARRADOR | `c199_2` | PLANO MEDIO — El Intento de Salto, 35 mm | 4 | Miguel volvió a su posición de piloto. |
+| 39 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Cero. Sella la cabina. |
+| 40 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Sincronización con la Esfera de Dyson. |
+| 41 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Solicito Inyección de Energía para Salto Temporal. |
+| 42 | NARRADOR | `c199_2` | PLANO MEDIO — El Intento de Salto, 35 mm | 8 | El casco de Zafiro se selló. Lisset vio, desde dentro, las luces de Bogotá distorsionadas por el líquido y el cristal. |
+| 43 | CERO | `cero_ia` | PLANO MEDIO — cero·ia, 35 mm | 6 | ENLACE ESTABLECIDO CON EL FUTURO. LA ESFERA ESTÁ LISTA. HAZ DE FOTONES EN CAMINO. |
+| 44 | CERO | `cero_ia` | PLANO MEDIO — cero·ia, 35 mm | 4 | TIEMPO PARA IMPACTO DEL RAYO IMPULSOR: 3 SEGUNDOS. |
+| 45 | NARRADOR | `c199_2` | PLANO MEDIO — El Intento de Salto, 35 mm | 4 | Miguel extendió la mano hacia Lisset en el líquido. |
+| 46 | CERO | `c199_2` | PLANO MEDIO — El Intento de Salto, 35 mm | 3 | Sostente. Nos vamos a casa. |
+| 47 | NARRADOR | `c199_3` | PLANO MEDIO — La Interferencia (El Apagón), 35 mm | 3 | 3... 2... |
+| 48 | NARRADOR | `c199_3` | PLANO MEDIO — La Interferencia (El Apagón), 35 mm | 4 | De repente, el cielo sobre Bogotá cambió. |
+| 49 | NARRADOR | `c199_3` | PLANO MEDIO — La Interferencia (El Apagón), 35 mm | 3 | No hubo un rayo violeta. |
+| 50 | NARRADOR | `c199_3` | PLANO MEDIO — La Interferencia (El Apagón), 35 mm | 3 | Hubo Estática. |
+| 51 | NARRADOR | `c199_3` | PLANO MEDIO — La Interferencia (El Apagón), 35 mm | 7 | Las nubes sobre la ciudad se iluminaron con un color gris enfermo, como una televisión vieja sin señal. |
+| 52 | NARRADOR | `c199_3` | PLANO MEDIO — La Interferencia (El Apagón), 35 mm | 6 | El aire se cargó de electricidad estática. Los pelos de Lisset flotaron en el líquido. |
+| 53 | CERO | `c199_3` | PLANO MEDIO — La Interferencia (El Apagón), 35 mm | 3 | ¡Alerta! |
+| 54 | CERO | `c199_3` | PLANO MEDIO — La Interferencia (El Apagón), 35 mm | 3 | ¡Pérdida de Coherencia! |
+| 55 | CERO | `c199_3` | PLANO MEDIO — La Interferencia (El Apagón), 35 mm | 3 | ¡El Haz Guía ha sido dispersado! |
+| 56 | NARRADOR | `c199_3` | PLANO MEDIO — La Interferencia (El Apagón), 35 mm | 3 | La nave se sacudió violentamente. |
+| 57 | NARRADOR | `c199_3` | PLANO MEDIO — La Interferencia (El Apagón), 35 mm | 7 | Sin el rayo láser del futuro empujándola, la Cronos-II era solo una piedra de zafiro flotando. |
+| 58 | NARRADOR | `c199_3` | PLANO MEDIO — La Interferencia (El Apagón), 35 mm | 3 | Los sistemas de levitación parpadearon. |
+| 59 | LISSET | `cara_lina` | PRIMER PLANO — Lina, 85 mm | 3 | ¿Qué pasa? |
+| 60 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Nos cortaron la luz |
+| 61 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Baltalaw ha saturado la atmósfera superior con Ruido Entrópico. |
+| 62 | LISSET | `cara_lina` | PRIMER PLANO — Lina, 85 mm | 4 | Han puesto una cortina de humo cuántico. |
+| 63 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 6 | El láser de la Esfera no puede penetrar. Se está dispersando en la ionosfera. |
+| 64 | NARRADOR | `c199_3` | PLANO MEDIO — La Interferencia (El Apagón), 35 mm | 5 | La nave empezó a caer hacia la terraza del edificio. |
+| 65 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | ¡Sistemas de emergencia! |
+| 66 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | ¡Usa los capacitores de Unbihexio! |
+| 67 | NARRADOR | `c199_3` | PLANO MEDIO — La Interferencia (El Apagón), 35 mm | 5 | La nave frenó a dos metros del suelo, flotando inestablemente. |
+| 68 | NARRADOR | `c199_3` | PLANO MEDIO — La Interferencia (El Apagón), 35 mm | 5 | Las luces de la cabina pasaron de azul a rojo tenue. |
+| 69 | NARRADOR | `c199_4` | PLANO MEDIO — Varados en el Tiempo, 35 mm | 4 | Miguel golpeó la consola virtual en el líquido. |
+| 70 | LISSET | `cara_lina` | PRIMER PLANO — Lina, 85 mm | 3 | Maldita sea. |
+| 71 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Somos invisibles, somos resistentes... pero somos lentos. |
+| 72 | LISSET | `cara_lina` | PRIMER PLANO — Lina, 85 mm | 6 | Sin el empuje de la estrella, no tengo fuerza para romper la barrera del tiempo. |
+| 73 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Estamos varados en 2024. |
+| 74 | NARRADOR | `c199_4` | PLANO MEDIO — Varados en el Tiempo, 35 mm | 6 | Se giró hacia Lisset, que flotaba a su lado, mirándolo con ojos grandes y asustados. |
+| 75 | NARRADOR | `c199_4` | PLANO MEDIO — Varados en el Tiempo, 35 mm | 3 | Miguel suavizó su expresión. |
+| 76 | NARRADOR | `c199_4` | PLANO MEDIO — Varados en el Tiempo, 35 mm | 4 | Extendió la mano y tocó la mejilla de ella. |
+| 77 | NARRADOR | `c199_4` | PLANO MEDIO — Varados en el Tiempo, 35 mm | 4 | A través del enlace mental, le transmitió calma. |
+| 78 | LISSET | `cara_lina` | PRIMER PLANO — Lina, 85 mm | 3 | No te preocupes. No estamos derrotados. |
+| 79 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Solo estamos... en pausa. |
+| 80 | LISSET | `cara_lina` | PRIMER PLANO — Lina, 85 mm | 3 | Tenemos energía para vuelo atmosférico sub-sónico. |
+| 81 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Tenemos camuflaje. |
+| 82 | LISSET | `cara_lina` | PRIMER PLANO — Lina, 85 mm | 3 | Y te tengo a ti. |
+| 83 | NARRADOR | `c199_4` | PLANO MEDIO — Varados en el Tiempo, 35 mm | 8 | Lisset le devolvió el pensamiento. Su "voz" mental sonaba clara ahora que estaba integrada en el sistema de la nave. |
+| 84 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 6 | ¿Entonces qué hacemos, Genio? ¿Nos quedamos a vivir en la terraza de Colpatria? |
+| 85 | NARRADOR | `c199_4` | PLANO MEDIO — Varados en el Tiempo, 35 mm | 3 | Miguel sonrió, una sonrisa depredadora. |
+| 86 | LISSET | `cara_lina` | PRIMER PLANO — Lina, 85 mm | 3 | No. |
+| 87 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | El rayo no entra porque la atmósfera está sucia de ruido. |
+| 88 | LISSET | `cara_lina` | PRIMER PLANO — Lina, 85 mm | 3 | Necesitamos altura. |
+| 89 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 6 | Necesitamos ir donde el aire sea tan delgado que Baltalaw no pueda bloquearnos. |
+| 90 | LISSET | `cara_lina` | PRIMER PLANO — Lina, 85 mm | 3 | Vamos a los Andes. Al Nevado. |
+| 91 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Allí, perforaremos el cielo. |
+| 92 | NARRADOR | `c199_5` | PLANO MEDIO — El Reencuentro Real, 35 mm | 4 | Miguel activó los propulsores de maniobra silenciosos. |
+| 93 | NARRADOR | `c199_5` | PLANO MEDIO — El Reencuentro Real, 35 mm | 7 | La nave invisible se alejó del edificio, deslizándose entre los rascacielos de Bogotá como un fantasma. |
+| 94 | NARRADOR | `c199_5` | PLANO MEDIO — El Reencuentro Real, 35 mm | 7 | Dejaron atrás la ciudad, el accidente, los Hombres de Gris confundidos y la vida anterior de Lisset. |
+| 95 | NARRADOR | `c199_5` | PLANO MEDIO — El Reencuentro Real, 35 mm | 6 | Dentro del vientre de la ballena de cristal, sumergidos en líquido, dos mentes se tocaron. |
+| 96 | NARRADOR | `c199_5` | PLANO MEDIO — El Reencuentro Real, 35 mm | 3 | No hubo palabras habladas. |
+| 97 | NARRADOR | `c199_5` | PLANO MEDIO — El Reencuentro Real, 35 mm | 5 | Miguel compartió con ella 10 años de soledad y construcción de estrellas. |
+| 98 | NARRADOR | `c199_5` | PLANO MEDIO — El Reencuentro Real, 35 mm | 5 | Lisset compartió con él 10 años de persecución y obsesión matemática. |
+| 99 | NARRADOR | `c199_5` | PLANO MEDIO — El Reencuentro Real, 35 mm | 3 | Se entendieron al instante. |
+| 100 | NARRADOR | `c199_5` | PLANO MEDIO — El Reencuentro Real, 35 mm | 9 | No eran novios. Eran cómplices. Eran las dos únicas personas en el planeta que sabían que el cielo era falso y que se podía romper. |
+| 101 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Bienvenida a bordo, Lisset |
+| 102 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Perdón por la demora. |
+| 103 | LISSET | `cara_lina` | PRIMER PLANO — Lina, 85 mm | 4 | Más te vale que tengas un plan B |
+| 104 | LISSET | `cara_lina` | PRIMER PLANO — Lina, 85 mm | 4 | Porque tengo hambre y estoy respirando líquido de freno. |
+| 105 | NARRADOR | `c199_5` | PLANO MEDIO — El Reencuentro Real, 35 mm | 7 | La nave giró hacia el occidente, hacia las montañas negras, buscando una cumbre para llamar a casa. |
+| 106 | NARRADOR | `c199_5` | PLANO MEDIO — El Reencuentro Real, 35 mm | 3 | Análisis de Coherencia y Trama: |
+| 107 | NARRADOR | `c199_5` | PLANO MEDIO — El Reencuentro Real, 35 mm | 15 | 1. Solución al "Bloqueo": Al usar Interferencia de Señal en lugar de un muro físico, mantenemos la coherencia tecnológica. La nave depende de energía externa (Vela de Luz). Si bloqueas la luz, la nave se detiene. Es física simple, no magia. 2. |
+| 108 | NARRADOR | `c199_5` | PLANO MEDIO — El Reencuentro Real, 35 mm | 10 | LCL y Realismo: La escena de Lisset entrando al líquido añade tensión visceral y explica cómo sobreviven a las maniobras sin violar la inercia. 3. Estado Actual: |
+| 109 | NARRADOR | `c199_5` | PLANO MEDIO — El Reencuentro Real, 35 mm | 3 | <!-- end list --> |
+| 110 | NARRADOR | `c199_5` | PLANO MEDIO — El Reencuentro Real, 35 mm | 13 | - Nave: Operativa pero con energía limitada (solo vuelo local, no temporal). - Ubicación: 2024, huyendo de Bogotá. - Amenaza: Los Auditores saben que están ahí, pero perdieron el contacto visual momentáneo gracias a la invisibilidad. |
+| 111 | NARRADOR | `c199_5` | PLANO MEDIO — El Reencuentro Real, 35 mm | 9 | Están buscando la huella térmica. - Objetivo: Llegar a una zona de gran altitud para intentar restablecer la conexión con la Esfera de Dyson. |
+| 112 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |

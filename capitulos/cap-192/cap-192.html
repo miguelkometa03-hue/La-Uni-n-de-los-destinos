@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>La Unión de los destinos — Cap. CXCII: El Observador</title>
+<title>La Unión de los destinos — Cap. CXCII: El Olor de la Tierra Mojada y la Sudadera Oscura</title>
 <style>
   *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
   html,body{margin:0;padding:0;background:#070a0d;color:#e8eef4;
@@ -94,7 +94,7 @@
 
   <header>
     <h1>La Unión de los destinos</h1>
-    <div class="sub">CAP. CXCII · EL OBSERVADOR · ANIMATIC</div>
+    <div class="sub">CAP. CXCII · EL OLOR DE LA TIERRA MOJADA Y LA SUDADERA OSCURA · ANIMATIC</div>
   </header>
 
   <div class="stage" id="stage">
@@ -146,8 +146,7 @@
 
   <section class="biblia">
     <h2>Biblia de personajes</h2>
-    <div class="card"><h3>EL OBSERVADOR</h3><p>La batería no es materia extraña sino la ROTACIÓN de la estrella de neutrones (real: del orden de 10^45 J a ~700 Hz). El salto de un hombre cuesta ~5×10^24 J con el supuesto de la ficción. Sacar esa energía a 300 años luz es FICCIÓN. Cinco reglas: observar sin intervenir, una hora, consentimiento informado, quien sube lleva un nombre, y si algo sale mal se apaga aunque sea el nombre más querido. Hawking (1992): conjetura de protección de la cronología.</p></div>
-
+    <div class="card shim"><h3>FUENTE ORIGINAL</h3><p>Ubicación: Páramo de Guerrero, Cundinamarca, Colombia. Tiempo Local: 14 de Octubre de 2014. 2:00 PM. Condiciones: Tormenta Eléctrica Severa.</p></div>
   </section>
 
 </div>
@@ -155,34 +154,131 @@
 <script>
 /* ============================================================
    LA UNIÓN DE LOS DESTINOS — CAP. CXCII
-   "El Observador"
+   "El Olor de la Tierra Mojada y la Sudadera Oscura"
    ARREGLO EDITABLE DE PLANOS:
    [quién habla, viñeta, diálogo exacto, tipo de plano/cámara, duración s]
    ============================================================ */
 const planes = [
-["NARRADOR","titulo",`Penumbra, mes 24. La materia extraña no existía. Pero la estrella de neutrones sí, y tenía algo que sí era real: una cantidad de energía de rotación casi imposible de imaginar.`,"PLANO MEDIO — una energía de rotación casi imposible, 35 mm",11],
-["SHIMAITÍN","shim_voz",`Voy a dar cifras. Una estrella de neutrones de veinte kilómetros que gira setecientas veces por segundo almacena en su rotación del orden de diez a la cuarenta y cinco julios. Es un dato real, no una hipótesis.`,"PRIMER PLANO — ondas verdes, 85 mm",14],
-["MIGUEL","cara_miguel",`¿Y cuánto necesitamos?`,"PRIMER PLANO — Miguel, 85 mm",3],
-["SHIMAITÍN","shim_voz",`Con el supuesto de la ficción, el salto de un hombre cuesta unos cinco por diez a la veinticuatro julios. Una milmillonésima de milmillonésima de esa rotación.`,"PRIMER PLANO — ondas verdes, 85 mm",10],
-["NARRADOR","ficcion",`En la pared, la tabla de siempre. Debajo de «Ficción» Shimaitín escribió: «Sacar esa energía a trescientos años luz con un cable magnético es posible solo en esta historia».`,"PLANO MEDIO — rotulado como ficción, 35 mm",11],
-["NARRADOR","reglas",`Hubo una reunión larga, de noche, con todos: la familia, la Escuela, los Auditores. Se fijaron las reglas del salto, y Cero las escribió en espiral para que nadie las olvidara.`,"PLANO MEDIO — reglas escritas en espiral, 35 mm",11],
-["LIAN","cara_lian",`Primera: se observa, no se interviene. Segunda: una hora, y ni un minuto más. Tercera: nadie sube sin su consentimiento y sin saber lo que arriesga.`,"PRIMER PLANO — Lian, 85 mm",10],
-["LIAN","cara_lian",`Cuarta: quien sube lleva un nombre. Quinta: si algo sale mal, se apaga el anillo, aunque sea el nombre más querido.`,"PRIMER PLANO — Lian, 85 mm",8],
-["NARRADOR","hawking",`Shimaitín añadió una advertencia de honestidad. En 1992, Stephen Hawking propuso la conjetura de protección de la cronología: las leyes físicas, de algún modo, impedirían las máquinas del tiempo. No se ha probado ni refutado.`,"PLANO MEDIO — una advertencia honesta, 35 mm",13],
-["SHIMAITÍN","shim_voz",`Si Hawking tiene razón, el anillo no funcionará. Si no la tiene, tampoco sabemos qué precio cobra.`,"PRIMER PLANO — ondas verdes, 85 mm",7],
-["MIGUEL","cara_miguel",`Entonces habrá que estar listos para fallar.`,"PRIMER PLANO — Miguel, 85 mm",4],
-["NARRADOR","ancla",`La función del observador constante era la de siempre: sostener al viajero en el tiempo, como un ancla. Esta vez la haría Shimaitín. Con su voz y el cristal de Cero.`,"PLANO MEDIO — Shimaitín, como voz, 35 mm",11],
-["SHIMAITÍN","shim_voz",`Yo cuidaré el registro. Usted cuidará la atención. Y si algo me pasa a mí, hay que apagar todo. Eso también está escrito.`,"PRIMER PLANO — ondas verdes, 85 mm",9],
-["NARRADOR","equipo",`En la tabla de la Escuela, el equipo repasó por última vez qué se sabía y qué no. Lyra escribió con tiza azul; Jax con una brocha, con un humor que nadie le había pedido.`,"PLANO MEDIO — equipo, 35 mm",13],
-["LYRA","cara_suri",`Comprobado: la estrella de neutrones existe, y gira.`,"PRIMER PLANO — Suri, 85 mm",4],
-["JAX","cara_capataz",`Hipótesis: que se pueda sacar energía con un cable.`,"PRIMER PLANO — Capataz, 85 mm",4],
-["BOREK","cara_tulo",`Ficción: que el cable no se me funda.`,"PRIMER PLANO — Tulo, 85 mm",4],
-["NARRADOR","risa",`Hubo una risa breve. Era la primera de la semana.`,"PLANO MEDIO — risa, 35 mm",5],
-["SHIMAITÍN","shim_voz",`Una última aclaración. La energía que se necesita para el salto de un cuerpo de catorce años es mucho menor que la del anterior. Aun así, el supuesto ficticio de la historia conserva su sobrecosto de un millón de veces.`,"PRIMER PLANO — ondas verdes, 85 mm",14],
-["NARRADOR","gemelas",`Las Gemelas revisaron por última vez el cuerpo de catorce años en su tanque. Una lo miró con ternura; la otra, con una pregunta que no hizo.`,"PLANO MEDIO — gemelas, 35 mm",10],
-["LYRA","cara_suri",`¿Crees que sentirá algo?`,"PRIMER PLANO — Suri, 85 mm",3],
-["MIGUEL","cara_miguel",`No. Pero yo sí.`,"PRIMER PLANO — Miguel, 85 mm",3],
-["NARRADOR","aviso",`En la pared, Shimaitín actualizó la tabla. Comprobado: la lente gravitacional existe. Hipótesis: el bucle causal. Ficción: este viaje, en este cuerpo.`,"PLANO MEDIO — aviso, 35 mm",8],
+["NARRADOR","c192_0",`Ubicación: Páramo de Guerrero, Cundinamarca, Colombia. Tiempo Local: 14 de Octubre de 2014. 2:00 PM. Condiciones: Tormenta Eléctrica Severa.`,"PLANO MEDIO — c192·0, 35 mm",8],
+["NARRADOR","c192_0",`El universo no se rompió con un estallido, sino con un suspiro.`,"PLANO MEDIO — c192·0, 35 mm",5],
+["NARRADOR","c192_0",`En medio de la niebla densa del Páramo de Guerrero, entre los frailejones silenciosos, el aire se curvó.`,"PLANO MEDIO — c192·0, 35 mm",7],
+["NARRADOR","c192_0",`La cápsula de Unbihexio apareció, humeando por el calor residual de la fricción cronológica, y aterrizó suavemente sobre el musgo húmedo.`,"PLANO MEDIO — c192·0, 35 mm",8],
+["NARRADOR","c192_0",`La escotilla se abrió.`,"PLANO MEDIO — c192·0, 35 mm",3],
+["NARRADOR","c192_0",`Miguel Ángel (el cuerpo de 14 años, la mente de 115) salió y cayó de rodillas.`,"PLANO MEDIO — c192·0, 35 mm",7],
+["NARRADOR","c192_0",`Vomitó bilis.`,"PLANO MEDIO — c192·0, 35 mm",3],
+["NARRADOR","c192_0",`Su oído interno, acostumbrado a la gravedad artificial de las estaciones espaciales, giraba violentamente. Su cerebro cuántico intentaba sincronizarse con la rotación de la Tierra primitiva.`,"PLANO MEDIO — c192·0, 35 mm",10],
+["NARRADOR","c192_0",`Pero entonces, lo sintió.`,"PLANO MEDIO — c192·0, 35 mm",3],
+["NARRADOR","c192_0",`El olor.`,"PLANO MEDIO — c192·0, 35 mm",3],
+["NARRADOR","c192_0",`No olía a ozono reciclado. No olía a metal estéril.`,"PLANO MEDIO — c192·0, 35 mm",5],
+["NARRADOR","c192_0",`Olía a tierra negra. A hierba mojada. A estiércol de vaca lejano. A humo de leña.`,"PLANO MEDIO — c192·0, 35 mm",7],
+["NARRADOR","c192_0",`Petricor.`,"PLANO MEDIO — c192·0, 35 mm",3],
+["NARRADOR","c192_0",`Miguel llenó sus pulmones adolescentes con ese aire frío y delgado de la montaña.`,"PLANO MEDIO — c192·0, 35 mm",6],
+["MIGUEL","cara_miguel",`Oxígeno al 21%`,"PRIMER PLANO — Miguel, 85 mm",3],
+["MIGUEL","cara_miguel",`Nitrógeno. Argón. Y... polen.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["NARRADOR","c192_0",`Las lágrimas se mezclaron con la lluvia que empezaba a caer.`,"PLANO MEDIO — c192·0, 35 mm",5],
+["MIGUEL","cara_miguel",`Estoy en casa.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["NARRADOR","c192_1",`Miguel se levantó. Su ropa estaba seca, pero no por mucho tiempo.`,"PLANO MEDIO — El Fantasma en la Montaña, 35 mm",5],
+["NARRADOR","c192_1",`Llevaba una sudadera oscura, barata, de tela sintética. La misma ropa que recordaba haber usado ese día.`,"PLANO MEDIO — El Fantasma en la Montaña, 35 mm",7],
+["NARRADOR","c192_1",`Activó el camuflaje de la cápsula. El metal violeta se volvió invisible, mimetizándose con la roca.`,"PLANO MEDIO — El Fantasma en la Montaña, 35 mm",7],
+["MIGUEL","cara_miguel",`Cero`,"PRIMER PLANO — Miguel, 85 mm",3],
+["MIGUEL","cara_miguel",`Estado.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["CERO","cero_ia",`UBICACIÓN CONFIRMADA. ZIPAQUIRÁ A 5 KILÓMETROS AL SUR. ENERGÍA RESTANTE PARA RETORNO: 100%. ADVERTENCIA: NIVELES DE CORTISOL EN SANGRE ELEVADOS.`,"PLANO MEDIO — cero·ia, 35 mm",8],
+["NARRADOR","c192_1",`Miguel ignoró la advertencia y comenzó a bajar la montaña.`,"PLANO MEDIO — El Fantasma en la Montaña, 35 mm",5],
+["NARRADOR","c192_1",`Cada paso era un descubrimiento. Sentir el barro ceder bajo sus tenis desgastados. Sentir el frío (el famoso "chiflamicas" de la sabana) calándole los huesos.`,"PLANO MEDIO — El Fantasma en la Montaña, 35 mm",9],
+["NARRADOR","c192_1",`En el futuro, él controlaba la temperatura con un pensamiento. Aquí, estaba a merced de los elementos. Era maravillosamente miserable.`,"PLANO MEDIO — El Fantasma en la Montaña, 35 mm",8],
+["NARRADOR","c192_2",`Llegó a las afueras de Zipaquirá.`,"PLANO MEDIO — La Ciudad de Ladrillo y Ruido, 35 mm",3],
+["NARRADOR","c192_2",`Vio casas de ladrillo naranja sin pañetar. Vio cables de luz enmarañados en postes de cemento (tecnología arcaica de transmisión eléctrica).`,"PLANO MEDIO — La Ciudad de Ladrillo y Ruido, 35 mm",8],
+["NARRADOR","c192_2",`Vio una buseta vieja soltando humo negro por el exhosto mientras el conductor pitaba furiosamente.`,"PLANO MEDIO — La Ciudad de Ladrillo y Ruido, 35 mm",6],
+["NARRADOR","c192_2",`Para un habitante de una Civilización Tipo 2, aquello era el tercer mundo del tercer mundo. Era sucio, ineficiente y caótico.`,"PLANO MEDIO — La Ciudad de Ladrillo y Ruido, 35 mm",8],
+["NARRADOR","c192_2",`Pero Miguel sonrió.`,"PLANO MEDIO — La Ciudad de Ladrillo y Ruido, 35 mm",3],
+["MIGUEL","cara_miguel",`Mira eso, Cero. Caos. Vida sin algoritmo.`,"PRIMER PLANO — Miguel, 85 mm",4],
+["NARRADOR","c192_2",`Caminó por las calles, cubriéndose la cabeza con la capucha de la sudadera.`,"PLANO MEDIO — La Ciudad de Ladrillo y Ruido, 35 mm",6],
+["NARRADOR","c192_2",`Tenía que tener cuidado. Si alguien lo veía, pensarían que era el Miguel original.`,"PLANO MEDIO — La Ciudad de Ladrillo y Ruido, 35 mm",6],
+["NARRADOR","c192_2",`Y el Miguel original... estaba cerca.`,"PLANO MEDIO — La Ciudad de Ladrillo y Ruido, 35 mm",3],
+["NARRADOR","c192_3",`La lluvia arreció. Se convirtió en una tormenta de esas que asustan, con truenos que sacudían las ventanas.`,"PLANO MEDIO — La Cafetería del Destino, 35 mm",7],
+["NARRADOR","c192_3",`Miguel sabía dónde estaba.`,"PLANO MEDIO — La Cafetería del Destino, 35 mm",3],
+["NARRADOR","c192_3",`Calle 5ta. Cerca del parque principal.`,"PLANO MEDIO — La Cafetería del Destino, 35 mm",3],
+["NARRADOR","c192_3",`Se detuvo al otro lado de la acera, oculto bajo el alero de una panadería. El olor a roscón recién horneado casi lo marea de nostalgia.`,"PLANO MEDIO — La Cafetería del Destino, 35 mm",10],
+["NARRADOR","c192_3",`Miró hacia el frente.`,"PLANO MEDIO — La Cafetería del Destino, 35 mm",3],
+["NARRADOR","c192_3",`Ahí estaba. "Cafetería El Zipa".`,"PLANO MEDIO — La Cafetería del Destino, 35 mm",3],
+["NARRADOR","c192_3",`A través del vidrio empañado por el vapor del café, los vio.`,"PLANO MEDIO — La Cafetería del Destino, 35 mm",5],
+["NARRADOR","c192_3",`Vio a un Hombre Alto, de apariencia humana pero demasiado perfecta, vestido con un traje gris impecable que no parecía mojarse. Shimaitín, en su disfraz humano.`,"PLANO MEDIO — La Cafetería del Destino, 35 mm",10],
+["NARRADOR","c192_3",`Y frente a él...`,"PLANO MEDIO — La Cafetería del Destino, 35 mm",3],
+["NARRADOR","c192_3",`Se vio a Sí Mismo.`,"PLANO MEDIO — La Cafetería del Destino, 35 mm",3],
+["NARRADOR","c192_3",`El Miguel Original.`,"PLANO MEDIO — La Cafetería del Destino, 35 mm",3],
+["NARRADOR","c192_3",`Tenía la misma sudadera oscura. Tenía el cabello mojado pegado a la frente. Estaba tomando un chocolate caliente, calentándose las manos con la taza.`,"PLANO MEDIO — La Cafetería del Destino, 35 mm",9],
+["NARRADOR","c192_3",`Se veía tan pequeño. Tan frágil. Tenía esa mirada de "genio pobre", de alguien que sabe que es inteligente pero cree que nunca saldrá del barro.`,"PLANO MEDIO — La Cafetería del Destino, 35 mm",10],
+["NARRADOR","c192_3",`Miguel (el viajero) sintió un impulso brutal de cruzar la calle.`,"PLANO MEDIO — La Cafetería del Destino, 35 mm",5],
+["NARRADOR","c192_3",`De entrar, golpear la mesa y gritar: "¡No vayas! ¡Quédate! ¡Vete a casa y abraza a mamá!"`,"PLANO MEDIO — La Cafetería del Destino, 35 mm",7],
+["NARRADOR","c192_3",`Pero se contuvo.`,"PLANO MEDIO — La Cafetería del Destino, 35 mm",3],
+["NARRADOR","c192_3",`Apretó los puños dentro de los bolsillos de la sudadera hasta que sus uñas se clavaron en las palmas.`,"PLANO MEDIO — La Cafetería del Destino, 35 mm",8],
+["CERO","c192_3",`Si lo detengo`,"PLANO MEDIO — La Cafetería del Destino, 35 mm",3],
+["CERO","c192_3",`Arturo muere de cáncer en diez años. Esperanza muere de pena. Kepler es invadido. Penumbra nunca existe.`,"PLANO MEDIO — La Cafetería del Destino, 35 mm",7],
+["MIGUEL","cara_miguel",`Ese niño tiene que subir a la nave. Tiene que sufrir. Tiene que perderlo todo para que yo pueda salvarlos a todos.`,"PRIMER PLANO — Miguel, 85 mm",8],
+["NARRADOR","c192_3",`Vio cómo el Miguel Original asentía. Vio cómo Shimaitín pagaba la cuenta y se levantaban.`,"PLANO MEDIO — La Cafetería del Destino, 35 mm",6],
+["NARRADOR","c192_3",`Salieron a la lluvia.`,"PLANO MEDIO — La Cafetería del Destino, 35 mm",3],
+["NARRADOR","c192_3",`El niño miró atrás una vez, hacia el pueblo, como despidiéndose sin saberlo.`,"PLANO MEDIO — La Cafetería del Destino, 35 mm",6],
+["NARRADOR","c192_3",`Y luego siguieron caminando hacia las afueras, hacia donde la nave Prometeo estaba oculta.`,"PLANO MEDIO — La Cafetería del Destino, 35 mm",6],
+["CERO","c192_3",`Adiós, Miguelito`,"PLANO MEDIO — La Cafetería del Destino, 35 mm",3],
+["CERO","c192_3",`Perdóname por condenarte a la grandeza.`,"PLANO MEDIO — La Cafetería del Destino, 35 mm",3],
+["NARRADOR","c192_4",`El viajero se quedó ahí hasta que sus versiones pasadas desaparecieron en la tormenta.`,"PLANO MEDIO — El Encuentro Fallido (Lisset), 35 mm",6],
+["NARRADOR","c192_4",`Ahora estaba solo en 2014.`,"PLANO MEDIO — El Encuentro Fallido (Lisset), 35 mm",3],
+["NARRADOR","c192_4",`Miró su reloj digital (un Casio que trajo, sincronizado).`,"PLANO MEDIO — El Encuentro Fallido (Lisset), 35 mm",4],
+["NARRADOR","c192_4",`Eran las 4:00 PM.`,"PLANO MEDIO — El Encuentro Fallido (Lisset), 35 mm",3],
+["MIGUEL","cara_miguel",`Lisset`,"PRIMER PLANO — Miguel, 85 mm",3],
+["NARRADOR","c192_4",`Corrió bajo la lluvia hacia el barrio de ella.`,"PLANO MEDIO — El Encuentro Fallido (Lisset), 35 mm",4],
+["NARRADOR","c192_4",`Sabía que no podía ser la cita del helado. Con este clima, nadie iba a comer helado al parque.`,"PLANO MEDIO — El Encuentro Fallido (Lisset), 35 mm",8],
+["NARRADOR","c192_4",`Pero necesitaba verla. Solo verla.`,"PLANO MEDIO — El Encuentro Fallido (Lisset), 35 mm",3],
+["NARRADOR","c192_4",`Llegó a la cuadra de su casa. Se escondió detrás de un poste de luz.`,"PLANO MEDIO — El Encuentro Fallido (Lisset), 35 mm",6],
+["NARRADOR","c192_4",`La puerta de la casa de Lisset se abrió.`,"PLANO MEDIO — El Encuentro Fallido (Lisset), 35 mm",4],
+["NARRADOR","c192_4",`Salió la mamá de Lisset, sacudiendo una sombrilla.`,"PLANO MEDIO — El Encuentro Fallido (Lisset), 35 mm",4],
+["NARRADOR","c192_4",`Y detrás, salió ella.`,"PLANO MEDIO — El Encuentro Fallido (Lisset), 35 mm",3],
+["NARRADOR","c192_4",`Lisset.`,"PLANO MEDIO — El Encuentro Fallido (Lisset), 35 mm",3],
+["NARRADOR","c192_4",`Llevaba un saco de lana grueso, rojo. Tenía la nariz roja por el frío.`,"PLANO MEDIO — El Encuentro Fallido (Lisset), 35 mm",6],
+["NARRADOR","c192_4",`Estaba mirando la lluvia, preocupada.`,"PLANO MEDIO — El Encuentro Fallido (Lisset), 35 mm",3],
+["NARRADOR","c192_4",`Sostenía un teléfono celular viejo (un Nokia o un Blackberry barato).`,"PLANO MEDIO — El Encuentro Fallido (Lisset), 35 mm",5],
+["NARRADOR","c192_4",`Marcó un número. Se lo llevó al oído.`,"PLANO MEDIO — El Encuentro Fallido (Lisset), 35 mm",4],
+["NARRADOR","c192_4",`En el bolsillo de Miguel (del Viajero), no sonó nada, porque él no tenía teléfono.`,"PLANO MEDIO — El Encuentro Fallido (Lisset), 35 mm",6],
+["NARRADOR","c192_4",`Pero sabía a quién llamaba. Estaba llamando a su casa.`,"PLANO MEDIO — El Encuentro Fallido (Lisset), 35 mm",5],
+["NARRADOR","c192_4",`Estaba llamando para preguntar por qué Miguel no había ido al colegio esa tarde.`,"PLANO MEDIO — El Encuentro Fallido (Lisset), 35 mm",6],
+["MIGUEL","cara_miguel",`No voy a contestar, Lisset`,"PRIMER PLANO — Miguel, 85 mm",3],
+["MIGUEL","cara_miguel",`Ya me fui. Ya estoy con el alienígena.`,"PRIMER PLANO — Miguel, 85 mm",4],
+["NARRADOR","c192_4",`Lisset colgó, frustrada.`,"PLANO MEDIO — El Encuentro Fallido (Lisset), 35 mm",3],
+["NARRADOR","c192_4",`Miró hacia la calle vacía y lluviosa.`,"PLANO MEDIO — El Encuentro Fallido (Lisset), 35 mm",4],
+["NARRADOR","c192_4",`Por un segundo, sus ojos pasaron por el poste donde Miguel estaba escondido.`,"PLANO MEDIO — El Encuentro Fallido (Lisset), 35 mm",6],
+["NARRADOR","c192_4",`El viajero contuvo la respiración. Su corazón, un órgano biológico estúpido y maravilloso, galopó.`,"PLANO MEDIO — El Encuentro Fallido (Lisset), 35 mm",6],
+["NARRADOR","c192_4",`Mírame. Por favor, mírame.`,"PLANO MEDIO — El Encuentro Fallido (Lisset), 35 mm",3],
+["NARRADOR","c192_4",`Pero la lluvia era densa y la capucha lo tapaba.`,"PLANO MEDIO — El Encuentro Fallido (Lisset), 35 mm",5],
+["NARRADOR","c192_4",`Lisset suspiró, echando vaho por la boca, y volvió a entrar a la casa. Cerró la puerta.`,"PLANO MEDIO — El Encuentro Fallido (Lisset), 35 mm",7],
+["NARRADOR","c192_5",`Miguel se quedó solo en la calle oscura.`,"PLANO MEDIO — El Refugio Temporal, 35 mm",4],
+["NARRADOR","c192_5",`Estaba empapado. Tenía frío. Tenía hambre (su cuerpo adolescente reclamaba glucosa).`,"PLANO MEDIO — El Refugio Temporal, 35 mm",5],
+["NARRADOR","c192_5",`No podía ir a su casa (la finca), porque sus padres estarían a punto de descubrir que él había desaparecido y entrarían en pánico.`,"PLANO MEDIO — El Refugio Temporal, 35 mm",9],
+["NARRADOR","c192_5",`No podía ir a un hotel (no tenía dinero de la época, ni cédula).`,"PLANO MEDIO — El Refugio Temporal, 35 mm",6],
+["CERO","c192_5",`Cero`,"PLANO MEDIO — El Refugio Temporal, 35 mm",3],
+["CERO","c192_5",`Necesito refugio.`,"PLANO MEDIO — El Refugio Temporal, 35 mm",3],
+["MIGUEL","cara_miguel",`Calcula un lugar seco y seguro donde nadie vaya con esta tormenta.`,"PRIMER PLANO — Miguel, 85 mm",5],
+["CERO","cero_ia",`LA CATEDRAL DE SAL ESTÁ CERRADA POR MANTENIMIENTO ELÉCTRICO DEBIDO A LA TORMENTA. LOS TÚNELES SECUNDARIOS SON SEGUROS. TEMPERATURA CONSTANTE: 14°C.`,"PLANO MEDIO — cero·ia, 35 mm",8],
+["NARRADOR","c192_5",`Miguel sonrió, castañeteando los dientes.`,"PLANO MEDIO — El Refugio Temporal, 35 mm",3],
+["MIGUEL","cara_miguel",`La mina. Por supuesto.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["NARRADOR","c192_5",`Caminó hacia la montaña. Se coló por una entrada de ventilación vieja que conocía de sus exploraciones de niño.`,"PLANO MEDIO — El Refugio Temporal, 35 mm",8],
+["NARRADOR","c192_5",`Entró en la oscuridad salina de la montaña.`,"PLANO MEDIO — El Refugio Temporal, 35 mm",4],
+["NARRADOR","c192_5",`Allí, en el silencio de la sal, se sentó.`,"PLANO MEDIO — El Refugio Temporal, 35 mm",4],
+["NARRADOR","c192_5",`Sacó una barra de nutrientes concentrados que trajo del futuro (envuelta para parecer una chocolatina Jet).`,"PLANO MEDIO — El Refugio Temporal, 35 mm",7],
+["NARRADOR","c192_5",`Comió.`,"PLANO MEDIO — El Refugio Temporal, 35 mm",3],
+["CERO","c192_5",`Mañana`,"PLANO MEDIO — El Refugio Temporal, 35 mm",3],
+["CERO","c192_5",`Mañana pasará la tormenta.`,"PLANO MEDIO — El Refugio Temporal, 35 mm",3],
+["MIGUEL","cara_miguel",`Mañana saldrá el sol.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["CERO","c192_5",`Y mañana iré al colegio.`,"PLANO MEDIO — El Refugio Temporal, 35 mm",3],
+["MIGUEL","cara_miguel",`Mañana será el día que nunca viví. El día del helado.`,"PRIMER PLANO — Miguel, 85 mm",5],
+["CERO","c192_5",`Mañana me despediré.`,"PLANO MEDIO — El Refugio Temporal, 35 mm",3],
+["NARRADOR","c192_5",`Se recostó contra la roca de sal.`,"PLANO MEDIO — El Refugio Temporal, 35 mm",4],
+["NARRADOR","c192_5",`Era el ser más poderoso del universo, capaz de crear estrellas y burlar la muerte.`,"PLANO MEDIO — El Refugio Temporal, 35 mm",6],
+["NARRADOR","c192_5",`Pero esa noche, durmiendo en el suelo de una mina, sintiéndose humano, frío y triste, Miguel Ángel fue, por primera vez en un siglo, completamente feliz.`,"PLANO MEDIO — El Refugio Temporal, 35 mm",10],
+["NARRADOR","c192_5",`Análisis Emotivo y Narrativo:`,"PLANO MEDIO — El Refugio Temporal, 35 mm",3],
+["NARRADOR","c192_5",`1. Atmósfera: La lluvia y el frío actúan como un personaje más, contrastando con la esterilidad del espacio. El "chiflamicas" y el olor a tierra anclan la historia en Colombia. 2.`,"PLANO MEDIO — El Refugio Temporal, 35 mm",11],
+["NARRADOR","c192_5",`La Paradoja Emocional: Ver a su "Yo" original irse con Shimaitín es el momento clave. Miguel valida su propio sufrimiento. Sabe que no puede intervenir, lo cual demuestra su madurez (y la influencia lógica de Cero). 3. Lisset: La escena es sutil.`,"PLANO MEDIO — El Refugio Temporal, 35 mm",15],
+["NARRADOR","c192_5",`No hay diálogo, solo observación. Verla llamándolo (y él no pudiendo contestar) subraya la tragedia de la desconexión. 4. Humildad: El final, durmiendo en la mina como un vagabundo a pesar de ser un "dios", cierra el círculo.`,"PLANO MEDIO — El Refugio Temporal, 35 mm",14],
+["NARRADOR","c192_5",`Ha vuelto al origen, literalmente a la sal de la tierra.`,"PLANO MEDIO — El Refugio Temporal, 35 mm",5],
 ["NARRADOR","brisa",`Una brisa fría subió por la azotea. Miguel se subió el cuello del abrigo y miró las lámparas de cristal encendidas en la plaza.`,"PLANO MEDIO — brisa, 35 mm",9],
 ["MIGUEL","cara_miguel",`Parecen estrellas pequeñas.`,"PRIMER PLANO — Miguel, 85 mm",3],
 ["LIAN","cara_lian",`Son lámparas. Pero también.`,"PRIMER PLANO — Lian, 85 mm",3],
@@ -199,7 +295,6 @@ const planes = [
 ["MIGUEL","cara_miguel",`Come tú también. Estás flaca.`,"PRIMER PLANO — Miguel, 85 mm",3],
 ["LYRA","cara_suri",`Eso lo dice mi madre.`,"PRIMER PLANO — Suri, 85 mm",3],
 ["NARRADOR","ultima",`Cuando la luz roja del atardecer se apagó, Miguel se quedó un rato más en la azotea. Abajo, en el Jardín, el cuerpo de catorce años dormía en su tanque, con una lámpara de cristal sobre el pecho, como una vela.`,"PLANO MEDIO — ultima, 35 mm",15],
-["NARRADOR","cierre",`Esa noche, Arturo no durmió. Se sentó en la plataforma, miró la estrella roja, y le dijo a su hijo, sin mirarlo: «A mí me dijeron una vez que quien se va siempre vuelve distinto. Vuelve, aunque sea distinto».`,"PLANO MEDIO — un padre, en la plataforma, 35 mm",14],
 ["NARRADOR","negro",`Continuará...`,"PLANO GENERAL — fundido a negro, 24 mm",3]
 ];
 
@@ -853,26 +948,22 @@ function notaFig(lines,bg){
 }
 
 const ART = {
-"titulo": '<rect width="800" height="450" fill="#05080f"/><circle cx="400" cy="225" r="14" fill="#e8f0ff"/><polygon points="400,225 120,60 150,40" fill="#6f8cff" opacity="0.5"/><polygon points="400,225 680,390 650,410" fill="#6f8cff" opacity="0.5"/>' + cap("una energía de rotación casi imposible","#9fd8ff"),
-"shim_voz": intercomFig("") + cap("intercomunicador neural","#7ff0b6"),
+"c192_0": baseTorreNoche() + cap("c192·0","#9fd8ff"),
 "cara_miguel": caraMiguel(false),
-"ficcion": notaFig(['FICCIÓN: extraer esa energía','a 300 años luz con un cable.']) + cap("rotulado como ficción","#9fd8ff"),
-"reglas": baseTaller() + miguelFig(170,410,1.15,false) + lianFig(630,410,1.15,true) + cap("reglas escritas en espiral","#9fd8ff"),
-"cara_lian": caraLian(),
-"hawking": notaFig(['Hawking (1992):','protección de la cronología.','Ni probada ni refutada.']) + cap("una advertencia honesta","#9fd8ff"),
-"ancla": '<rect width="800" height="450" fill="#05080f"/><polygon points="400,110 520,180 520,320 400,390 280,320 280,180" fill="#222" stroke="#9fb0ff" stroke-width="4"/>' + cap("Shimaitín, como voz","#9fd8ff"),
-"equipo": baseTorreNoche() + cap("equipo","#9fd8ff"),
-"cara_suri": caraSuri(),
-"cara_capataz": caraCapataz(),
-"cara_tulo": caraTulo(),
-"risa": baseTorreNoche() + cap("risa","#9fd8ff"),
-"gemelas": baseTorreNoche() + cap("gemelas","#9fd8ff"),
-"aviso": baseTorreNoche() + cap("aviso","#9fd8ff"),
+"c192_1": baseTorreNoche() + cap("El Fantasma en la Montaña","#9fd8ff"),
+"cero_ia": baseTorreNoche() + cap("cero·ia","#9fd8ff"),
+"c192_2": baseTorreNoche() + cap("La Ciudad de Ladrillo y Ruido","#9fd8ff"),
+"c192_3": baseTorreNoche() + cap("La Cafetería del Destino","#9fd8ff"),
+"c192_4": baseTorreNoche() + cap("El Encuentro Fallido (Lisset)","#9fd8ff"),
+"c192_5": baseTorreNoche() + cap("El Refugio Temporal","#9fd8ff"),
 "brisa": baseTorreNoche() + cap("brisa","#9fd8ff"),
+"cara_lian": caraLian(),
 "noche": baseTorreNoche() + cap("noche","#9fd8ff"),
 "taller": baseTorreNoche() + cap("taller","#9fd8ff"),
+"cara_tulo": caraTulo(),
+"gemelas": baseTorreNoche() + cap("gemelas","#9fd8ff"),
+"cara_suri": caraSuri(),
 "ultima": baseTorreNoche() + cap("ultima","#9fd8ff"),
-"cierre": baseTaller() + miguelFig(400,410,1.50,false) + cap("un padre, en la plataforma","#9fd8ff"),
 "negro": '<rect width="800" height="450" fill="#000"/><text x="400" y="240" font-size="46" text-anchor="middle" fill="#8fa8bb" letter-spacing="6">CONTINUARÁ...</text>'
 };
 
@@ -935,7 +1026,7 @@ function render(){
   const p = planes[idx];
   const [quien, vin, dialogo, plano, dur] = p;
 
-  artG.innerHTML = ART[vin] || ART["titulo"];
+  artG.innerHTML = ART[vin] || ART["c192_0"];
 
   shotChip.textContent = "PLANO " + String(idx + 1).padStart(2, "0") + " · " + vin;
   whoChip.textContent = quien;
@@ -1081,7 +1172,7 @@ lanzarPlano();
 /* ============================================================
    LISTA DE VERIFICACIÓN DE CONSISTENCIA — NO CAMBIAR NUNCA
 
-   ACADÉMICO — energía de rotación de un púlsar (real); extracción y salto: ficción rotulada; Hawking 1992. 
+   CANON — texto íntegro del Drive original (03_38bac539.txt); sin resumir.
    ============================================================ */
 </script>
 </body>

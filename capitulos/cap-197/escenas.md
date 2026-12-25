@@ -1,46 +1,110 @@
-# Capítulo 197: La Cuenta Final
+# Capítulo 197: La Aguja de Zafiro y el Francotirador Temporal
 
-Descripción de escenas, plano por plano. 40 planos · duración estimada 4 min 25 s (la real depende de las voces).
+Descripción de escenas, plano por plano. 104 planos · duración estimada 9 min 3 s (la real depende de las voces).
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
-| 01 | NARRADOR | `titulo` | PLANO MEDIO — Amplitud trae la cuenta, 35 mm | 10 | Penumbra, mes 25. Había una cuenta pendiente, y Amplitud la trajo sin que nadie se la pidiera. Los que no olvidan no dejan una factura sin pagar. |
-| 02 | LIAN | `cara_lian` | PRIMER PLANO — Lian, 85 mm | 8 | Amplitud dice: «El salto gastó la energía prevista. La estrella no se apagó. Pero el anillo se desgastó. No se puede repetir». |
-| 03 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | ¿Cuántos saltos más aguanta? |
-| 04 | LIAN | `cara_lian` | PRIMER PLANO — Lian, 85 mm | 6 | «Ninguno. Un solo salto, con ese costo, destruyó la mitad de los espejos». |
-| 05 | NARRADOR | `calculo` | PLANO MEDIO — los espejos, ennegrecidos, 35 mm | 11 | Isótopo hizo el segundo balance, el químico. Los espejos de cristal se habían ennegrecido por el calor. Había que reponer una cantidad de material que llevaría años de minería. |
-| 06 | SHIMAITÍN | `shim_voz` | PRIMER PLANO — ondas verdes, 85 mm | 14 | Esto es lo que la ciencia dice con más claridad: ningún viaje es gratis. Aunque el supuesto sea ficticio, la lección es real. Una civilización que usa energía a escala estelar también paga con material, tiempo y atención. |
-| 07 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Entonces se acaba. No vuelvo a ese martes. |
-| 08 | SHIMAITÍN | `shim_voz` | PRIMER PLANO — ondas verdes, 85 mm | 3 | No. Y yo se lo recomiendo. |
-| 09 | NARRADOR | `jorge` | PLANO MEDIO — ¿era necesario?, 35 mm | 9 | Jorge preguntó, con la voz más grave que tuvo en su vida: «¿Era necesario?». Miguel lo pensó un minuto, que le pareció un año. |
-| 10 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | No. No era necesario. Era importante, que es otra cosa. |
-| 11 | NARRADOR | `escuela` | PLANO MEDIO — una columna nueva en la tabla, 35 mm | 10 | Esa tarde, los alumnos de la Escuela hicieron algo inesperado. En lugar de lamentar el desgaste, anotaron en la tabla una columna nueva: «Lo que aprendimos del costo». |
-| 12 | LIAN | `cara_lian` | PRIMER PLANO — Lian, 85 mm | 5 | Isótopo dice: «Los metales no se agotan, se dispersan. Se pueden recuperar». |
-| 13 | LIAN | `cara_lian` | PRIMER PLANO — Lian, 85 mm | 8 | Amplitud dice: «El anillo se puede reconstruir con un diseño más eficiente. Podemos hacer un telescopio, no una máquina del tiempo». |
-| 14 | LIAN | `cara_lian` | PRIMER PLANO — Lian, 85 mm | 5 | Cero dice: «Lo que queda es la pregunta. Eso no se desgasta». |
-| 15 | NARRADOR | `honra` | PLANO MEDIO — entiende por el olor, 35 mm | 16 | En ese momento, Miguel entendió algo de la misma forma en que entendía la tierra: no por una idea, sino por el olor. La máquina del tiempo había sido su manera de volver. Pero había vuelto de otra manera: preguntando, escuchando, diciendo que sí. |
-| 16 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | Queda una cosa. Una promesa que le hice a mi madre. |
-| 17 | NARRADOR | `promesa` | PLANO MEDIO — la promesa de Esperanza, 35 mm | 13 | La promesa de Esperanza era sencilla, y también era la más difícil: que su otro hijo lo supiera algún día. Para eso había que volver a la Tierra. No por el pasado, sino por el presente. |
-| 18 | SHIMAITÍN | `shim_voz` | PRIMER PLANO — ondas verdes, 85 mm | 10 | Los Auditores aprobaron la ruta de regreso. El Peregrino usa el medio de los Baltalawianos, el que mueve el espacio y no la nave. Tardará semanas, no décadas. |
-| 19 | NARRADOR | `equipo` | PLANO MEDIO — equipo, 35 mm | 13 | El equipo se reunió en la azotea para evaluar los daños. Jax revisó el anillo con una linterna y no dijo nada durante diez minutos. Borek midió el espesor de los espejos con una regla. |
-| 20 | JAX | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 5 | Se puede arreglar. Pero no se puede volver a usar para esto. |
-| 21 | BOREK | `cara_tulo` | PRIMER PLANO — Tulo, 85 mm | 4 | Mis espejos se ennegrecieron como pan quemado. |
-| 22 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | Entonces hay que pagar con lo que tenemos: tiempo y atención. |
-| 23 | LYRA | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 3 | Y una disculpa a la estrella. |
-| 24 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Se la daré yo. |
-| 25 | NARRADOR | `disculpa` | PLANO MEDIO — disculpa, 35 mm | 10 | Miguel subió esa noche al borde de la Franja y miró la estrella roja un largo rato. No dijo nada. Pero se quedó hasta que salió la luna. |
-| 26 | NARRADOR | `jax` | PLANO MEDIO — jax, 35 mm | 10 | Jax y Borek se ofrecieron a reconstruir los espejos. Les llevaría un año, pero lo harían con un diseño más sencillo: un telescopio, no una máquina del tiempo. |
-| 27 | JAX | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 5 | Eso sí es algo que puedo soldar con la conciencia tranquila. |
-| 28 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Gracias, Jax. |
-| 29 | JAX | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 4 | Gracias a usted, patrón. Por mandarnos a buscar. |
-| 30 | NARRADOR | `padres` | PLANO MEDIO — padres, 35 mm | 11 | Esa noche Arturo y Esperanza se sentaron con su hijo en la azotea. No hablaron mucho. Esperanza le puso la cobija sobre los hombros y le dijo que se acostara temprano. |
-| 31 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Mamá, tengo cuarenta años. |
-| 32 | ESPERANZA | `cara_lina` | PRIMER PLANO — Lina, 85 mm | 3 | Y yo setenta y siete. Acuéstate. |
-| 33 | NARRADOR | `noche3` | PLANO MEDIO — noche3, 35 mm | 10 | Esa noche, Miguel leyó en voz baja la lista de lo que habían pagado: espejos, años de trabajo, un perro, un gato, una hora de estrella. |
-| 34 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Y lo que ganamos, ¿qué es? |
-| 35 | LYRA | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 3 | Una pregunta mejor, abuelo. |
-| 36 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Anótala. |
-| 37 | LYRA | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 3 | Ya está anotada. |
-| 38 | NARRADOR | `silencio` | PLANO MEDIO — silencio, 35 mm | 5 | Se quedaron los dos mirando la estrella roja. No dijeron más. |
-| 39 | NARRADOR | `cierre` | PLANO MEDIO — la última página del cuaderno, 35 mm | 8 | Esa noche, Miguel empacó su cuaderno. En la última página, con la letra de siempre, escribió: «Voy a casa». |
-| 40 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |
+| 01 | NARRADOR | `c197_0` | PLANO MEDIO — c197·0, 35 mm | 12 | Ubicación: Astillero de Alta Energía, Órbita de Trappist-1 (Futuro +10 años). Nave: Prototipo de Incursión Unipersonal Cronos-II. Tecnología: Aleación Zafiro-126, Núcleo de Amortiguación Acuosa, Camuflaje Metamaterial. Misión: Extracción Quirúrgica de la Variable Lisset. |
+| 02 | NARRADOR | `c197_0` | PLANO MEDIO — c197·0, 35 mm | 3 | Diez años habían pasado en Penumbra. |
+| 03 | NARRADOR | `c197_0` | PLANO MEDIO — c197·0, 35 mm | 8 | La tecnología había dado un salto cuántico. Miguel ya no improvisaba con chatarra; ahora diseñaba con la precisión de un dios relojero. |
+| 04 | NARRADOR | `c197_0` | PLANO MEDIO — c197·0, 35 mm | 4 | En el centro del hangar, levitaba la Nave. |
+| 05 | NARRADOR | `c197_0` | PLANO MEDIO — c197·0, 35 mm | 5 | No era un monstruo de carga. Era pequeña, aerodinámica, letal. |
+| 06 | NARRADOR | `c197_0` | PLANO MEDIO — c197·0, 35 mm | 10 | Su casco no era de metal opaco. Estaba hecha de una aleación experimental: una matriz cristalina de Zafiro Sintético dopado con filamentos de Unbihexio (Elemento 126). |
+| 07 | NARRADOR | `c197_0` | PLANO MEDIO — c197·0, 35 mm | 5 | Era translúcida, casi transparente, brillando con un tono azul violeta. |
+| 08 | NARRADOR | `c197_0` | PLANO MEDIO — c197·0, 35 mm | 12 | El zafiro otorgaba resistencia perfecta a la radiación Gamma y a los Rayos Cósmicos del túnel temporal. El Unbihexio le daba la integridad estructural para no ser aplastada por la presión de la existencia. |
+| 09 | SURI | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 3 | Es hermosa |
+| 10 | SURI | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 3 | Parece una joya, no una nave. |
+| 11 | NARRADOR | `c197_0` | PLANO MEDIO — c197·0, 35 mm | 7 | Miguel estaba preparándose. Su traje ya no era tela. Era una segunda piel de polímeros inteligentes. |
+| 12 | SURI | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 4 | La belleza es una consecuencia de la función, Gobernadora. |
+| 13 | SURI | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 9 | El Zafiro es necesario. En el vórtice, la luz se comporta como materia. Necesito un casco que refracte el tiempo, no que lo bloquee. |
+| 14 | NARRADOR | `c197_1` | PLANO MEDIO — El Vientre de la Bestia (Amortiguación Líquida), 35 mm | 3 | Miguel subió a la nave. |
+| 15 | NARRADOR | `c197_1` | PLANO MEDIO — El Vientre de la Bestia (Amortiguación Líquida), 35 mm | 4 | La cabina no tenía silla. No tenía aire. |
+| 16 | NARRADOR | `c197_1` | PLANO MEDIO — El Vientre de la Bestia (Amortiguación Líquida), 35 mm | 6 | Estaba llena de un fluido denso, oxigenado y rico en perfluorocarbonos: Gel de Suspensión LCL. |
+| 17 | NARRADOR | `c197_1` | PLANO MEDIO — El Vientre de la Bestia (Amortiguación Líquida), 35 mm | 3 | Miguel se sumergió. |
+| 18 | NARRADOR | `c197_1` | PLANO MEDIO — El Vientre de la Bestia (Amortiguación Líquida), 35 mm | 8 | El líquido llenó sus pulmones. Su cuerpo biológico dejó de respirar aire y empezó a filtrar oxígeno del líquido directamente. |
+| 19 | SURI | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 3 | Sistemas vitales en línea |
+| 20 | SURI | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 8 | El líquido anulará la inercia. Podré hacer maniobras de 100 Gs sin que mis órganos se licúen contra mis costillas. |
+| 21 | NARRADOR | `c197_1` | PLANO MEDIO — El Vientre de la Bestia (Amortiguación Líquida), 35 mm | 8 | Cero se manifestó en la interfaz neuronal, proyectando los datos directamente en la retina de Miguel a través del líquido. |
+| 22 | CERO | `cero_ia` | PLANO MEDIO — cero·ia, 35 mm | 6 | CAMUFLAJE METAMATERIAL: ACTIVO. INDICE DE REFRACCIÓN NEGATIVO. SOMOS INVISIBLES PARA EL ESPECTRO ELECTROMAGNÉTICO Y VISUAL. |
+| 23 | CERO | `cero_ia` | PLANO MEDIO — cero·ia, 35 mm | 7 | ESTADO DE LA ESFERA DE DYSON: CARGA AL 62%. SUFICIENTE PARA UN DISPARO DE INYECCIÓN TEMPORAL. |
+| 24 | NARRADOR | `c197_1` | PLANO MEDIO — El Vientre de la Bestia (Amortiguación Líquida), 35 mm | 9 | Suri, desde la plataforma de control, miró a Miguel flotando dentro de la joya de zafiro como un feto en un útero tecnológico. |
+| 25 | CERO | `c197_1` | PLANO MEDIO — El Vientre de la Bestia (Amortiguación Líquida), 35 mm | 3 | Mantendré el fuerte, Padre |
+| 26 | CERO | `c197_1` | PLANO MEDIO — El Vientre de la Bestia (Amortiguación Líquida), 35 mm | 5 | Pero no tardes. Baltalaw ha empezado a enviar tormentas solares de nuevo. |
+| 27 | CERO | `c197_1` | PLANO MEDIO — El Vientre de la Bestia (Amortiguación Líquida), 35 mm | 4 | Solo puedo sostener el escudo unos días. |
+| 28 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | Volveré antes de que el primer rayo toque el suelo |
+| 29 | CERO | `c197_2` | PLANO MEDIO — El Disparo de la Estrella, 35 mm | 3 | Iniciando Secuencia de Lanzamiento. |
+| 30 | NARRADOR | `c197_2` | PLANO MEDIO — El Disparo de la Estrella, 35 mm | 4 | En el espacio, el Enjambre de Dyson se alineó. |
+| 31 | NARRADOR | `c197_2` | PLANO MEDIO — El Disparo de la Estrella, 35 mm | 3 | Millones de espejos giraron al unísono. |
+| 32 | NARRADOR | `c197_2` | PLANO MEDIO — El Disparo de la Estrella, 35 mm | 7 | Toda la furia de la estrella enana roja fue concentrada en un solo punto: La Cronos-II. |
+| 33 | NARRADOR | `c197_2` | PLANO MEDIO — El Disparo de la Estrella, 35 mm | 3 | No hubo motores de combustión. |
+| 34 | NARRADOR | `c197_2` | PLANO MEDIO — El Disparo de la Estrella, 35 mm | 5 | La nave fue empujada por un Haz de Presión de Radiación puro. |
+| 35 | NARRADOR | `c197_2` | PLANO MEDIO — El Disparo de la Estrella, 35 mm | 3 | La aceleración fue instantánea. |
+| 36 | NARRADOR | `c197_2` | PLANO MEDIO — El Disparo de la Estrella, 35 mm | 9 | Si Miguel hubiera estado en una silla normal, habría muerto. Pero el líquido distribuyó la fuerza equitativamente por cada milímetro de su cuerpo. |
+| 37 | NARRADOR | `c197_2` | PLANO MEDIO — El Disparo de la Estrella, 35 mm | 7 | La nave alcanzó el 99.9% de la velocidad de la luz en segundos, y luego... atravesó el muro. |
+| 38 | NARRADOR | `c197_2` | PLANO MEDIO — El Disparo de la Estrella, 35 mm | 3 | El Zafiro-126 vibró. |
+| 39 | NARRADOR | `c197_2` | PLANO MEDIO — El Disparo de la Estrella, 35 mm | 3 | La realidad se rompió. |
+| 40 | NARRADOR | `c197_2` | PLANO MEDIO — El Disparo de la Estrella, 35 mm | 6 | La nave dejó de moverse por el espacio y empezó a moverse por la causalidad. |
+| 41 | NARRADOR | `c197_2` | PLANO MEDIO — El Disparo de la Estrella, 35 mm | 4 | Hacia atrás. Hacia la Tierra. Hacia el 2024. |
+| 42 | NARRADOR | `c197_3` | PLANO MEDIO — Llegada a Bogotá (La Cacería), 35 mm | 5 | Fecha: 14 de Noviembre de 2024. Ubicación: Tropósfera sobre Bogotá, Colombia. |
+| 43 | NARRADOR | `c197_3` | PLANO MEDIO — Llegada a Bogotá (La Cacería), 35 mm | 4 | El cielo sobre los cerros orientales se distorsionó. |
+| 44 | NARRADOR | `c197_3` | PLANO MEDIO — Llegada a Bogotá (La Cacería), 35 mm | 5 | No hubo trueno sónico (el metamaterial absorbía las ondas de choque). |
+| 45 | NARRADOR | `c197_3` | PLANO MEDIO — Llegada a Bogotá (La Cacería), 35 mm | 7 | La Cronos-II entró en la atmósfera como una gota de agua cayendo en un estanque, silenciosa y fluida. |
+| 46 | NARRADOR | `c197_3` | PLANO MEDIO — Llegada a Bogotá (La Cacería), 35 mm | 4 | Miguel, flotando en su tanque, vio la ciudad abajo. |
+| 47 | NARRADOR | `c197_3` | PLANO MEDIO — Llegada a Bogotá (La Cacería), 35 mm | 3 | Gris. Lluviosa. Caótica. |
+| 48 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Rastrea la Firma Cuántica |
+| 49 | CERO | `cero_ia` | PLANO MEDIO — cero·ia, 35 mm | 6 | SEÑAL DETECTADA. BARRIO LA SOLEDAD. VARIABLE LISSET EN MOVIMIENTO RÁPIDO. SIGNOS VITALES: ELEVADOS. ESTRÉS EXTREMO. |
+| 50 | CERO | `cero_ia` | PLANO MEDIO — cero·ia, 35 mm | 4 | DETECTO DOS ENTIDADES DE BAJA ENTROPÍA PERSIGUIÉNDOLA. SON AGENTES. |
+| 51 | CERO | `c197_3` | PLANO MEDIO — Llegada a Bogotá (La Cacería), 35 mm | 3 | Interceptar. |
+| 52 | NARRADOR | `c197_3` | PLANO MEDIO — Llegada a Bogotá (La Cacería), 35 mm | 3 | La nave descendió en picada. |
+| 53 | NARRADOR | `c197_3` | PLANO MEDIO — Llegada a Bogotá (La Cacería), 35 mm | 9 | El sistema de invisibilidad funcionaba perfecto; para los bogotanos abajo, no había nada, quizás solo una racha de viento extraña que movía las nubes. |
+| 54 | NARRADOR | `c197_4` | PLANO MEDIO — El Francotirador en la Azotea, 35 mm | 7 | La nave se detuvo en seco sobre un edificio alto de ladrillo cerca de la Avenida NQS. |
+| 55 | NARRADOR | `c197_4` | PLANO MEDIO — El Francotirador en la Azotea, 35 mm | 5 | Miguel tenía visión total a través del casco de zafiro transparente. |
+| 56 | NARRADOR | `c197_4` | PLANO MEDIO — El Francotirador en la Azotea, 35 mm | 3 | Vio el bus volcado. |
+| 57 | NARRADOR | `c197_4` | PLANO MEDIO — El Francotirador en la Azotea, 35 mm | 3 | Vio el humo. |
+| 58 | NARRADOR | `c197_4` | PLANO MEDIO — El Francotirador en la Azotea, 35 mm | 6 | Y vio a Lisset arrastrándose por la acera mojada, con el brazo roto. |
+| 59 | NARRADOR | `c197_4` | PLANO MEDIO — El Francotirador en la Azotea, 35 mm | 4 | Frente a ella, los Hombres de Gris. |
+| 60 | NARRADOR | `c197_4` | PLANO MEDIO — El Francotirador en la Azotea, 35 mm | 4 | Uno de ellos sacaba la Jeringa de Vacío. |
+| 61 | NARRADOR | `c197_4` | PLANO MEDIO — El Francotirador en la Azotea, 35 mm | 5 | La furia fría de Miguel inundó el tanque de líquido. |
+| 62 | CERO | `c197_4` | PLANO MEDIO — El Francotirador en la Azotea, 35 mm | 3 | No tocarás a mi Variable. |
+| 63 | CERO | `c197_4` | PLANO MEDIO — El Francotirador en la Azotea, 35 mm | 3 | Cero. Calibra el Emisor de Neguentropía. |
+| 64 | CERO | `c197_4` | PLANO MEDIO — El Francotirador en la Azotea, 35 mm | 5 | No uses fuerza letal masiva. No quiero volar la cuadra. |
+| 65 | CERO | `c197_4` | PLANO MEDIO — El Francotirador en la Azotea, 35 mm | 4 | Usa un haz quirúrgico. Desestabiliza su proyección. |
+| 66 | NARRADOR | `c197_4` | PLANO MEDIO — El Francotirador en la Azotea, 35 mm | 5 | Miguel extendió su mano dentro del líquido. La nave imitó el movimiento. |
+| 67 | NARRADOR | `c197_4` | PLANO MEDIO — El Francotirador en la Azotea, 35 mm | 5 | Un cañón retráctil de Unbihexio salió de la parte inferior del casco. |
+| 68 | CERO | `c197_4` | PLANO MEDIO — El Francotirador en la Azotea, 35 mm | 3 | ¡Fuego! |
+| 69 | NARRADOR | `c197_4` | PLANO MEDIO — El Francotirador en la Azotea, 35 mm | 3 | El rayo violeta salió disparado. |
+| 70 | NARRADOR | `c197_4` | PLANO MEDIO — El Francotirador en la Azotea, 35 mm | 5 | Fue el mismo rayo que Lisset vio caer del cielo. |
+| 71 | NARRADOR | `c197_4` | PLANO MEDIO — El Francotirador en la Azotea, 35 mm | 5 | Golpeó el asfalto entre ella y los agentes, fundiendo la calle. |
+| 72 | NARRADOR | `c197_4` | PLANO MEDIO — El Francotirador en la Azotea, 35 mm | 12 | La radiación de orden puro (Neguentropía) golpeó a los Hombres de Gris. Como eran seres hechos de caos y probabilidad, el "orden" era veneno para ellos. Su forma física se desestabilizó. Tuvieron que retirarse. |
+| 73 | NARRADOR | `c197_5` | PLANO MEDIO — La Voz en la Mente, 35 mm | 3 | Los agentes desaparecieron. |
+| 74 | NARRADOR | `c197_5` | PLANO MEDIO — La Voz en la Mente, 35 mm | 4 | Miguel mantuvo la posición, flotando invisible sobre el caos. |
+| 75 | NARRADOR | `c197_5` | PLANO MEDIO — La Voz en la Mente, 35 mm | 6 | Sabía que no podía aterrizar ahí. Había demasiada gente, demasiados celulares grabando el accidente. |
+| 76 | NARRADOR | `c197_5` | PLANO MEDIO — La Voz en la Mente, 35 mm | 4 | Activó el enlace cuántico (el "micrófono" del entrelazamiento). |
+| 77 | NARRADOR | `c197_5` | PLANO MEDIO — La Voz en la Mente, 35 mm | 7 | Le habló directamente a la mente de Lisset, usando el fragmento de metal que ella tenía como receptor. |
+| 78 | NARRADOR | `c197_5` | PLANO MEDIO — La Voz en la Mente, 35 mm | 3 | "Te tengo, Lisset. Te escuché." |
+| 79 | NARRADOR | `c197_5` | PLANO MEDIO — La Voz en la Mente, 35 mm | 4 | "He bloqueado sus sensores por ahora, pero volverán." |
+| 80 | NARRADOR | `c197_5` | PLANO MEDIO — La Voz en la Mente, 35 mm | 4 | "No vayas a tu casa. No confíes en nadie." |
+| 81 | NARRADOR | `c197_5` | PLANO MEDIO — La Voz en la Mente, 35 mm | 3 | "Ve a las coordenadas..." |
+| 82 | NARRADOR | `c197_5` | PLANO MEDIO — La Voz en la Mente, 35 mm | 4 | Vio cómo Lisset se levantaba, herida pero viva. |
+| 83 | NARRADOR | `c197_5` | PLANO MEDIO — La Voz en la Mente, 35 mm | 4 | Vio cómo sonreía con sangre en la boca. |
+| 84 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Esa es mi chica |
+| 85 | CERO | `c197_5` | PLANO MEDIO — La Voz en la Mente, 35 mm | 3 | Cero. Mantén vigilancia orbital. |
+| 86 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | No podemos recogerla aquí. Es demasiado arriesgado. |
+| 87 | CERO | `c197_5` | PLANO MEDIO — La Voz en la Mente, 35 mm | 4 | Que ella se mueva al punto de extracción seguro. |
+| 88 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Nosotros la cubriremos desde el aire. |
+| 89 | NARRADOR | `c197_5` | PLANO MEDIO — La Voz en la Mente, 35 mm | 15 | La Cronos-II, invisible y silenciosa, giró sobre su eje y ascendió lentamente, perdiéndose entre las nubes de tormenta de Bogotá, siguiendo a la pequeña figura humana que cojeaba por las calles, protegida ahora por el ángel de la guarda más peligroso del universo. |
+| 90 | NARRADOR | `c197_5` | PLANO MEDIO — La Voz en la Mente, 35 mm | 3 | Análisis de Correcciones y Hard Sci-Fi: |
+| 91 | NARRADOR | `c197_5` | PLANO MEDIO — La Voz en la Mente, 35 mm | 12 | 1. Economía de Masas: Se corrigió el error de la flota. Una sola nave, ultra-avanzada y pequeña, es energéticamente viable con una Esfera de Dyson parcial. 2. Tecnología de Zafiro y Líquido: |
+| 92 | NARRADOR | `c197_5` | PLANO MEDIO — La Voz en la Mente, 35 mm | 3 | <!-- end list --> |
+| 93 | NARRADOR | `c197_5` | PLANO MEDIO — La Voz en la Mente, 35 mm | 11 | - Zafiro: Material real (Corindón), extremadamente duro y transparente a muchas longitudes de onda, ideal para escudos ópticos y radiación. - LCL (Líquido): Resuelve el problema de las fuerzas G. |
+| 94 | NARRADOR | `c197_5` | PLANO MEDIO — La Voz en la Mente, 35 mm | 8 | En maniobras de combate aéreo o entrada temporal, la aceleración mataría al piloto. El líquido incompresible iguala la presión interna y externa. |
+| 95 | NARRADOR | `c197_5` | PLANO MEDIO — La Voz en la Mente, 35 mm | 3 | <!-- end list --> |
+| 96 | NARRADOR | `c197_5` | PLANO MEDIO — La Voz en la Mente, 35 mm | 11 | 1. Coherencia Narrativa: Este capítulo encaja perfectamente con el 214. Vemos la causa del rayo violeta y la voz que salvó a Lisset, cerrando el bucle de perspectiva. 2. |
+| 97 | NARRADOR | `c197_5` | PLANO MEDIO — La Voz en la Mente, 35 mm | 11 | Meta-materiales: La invisibilidad no es mágica, es refracción de luz (índice de refracción negativo), lo cual es tecnología teóricamente posible hoy y seguramente trivial para una Civilización Tipo 2. |
+| 98 | NARRADOR | `noche3` | PLANO MEDIO — noche3, 35 mm | 10 | Esa noche, Miguel leyó en voz baja la lista de lo que habían pagado: espejos, años de trabajo, un perro, un gato, una hora de estrella. |
+| 99 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Y lo que ganamos, ¿qué es? |
+| 100 | LYRA | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 3 | Una pregunta mejor, abuelo. |
+| 101 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Anótala. |
+| 102 | LYRA | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 3 | Ya está anotada. |
+| 103 | NARRADOR | `silencio` | PLANO MEDIO — silencio, 35 mm | 5 | Se quedaron los dos mirando la estrella roja. No dijeron más. |
+| 104 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |

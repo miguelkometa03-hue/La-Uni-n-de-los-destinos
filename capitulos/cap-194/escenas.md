@@ -1,46 +1,137 @@
-# Capítulo 194: El Salto
+# Capítulo 194: El Juicio del Despilfarrador y la Censura Cósmica
 
-Descripción de escenas, plano por plano. 40 planos · duración estimada 4 min 25 s (la real depende de las voces).
+Descripción de escenas, plano por plano. 131 planos · duración estimada 11 min 19 s (la real depende de las voces).
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
-| 01 | NARRADOR | `titulo` | PLANO MEDIO — titulo, 35 mm | 10 | Espacio profundo, el Peregrino. La cápsula estaba en la bodega, entre dos mamparos, con el anillo del Ojo de Cronos encendido por fuera de la nave. |
-| 02 | NARRADOR | `ultima` | PLANO MEDIO — ultima, 35 mm | 13 | Miguel llevaba ropa de campo, la que había hecho Lían con tela que no era de Kepler ni de la Tierra. En el bolsillo, un cuaderno y una piedra violeta. En la cabeza, una calle. |
-| 03 | SHIMAITÍN | `shim_voz` | PRIMER PLANO — ondas verdes, 85 mm | 11 | Voy a repetir las condiciones. Una hora. Usted no toca nada. Usted no se lleva a nadie. Si siento que algo se rompe, apago el anillo, y usted vuelve. |
-| 04 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Me parece justo. |
-| 05 | SHIMAITÍN | `shim_voz` | PRIMER PLANO — ondas verdes, 85 mm | 7 | Y una cosa más. Esto es ficción. Yo se lo recuerdo porque usted está a punto de olvidarlo. |
-| 06 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Gracias. |
-| 07 | NARRADOR | `tanque` | PLANO MEDIO — tanque, 35 mm | 11 | El cuerpo de catorce años esperaba abierto en la cápsula, dormido, con los ojos cerrados. Tenía las manos entrelazadas sobre el pecho. Miguel se detuvo un momento antes de entrar. |
-| 08 | LIAN | `cara_lian` | PRIMER PLANO — Lian, 85 mm | 4 | ¿Quieres que me quede un rato contigo? |
-| 09 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Quédate hasta que cierre los ojos. |
-| 10 | NARRADOR | `ajuste` | PLANO MEDIO — ajuste, 35 mm | 7 | Entró en la cápsula. Las Gemelas conectaron los sensores. El cristal de Cero marcó la cuarta cifra, pálida. |
-| 11 | LYRA | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 3 | Ritmo estable. Presión estable. Todo estable. |
-| 12 | JAX | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 4 | Cuando se pone así de tranquila, tengo miedo. |
-| 13 | LYRA | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 4 | No te preocupes. Es parte de la ficción. |
-| 14 | NARRADOR | `despedida` | PLANO MEDIO — despedida, 35 mm | 11 | Lían puso una mano en la escotilla. Jorge, Emilio, Arturo y Esperanza esperaban detrás. Cero se quedó quieto, con los cinco ojos fijos. Brenn, con la voz entrecortada, contó los segundos. |
-| 15 | BRENN | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Cinco. Cuatro. Tres. |
-| 16 | NARRADOR | `anillo` | PLANO MEDIO — anillo, 35 mm | 10 | Afuera, en el vacío, el anillo se encendió. Dentro de la cápsula, Miguel sintió un frío en las manos que no era frío. Cerró los ojos. |
-| 17 | SHIMAITÍN | `shim_voz` | PRIMER PLANO — ondas verdes, 85 mm | 7 | Estoy con usted. Voy a hablar siempre. Si me deja de oír, apriete el anillo del dedo. |
-| 18 | NARRADOR | `vacio` | PLANO MEDIO — vacio, 35 mm | 13 | No hubo luz. No hubo trueno. Hubo un silencio sin tamaño y una sensación de caer hacia arriba. En ese silencio, Miguel recordó cada cara que había querido. Y dijo, en voz baja, sus nombres. |
-| 19 | NARRADOR | `abre` | PLANO MEDIO — abre, 35 mm | 8 | De pronto, un golpe de aire frío. Una fragancia. Olor a tierra mojada y humo de leña. Abrió los ojos. |
-| 20 | NARRADOR | `manos` | PLANO MEDIO — manos, 35 mm | 9 | Se miró las manos. Eran pequeñas, flacas, con las uñas cortas y una raspadura reciente en la muñeca. Eran las suyas, de hacía cuarenta años. |
-| 21 | SHIMAITÍN | `shim_voz` | PRIMER PLANO — ondas verdes, 85 mm | 9 | Está en un potrero a las afueras de Zipaquirá. Es un martes de marzo de 2014. Son las doce y diez de la mañana. |
-| 22 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Siento el pasto. |
-| 23 | SHIMAITÍN | `shim_voz` | PRIMER PLANO — ondas verdes, 85 mm | 3 | Eso es normal. Se acostumbra rápido. |
-| 24 | NARRADOR | `camino` | PLANO MEDIO — camino, 35 mm | 13 | Se puso de pie. Las piernas le temblaron un instante, como cuando uno se levanta después de estar enfermo. A lo lejos se veía una escuela de paredes blancas y un patio con un árbol grande. |
-| 25 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Ahí está. |
-| 26 | SHIMAITÍN | `shim_voz` | PRIMER PLANO — ondas verdes, 85 mm | 9 | Quedan cincuenta y siete minutos. Y recuerde: hoy el niño Miguel está en el hospital con su padre. No lo va a encontrar. |
-| 27 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Lo sé. Fue el día de Jorge y Emilio. |
-| 28 | NARRADOR | `calle` | PLANO MEDIO — calle, 35 mm | 10 | Era una calle de tierra, con un camión viejo estacionado. Un perro dormía bajo una sombra. Una campana sonaba, a lo lejos, como cuando era niño. |
-| 29 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Capitán. |
-| 30 | NARRADOR | `capitan` | PLANO MEDIO — capitan, 35 mm | 9 | El perro levantó la cabeza, lo miró un momento, y volvió a dormir. Para él, solo era un muchacho flaco que olía a otro lugar. |
-| 31 | SHIMAITÍN | `shim_voz` | PRIMER PLANO — ondas verdes, 85 mm | 3 | Quedan cincuenta y cinco minutos. |
-| 32 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Entonces voy a caminar despacio. |
-| 33 | NARRADOR | `vuelve` | PLANO MEDIO — vuelve, 35 mm | 10 | En la bodega, antes de que se cerrara la cápsula, Lían se inclinó sobre el cuerpo de catorce años y le acomodó un mechón de cabello. |
-| 34 | LIAN | `cara_lian` | PRIMER PLANO — Lian, 85 mm | 3 | Cuídate, hermano mayor. |
-| 35 | NARRADOR | `cristal` | PLANO MEDIO — cristal, 35 mm | 7 | El cristal de Cero marcó una cifra pálida: tres por ciento de error. Nadie la comentó. |
-| 36 | SHIMAITÍN | `shim_voz` | PRIMER PLANO — ondas verdes, 85 mm | 4 | Estoy con usted desde ahora hasta el último segundo. |
-| 37 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Lo sé, don Shimaitín. |
-| 38 | NARRADOR | `cierre0` | PLANO MEDIO — cierre0, 35 mm | 6 | La escotilla se cerró con un clic suave. Dentro, la luz azul se apagó. |
-| 39 | NARRADOR | `cierre` | PLANO MEDIO — cierre, 35 mm | 13 | Y caminó. Por primera vez en cuarenta años, bajo un cielo que conocía, con una gravedad que le pesaba como un abrigo y un viento que olía a casa. No lloró. Había aprendido a esperar. |
-| 40 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |
+| 01 | NARRADOR | `c194_0` | PLANO MEDIO — c194·0, 35 mm | 10 | Ubicación: El Gran Ágora de Penumbra / Cámara del Senado Galáctico. Estado: Moción de Censura contra el Embajador Miguel Ángel. Acusación: Malversación de Recursos Estelares de Nivel 1. |
+| 02 | NARRADOR | `c194_0` | PLANO MEDIO — c194·0, 35 mm | 5 | Amenaza Externa: Borrado de Datos a Gran Escala (Protocolo de Baltalaw). |
+| 03 | NARRADOR | `c194_0` | PLANO MEDIO — c194·0, 35 mm | 9 | El ambiente en el Ágora ya no era de celebración. Las banderas de las seis civilizaciones colgaban inmóviles, como si la atmósfera misma estuviera pesada. |
+| 04 | NARRADOR | `c194_0` | PLANO MEDIO — c194·0, 35 mm | 4 | En el centro del anfiteatro, Miguel estaba de pie. |
+| 05 | NARRADOR | `c194_0` | PLANO MEDIO — c194·0, 35 mm | 10 | No llevaba su túnica de científico, ni su traje de explorador. Llevaba un traje formal negro, minimalista, tejido con fibras de Space-dark. Su postura era rígida, inhumana. |
+| 06 | NARRADOR | `c194_0` | PLANO MEDIO — c194·0, 35 mm | 8 | El implante de Cero en su cerebro procesaba cada murmullo, cada cambio en el ritmo cardíaco de los senadores. |
+| 07 | NARRADOR | `c194_0` | PLANO MEDIO — c194·0, 35 mm | 11 | Frente a él, en el estrado principal, estaba Xylar, el Príncipe Mercader de Luyten. Su piel grisácea brillaba bajo las luces, y sus cuatro ojos miraban a Miguel con hostilidad comercial. |
+| 08 | XYLAR | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 3 | Embajador Miguel |
+| 09 | XYLAR | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 5 | La Unión se fundó sobre el principio del intercambio justo. |
+| 10 | XYLAR | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 3 | Tecnología por Seguridad. Medicina por Recursos. |
+| 11 | XYLAR | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 7 | Pero hace tres ciclos, nuestros satélites detectaron una caída del 4% en la luminosidad de la estrella Trappist-1. |
+| 12 | XYLAR | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 6 | Los cultivos en los domos agrícolas se congelaron. Las rutas comerciales se oscurecieron. |
+| 13 | XYLAR | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 7 | Y nuestros espías informan que usted regresó de una misión no autorizada con una batería de Neutronio vacía. |
+| 14 | XYLAR | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 5 | Una batería que valía más que el PIB de tres planetas juntos. |
+| 15 | NARRADOR | `c194_0` | PLANO MEDIO — c194·0, 35 mm | 6 | El Representante de Wolf 1061 (un ciborg industrial) golpeó la mesa con su brazo mecánico. |
+| 16 | XYLAR | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 7 | Esa energía podría haber alimentado nuestras fundiciones por un siglo. Usted la quemó en minutos. ¿Para qué? |
+| 17 | XYLAR | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 5 | ¿Dónde está el beneficio? ¿Dónde está el retorno de inversión? |
+| 18 | NARRADOR | `c194_1` | PLANO MEDIO — La Defensa del Transhumano, 35 mm | 3 | Miguel no se inmutó. |
+| 19 | XYLAR | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 3 | Senadores |
+| 20 | XYLAR | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 5 | Ustedes piensan en términos de Kilovatios-hora. Yo pienso en términos de Causalidad. |
+| 21 | XYLAR | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 4 | El gasto energético fue una prueba de concepto. |
+| 22 | XYLAR | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 5 | Estamos intentando perforar la barrera más dura del universo: El Tiempo. |
+| 23 | THAROK | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 3 | ¡Nadie autorizó manipular el tiempo! |
+| 24 | THAROK | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 6 | El tiempo es el terreno de caza de los ancestros. No se toca. |
+| 25 | NARRADOR | `c194_1` | PLANO MEDIO — La Defensa del Transhumano, 35 mm | 5 | Miguel giró su cabeza hacia Tharok. Los ojos violetas brillaron. |
+| 26 | XYLAR | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 6 | Si no controlamos el tiempo, Tharok, estamos condenados a ser víctimas de él. |
+| 27 | THAROK | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 4 | La Unión es fuerte, sí. Pero es finita. |
+| 28 | XYLAR | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 6 | Una supernova, una plaga, o una decisión de los "Administradores" podría borrarnos mañana. |
+| 29 | THAROK | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 7 | Yo estoy comprando un seguro de vida eterno. Y la prima de ese seguro es... costosa. |
+| 30 | XYLAR | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 3 | Es un despilfarro |
+| 31 | XYLAR | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 3 | Es la obsesión de un loco. |
+| 32 | THAROK | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 3 | Propongo una moción. |
+| 33 | XYLAR | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 5 | Miguel Ángel será destituido del control de los recursos energéticos. |
+| 34 | THAROK | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 6 | El Ojo de Cronos será desmantelado y su energía redirigida a la red comercial. |
+| 35 | NARRADOR | `c194_1` | PLANO MEDIO — La Defensa del Transhumano, 35 mm | 5 | Hubo murmullos de aprobación. La codicia y el miedo estaban ganando. |
+| 36 | NARRADOR | `c194_1` | PLANO MEDIO — La Defensa del Transhumano, 35 mm | 7 | Miguel vio cómo su imperio político se desmoronaba. Lo veían como un peligro, no como un salvador. |
+| 37 | NARRADOR | `c194_2` | PLANO MEDIO — La Sombra en el Mapa (La Acción de Baltalaw), 35 mm | 6 | Antes de que pudieran votar, las alarmas de prioridad cero estallaron en el Ágora. |
+| 38 | NARRADOR | `c194_2` | PLANO MEDIO — La Sombra en el Mapa (La Acción de Baltalaw), 35 mm | 3 | Las luces rojas bañaron la sala. |
+| 39 | NARRADOR | `c194_2` | PLANO MEDIO — La Sombra en el Mapa (La Acción de Baltalaw), 35 mm | 6 | La pantalla holográfica central, controlada por la IA de la estación, se encendió sola. |
+| 40 | CERO | `c194_2` | PLANO MEDIO — La Sombra en el Mapa (La Acción de Baltalaw), 35 mm | 3 | ALERTA |
+| 41 | CERO | `c194_2` | PLANO MEDIO — La Sombra en el Mapa (La Acción de Baltalaw), 35 mm | 4 | PÉRDIDA DE SEÑAL EN EL SECTOR 7. |
+| 42 | THAROK | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 4 | LA COLONIA MINERA DE ROSS-128B HA DEJADO DE REPORTAR. |
+| 43 | XYLAR | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 3 | ¿Comunicaciones caídas? |
+| 44 | XYLAR | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 3 | Envíen un dron de reparación. |
+| 45 | THAROK | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 3 | NEGATIVO |
+| 46 | THAROK | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 4 | NO HAY SEÑAL PORQUE NO HAY COLONIA. |
+| 47 | XYLAR | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 3 | NO HAY PLANETA. |
+| 48 | NARRADOR | `c194_2` | PLANO MEDIO — La Sombra en el Mapa (La Acción de Baltalaw), 35 mm | 4 | La sala se quedó en silencio sepulcral. |
+| 49 | NARRADOR | `c194_2` | PLANO MEDIO — La Sombra en el Mapa (La Acción de Baltalaw), 35 mm | 4 | La pantalla mostró la telemetría en tiempo real. |
+| 50 | NARRADOR | `c194_2` | PLANO MEDIO — La Sombra en el Mapa (La Acción de Baltalaw), 35 mm | 5 | Donde antes había un planeta pequeño, rico en minerales, ahora había... Nada. |
+| 51 | NARRADOR | `c194_2` | PLANO MEDIO — La Sombra en el Mapa (La Acción de Baltalaw), 35 mm | 4 | No había escombros. No había polvo de una explosión. |
+| 52 | NARRADOR | `c194_2` | PLANO MEDIO — La Sombra en el Mapa (La Acción de Baltalaw), 35 mm | 7 | Simplemente, el espacio estaba vacío. Como si alguien hubiera usado la herramienta de "Borrador" en un dibujo. |
+| 53 | NARRADOR | `c194_2` | PLANO MEDIO — La Sombra en el Mapa (La Acción de Baltalaw), 35 mm | 4 | Miguel sintió que Cero se agitaba en su mente. |
+| 54 | CERO | `cero_ia` | PLANO MEDIO — cero·ia, 35 mm | 10 | ANÁLISIS DE DATOS: VIOLACIÓN DE LA LEY DE CONSERVACIÓN DE LA MASA. LA MATERIA NO SE TRANSFORMÓ EN ENERGÍA. LA MATERIA FUE ELIMINADA DEL CÓDIGO FUENTE. |
+| 55 | CERO | `cero_ia` | PLANO MEDIO — cero·ia, 35 mm | 3 | ORIGEN: PROTOCOLO DE SANEAMIENTO DE BALTALAW. |
+| 56 | NARRADOR | `c194_2` | PLANO MEDIO — La Sombra en el Mapa (La Acción de Baltalaw), 35 mm | 3 | Miguel entendió al instante. |
+| 57 | NARRADOR | `c194_2` | PLANO MEDIO — La Sombra en el Mapa (La Acción de Baltalaw), 35 mm | 3 | No estaban atacando. Estaban editando. |
+| 58 | NARRADOR | `c194_2` | PLANO MEDIO — La Sombra en el Mapa (La Acción de Baltalaw), 35 mm | 10 | Al cambiar la línea de tiempo de Lisset (creando una científica famosa donde debía haber una ama de casa), Miguel había generado un "Error de Datos". |
+| 59 | NARRADOR | `c194_2` | PLANO MEDIO — La Sombra en el Mapa (La Acción de Baltalaw), 35 mm | 8 | El sistema inmunológico del universo (Baltalaw) estaba tratando de liberar memoria RAM borrando sectores adyacentes para compensar la carga. |
+| 60 | NARRADOR | `c194_2` | PLANO MEDIO — La Sombra en el Mapa (La Acción de Baltalaw), 35 mm | 6 | Habían borrado una colonia entera de inocentes para equilibrar la ecuación que Miguel desestabilizó. |
+| 61 | NARRADOR | `c194_3` | PLANO MEDIO — El Golpe de Estado de la Necesidad, 35 mm | 3 | Miguel miró a los senadores aterrorizados. |
+| 62 | NARRADOR | `c194_3` | PLANO MEDIO — El Golpe de Estado de la Necesidad, 35 mm | 6 | Esta era su oportunidad. El miedo es una herramienta política más poderosa que la esperanza. |
+| 63 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | ¿Lo ven? |
+| 64 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | ¿Creen que el problema es el presupuesto? |
+| 65 | CERO | `c194_3` | PLANO MEDIO — El Golpe de Estado de la Necesidad, 35 mm | 7 | Ahí fuera hay algo que puede borrar un mundo entero con un chasquido, sin disparar un solo misil. |
+| 66 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Nos están auditando. |
+| 67 | CERO | `c194_3` | PLANO MEDIO — El Golpe de Estado de la Necesidad, 35 mm | 3 | Nos están borrando porque somos Ineficientes. |
+| 68 | NARRADOR | `c194_3` | PLANO MEDIO — El Golpe de Estado de la Necesidad, 35 mm | 3 | Se acercó a Xylar. |
+| 69 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Usted quiere ahorrar energía, Senador. |
+| 70 | CERO | `c194_3` | PLANO MEDIO — El Golpe de Estado de la Necesidad, 35 mm | 10 | Pero si no evolucionamos a una Civilización Tipo 2 ahora mismo, si no controlamos la energía total de nuestra estrella para blindar nuestra realidad... seremos los siguientes. |
+| 71 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 7 | Ese planeta desapareció porque somos débiles. Porque somos un error de redondeo en el gran libro del universo. |
+| 72 | NARRADOR | `c194_3` | PLANO MEDIO — El Golpe de Estado de la Necesidad, 35 mm | 3 | Miguel se giró hacia la asamblea. |
+| 73 | CERO | `c194_3` | PLANO MEDIO — El Golpe de Estado de la Necesidad, 35 mm | 4 | El Proyecto Éxodo no es un capricho. |
+| 74 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Es la construcción de una Esfera de Dyson. |
+| 75 | CERO | `c194_3` | PLANO MEDIO — El Golpe de Estado de la Necesidad, 35 mm | 6 | Vamos a envolver nuestra estrella. Vamos a capturar el 100% de su energía. |
+| 76 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 8 | Y vamos a usar esa energía para crear un Escudo de Realidad que ni siquiera esos "Borradores" puedan atravesar. |
+| 77 | THAROK | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 3 | ¿Y quién dirigirá eso? |
+| 78 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Yo |
+| 79 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 6 | Porque soy el único que entiende la física de lo que nos ataca. |
+| 80 | THAROK | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 4 | La democracia es un lujo para tiempos de paz. |
+| 81 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Estamos en guerra contra la Nada. |
+| 82 | THAROK | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 3 | Declaro el Estado de Emergencia Tecnocrática. |
+| 83 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 6 | El Senado queda disuelto como órgano ejecutivo. Pasarán a ser un consejo consultivo. |
+| 84 | THAROK | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 4 | Kael, despliega la flota. Protege los astilleros. |
+| 85 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 6 | Jax, pon a tus ingenieros a trabajar en los planos de la Esfera. |
+| 86 | THAROK | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 5 | Nadie duerme hasta que tengamos un techo sobre nuestra estrella. |
+| 87 | NARRADOR | `c194_4` | PLANO MEDIO — La Soledad del Dictador, 35 mm | 5 | Los senadores protestaron, pero el miedo al "Borrado" fue mayor. |
+| 88 | NARRADOR | `c194_4` | PLANO MEDIO — La Soledad del Dictador, 35 mm | 6 | Uno a uno, aceptaron la autoridad de Miguel. No por amor, sino por supervivencia. |
+| 89 | NARRADOR | `c194_4` | PLANO MEDIO — La Soledad del Dictador, 35 mm | 5 | Cuando la sala se vació, Arturo se acercó a su hijo. |
+| 90 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Miguel... eso fue un golpe de estado. |
+| 91 | THAROK | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 3 | Les mentiste. |
+| 92 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | Dijiste que la Esfera es para protegernos de los "Borradores". |
+| 93 | THAROK | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 7 | Pero tú y yo sabemos que la quieres para tener energía para traer a tu novia del pasado. |
+| 94 | NARRADOR | `c194_4` | PLANO MEDIO — La Soledad del Dictador, 35 mm | 7 | Miguel se sentó en el trono del Senado, exhausto. La carga de Cero en su cerebro era inmensa. |
+| 95 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Es una verdad a medias, papá. |
+| 96 | THAROK | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 4 | Necesito la energía para traer a Lisset, sí. |
+| 97 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Pero también es verdad que Baltalaw nos está borrando. |
+| 98 | THAROK | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 6 | Si traigo a Lisset, demostraré que podemos reescribir el código mejor que ellos. |
+| 99 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | Ella es la clave. Su mente... ella entendió mi fórmula en 2014. |
+| 100 | THAROK | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 7 | Si la traigo, seremos dos genios contra el universo. Ella me ayudará a estabilizar la realidad. |
+| 101 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 3 | ¿Y si te equivocas? |
+| 102 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 6 | ¿Y si al traerla, borras el resto del universo para hacerle espacio a ella? |
+| 103 | NARRADOR | `c194_4` | PLANO MEDIO — La Soledad del Dictador, 35 mm | 3 | Miguel cerró los ojos. |
+| 104 | THAROK | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 4 | Entonces seremos Adán y Eva en un jardín vacío. |
+| 105 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 3 | Pero no estaré solo. |
+| 106 | NARRADOR | `c194_5` | PLANO MEDIO — El Mensaje Anónimo, 35 mm | 6 | En la pantalla de la consola de Miguel, apareció un mensaje de texto simple. |
+| 107 | NARRADOR | `c194_5` | PLANO MEDIO — El Mensaje Anónimo, 35 mm | 4 | No venía de ninguna parte del sistema. |
+| 108 | NARRADOR | `c194_5` | PLANO MEDIO — El Mensaje Anónimo, 35 mm | 5 | Apareció directamente en la interfaz visual de su retina, inyectado por Cero. |
+| 109 | NARRADOR | `c194_5` | PLANO MEDIO — El Mensaje Anónimo, 35 mm | 4 | REMITENTE: DESCONOCIDO (FIRMA DE ENERGÍA: PLANETA TESORO) |
+| 110 | NARRADOR | `c194_5` | PLANO MEDIO — El Mensaje Anónimo, 35 mm | 9 | MENSAJE: EL JARDINERO HA NOTADO LA MALA HIERBA. LA PODA SERÁ AGRESIVA. NO CONSTRUYAS MUROS, MIGUEL. LOS MUROS SE CAEN. APRENDE A SER VIENTO. |
+| 111 | NARRADOR | `c194_5` | PLANO MEDIO — El Mensaje Anónimo, 35 mm | 3 | Miguel borró el mensaje. |
+| 112 | THAROK | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 3 | Shimaitín |
+| 113 | THAROK | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 6 | Viejo cobarde. Me dices que sea viento, pero tú te escondiste en tu cubo perfecto. |
+| 114 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 4 | Yo no seré viento. Yo seré roca. |
+| 115 | THAROK | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 7 | Voy a construir esa Esfera. Y nadie, ni tú ni los Auditores, me va a detener. |
+| 116 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 3 | Cero |
+| 117 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 4 | Inicia la fase 1 de la Esfera de Dyson. |
+| 118 | THAROK | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 4 | Desmantelen el cinturón de asteroides. Necesitamos materia prima. |
+| 119 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 10 | Y busca a Lisset en la línea de tiempo. Asegúrate de que siga viva en 2025. No dejes que la borren a ella antes de que yo llegue. |
+| 120 | NARRADOR | `c194_5` | PLANO MEDIO — El Mensaje Anónimo, 35 mm | 3 | Análisis de Trama y Ciencia: |
+| 121 | NARRADOR | `c194_5` | PLANO MEDIO — El Mensaje Anónimo, 35 mm | 14 | 1. Cambio de Rol Político: Miguel pasa de ser un líder inspirador a un Déspota Ilustrado. Utiliza una amenaza real (el borrado de Ross-128b) para consolidar poder absoluto. Esto es maquiavélico y muestra su degradación moral por la obsesión. 2. |
+| 122 | NARRADOR | `c194_5` | PLANO MEDIO — El Mensaje Anónimo, 35 mm | 14 | Censura Cósmica: La acción de Baltalaw se presenta como un fenómeno físico (borrado de datos/materia), no como un ataque militar. Esto mantiene el tono Hard Sci-Fi. Es similar a la teoría del "Falso Vacío" o la desintegración del espacio-tiempo. 3. |
+| 123 | NARRADOR | `c194_5` | PLANO MEDIO — El Mensaje Anónimo, 35 mm | 10 | Justificación de la Esfera de Dyson: Ya no es solo un proyecto de vanidad. Se convierte en una necesidad de supervivencia ante la amenaza del borrado. |
+| 124 | NARRADOR | `c194_5` | PLANO MEDIO — El Mensaje Anónimo, 35 mm | 7 | Miguel necesita energía infinita para mantener la coherencia de su realidad (y de paso, sus planes personales). |
+| 125 | NARRADOR | `vuelve` | PLANO MEDIO — vuelve, 35 mm | 10 | En la bodega, antes de que se cerrara la cápsula, Lían se inclinó sobre el cuerpo de catorce años y le acomodó un mechón de cabello. |
+| 126 | LIAN | `cara_lian` | PRIMER PLANO — Lian, 85 mm | 3 | Cuídate, hermano mayor. |
+| 127 | NARRADOR | `cristal` | PLANO MEDIO — cristal, 35 mm | 7 | El cristal de Cero marcó una cifra pálida: tres por ciento de error. Nadie la comentó. |
+| 128 | SHIMAITÍN | `shim_voz` | PRIMER PLANO — ondas verdes, 85 mm | 4 | Estoy con usted desde ahora hasta el último segundo. |
+| 129 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Lo sé, don Shimaitín. |
+| 130 | NARRADOR | `cierre0` | PLANO MEDIO — cierre0, 35 mm | 6 | La escotilla se cerró con un clic suave. Dentro, la luz azul se apagó. |
+| 131 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |
