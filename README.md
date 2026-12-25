@@ -104,7 +104,8 @@ herramientas/       Scripts auxiliares (voces)
 | 78 | El Ojo del Fantasma y el Globo Negro | ✅ | ⏳ | pendiente |
 | 79 | La Captura de Zarek | ✅ | ⏳ | pendiente |
 | 80 | El Ojo de Sauron y la Escritura de la Vida | ✅ | ⏳ | pendiente |
-| 81 a 200 | Por escribir | | | |
+| 81 | La Rana del Sabotaje y el Punto Verde | ✅ | ⏳ | pendiente |
+| 82 a 200 | Por escribir | | | |
 
 ✅ listo · ⏳ pendiente.
 

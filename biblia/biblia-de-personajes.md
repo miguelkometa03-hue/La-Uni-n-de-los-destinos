@@ -466,6 +466,10 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 
 - Mes 32: Sótano Blindado (Nivel -3). Zarek trabaja prisionero en una caja de cristal con collarín explosivo; estabiliza nucleótidos (cianuro CN-). Microscopio electrónico (100.000 V, 0,2 nm) ve el bacteriófago T4; Zarek sintetiza el gen de miosina superrápida con base X; bioimpresora 3D con hidrogel de celulosa de acero (2 G) imprime una oreja. Faltan 10 meses; el siguiente paso es un cerebro de Limosno aumentado. Las células madre son de Lian.
 
+## Cap. Lxxxi — Continuidad
+
+- Mes 32, semana 1: el equipo fabrica el tubo de vacío del microscopio: Pyrex (borosilicato: SiO2 80%, B2O3 13%) a 1500 C; bomba de difusión de mercurio que se descontrola (la Rana del Sabotaje); fuga hallada con bobina de Tesla y sellada con grasa de vacío; cañón de electrones (W, 50.000 V) desviado por el generador (fuerza de Lorentz). Resultado: un punto verde borroso. Siguiente: imanes y cobre.
+
 ## Reglas De Dirección
 
 - Nunca todo plano y desde lejos: alternar primerísimo plano de manos/ objetos, primer plano de rostro, plano por encima del hombro, detalle, contrapicado, reacciones.
