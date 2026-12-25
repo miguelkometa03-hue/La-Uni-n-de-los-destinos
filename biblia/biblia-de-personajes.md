@@ -190,6 +190,12 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 - Megafauna: Titán hexápodo apodado El Gordo; leviatán de cuatro aletas (800 t).
 - Noche en la playa: la lámpara atrae criaturas (fototaxia positiva). Regla de oro: en la costa nadie es el rey.
 
+## Cap. Xxi — Continuidad
+
+- CAMPAMENTO BETA (tierras altas, entre selva húmeda y bosque de niebla). Objetivo: catalogar.
+- Geología médica: caolín, alumbre, yeso de París. Alcaloides: flor campana violeta = Flor del Sueño (escopolamina/atropina, etiqueta con calavera roja); musgo naranja anestésico. Extracción ácido-base, escopolamina al 98%. Espirulina y galletas verdes.
+- Primera cirugía de campo: minero con fractura expuesta de fémur; mortalidad por trauma del 80% al 5%. Miguel: Somos doctores.
+
 ## Reglas De Dirección
 
 - Nunca todo plano y desde lejos: alternar primerísimo plano de manos/ objetos, primer plano de rostro, plano por encima del hombro, detalle, contrapicado, reacciones.

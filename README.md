@@ -44,7 +44,8 @@ herramientas/       Scripts auxiliares (voces)
 | 18 | El Ala Delta de Bambu | ✅ | ⏳ | pendiente |
 | 19 | El Relampago en la Botella | ✅ | ⏳ | pendiente |
 | 20 | El Leviatan de Cuatro Corazones y el Mamut que Odiaba la Fisica | ✅ | ⏳ | pendiente |
-| 21 a 200 | Por escribir | | | |
+| 21 | La Farmacopea de Piedra y la Quimica de los Suenos | ✅ | ⏳ | pendiente |
+| 22 a 200 | Por escribir | | | |
 
 ✅ listo · ⏳ pendiente.
 
