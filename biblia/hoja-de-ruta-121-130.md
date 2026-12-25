@@ -46,3 +46,6 @@
 - Shimaitín: científico (masculino), solo voz por intercomunicador neural. Su silencio es parte de la tensión.
 - MILIAN recupera su carácter canónico (ver «Personalidad canónica de Miguel / Milian» en la biblia): cortés, serio, humilde, de campo, culpa contenida. Menos chistes, más peso.
 - La conciencia no se «explica» con la cuántica.
+
+## Estado (25-12-2026)
+Caps. 121–130 construidos y subidos. Canon fijado: Doc muere en el Cap. 125 («número ciento tres»); Kael muere en el 129 y Suri hereda el catalejo; la llave 17 cura a 19 de cada 20; el Gobierno asume la responsabilidad de las muertes; Suri pidió perdón a Lían y él la acompaña sin perdonar aún; Shimaitín (él) prometió responder «mañana» sobre el origen de la fiebre. Tulo se fue de Korus; Marfil rompió la alianza. Siguiente bloque: 131-140.

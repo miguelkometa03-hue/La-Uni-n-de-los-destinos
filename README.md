@@ -144,7 +144,17 @@ herramientas/       Scripts auxiliares (voces)
 | 118 | El Enemigo es el Ruido | ✅ | ⏳ | pendiente |
 | 119 | Puertas con Luz | ✅ | ⏳ | pendiente |
 | 120 | El Cristal que Respondió | ✅ | ⏳ | pendiente |
-| 121 a 200 | Por escribir | | | |
+| 121 | La Fiebre Gris | ✅ | ⏳ | pendiente |
+| 122 | El Número que Crece | ✅ | ⏳ | pendiente |
+| 123 | Los que se Van | ✅ | ⏳ | pendiente |
+| 124 | La Sangre de Lían | ✅ | ⏳ | pendiente |
+| 125 | La Sala de Espera | ✅ | ⏳ | pendiente |
+| 126 | Átomos que no Caben | ✅ | ⏳ | pendiente |
+| 127 | Cuarentena en el Pantano | ✅ | ⏳ | pendiente |
+| 128 | Ocho Qubits | ✅ | ⏳ | pendiente |
+| 129 | El Último Barco | ✅ | ⏳ | pendiente |
+| 130 | La Cura que Mata a Uno de Cada Veinte | ✅ | ⏳ | pendiente |
+| 131 a 200 | Por escribir | | | |
 
 ✅ listo · ⏳ pendiente.
 

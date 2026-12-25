@@ -654,6 +654,46 @@ Ano 21, mes 9. Puertas cuanticas: Hadamard con un espejo semitransparente y CNOT
 
 Ano 22, mes 2. Primer qubit real: un diamante del tamano de un grano de arroz con un defecto de nitrogeno; se lee con laser verde y luz roja y se controla con microondas. Vive unos 4 segundos. Shimaitin dice que lo que viene no depende de ella.
 
+## Cap. Cxxi — Continuidad
+
+Ano 22, mes 8. Un barco de Marfil llega con tripulantes enfermos de fiebre y manchas grises. Doc reconoce algo desconocido, Zarek rastrea contactos, Marfil pide ayuda sin pedirla y cierra sus puertos. Shimaitin admite por primera vez que no sabe que es.
+
+## Cap. Cxxii — Continuidad
+
+Ano 22, mes 9. Zarek dibuja la curva de enfermos (cada semana cuatro veces mas). Milian explica que cada enfermo contagia a tres y que hay que bajarlo de uno. Suri decreta cuarentena de barcos y casas pagada con sus reservas; el Consejo de Gremios, con voz y sin voto, se resiste.
+
+## Cap. Cxxiii — Continuidad
+
+Ano 22, mes 10. Marfil rompe la alianza por prudencia; Tulo se va con su gremio. El Embajador del Reino de Hierro llega sin barba: su rey enfermo pide ayuda. Kael duda, Milian dice que no se pregunta por los meritos antes de curar, Suri exige que lo pidan en publico.
+
+## Cap. Cxxiv — Continuidad
+
+Ano 22, mes 11. Los del pantano resisten la fiebre; Doc propone un suero con sus anticuerpos. Milian pide por primera vez la sangre a Lian de frente; Lian acepta con tres condiciones (voluntario, reparto sin pagar, su nombre en el registro). Suri se opone y Lian la corrige.
+
+## Cap. Cxxv — Continuidad
+
+Ano 22, mes 12. Primer ensayo del suero con voluntarios del pantano: se explica todo, sorteo entre quienes aceptan, sin engano. El suero reduce las muertes. Doc se contagia, sigue anotando nombres y muere tres dias despues; su libreta termina con Doc: numero ciento tres.
+
+## Cap. Cxxvi — Continuidad
+
+Ano 23, mes 1. Para disenar un farmaco hay que simular como se acopla una molecula a la proteina del virus; con bits la cuenta se duplica por cada electron. Harian falta unos cien qubits y el diamante dura cuatro segundos. La epidemia tiene meses, la maquina anos.
+
+## Cap. Cxxvii — Continuidad
+
+Ano 23, mes 3. El brote llega al delta del pantano y Suri lo cierra con un cerco, con doscientas personas dentro y el bunker de fluor sellado. Lian rompe con ella sin gritos y cruza el cerco hacia los suyos. Milian se niega a ser arbitro.
+
+## Cap. Cxxviii — Continuidad
+
+Ano 23, mes 8. Ocho diamantes conectados como qubits; los errores se promedian repitiendo medidas. Simulan una molecula de hidrogeno y un fragmento de la proteina del virus: aparece una forma que se repite. Lian vuelve a ayudar sin perdonar. Es una pista, no una cura.
+
+## Cap. Cxxix — Continuidad
+
+Ano 23, mes 11. La flota del Reino de Hierro bloquea la bahia exigiendo la maquina por miedo a que rompa sus sellos. Kael enfermo negocia solo con bandera blanca, consigue que esperen y muere dormido con el catalejo. Suri lo hereda.
+
+## Cap. Cxxx — Continuidad
+
+Ano 24, mes 2. La llave 17 cura a diecinueve de cada veinte y mata a uno. Milian presenta tres caminos y se elige ofrecerla con consentimiento informado; el Gobierno asume la responsabilidad. Suri pide perdon a Lian, que la acompana sin perdonar. Shimaitin calla ante de donde vino la fiebre.
+
 ## Línea de tiempo (planeta Kepler-452b)
 
 Mes 0 = caída de Miguel en el valle del Serpens (Cap. 55). Plazo dado por Baltalaw: 4 años (48 meses). Los meses van tal como los fija cada capítulo.
