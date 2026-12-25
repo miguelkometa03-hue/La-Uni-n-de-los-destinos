@@ -45,7 +45,8 @@ herramientas/       Scripts auxiliares (voces)
 | 19 | El Relampago en la Botella | ✅ | ⏳ | pendiente |
 | 20 | El Leviatan de Cuatro Corazones y el Mamut que Odiaba la Fisica | ✅ | ⏳ | pendiente |
 | 21 | La Farmacopea de Piedra y la Quimica de los Suenos | ✅ | ⏳ | pendiente |
-| 22 a 200 | Por escribir | | | |
+| 22 | La Piedra Liquida y el Acero Vegetal | ✅ | ⏳ | pendiente |
+| 23 a 200 | Por escribir | | | |
 
 ✅ listo · ⏳ pendiente.
 

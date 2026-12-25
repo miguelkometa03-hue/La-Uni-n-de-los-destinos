@@ -196,6 +196,12 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 - Geología médica: caolín, alumbre, yeso de París. Alcaloides: flor campana violeta = Flor del Sueño (escopolamina/atropina, etiqueta con calavera roja); musgo naranja anestésico. Extracción ácido-base, escopolamina al 98%. Espirulina y galletas verdes.
 - Primera cirugía de campo: minero con fractura expuesta de fémur; mortalidad por trauma del 80% al 5%. Miguel: Somos doctores.
 
+## Cap. Xxii — Continuidad
+
+- La madera se pudre (termitas alienígenas). Solución: hormigón romano: cal viva cocida geotérmicamente en cámaras junto al tubo de lava (sin fuego visible para los Auditores) más ceniza volcánica (puzolana) 1:2 y agua.
+- Bambú-creto: bambú de más de 4 años, ahumado, barnizado con asfalto natural y resina. Muro de contención de prueba; las huellas de seis dedos de Newton quedan fosilizadas como firma. Resiste el martillo de hierro; vida útil estimada 500 años.
+- Aldea de casas cuadradas grises, silo, sótano-refugio y muro defensivo de 3 m con vidrio roto. Próximo: buscar el aceite negro para pavimentar.
+
 ## Reglas De Dirección
 
 - Nunca todo plano y desde lejos: alternar primerísimo plano de manos/ objetos, primer plano de rostro, plano por encima del hombro, detalle, contrapicado, reacciones.
