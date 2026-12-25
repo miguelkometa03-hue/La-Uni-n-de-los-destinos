@@ -1,6 +1,6 @@
 # La Unión de los destinos
 
-Serie de ciencia ficción de **207 capítulos (y abierta)**, creada como animatics en HTML (viñetas, cámara animada, diálogos, música y voces).
+Serie de ciencia ficción de **223 capítulos (y abierta)**, creada como animatics en HTML (viñetas, cámara animada, diálogos, música y voces).
 
 **Personajes principales:** Miguel Ángel (14 años) y Shimaitín, una cefalópoda alienígena que también tiene cuerpo humano.
 
