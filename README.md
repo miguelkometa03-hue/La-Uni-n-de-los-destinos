@@ -53,7 +53,8 @@ herramientas/       Scripts auxiliares (voces)
 | 27 | La Desercion Masiva y el Hilo Blanco de la Vida | ✅ | ⏳ | pendiente |
 | 28 | La Sinfonia de las Valvulas y el Rugido del Alcohol | ✅ | ⏳ | pendiente |
 | 29 | El Silencio de la Huelga y la Voz del Cielo | ✅ | ⏳ | pendiente |
-| 30 a 200 | Por escribir | | | |
+| 30 | La Carta Magna de la Selva y las Olimpiadas de Acero | ✅ | ⏳ | pendiente |
+| 31 a 200 | Por escribir | | | |
 
 ✅ listo · ⏳ pendiente.
 

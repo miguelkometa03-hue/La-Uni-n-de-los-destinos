@@ -243,6 +243,12 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 - La radio capta a la IA de Custodia de la nave Prometeo (Protocolo Lázaro): los cuerpos originales de Miguel (14 años) y Shimaitín están en estasis criogénica (soporte vital 15%). Los Auditores (naves clase Borrador) queman planetas y se acercan a Drako.
 - Miguel pide Silencio Total a la IA y se dirige a la tribu por megafonía: Les he fallado.
 
+## Cap. Xxx — Continuidad
+
+- Miguel oculta a la tribu la amenaza de los Auditores (la nave será de escape). Ley de los Tres Ochos y Seguro de Vida (Gorko comerá carne y miel de por vida). EPP obligatorio: casco de resina y fibra, botas de acero, gafas.
+- Juegos Olímpicos de Drako cada siete días (día de descanso, medallas de oro, banquete); en secreto, selección física de pilotos y astronautas. Senado de diez; el Alfa sigue como líder de guerra.
+- Miguel: Les di una jaula de oro. Sumi: Un buen líder cuida a su gente, incluso si les miente.
+
 ## Reglas De Dirección
 
 - Nunca todo plano y desde lejos: alternar primerísimo plano de manos/ objetos, primer plano de rostro, plano por encima del hombro, detalle, contrapicado, reacciones.
