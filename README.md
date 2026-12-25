@@ -32,7 +32,8 @@ herramientas/       Scripts auxiliares (voces)
 | 06 | El mapa de ácidos y la sutura viva | ✅ | ✅ | pendiente |
 | 07 | El carbón mágico y los vecinos del humo | ✅ | ⏳ | pendiente |
 | 08 | Cenizas y fantasmas | ✅ | ⏳ | pendiente |
-| 09 a 200 | Por escribir | | | |
+| 09 | El Arquitecto de Bambú y la Doma de la Bestia | ✅ | ⏳ | pendiente |
+| 10 a 200 | Por escribir | | | |
 
 ✅ listo · ⏳ pendiente.
 

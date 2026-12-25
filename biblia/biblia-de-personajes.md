@@ -100,6 +100,15 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 - Nueva base: cornisa alta oculta por enredaderas en las columnas hexagonales de basalto, con vista a la cueva abandonada.
 - Plan: recuperar la cueva con química. Falta: azufre y "un poco de teatro".
 
+## Cap. Ix — Continuidad
+
+- Renuncian a la venganza: Miguel tira el azufre al vacío tras ver a una cría Draken jugando en el fogón. "Tierra peleada no da buena cosecha."
+- Nueva base: PLATAFORMA TRIANGULAR de bambú polimérico (caña azul oscuro, hueca, con nudos de refuerzo) entre tres árboles, a 4 m del suelo, en la ciénaga del valle opuesto. Sin paredes. Fogata sobre base de arcilla.
+- Trampa de resorte: árbol joven doblado + gatillo de dos palitos + lazo con bayas. Presa: aves zancudas tipo garza con CUATRO alas.
+- HEXÁPODO: bestia maciza tipo bisonte, seis patas, cabeza ancha y ósea, placas óseas en el cuello. Miguel la domó (cansancio y respeto, como su abuelo con los potros). Es su "caballo".
+- Problema abierto: el FRÍO. Sin ropa ni pieles. Plan: cazar algo con piel o tejer el musgo lanudo ("Industria Textil").
+- Perdieron lanzas envenenadas, pieles y malaquita (quedaron en la cueva ocupada).
+
 ## Reglas De Dirección
 
 - Nunca todo plano y desde lejos: alternar primerísimo plano de manos/ objetos, primer plano de rostro, plano por encima del hombro, detalle, contrapicado, reacciones.
