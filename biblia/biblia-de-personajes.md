@@ -410,6 +410,10 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 
 - Mes 21: apagones; transformadores y aceite dieléctrico (PETRÓLEO). Detector de metales (inducción de equilibrio, Foucault; Grunk lo carga). Expedición al Desierto de Huesos con Topo y un tanque de Kael: crudo y WOLFRAMITA (Fe,Mn)WO4; incendio de metano apagado con arena. Red 2.0 con transformadores en aceite. Tulo quiere vender petróleo; Miguel amenaza con impuesto por «Aire Sucio». Siguiente: Tubo de Rayos X.
 
+## Cap. Lxx — Continuidad
+
+- Mes 24: Korus potencia hegemónica. Ley de Salud Universal aprobada, financiada con aranceles del 200% y deuda sobre los reinos vecinos («Pax Korusa»; Tulo Cónsul Mercader, Kael Cónsul de Guerra); Kael marcha sobre Marfil. Foto de rayos X tras 100 h: el ADN kepleriano es una TRIPLE HÉLICE (resonancia estocástica por el desfile). Shimaitín: Civilización Tipo 0,8; Miguel necesita un secuenciador y «CRISPR al cubo».
+
 ## Reglas De Dirección
 
 - Nunca todo plano y desde lejos: alternar primerísimo plano de manos/ objetos, primer plano de rostro, plano por encima del hombro, detalle, contrapicado, reacciones.
