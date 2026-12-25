@@ -95,13 +95,14 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 - EL CONSENTIMIENTO DE LIAN (canon fijo): Miguel tomó el genoma de Lian con la aprobación general de su equipo, del gobierno de Korus y de la familia del niño. LIAN NUNCA DIO SU APROBACIÓN FORMAL. Por ser menor de edad, su opinión no se tuvo en cuenta en ese momento, y nadie se la pidió. Ya se había negado a dar su sangre en el Cap. 76.
 - Esto queda como DEUDA ABIERTA de la serie: no se resuelve ni se justifica en el momento de la transferencia, y debe volver más adelante como conflicto.
 
-## Tano «El Ábaco» (solo Caps. 90-97)
+## Misfar «El Ábaco» (solo Caps. 90-97)
 - Unos 70 años. Maestro contador del Gremio de Korus; cuarenta años calculando los impuestos del reino con un ábaco de hueso colgado al cuello. Visera verde, sordo de un oído, habla gritando. Vanidoso y meticuloso.
 - NO es físico: es un COMPUTADOR, el oficio humano anterior a la máquina. Multiplica seis cifras de cabeza.
 - Entra en el Cap. 90 enviado por Tulo como auditor del gasto de la Torre. Diseñó el Tabulador Censal del Cap. 72.
 - Función: toma el relevo de Miguel, que está confinado a un sillón por su arritmia (40 lpm). Durante este arco Miguel NO es el centro del plano.
 - Muere al final del Cap. 97 por mercurio acumulado de la línea de retardo (la serie ya usó el eretismo mercurial con Varik en el Cap. 64).
-- REGLA: después del Cap. 97 NADIE vuelve a nombrarlo. La máquina lleva su apodo, «El Ábaco», y eso basta para los capítulos siguientes.
+- Su nombre suena como מספר (mispar), «número» en hebreo.
+- REGLA: después del Cap. 97 NADIE vuelve a nombrarlo. Sobrevive en dos nombres: la máquina es «El Ábaco», por su apodo, y el LENGUAJE DE PROGRAMACIÓN es «Misfar», por él. Con eso basta para los capítulos siguientes.
 
 ## Fuera del canon
 - Los capítulos del hilo «Mila» (el cuerpo femenino de Miguel, el humor de vestuario y las reacciones de los hombres) quedan ELIMINADOS del canon y no se adaptan.
@@ -599,6 +600,10 @@ Mes 0 = caída de Miguel en el valle del Serpens (Cap. 55). Plazo dado por Balta
 - Tramo cómico y ligero a propósito, después de la peste, la guerra química y el reactor. El conflicto es de egos, no de vidas: nadie corre peligro hasta el Cap. 97.
 - Cada capítulo lleva al menos un gag que funcione sin entender la ciencia, y la ciencia se explica porque alguien se está burlando de otro.
 - Miguel está enfermo y sentado; refunfuña y delega. El drama solo vuelve al final del 97, y breve.
+
+## Cap. Xc — Continuidad
+
+- Mes 39: Doc confina a Miguel a un sillón (40 lpm) y deja de ser el centro del plano. Tulo manda a MISFAR «El Ábaco», maestro contador del Gremio, a auditar la Torre; descubre que el Tabulador Censal lo diseñó él y se ofende cuando Miguel dice que no sirve. Miguel le pregunta cuántas ruedas decimales harían falta para guardar un cerebro: Misfar lo calcula de cabeza y se detiene a mitad de la cifra. Lección: una cifra decimal exige distinguir diez estados y el ruido los confunde; dos estados (hay corriente / no hay) no se confunden. Logaritmo en base dos: 10 interruptores llegan a 1.000, 20 a un millón, 30 a mil millones. Suri cuenta hasta 31 con una mano y convence a Misfar, que se queda en la Torre con una condición: las cuentas las lleva él y Miguel se queda sentado. El Viejo clava el marcador: Misfar 1 - La Máquina 0.
 
 ## Reglas De Dirección
 

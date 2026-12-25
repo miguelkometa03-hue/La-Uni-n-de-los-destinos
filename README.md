@@ -113,7 +113,16 @@ herramientas/       Scripts auxiliares (voces)
 | 87 | El Fuego Invisible | ✅ | ⏳ | pendiente |
 | 88 | El Cartógrafo de la Mente | ✅ | ⏳ | pendiente |
 | 89 | El Telar de Carne | ✅ | ⏳ | pendiente |
-| 90 a 200 | Por escribir | | | |
+| 90 | El Fin del Decimal | ✅ | ⏳ | pendiente |
+| 91 | Las Compuertas | ⏳ | — | arco de computación |
+| 92 | El Acarreo y la Regla de Calculo | ⏳ | — | arco de computación |
+| 93 | Donde Duerme un Numero | ⏳ | — | arco de computación |
+| 94 | La Cinta Infinita | ⏳ | — | arco de computación |
+| 95 | El Programa Almacenado | ⏳ | — | arco de computación |
+| 96 | El Primer Algoritmo | ⏳ | — | arco de computación |
+| 97 | La Maquina que Esperara a Miguel | ⏳ | — | arco de computación |
+| 98 | El Oraculo de los SQUID y el Muro de Fuego | — | — | lo escribe el autor |
+| 99 a 200 | Por escribir | | | |
 
 ✅ listo · ⏳ pendiente.
 
