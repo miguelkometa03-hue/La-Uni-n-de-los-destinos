@@ -98,7 +98,9 @@ herramientas/       Scripts auxiliares (voces)
 | 72 | Insulina sin Monstruos y el Paciente Cero | ✅ | ⏳ | pendiente |
 | 73 | El Delta de los Hijos del Lodo y la PCR | ✅ | ⏳ | pendiente |
 | 74 | El Sudor Rojo y el Canon de Cobalto | ✅ | ⏳ | pendiente |
-| 75 a 200 | Por escribir | | | |
+| 75 | (pendiente de armar: Zarek y Marfil) | ⏳ | ⏳ | pendiente |
+| 76 | El Viento Verde y la Orina de la Salvacion | ✅ | ⏳ | pendiente |
+| 77 a 200 | Por escribir | | | |
 
 ✅ listo · ⏳ pendiente.
 

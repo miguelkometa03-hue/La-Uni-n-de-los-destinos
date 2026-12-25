@@ -430,6 +430,10 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 
 - Mes 30: cáncer por la industria. Quimioterapia con mecloretamina y radioterapia con COBALTO-60 en «El Cíclope» (tres haces). Las legiones de Kael traen el SUDOR ROJO (filovirus tipo Ébola, 90% mortalidad); los Hijos del Lodo son inmunes: suero de gamma-globulinas cura a Lina. Tulo enfermo; el Senado firma la CIUDADANÍA PLENA para los Hijos del Lodo. Siguiente: Proyecto Génesis.
 
+## Cap. Lxxvi — Continuidad
+
+- Mes 31: Lian (9 años) se niega a dar sangre. Marfil ataca con pólvora sin humo desde el Bosque Profundo (5 km) y proyectiles de cloro; Miguel manda neutralizarlo con trapos con orina (amoníaco); segunda ola con vidrio y sangre de Sudor Rojo. Lian ofrece su sangre y pide aprender química. Zarek observa desde una colina.
+
 ## Reglas De Dirección
 
 - Nunca todo plano y desde lejos: alternar primerísimo plano de manos/ objetos, primer plano de rostro, plano por encima del hombro, detalle, contrapicado, reacciones.
