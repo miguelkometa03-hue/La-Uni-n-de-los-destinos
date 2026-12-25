@@ -309,6 +309,10 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 
 - Transporte a la Atlántida: batisfera «la Perla» (acero fundido, ventanas de cuarzo, guiada por cables) y plataforma «la Mula», con cabrestante a vapor en el Calipso. Primer descenso con Miguel, Shimaitín y Koro; acople en el Módulo B. Flujo horario de bauxita, ilmenita y rutilo; el cable es el punto débil.
 
+## Cap. Xlv — Continuidad
+
+- Muere Dientes-Chuecos: un cable dañado por una ola solitaria se parte; empuja la tobera de titanio lejos del Domo y cae al abismo con La Mula. Salvó la base. Sumi conserva su casco de soldar; el Alfa: Murió porque eligió salvarlos. Miguel graba NAVE «DIENTES-CHUECOS» en el cohete, al que le falta la tobera.
+
 ## Reglas De Dirección
 
 - Nunca todo plano y desde lejos: alternar primerísimo plano de manos/ objetos, primer plano de rostro, plano por encima del hombro, detalle, contrapicado, reacciones.
