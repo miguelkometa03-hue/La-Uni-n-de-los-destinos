@@ -35,7 +35,8 @@ herramientas/       Scripts auxiliares (voces)
 | 09 | El Arquitecto de Bambú y la Doma de la Bestia | ✅ | ⏳ | pendiente |
 | 10 | La Química del Pegante y las Paredes de Estiércol | ✅ | ⏳ | pendiente |
 | 11 | La Tiranía de la Herramienta | ✅ | ⏳ | pendiente |
-| 12 a 200 | Por escribir | | | |
+| 12 | El Faro de Calor y la Borradora Cósmica | ✅ | ⏳ | pendiente |
+| 13 a 200 | Por escribir | | | |
 
 ✅ listo · ⏳ pendiente.
 

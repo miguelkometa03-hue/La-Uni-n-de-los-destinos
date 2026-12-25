@@ -125,6 +125,13 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 - Planes: alto horno, vidrio, ganadería con hexápodos (un pacto) y agricultura (maíz morado).
 - "La civilización es saber cuándo no usar las herramientas."
 
+## Cap. Xii — Continuidad
+
+- ALTO HORNO: torre de arcilla refractaria de 2 m con bejucos y bambú; toberas; dos fuelles de piel del tigre violeta. Hierro fundido sangrado a moldes. Tras la huida quedó enterrado.
+- OCTAEDRO NEGRO: Sonda de Depuración de Entropía de los Auditores. Figura mate dentro de un cuadrado pixelado en el cielo; escanea con rejilla verde y BORRA lo que toca (borrado ontológico). Dejó un círculo liso y gris donde estaba un árbol.
+- Se salvaron enterrando el horno y apagando su rastro térmico.
+- REGLA NUEVA: Prohibido Calentarse (nada de Ruido Térmico). Plan: Ciencia Fría (electroquímica, baterías de ácido) o geotermia bajo tierra. Paradoja de Fermi: los Auditores apagan a quien hace ruido.
+
 ## Reglas De Dirección
 
 - Nunca todo plano y desde lejos: alternar primerísimo plano de manos/ objetos, primer plano de rostro, plano por encima del hombro, detalle, contrapicado, reacciones.
