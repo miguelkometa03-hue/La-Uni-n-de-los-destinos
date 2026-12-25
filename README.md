@@ -224,6 +224,7 @@ herramientas/       Scripts auxiliares (voces)
 | 198 | Apagado con Nombre | ✅ | ⏳ | pendiente |
 | 199 | Lo que Guardan los que no Olvidan | ✅ | ⏳ | pendiente |
 | 200 | La Unión de los Destinos | ✅ | ⏳ | pendiente |
+| 201 en adelante | Por definir: arco final (familia, tiempo, Kardashev II) | | | |
 
 ✅ listo · ⏳ pendiente.
 

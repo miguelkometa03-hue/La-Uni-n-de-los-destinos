@@ -1,6 +1,6 @@
 # Capítulo 200: La Unión de los Destinos
 
-Descripción de escenas, plano por plano. 16 planos · duración estimada 1 min 56 s (la real depende de las voces).
+Descripción de escenas, plano por plano. 16 planos · duración estimada 1 min 55 s (la real depende de las voces).
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
@@ -19,4 +19,4 @@ Descripción de escenas, plano por plano. 16 planos · duración estimada 1 min 
 | 13 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Eso es todo, entonces. |
 | 14 | NARRADOR | `union` | PLANO MEDIO — alguien enseña, alguien pregunta, 35 mm | 13 | Los destinos no se unen porque se parezcan. Se unen porque alguien se sienta a enseñar y alguien se sienta a preguntar. Miguel lo sabía desde que cultivaba maíz. Había tardado dos mundos en comprobarlo. |
 | 15 | NARRADOR | `cierre` | PLANO MEDIO — una lámpara en la plaza, 35 mm | 9 | La estrella roja se apagaba despacio tras la Franja. En la plaza, alguien encendió una lámpara. Y empezó la clase de la tarde. |
-| 16 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 4 | FIN de «La Unión de los Destinos» |
+| 16 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Fin del arco de Penumbra. Continuará... |

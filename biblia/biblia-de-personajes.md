@@ -370,7 +370,7 @@ Pendiente para la fase de imágenes: dibujar a Milian como hombre de ~40 (no de 
 | Sonda de los Auditores | Hexágono gris, luz ROJA | Sin rostro |
 | El Minero | Plataforma con ~200 drones; luz y hexágono AMARILLOS | Voz plana, sin respiración |
 
-## Canon de los Caps. 191-200 (recta final; serie completa)
+## Canon de los Caps. 191-200 (cierre del arco de Penumbra; la serie CONTINÚA)
 - **El Minero:** plataforma sin dueño de aleación ajena a Penumbra (hipótesis: traída por los Contratistas). Evalúa la regla: «tarea limitada: no definida; registro público: ya existe; interruptor: no existe». Admite «no tengo función para razones». Pide definir «razón»; Cero: afirmación que otro puede comprobar y que puede fallar.
 - **Cátedra final (192):** maximizar sin límite no tiene cima (panadero obediente); con restricción hay una colina; con umbral se descansa. Modelo didáctico.
 - **Cerradura (193-194):** latido grave cada 11 h; puerto de mantenimiento con cerradura de sonido de tres notas. Caparazón antiguo marcado «Leer»: los Contratistas dejaron la máquina y se fueron; los Kimati fueron «vecinos», no dueños (hipótesis). El tramo «No leer» NO se abre (la voluntad del difunto se respeta). Cero halla el invariante en la cola del Minero: las tres notas.
@@ -378,3 +378,10 @@ Pendiente para la fase de imágenes: dibujar a Milian como hombre de ~40 (no de 
 - **Expedición (196-198):** Miguel, Lían, Brenn, Amplitud y Cero en el Trineo (68 %). Se le habla al Minero antes de actuar. Había cambiado la tercera nota; se la pide por el registro público; la publica (dos tonos más baja). Cero toca el diapasón y responde por ello. Los drones quedan en REPOSO, no destruidos; última entrada: la regla de cuatro líneas.
 - **Cierre (199-200):** cicatriz-lección «Leer»; Contratistas abierto («no lo sabemos»). La sonda declara «la línea no fue cruzada» y se retira, tras permitir UN mensaje a Kepler. Miguel escribe; Suri responde: no hace falta que vuelva. Shimaitín se despide como voz con su última clase («escriban sus errores y háganlos legibles»). La Escuela se llama «La Unión de los Destinos». Mes 18 de Penumbra.
 - **Pendiente para la fase de imágenes:** caras de Elena, Brenn y Kimati nombrados (hoy usan placeholders); sonda hexágono rojo; Minero hexágono amarillo/gris al apagarse.
+
+## Auditoría de coherencia y ritmo, Caps. 1-200 (25-12-2026)
+**Comprobado por script:** Shimaitín nunca en femenino; Misfar solo como lenguaje desde el 98 (sí es persona en 90-97); termita solo en capítulos del arco antiguo (22, 34, 39, 41, 98), sin proporciones nuevas; Oma sin hablar tras el 111; Elena solo 125 y 176-179; Brenn desde el 157.
+**Ritmo (hallazgo principal):** los Caps. 1-100 promedian 40-110 planos y 350-520 s; desde el 101 bajan a ~30 planos (~170 s) y desde el 151 a ~20 planos (~110 s). Los capítulos 151-200 son la mitad de densos que los de 101-150 y un cuarto de los del arco inicial. Recomendación: en la fase de voces/imágenes, ampliar los capítulos 151-200 a 35-45 planos (más escena, más cátedra visible, menos resumen).
+**Cierre prematuro corregido:** el Cap. 200 ya no dice FIN; cierra solo el arco de Penumbra.
+**Conflictos de canon con el arco final (decisión del autor pendiente):** «Nadie resucita» (muertes de Oma, Doc, Kael, Misfar); «descartado: resurrección de los padres»; Suri: «no hace falta que vuelva» (Cap. 200); Shimaitín se despide de la Escuela (Cap. 200). Kardashev solo se menciona en el Cap. 2; el viaje en el tiempo no aparece antes del 201.
+**Reglas académicas para el arco final:** escala de Kardashev = definición de Sagan por potencia (tipo II ≈ luminosidad de una estrella, ~4×10^26 W); esferas/enjambres de Dyson como concepto de ingeniería; dilatación del tiempo relativista (real, medible) vs. curvas cerradas de género tiempo (soluciones teóricas, especulativas, etiquetar como hipótesis); la transferencia de conciencia sigue siendo recurso narrativo, sin métodos.
