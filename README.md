@@ -71,7 +71,8 @@ herramientas/       Scripts auxiliares (voces)
 | 45 | El Cable Roto y el Sacrificio de Dientes-Chuecos | ✅ | ⏳ | pendiente |
 | 46 | La Escala Industrial y la Fundicion Submarina | ✅ | ⏳ | pendiente |
 | 47 | La Nevera, Caballo de Troya del Cohete | ✅ | ⏳ | pendiente |
-| 48 a 200 | Por escribir | | | |
+| 48 | La Junta Maldita y el Codex Drako | ✅ | ⏳ | pendiente |
+| 49 a 200 | Por escribir | | | |
 
 ✅ listo · ⏳ pendiente.
 

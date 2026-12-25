@@ -321,6 +321,11 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 
 - Tecnología de doble uso: la nevera doméstica y el oxígeno para hospitales justifican la Planta de Gases; en realidad producen LOX (90% al Módulo D) y argón para el cohete. Koro ocupa el puesto de Dientes-Chuecos. Drako, puerto mundial de comercio.
 
+## Cap. Xlviii — Continuidad
+
+- Prueba estática: explota por una junta de caucho natural (transición vítrea a -70 °C) en contacto con el LOX; faltan teflón y silicona; prueban juntas de cobre recocido. El radar Ojo de Cíclope detecta una Sonda Auditora clase Vigilante (intercepción en 62 días).
+- Sumi, Koro y nueve estudiantes (Hijos de la Ciencia) piden el Codex Drako; Miguel y Shimaitín lo dictan de noche. El cohete «Dientes-Chuecos» es monoplaza; Sumi será Guardiana del Codex y promete una tumba para Miguel.
+
 ## Reglas De Dirección
 
 - Nunca todo plano y desde lejos: alternar primerísimo plano de manos/ objetos, primer plano de rostro, plano por encima del hombro, detalle, contrapicado, reacciones.
