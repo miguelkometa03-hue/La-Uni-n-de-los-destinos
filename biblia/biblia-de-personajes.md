@@ -221,6 +221,12 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 - Gran Baño: piscina clorada con agua geotérmica y ducha a presión de cobre perforado. Alfa: Huele a tormenta enojada. Esperanza de vida de la tribu de 35 a 60 años.
 - Shimaitín llama a Miguel Ángel; frasco con tumor en formol. Giro: dejar la ingeniería civil y estudiar la Medusa inmortal. Nace el Instituto de Ciencias de la Vida.
 
+## Cap. Xxvi — Continuidad
+
+- Miguel tiene 16 años y medio. Toga de lino blanco; Shimaitín con toga de bordes morados.
+- Universitas Drakensis cerca de la presa. La filosofía fracasa (Alfa: Cazo, luego existo). Física: átomo, Tubo de Crookes y primera radiografía, con la mano de Sumi-Dinami (hija del Alfa, escamas turquesa, anillo de cobre).
+- Sumi y Dientes-Chuecos (ex ladrón, ahora en logística) son los dos primeros estudiantes: nace la Facultad de Ciencias. Próximo: Química Inorgánica.
+
 ## Reglas De Dirección
 
 - Nunca todo plano y desde lejos: alternar primerísimo plano de manos/ objetos, primer plano de rostro, plano por encima del hombro, detalle, contrapicado, reacciones.
