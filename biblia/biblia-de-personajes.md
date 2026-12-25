@@ -81,7 +81,7 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 
 ## Suri (hija adoptiva de Miguel)
 - NIÑA huérfana del pantano (Hijos del Lodo, Delta del Río Serpens). 8 años cuando conoce a Miguel (Mes 28); 9 años en el Mes 33. Alto intelecto (el coeficiente más alto que Miguel ha conocido) y bajos recursos: por eso Miguel la adopta como hija. Estudia con Lina y, desde el Mes 33, con Zarek como tutor no oficial de química.
-- Lleva un vial de veneno de pez globo (regalo para Miguel en el Cap. 79, que ella vuelve a llevar). La llaman «pequeña del pantano».
+- Lleva un vial de veneno de pez globo (se lo da a Miguel en el Cap. 77; en el Cap. 84 lleva otro). La llaman «pequeña del pantano».
 - REGLA: Suri es la niña intelectual; sangre inmune, genoma y células madre son de LIAN.
 
 ## Zarek
