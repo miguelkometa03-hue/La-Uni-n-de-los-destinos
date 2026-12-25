@@ -1,6 +1,6 @@
 # Hoja de ruta Caps. 99-110
 
-Reglas: narración desde Milian. Shimaitín habla por intercomunicador cerebral (biblioteca científica, siempre pendiente de él). Lo que él no sabe (clon anterior, laboratorio de ella) no se narra. Tono liviano, drama alegre y chistoso.
+Reglas: narración desde Milian. Shimaitín habla por intercomunicador cerebral (biblioteca científica, siempre pendiente de él). Lo que él no sabe (clon anterior, laboratorio de él) no se narra. Tono liviano, drama alegre y chistoso.
 
 ## Plazos
 - Plazo propuesto por Shimaitín: 5 años (60 meses). Los Caps. 90-98 están en el Mes 39, quedan ~21 meses.

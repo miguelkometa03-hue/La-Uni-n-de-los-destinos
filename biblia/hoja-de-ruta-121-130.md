@@ -43,5 +43,6 @@
 - Sin glorificar el sufrimiento; dolor digno, sin morbo.
 - Lían y Suri: adultos jóvenes, nunca sexualizados.
 - Doc y Kael mueren de forma sobria; sin venganzas ni villanos de cartón.
-- Shimaitín: solo voz. Su silencio es parte de la tensión.
+- Shimaitín: científico (masculino), solo voz por intercomunicador neural. Su silencio es parte de la tensión.
+- MILIAN recupera su carácter canónico (ver «Personalidad canónica de Miguel / Milian» en la biblia): cortés, serio, humilde, de campo, culpa contenida. Menos chistes, más peso.
 - La conciencia no se «explica» con la cuántica.

@@ -17,6 +17,7 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 
 ## Shimaitín
 
+- GÉNERO: Shimaitín es un CIENTÍFICO, masculino («él», «el científico»). Solo se feminiza la palabra «inteligencia» o «voz» cuando se habla de la IA/intercomunicador, nunca a la persona. Nunca decir «ella» ni «honesta» de Shimaitín.
 - NO es humano. Baltalawiano, clase cefalópoda superior.
 - Forma verdadera: cilindro de carne iridiscente, húmedo, musculoso.
 - Corona de tentáculos finos y ágiles. SIN ojos: bandas fotosensibles.
@@ -793,3 +794,17 @@ Mes 0 = caída de Miguel en el valle del Serpens (Cap. 55). Plazo dado por Balta
 - Nunca fórmula, proporciones ni ignición de la termita en ninguna escena (aprobado por el autor): se conserva la escena y sus acciones.
 - Lían y Suri: niños tratados siempre con respeto; después de los saltos, adultos jóvenes, nunca sexualizados.
 - La narración sigue a Milian; lo que él no sabe no se narra.
+
+
+## Personalidad canónica de Miguel / Milian (restaurar desde el Cap. 121)
+Sacada de los Caps. 1-8. Con el paso de los años se había vuelto más ocurrente y moderno; hay que devolverle su carácter.
+- **Campesino cundinamarqués, 14 años de espíritu.** Cortés y formal: trata de «señor», «usted» y «doña» a los mayores (Oma, Doc, Kael). Con los de su edad, directo y sencillo.
+- **Serio, sereno, idealista.** Busca sentido y justicia: «si no hay un sentido, solo somos carne que sufre». Su motor es la muerte de su padre y la promesa a su madre.
+- **Humilde y digno.** «Nosotros solo tenemos la dignidad.» No presume, no sermonea, no hace chistes de salón.
+- **Sabiduría de campo:** «ojo y paso», «maña», la mano antes que la teoría. Prefiere mostrar con un objeto que explicar con palabras.
+- **Humor:** seco, tímido, de pocas palabras («pulpo», «vaya creadores que somos»). No bromea con el sufrimiento.
+- **Culpa y rabia contenida:** carga las muertes y los errores (xenón, genoma de Lían). Su rabia es silenciosa, no explosiva.
+- **Terco y pragmático:** «tenemos trabajo que hacer». Decide con el estómago y se corrige con la cabeza.
+- **Con Shimaitín:** mentor-discípulo, respeto y confianza, algo de ironía; lo llama por su nombre.
+- **Después de 100:** se llama Milian y es maestro más que estrella, pero conserva todo lo anterior. En la epidemia (121-130) debe verse más grave, más callado y más humano que en el bloque cuántico.
+- **Evitar:** chistes de situación seguidos, frases largas de manual, sarcasmo moderno.

@@ -16,7 +16,7 @@ Descripción de escenas, plano por plano. 32 planos · duración estimada 2 min 
 | 10 | NARRADOR | `inteligencia` | PLANO MEDIO — el taller baja la voz, 35 mm | 7 | Entonces tocó el tercer punto, y el taller bajó la voz sin que nadie lo decidiera. |
 | 11 | ZAREK | `cara_zarek` | PRIMER PLANO — Zarek, 85 mm | 3 | Y la inteligencia útil. |
 | 12 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Ahí no avanzamos nada. |
-| 13 | SHIMAITÍN | `shim_voz` | PRIMER PLANO — ondas verdes, 85 mm | 10 | Tengo que ser honesta. No lo vas a conseguir en diez meses. Ni en veinte. Te falta una pieza que todavía no existe en este planeta. |
+| 13 | SHIMAITÍN | `shim_voz` | PRIMER PLANO — ondas verdes, 85 mm | 10 | Tengo que ser honesto. No lo vas a conseguir en diez meses. Ni en veinte. Te falta una pieza que todavía no existe en este planeta. |
 | 14 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | ¿Cuál? |
 | 15 | SHIMAITÍN | `shim_voz` | PRIMER PLANO — ondas verdes, 85 mm | 7 | Una forma de calcular distinta. No más rápida. Distinta. No te voy a decir más hoy. |
 | 16 | NARRADOR | `suspense` | PLANO MEDIO — silencio con forma de puerta, 35 mm | 5 | Nadie preguntó. Todos sintieron que el silencio tenía forma de puerta. |

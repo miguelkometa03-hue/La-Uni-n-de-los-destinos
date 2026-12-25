@@ -8,7 +8,7 @@ Descripción de escenas, plano por plano. 50 planos · duración estimada 4 min 
 | 02 | NARRADOR | `cama` | PLANO MEDIO — Miguel sentado en la cama mirando hacia arriba, 35 mm | 7 | Lo primero que Miguel descubrió fue que el techo estaba más lejos de lo que recordaba. |
 | 03 | NARRADOR | `cama2` | PLANO DETALLE — pies descalzos tocando el suelo, 85 mm | 10 | Lo segundo, que el planeta ya no le pesaba encima. Se sentía como si alguien le hubiera quitado una mochila de cuarenta kilos que llevaba años cargando. |
 | 04 | NARRADOR | `intercom_a` | PRIMER PLANO — sien con el implante neural, 85 mm | 7 | Y lo tercero fue una voz que le sonó dentro de la cabeza, sin pasar por los oídos. |
-| 05 | SHIMAITÍN | `shim_voz` | PRIMER PLANO — ondas verdes sobre una silueta, 85 mm | 5 | Intercomunicador neural restablecido. Buenos días, Miguel. Llevo catorce horas hablando sola. |
+| 05 | SHIMAITÍN | `shim_voz` | PRIMER PLANO — ondas verdes sobre una silueta, 85 mm | 5 | Intercomunicador neural restablecido. Buenos días, Miguel. Llevo catorce horas hablando solo. |
 | 06 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | ¿Me oyes? |
 | 07 | SHIMAITÍN | `shim_voz` | PRIMER PLANO — ondas verdes, 85 mm | 11 | Te oigo, te leo, y te informo de que acabas de pensar en voz alta. Es la primera vez que lo haces con este cuerpo. No lo repitas delante del Senado. |
 | 08 | NARRADOR | `biblioteca` | PLANO MEDIO — Miguel sentado, ondas suaves alrededor de la cabeza, 35 mm | 6 | Para Miguel, Shimaitín nunca había sido una compañera de charla. Era una biblioteca que respondía. |
