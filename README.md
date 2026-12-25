@@ -214,7 +214,16 @@ herramientas/       Scripts auxiliares (voces)
 | 188 | El Examen | ✅ | ⏳ | pendiente |
 | 189 | El Idioma del Minero | ✅ | ⏳ | pendiente |
 | 190 | La Respuesta de la Escuela | ✅ | ⏳ | pendiente |
-| 191 a 200 | Por escribir (recta final) | | | |
+| 191 | La Respuesta del Minero | ✅ | ⏳ | pendiente |
+| 192 | Funciones Objetivo | ✅ | ⏳ | pendiente |
+| 193 | El Puerto de Mantenimiento | ✅ | ⏳ | pendiente |
+| 194 | La Memoria Marcada «Leer» | ✅ | ⏳ | pendiente |
+| 195 | La Línea Roja de Penumbra | ✅ | ⏳ | pendiente |
+| 196 | El Interruptor | ✅ | ⏳ | pendiente |
+| 197 | La Pregunta Final | ✅ | ⏳ | pendiente |
+| 198 | Apagado con Nombre | ✅ | ⏳ | pendiente |
+| 199 | Lo que Guardan los que no Olvidan | ✅ | ⏳ | pendiente |
+| 200 | La Unión de los Destinos | ✅ | ⏳ | pendiente |
 
 ✅ listo · ⏳ pendiente.
 

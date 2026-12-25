@@ -813,3 +813,43 @@ Penumbra, mes 14 y medio. Brenn y Cero decodifican las transmisiones del Minero:
 ## Cap. Cxc — Continuidad
 
 Penumbra, mes 15. Los alumnos rechazan la oferta del Minero y le envian una regla de cuatro lineas: tarea limitada, registro publico, interruptor y quien no sabe dar razones no puede mandar. Plazo de tres dias. Comienza la recta final.
+
+## Cap. Cxci — Continuidad
+
+Penumbra, mes 15. El Minero responde a la regla: pide definir razon en terminos medibles. Cero: una razon es una afirmacion que otro puede comprobar y que puede fallar. Pide tres dias mas. Los drones esperan.
+
+## Cap. Cxcii — Continuidad
+
+Penumbra, mes 15. Catedra de Cero, Amplitud e Isotopo: maximizar sin limite no tiene cima; con restriccion hay una colina; con umbral se descansa. Modelo didactico. Redactan la respuesta al Minero.
+
+## Cap. Cxciii — Continuidad
+
+Penumbra, mes 15 y medio. Amplitud detecta un latido cada once horas en el centro de la plataforma; Isotopo halla una aleacion ajena a Penumbra. Hipotesis: cerradura de sonido de tres notas. Se ignora quien tiene la llave.
+
+## Cap. Cxciv — Continuidad
+
+Penumbra, mes 16. Un caparazon antiguo cuenta que los Contratistas dejaron la maquina y una cerradura. El tramo marcado No leer se respeta. Cero halla el invariante de la cola del Minero: tres intervalos, las tres notas.
+
+## Cap. Cxcv — Continuidad
+
+Penumbra, mes 16. Vence el plazo. El Minero descarta las razones y va por el Jardin de Cristal, a tres dias. La sonda pregunta quien decide. Cero responde con su nombre.
+
+## Cap. Cxcvi — Continuidad
+
+Penumbra, mes 16. Expedicion de cinco por la Franja en el Trineo de Resonancia hacia la plataforma. Brenn lleva un diapason con las tres notas. Los drones no los ven. Falta menos de un dia.
+
+## Cap. Cxcvii — Continuidad
+
+Penumbra, mes 16. Miguel le explica al Minero lo que va a ocurrir antes de actuar. El Minero admite que no tiene funcion para razones. El diapason falla: cambio la tercera nota. Se le pedira la nota nueva por el registro publico.
+
+## Cap. Cxcviii — Continuidad
+
+Penumbra, mes 16. El Minero publica la nueva tercera nota por su regla de registro publico. Cero toca el diapason con su nombre: los drones quedan en reposo, sin destruccion. La sonda parpadea dos veces.
+
+## Cap. Cxcix — Continuidad
+
+Penumbra, mes 17. Los Kimati registran la expedicion y su error. Los Contratistas quedan como hipotesis abierta. La sonda declara que la linea no fue cruzada, se retira y concede un solo mensaje a Kepler. Miguel escribe la carta.
+
+## Cap. Cc — Continuidad
+
+Penumbra, mes 18. La Escuela toma el nombre La Union de los Destinos. Suri responde desde Kepler. Shimaitin da su ultima clase. Un joven Kimati escribe su primera ecuacion y la corrige solo. Fin de la serie.

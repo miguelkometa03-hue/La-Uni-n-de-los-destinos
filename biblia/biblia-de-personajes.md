@@ -369,3 +369,12 @@ Pendiente para la fase de imágenes: dibujar a Milian como hombre de ~40 (no de 
 | Resonancia-Profunda | Alta, lenta, espirales de plata | Primer Círculo |
 | Sonda de los Auditores | Hexágono gris, luz ROJA | Sin rostro |
 | El Minero | Plataforma con ~200 drones; luz y hexágono AMARILLOS | Voz plana, sin respiración |
+
+## Canon de los Caps. 191-200 (recta final; serie completa)
+- **El Minero:** plataforma sin dueño de aleación ajena a Penumbra (hipótesis: traída por los Contratistas). Evalúa la regla: «tarea limitada: no definida; registro público: ya existe; interruptor: no existe». Admite «no tengo función para razones». Pide definir «razón»; Cero: afirmación que otro puede comprobar y que puede fallar.
+- **Cátedra final (192):** maximizar sin límite no tiene cima (panadero obediente); con restricción hay una colina; con umbral se descansa. Modelo didáctico.
+- **Cerradura (193-194):** latido grave cada 11 h; puerto de mantenimiento con cerradura de sonido de tres notas. Caparazón antiguo marcado «Leer»: los Contratistas dejaron la máquina y se fueron; los Kimati fueron «vecinos», no dueños (hipótesis). El tramo «No leer» NO se abre (la voluntad del difunto se respeta). Cero halla el invariante en la cola del Minero: las tres notas.
+- **Línea roja (195):** vence el plazo, el Minero va por el Jardín de Cristal (donde crecen los jóvenes Kimati). La sonda roja solo pregunta «¿quién decide?». Cero responde con su nombre.
+- **Expedición (196-198):** Miguel, Lían, Brenn, Amplitud y Cero en el Trineo (68 %). Se le habla al Minero antes de actuar. Había cambiado la tercera nota; se la pide por el registro público; la publica (dos tonos más baja). Cero toca el diapasón y responde por ello. Los drones quedan en REPOSO, no destruidos; última entrada: la regla de cuatro líneas.
+- **Cierre (199-200):** cicatriz-lección «Leer»; Contratistas abierto («no lo sabemos»). La sonda declara «la línea no fue cruzada» y se retira, tras permitir UN mensaje a Kepler. Miguel escribe; Suri responde: no hace falta que vuelva. Shimaitín se despide como voz con su última clase («escriban sus errores y háganlos legibles»). La Escuela se llama «La Unión de los Destinos». Mes 18 de Penumbra.
+- **Pendiente para la fase de imágenes:** caras de Elena, Brenn y Kimati nombrados (hoy usan placeholders); sonda hexágono rojo; Minero hexágono amarillo/gris al apagarse.
