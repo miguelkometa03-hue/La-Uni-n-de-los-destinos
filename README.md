@@ -47,7 +47,8 @@ herramientas/       Scripts auxiliares (voces)
 | 21 | La Farmacopea de Piedra y la Quimica de los Suenos | ✅ | ⏳ | pendiente |
 | 22 | La Piedra Liquida y el Acero Vegetal | ✅ | ⏳ | pendiente |
 | 23 | El Cementerio Negro y la Torre de los Vapores | ✅ | ⏳ | pendiente |
-| 24 a 200 | Por escribir | | | |
+| 24 | El Muro que Detuvo al Rio y la Rebelion de la Panza Llena | ✅ | ⏳ | pendiente |
+| 25 a 200 | Por escribir | | | |
 
 ✅ listo · ⏳ pendiente.
 

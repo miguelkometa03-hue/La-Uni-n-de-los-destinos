@@ -208,6 +208,13 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 - La Torre: destilación fraccionada en columna de cerámica sobre caldera de hierro: kerosén/nafta (farolas) y asfalto puro. Macadam asfáltico y AVENIDA UNO.
 - Newton pegado al asfalto, bañado en kerosén (Gato mecánico). Alfa: Sharmu brillante. Próximo: construir una presa para energía masiva.
 
+## Cap. Xxiv — Continuidad
+
+- Pasaron dos años terrestres (730 días). Miguel: Draken de 2,10 m, escamas verde oscuro con vetas doradas, mirada de 15 años. El planeta se llama DRAKO (Planeta Sharmu vetado). Fase 4: Megainfraestructura.
+- El Alfa, gordo y feliz y sin gafas de palo, se resiste a trabajar; Miguel lo convence con la promesa de energía.
+- Presa de bóveda de 30 m (hormigón refrigerado con tubos de bambú), turbina Francis, generador con imanes de neodimio, Lago Miguel, horno de arco eléctrico (3000 C).
+- Miguel revela su meta: una nave y la fórmula de la vida eterna; su mamá sigue esperando. Mañana: Gremio Aeroespacial.
+
 ## Reglas De Dirección
 
 - Nunca todo plano y desde lejos: alternar primerísimo plano de manos/ objetos, primer plano de rostro, plano por encima del hombro, detalle, contrapicado, reacciones.
