@@ -95,6 +95,14 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 - EL CONSENTIMIENTO DE LIAN (canon fijo): Miguel tomó el genoma de Lian con la aprobación general de su equipo, del gobierno de Korus y de la familia del niño. LIAN NUNCA DIO SU APROBACIÓN FORMAL. Por ser menor de edad, su opinión no se tuvo en cuenta en ese momento, y nadie se la pidió. Ya se había negado a dar su sangre en el Cap. 76.
 - Esto queda como DEUDA ABIERTA de la serie: no se resuelve ni se justifica en el momento de la transferencia, y debe volver más adelante como conflicto.
 
+## Tano «El Ábaco» (solo Caps. 90-97)
+- Unos 70 años. Maestro contador del Gremio de Korus; cuarenta años calculando los impuestos del reino con un ábaco de hueso colgado al cuello. Visera verde, sordo de un oído, habla gritando. Vanidoso y meticuloso.
+- NO es físico: es un COMPUTADOR, el oficio humano anterior a la máquina. Multiplica seis cifras de cabeza.
+- Entra en el Cap. 90 enviado por Tulo como auditor del gasto de la Torre. Diseñó el Tabulador Censal del Cap. 72.
+- Función: toma el relevo de Miguel, que está confinado a un sillón por su arritmia (40 lpm). Durante este arco Miguel NO es el centro del plano.
+- Muere al final del Cap. 97 por mercurio acumulado de la línea de retardo (la serie ya usó el eretismo mercurial con Varik en el Cap. 64).
+- REGLA: después del Cap. 97 NADIE vuelve a nombrarlo. La máquina lleva su apodo, «El Ábaco», y eso basta para los capítulos siguientes.
+
 ## Fuera del canon
 - Los capítulos del hilo «Mila» (el cuerpo femenino de Miguel, el humor de vestuario y las reacciones de los hombres) quedan ELIMINADOS del canon y no se adaptan.
 - La transferencia de conciencia es un recurso narrativo: no existe un método científico real para copiar una mente. Los SQUID NO entrelazan neuronas; en la historia son la excusa técnica, y lo que sí es cierto de ellos es que leen campos magnéticos minúsculos y que la vibración arruina la lectura.
@@ -586,6 +594,11 @@ Mes 0 = caída de Miguel en el valle del Serpens (Cap. 55). Plazo dado por Balta
 | Drako: mar, minería y alianza con los piratas | 32-38 | El Parlamento del Miedo y el Leviatán de Hierro → La Sangre Plateada y el Molino de Bolas |
 | Atlántida: base submarina y cohete | 39-49 | La Atlántida de Hormigón y la Mentira del Senado → El Bloqueo de Borak y la Confesión de Miguel |
 | Lanzamiento, Prometeo y regreso al cuerpo humano | 50-53 | El Ojo de Cíclope y el Corcho de Vapor → La Prometeo y el Regreso al Cuerpo |
+
+## Tono del arco 90-97
+- Tramo cómico y ligero a propósito, después de la peste, la guerra química y el reactor. El conflicto es de egos, no de vidas: nadie corre peligro hasta el Cap. 97.
+- Cada capítulo lleva al menos un gag que funcione sin entender la ciencia, y la ciencia se explica porque alguien se está burlando de otro.
+- Miguel está enfermo y sentado; refunfuña y delega. El drama solo vuelve al final del 97, y breve.
 
 ## Reglas De Dirección
 
