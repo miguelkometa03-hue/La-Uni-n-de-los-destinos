@@ -565,6 +565,10 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 
 - Mes 39, Día 1 del Gran Asedio. Capítulo escrito por el autor; aquí solo se adapta a animatic. Miguel está conectado a la silla de transferencia (casco de nitrógeno líquido a 77 K, matriz de SQUID, 40 lpm, 22% de avance) y dirige la defensa por el intercomunicador porque cualquier vibración arruinaría la lectura. Zarek prepara la termita en el laboratorio; Miguel se niega a dictar nada por los altavoces de la Torre (COMPOSICIÓN, PROPORCIONES, PREPARACIÓN E IGNICIÓN QUEDAN FUERA DEL CAPÍTULO A PROPÓSITO Y NO DEBEN AÑADIRSE). Kael entierra erizos checos a 45 grados y los tanques de queroseno del Reino de Hierro quedan trabados; los hombres de Lina dejan caer los botes desde las almenas y el hierro fundido atraviesa el blindaje hasta los depósitos. El Gran Senador de Korus llega escoltado por el Reino de Hierro y Miguel le contesta por el altavoz exterior que el petróleo solo es energía solar almacenada por plantas muertas. La batalla se gana y el cuerpo original de Miguel muere en la silla por el esfuerzo. La transferencia llega al 100%: despierta el clon adulto del tanque, MASCULINO y con el genoma de LIAN (no de Suri: ese hilo está fuera del canon). Habla con voz nueva pero con la cadencia de Miguel y pregunta por los sensores. Queda abierto si es Miguel o una copia perfecta que cree serlo, y queda abierta la deuda del consentimiento de Lian.
 
+## Cap. Xcix — Continuidad
+
+Miguel despierta en el cuerpo nuevo (genoma de Lian). Shimaitin le habla por intercomunicador neural. Una parte del cerebro no se copio y se perdio para siempre. Mes 40, quedan 20 meses del plazo de 60. Objetivos: IA util, cura que no mate, energia limpia. El nombre Milian nace por un lapsus de Suri.
+
 ## Línea de tiempo (planeta Kepler-452b)
 
 Mes 0 = caída de Miguel en el valle del Serpens (Cap. 55). Plazo dado por Baltalaw: 4 años (48 meses). Los meses van tal como los fija cada capítulo.
