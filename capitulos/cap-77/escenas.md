@@ -1,6 +1,6 @@
-# Capítulo 77: El Globo de Hidrogeno y el Ojo Infrarrojo
+# Capítulo 77: El Globo de Hidrógeno y el Ojo Infrarrojo
 
-Descripción de escenas, plano por plano. 69 planos · duración estimada 7 min 53 s (la real depende de las voces).
+Descripción de escenas, plano por plano. 71 planos · duración estimada 8 min 11 s (la real depende de las voces).
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
@@ -72,4 +72,6 @@ Descripción de escenas, plano por plano. 69 planos · duración estimada 7 min 
 | 66 | MIGUEL | `espero_no_usarlo` | PRIMER PLANO — Miguel guardando el frasco, 85 mm | 5 | Espero no tener que usarlo. Cuida de la Torre, pequeño genio. |
 | 67 | NARRADOR | `planeadores` | GRAN PLANO GENERAL — planeadores silenciosos soltándose del globo en la oscuridad hacia la selva, 18 mm | 13 | El equipo de infiltración, vestido de negro y con máscaras de gas de perfil bajo, subió a los planeadores silenciosos remolcados por el globo. Se soltaron en la oscuridad, planeando hacia la mancha negra en la selva. |
 | 68 | NARRADOR | `cara_a_cara` | PLANO GENERAL — la mancha negra en la selva vista desde el planeador, 24 mm | 7 | La batalla entre el Científico Ético y el Científico Loco iba a ser cara a cara. |
-| 69 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |
+| 69 | NARRADOR | `eleccion_dificil` | PRIMER PLANO — Miguel en el planeador, con el frasco en el bolsillo, 85 mm | 8 | Miguel había elegido el camino difícil: el **Desarme Táctico**. No matar inocentes. Usar la ciencia en lugar de la fuerza bruta. |
+| 70 | NARRADOR | `problema_humano` | PLANO DETALLE — el frasco de veneno de pez globo a la luz verde del visor, 100 mm | 10 | Pero Suri tenía razón: Zarek no era un problema químico, era un problema humano. Y los problemas humanos, a veces, solo se resuelven con el frasco de veneno. |
+| 71 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |

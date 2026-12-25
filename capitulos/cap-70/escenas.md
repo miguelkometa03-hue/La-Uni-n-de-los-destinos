@@ -1,4 +1,4 @@
-# Capítulo 70: La Triple Helice y el Imperio de la Salud
+# Capítulo 70: La Triple Hélice y el Imperio de la Salud
 
 Descripción de escenas, plano por plano. 53 planos · duración estimada 8 min 1 s (la real depende de las voces).
 

@@ -41,74 +41,75 @@ herramientas/       Scripts auxiliares (voces)
 | 15 | El Ojo de Vidrio y la Peste Roja | ✅ | ⏳ | pendiente |
 | 16 | El Puente, la Aspirina y el Gran Sharmu | ✅ | ⏳ | pendiente |
 | 17 | El Juez de la Piedra y el Test de los Oficios | ✅ | ⏳ | pendiente |
-| 18 | El Ala Delta de Bambu | ✅ | ⏳ | pendiente |
-| 19 | El Relampago en la Botella | ✅ | ⏳ | pendiente |
-| 20 | El Leviatan de Cuatro Corazones y el Mamut que Odiaba la Fisica | ✅ | ⏳ | pendiente |
-| 21 | La Farmacopea de Piedra y la Quimica de los Suenos | ✅ | ⏳ | pendiente |
-| 22 | La Piedra Liquida y el Acero Vegetal | ✅ | ⏳ | pendiente |
+| 18 | El Ala Delta de Bambú | ✅ | ⏳ | pendiente |
+| 19 | El Relámpago en la Botella | ✅ | ⏳ | pendiente |
+| 20 | El Leviatán de Cuatro Corazones y el Mamut que Odiaba la Física | ✅ | ⏳ | pendiente |
+| 21 | La Farmacopea de Piedra y la Química de los Sueños | ✅ | ⏳ | pendiente |
+| 22 | La Piedra Líquida y el Acero Vegetal | ✅ | ⏳ | pendiente |
 | 23 | El Cementerio Negro y la Torre de los Vapores | ✅ | ⏳ | pendiente |
-| 24 | El Muro que Detuvo al Rio y la Rebelion de la Panza Llena | ✅ | ⏳ | pendiente |
+| 24 | El Muro que Detuvo al Río y la Rebelión de la Panza Llena | ✅ | ⏳ | pendiente |
 | 25 | El Templo de Cloro y la Ducha de la Inmortalidad | ✅ | ⏳ | pendiente |
 | 26 | La Pizarra de los Huesos y el Pienso luego como | ✅ | ⏳ | pendiente |
-| 27 | La Desercion Masiva y el Hilo Blanco de la Vida | ✅ | ⏳ | pendiente |
-| 28 | La Sinfonia de las Valvulas y el Rugido del Alcohol | ✅ | ⏳ | pendiente |
+| 27 | La Deserción Masiva y el Hilo Blanco de la Vida | ✅ | ⏳ | pendiente |
+| 28 | La Sinfonía de las Válvulas y el Rugido del Alcohol | ✅ | ⏳ | pendiente |
 | 29 | El Silencio de la Huelga y la Voz del Cielo | ✅ | ⏳ | pendiente |
 | 30 | La Carta Magna de la Selva y las Olimpiadas de Acero | ✅ | ⏳ | pendiente |
-| 31 | El Plastico Eterno y los Atletas del Barro | ✅ | ⏳ | pendiente |
-| 32 | El Parlamento del Miedo y el Leviatan de Hierro | ✅ | ⏳ | pendiente |
-| 33 | El Martillo Sonico y los Pulmones de Cobre | ✅ | ⏳ | pendiente |
+| 31 | El Plástico Eterno y los Atletas del Barro | ✅ | ⏳ | pendiente |
+| 32 | El Parlamento del Miedo y el Leviatán de Hierro | ✅ | ⏳ | pendiente |
+| 33 | El Martillo Sónico y los Pulmones de Cobre | ✅ | ⏳ | pendiente |
 | 34 | El Espejo de Plata y los Mapas de la Tierra Roja | ✅ | ⏳ | pendiente |
 | 35 | La Alquimia de la Vanidad | ✅ | ⏳ | pendiente |
 | 36 | El Mapa de la Tierra Muerta y la Paradoja del Ancho de Banda | ✅ | ⏳ | pendiente |
-| 37 | Las Islas Muertas y la Biolixiviacion | ✅ | ⏳ | pendiente |
+| 37 | Las Islas Muertas y la Biolixiviación | ✅ | ⏳ | pendiente |
 | 38 | La Sangre Plateada y el Molino de Bolas | ✅ | ⏳ | pendiente |
-| 39 | La Atlantida de Hormigon y la Mentira del Senado | ✅ | ⏳ | pendiente |
-| 40 | La Leccion de la Luz y el Hilo que no se Funde | ✅ | ⏳ | pendiente |
+| 39 | La Atlántida de Hormigón y la Mentira del Senado | ✅ | ⏳ | pendiente |
+| 40 | La Lección de la Luz y el Hilo que no se Funde | ✅ | ⏳ | pendiente |
 | 41 | El Radar y la Muerte del Krakem | ✅ | ⏳ | pendiente |
 | 42 | La Alquimia del Concreto y el Domo del Abismo | ✅ | ⏳ | pendiente |
-| 43 | La Criogenia y el Terror del Fluor | ✅ | ⏳ | pendiente |
+| 43 | La Criogenia y el Terror del Flúor | ✅ | ⏳ | pendiente |
 | 44 | La Batisfera y el Ascensor del Abismo | ✅ | ⏳ | pendiente |
 | 45 | El Cable Roto y el Sacrificio de Dientes-Chuecos | ✅ | ⏳ | pendiente |
-| 46 | La Escala Industrial y la Fundicion Submarina | ✅ | ⏳ | pendiente |
+| 46 | La Escala Industrial y la Fundición Submarina | ✅ | ⏳ | pendiente |
 | 47 | La Nevera, Caballo de Troya del Cohete | ✅ | ⏳ | pendiente |
 | 48 | La Junta Maldita y el Codex Drako | ✅ | ⏳ | pendiente |
-| 49 | El Bloqueo de Borak y la Confesion de Miguel | ✅ | ⏳ | pendiente |
-| 50 | El Ojo de Ciclope y el Corcho de Vapor | ✅ | ⏳ | pendiente |
-| 51 | El Lanzamiento Frio y la Orbita | ✅ | ⏳ | pendiente |
+| 49 | El Bloqueo de Borak y la Confesión de Miguel | ✅ | ⏳ | pendiente |
+| 50 | El Ojo de Cíclope y el Corcho de Vapor | ✅ | ⏳ | pendiente |
+| 51 | El Lanzamiento Frío y la Órbita | ✅ | ⏳ | pendiente |
 | 52 | La Antena sobre la Colina | ✅ | ⏳ | pendiente |
 | 53 | La Prometeo y el Regreso al Cuerpo | ✅ | ⏳ | pendiente |
-| 54 | La Leccion del Frasco Roto y Kepler-452b | ✅ | ⏳ | pendiente |
+| 54 | La Lección del Frasco Roto y Kepler-452b | ✅ | ⏳ | pendiente |
 | 55 | El Hombre de Plomo y las Piedras que Arden | ✅ | ⏳ | pendiente |
-| 56 | La Polvora, el Acero Inoxidable y el Tratado de Korus | ✅ | ⏳ | pendiente |
-| 57 | El Microscopio, el Jabon y la Pila de Volta | ✅ | ⏳ | pendiente |
+| 56 | La Pólvora, el Acero Inoxidable y el Tratado de Korus | ✅ | ⏳ | pendiente |
+| 57 | El Microscopio, el Jabón y la Pila de Volta | ✅ | ⏳ | pendiente |
 | 58 | El Muro de Hierro y el Puente Sabotado | ✅ | ⏳ | pendiente |
 | 59 | El Duelo de las Esferas | ✅ | ⏳ | pendiente |
 | 60 | La Gorda Berta y Los Diez | ✅ | ⏳ | pendiente |
-| 61 | El Tonico Envenenado | ✅ | ⏳ | pendiente |
-| 62 | El Espectroscopio y la Redencion ante el Gremio | ✅ | ⏳ | pendiente |
-| 63 | La Nevera de Amoniaco y la Sangre de Cobalto | ✅ | ⏳ | pendiente |
+| 61 | El Tónico Envenenado | ✅ | ⏳ | pendiente |
+| 62 | El Espectroscopio y la Redención ante el Gremio | ✅ | ⏳ | pendiente |
+| 63 | La Nevera de Amoníaco y la Sangre de Cobalto | ✅ | ⏳ | pendiente |
 | 64 | La Logia del Prisma y el Rey Manchado | ✅ | ⏳ | pendiente |
-| 65 | El Mana del Palido y el Primer Senado | ✅ | ⏳ | pendiente |
-| 66 | La Republica Tecnocratica y el Paciente Cero | ✅ | ⏳ | pendiente |
+| 65 | El Maná del Pálido y el Primer Senado | ✅ | ⏳ | pendiente |
+| 66 | La República Tecnocrática y el Paciente Cero | ✅ | ⏳ | pendiente |
 | 67 | La Batidora del Diablo y el Cojinete de Aire | ✅ | ⏳ | pendiente |
 | 68 | El Metro y la Micropipeta | ✅ | ⏳ | pendiente |
-| 69 | El Petroleo y el Detector de Wolframita | ✅ | ⏳ | pendiente |
-| 70 | La Triple Helice y el Imperio de la Salud | ✅ | ⏳ | pendiente |
+| 69 | El Petróleo y el Detector de Wolframita | ✅ | ⏳ | pendiente |
+| 70 | La Triple Hélice y el Imperio de la Salud | ✅ | ⏳ | pendiente |
 | 71 | El Tejedor de Datos y el Monstruo del Limosno | ✅ | ⏳ | pendiente |
 | 72 | Insulina sin Monstruos y el Paciente Cero | ✅ | ⏳ | pendiente |
 | 73 | El Delta de los Hijos del Lodo y la PCR | ✅ | ⏳ | pendiente |
-| 74 | El Sudor Rojo y el Canon de Cobalto | ✅ | ⏳ | pendiente |
-| 75 | Zarek y la Guerra Quimica | ✅ | ⏳ | pendiente |
-| 76 | El Viento Verde y la Orina de la Salvacion | ✅ | ⏳ | pendiente |
-| 77 | El Globo de Hidrogeno y el Ojo Infrarrojo | ✅ | ⏳ | pendiente |
+| 74 | El Sudor Rojo y el Cañón de Cobalto | ✅ | ⏳ | pendiente |
+| 75 | Zarek y la Guerra Química | ✅ | ⏳ | pendiente |
+| 76 | El Viento Verde y la Orina de la Salvación | ✅ | ⏳ | pendiente |
+| 77 | El Globo de Hidrógeno y el Ojo Infrarrojo | ✅ | ⏳ | pendiente |
 | 78 | El Ojo del Fantasma y el Globo Negro | ✅ | ⏳ | pendiente |
 | 79 | La Captura de Zarek | ✅ | ⏳ | pendiente |
 | 80 | El Ojo de Sauron y la Escritura de la Vida | ✅ | ⏳ | pendiente |
 | 81 | La Rana del Sabotaje y el Punto Verde | ✅ | ⏳ | pendiente |
-| 82 | La Ley de Patentes y los Telefonos Espia | ✅ | ⏳ | pendiente |
-| 83 | El Telegrafono y la Nova Atlantida | ✅ | ⏳ | pendiente |
+| 82 | La Ley de Patentes y los Teléfonos Espía | ✅ | ⏳ | pendiente |
+| 83 | El Telegráfono y la Nova Atlántida | ✅ | ⏳ | pendiente |
 | 84 | El Fuego Azul de Cherenkov | ✅ | ⏳ | pendiente |
-| 85 a 200 | Por escribir | | | |
+| 85 | El Tigre Químico y la Nube de Vapor | ✅ | ⏳ | pendiente |
+| 86 a 200 | Por escribir | | | |
 
 ✅ listo · ⏳ pendiente.
 

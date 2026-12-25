@@ -1,4 +1,4 @@
-# Capítulo 66: La Republica Tecnocratica y el Paciente Cero
+# Capítulo 66: La República Tecnocrática y el Paciente Cero
 
 Descripción de escenas, plano por plano. 45 planos · duración estimada 7 min 31 s (la real depende de las voces).
 

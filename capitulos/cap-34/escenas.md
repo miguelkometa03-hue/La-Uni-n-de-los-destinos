@@ -1,6 +1,6 @@
 # Capítulo 34: El Espejo de Plata y los Mapas de la Tierra Roja
 
-Descripción de escenas, plano por plano. 44 planos · duración estimada 6 min 49 s (la real depende de las voces).
+Descripción de escenas, plano por plano. 44 planos · duración estimada 6 min 51 s (la real depende de las voces).
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
@@ -20,7 +20,7 @@ Descripción de escenas, plano por plano. 44 planos · duración estimada 6 min 
 | 14 | NARRADOR | `vanidad` | PLANO MEDIO — Miguel bajando una cesta con una cuerda, 35 mm | 10 | Miguel sabía que este momento llegaría. La tecnología más impactante no es siempre un arma; a veces es la vanidad. Bajó una cesta con una cuerda. |
 | 15 | NARRADOR | `tres_objetos` | PLANO DETALLE — la cesta con la penicilina, el cuchillo y el espejo, 100 mm | 9 | Dentro había tres objetos: un frasco de **Penicilina**, jugo de hongo purificado; un cuchillo de acero; y un **Espejo de Vidrio con respaldo de Plata**. |
 | 16 | NARRADOR | `ignoro_cuchillo` | PRIMER PLANO — Grak-Tul sacando el espejo de la cesta, 85 mm | 9 | Grak-Tul ignoró el cuchillo, ya tenía armas. Olió la medicina y arrugó la nariz. Pero cuando sacó el espejo... el bucanero se quedó helado. |
-| 17 | NARRADOR | `reflejo_claro` | PRIMER PLANO — Grak-Tul viéndose en el espejo, 85 mm | 14 | Nunca se había visto a sí mismo con claridad. Solo había visto su reflejo borroso en el agua agitada. Vio sus cicatrices. Vio el color de sus ojos. Vio que estaba envejeciendo. Se tocó la cara, fascinado y aterrorizado. |
+| 17 | NARRADOR | `reflejo_claro` | PRIMER PLANO — Grak-Tul viéndose en el espejo, 85 mm | 16 | Nunca se había visto a sí mismo con claridad. Solo había visto su reflejo borroso en el agua agitada. Vio sus cicatrices. Vio el color de sus ojos. Vio que estaba envejeciendo. Analizó por primera vez sus muecas. Se tocó la cara, fascinado y aterrorizado. |
 | 18 | NARRADOR | `alma_en_hielo` | PRIMER PLANO — Grak-Tul susurrando con el espejo en la mano, 85 mm | 12 | *Capturas el alma en el hielo plano* —susurró. No es magia —dijo Miguel—. Es vidrio y plata. Puedes ver si tienes algo en los dientes. Puedes ver si un enemigo viene detrás de ti. |
 | 19 | NARRADOR | `pelean_espejo` | PLANO MEDIO — los remeros peleando por el espejo, 35 mm | 6 | Grak-Tul miró a sus hombres. Todos querían verse. Se peleaban por el espejo. |
 | 20 | NARRADOR | `ladrones_de_almas` | PRIMER PLANO — Miguel mintiendo con aplomo, 85 mm | 11 | El líder miró a Miguel arriba. *¿Tienes más de estos «ladrones de almas»?* Tengo cajas llenas —mintió Miguel, tenía diez—. Y te las entregaré todas. Pero no quiero pescado. Quiero piedras. |

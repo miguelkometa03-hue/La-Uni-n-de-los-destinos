@@ -1,11 +1,11 @@
 # Capítulo 68: El Metro y la Micropipeta
 
-Descripción de escenas, plano por plano. 51 planos · duración estimada 8 min 9 s (la real depende de las voces).
+Descripción de escenas, plano por plano. 51 planos · duración estimada 8 min 11 s (la real depende de las voces).
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
 | 01 | NARRADOR | `titulo_mes20` | PLANO GENERAL — el Salón del Senado, antiguo mercado de esclavos reformado, 24 mm | 6 | Mes 20 en Korus. Lugar: el Salón del Senado, antiguo mercado de esclavos, reformado. |
-| 02 | NARRADOR | `tulo_zapato` | PRIMER PLANO — Tulo rojo de ira golpeando la mesa con un zapato, 85 mm | 10 | El Cónsul Tulo, el líder de los comerciantes, estaba rojo de ira. Golpeaba su mesa con un zapato, una vieja tradición parlamentaria que acababan de inventar. |
+| 02 | NARRADOR | `tulo_zapato` | PRIMER PLANO — Tulo rojo de ira golpeando la mesa con un zapato, 85 mm | 12 | Tulo, el líder de los comerciantes, ascendido de Voz del Senado a Cónsul Mercader, estaba rojo de ira. Golpeaba su mesa con un zapato, una vieja tradición parlamentaria que acababan de inventar. |
 | 03 | NARRADOR | `es_un_robo` | PLANO MEDIO — Tulo gritando ante el Senado, 35 mm | 12 | ¡Es un robo, Cónsul Miguel! —gritaba Tulo—. ¡Mis granjeros venden en «Codos de Grano»! ¡Y ahora dices que un Codo ya no es un Codo! ¡Estás cambiando el tamaño del mundo para robarnos harina! |
 | 04 | NARRADOR | `miguel_sienes` | PRIMER PLANO — Miguel masajeándose las sienes en su silla de Cónsul, 85 mm | 8 | Miguel, sentado en su silla de Cónsul de Ciencia, se masajeaba las sienes. El Senado era un dolor de cabeza necesario. |
 | 05 | MIGUEL | `brazo_de_gorila` | PRIMER PLANO — Miguel explicando con paciencia infinita, 85 mm | 16 | Tulo, razón —dijo Miguel con paciencia infinita—. Un «Codo» es la distancia del codo a la punta del dedo. Tu capataz tiene brazos de gorila. Mi capataz es bajito. Cuando tú compras, usas el brazo largo. Cuando vendes, usas el corto. Eso se llama estafa. |

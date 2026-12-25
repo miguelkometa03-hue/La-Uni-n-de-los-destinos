@@ -1,4 +1,4 @@
-# Capítulo 62: El Espectroscopio y la Redencion ante el Gremio
+# Capítulo 62: El Espectroscopio y la Redención ante el Gremio
 
 Descripción de escenas, plano por plano. 49 planos · duración estimada 8 min 42 s (la real depende de las voces).
 

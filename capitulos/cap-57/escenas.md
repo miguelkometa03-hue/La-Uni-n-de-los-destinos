@@ -1,10 +1,10 @@
-# Capítulo 57: El Microscopio, el Jabon y la Pila de Volta
+# Capítulo 57: El Microscopio, el Jabón y la Pila de Volta
 
-Descripción de escenas, plano por plano. 49 planos · duración estimada 8 min 6 s (la real depende de las voces).
+Descripción de escenas, plano por plano. 49 planos · duración estimada 8 min 7 s (la real depende de las voces).
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
-| 01 | NARRADOR | `titulo_optica` | PLANO DETALLE — un disco de vidrio transparente, 100 mm | 3 | El Nacimiento de la Óptica |
+| 01 | NARRADOR | `titulo_optica` | PLANO DETALLE — un disco de vidrio transparente, 100 mm | 4 | Mes 3 en Korus. El Nacimiento de la Óptica |
 | 02 | NARRADOR | `borek_asistente` | PLANO MEDIO — Borek ayudando a Miguel en la torre junto al horno de vidrio, 35 mm | 12 | Borek, el hijo de Boro, el dueño de la Herrería, ahora era admirador de Miguel y era su primer asistente. Una semana después, Miguel tenía su torre. Tenía su horno de vidrio. |
 | 03 | NARRADOR | `soplando_vidrio` | PLANO DETALLE — vidrio fundido soplado en el horno, 100 mm | 9 | Mientras la ciudad de Korus celebraba las primeras victorias con los «Tubos de Trueno», Miguel estaba haciendo algo mucho más delicado. Estaba soplando vidrio fundido. |
 | 04 | NARRADOR | `silice_ceniza_sosa` | PLANO DETALLE — discos de vidrio siendo pulidos con arena fina y agua, fórmula visible: SiO₂ · Na₂CO₃, 100 mm | 15 | Mezcló la **sílice** con **ceniza de sosa**, carbonato de sodio, que obtuvo quemando plantas marinas, para bajar el punto de fusión. Creó discos de vidrio transparente. Luego, usando arena fina y agua, empezó a pulirlos. Lente convexa. Lente cóncava. Paciente. Obsesivo. |

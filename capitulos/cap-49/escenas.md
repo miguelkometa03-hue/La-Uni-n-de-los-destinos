@@ -1,4 +1,4 @@
-# Capítulo 49: El Bloqueo de Borak y la Confesion de Miguel
+# Capítulo 49: El Bloqueo de Borak y la Confesión de Miguel
 
 Descripción de escenas, plano por plano. 59 planos · duración estimada 8 min 42 s (la real depende de las voces).
 

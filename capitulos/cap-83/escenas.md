@@ -1,4 +1,4 @@
-# Capítulo 83: El Telegrafono y la Nova Atlantida
+# Capítulo 83: El Telegráfono y la Nova Atlántida
 
 Descripción de escenas, plano por plano. 48 planos · duración estimada 6 min 55 s (la real depende de las voces).
 

@@ -1,4 +1,4 @@
-# Capítulo 50: El Ojo de Ciclope y el Corcho de Vapor
+# Capítulo 50: El Ojo de Cíclope y el Corcho de Vapor
 
 Descripción de escenas, plano por plano. 50 planos · duración estimada 7 min 52 s (la real depende de las voces).
 

@@ -1,6 +1,6 @@
-# Capítulo 82: La Ley de Patentes y los Telefonos Espia
+# Capítulo 82: La Ley de Patentes y los Teléfonos Espía
 
-Descripción de escenas, plano por plano. 56 planos · duración estimada 8 min 6 s (la real depende de las voces).
+Descripción de escenas, plano por plano. 56 planos · duración estimada 8 min 8 s (la real depende de las voces).
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
@@ -29,7 +29,7 @@ Descripción de escenas, plano por plano. 56 planos · duración estimada 8 min 
 | 23 | NARRADOR | `bobinas_auxiliares` | PLANO DETALLE — la mancha verde borrosa contrayéndose hasta ser nítida en la pantalla fluorescente, 100 mm | 12 | Miguel y el Viejo ajustaron las bobinas auxiliares. El zumbido de la alta tensión, 50.000 voltios, se estabilizó. En la pantalla fluorescente, la mancha verde borrosa empezó a contraerse. Se volvió nítida. |
 | 24 | MIGUEL | `muestra_lista` | PRIMER PLANO — Miguel colocando una muestra, 85 mm | 6 | Muestra lista —dijo Miguel—. Es un filtrado de aguas residuales. Buscamos al devorador de bacterias. |
 | 25 | NARRADOR | `aumentos` | PLANO DETALLE — un contador de aumentos que sube de 10.000x a 100.000x, 100 mm | 6 | Miguel aumentó la potencia de las lentes magnéticas. Aumento: 10.000x. Aumento: 50.000x. Aumento: 100.000x. |
-| 26 | NARRADOR | `sombra_geometrica` | PLANO DETALLE — la sombra negra del bacteriófago con cabeza icosaédrica, cuello largo y seis patas sobre el fondo verde, 100 mm | 14 | Ahí estaba. Sobre el fondo verde brillante, apareció una sombra negra nítida. No era una mancha. Tenía geometría. Una cabeza icosaédrica, un dado de 20 caras. Un cuello largo. Y seis patas articuladas que parecían un módulo de aterrizaje lunar. |
+| 26 | NARRADOR | `sombra_geometrica` | PLANO DETALLE — la sombra negra del bacteriófago con cabeza icosaédrica, cuello largo y seis patas sobre el fondo verde, 100 mm | 16 | Ahí estaba. Sobre el fondo verde brillante, apareció una sombra negra nítida. El equipo contuvo el aliento. No era una mancha. Tenía geometría. Una cabeza icosaédrica, un dado de 20 caras. Un cuello largo. Y seis patas articuladas que parecían un módulo de aterrizaje lunar. |
 | 27 | MIGUEL | `bacteriofago_t4` | PRIMER PLANO — Miguel susurrando ante la pantalla, 85 mm | 11 | **Bacteriófago T4** —susurró Miguel—. Un virus que caza bacterias. Mirad eso... es una máquina. No es vida blanda. Es una jeringa de ADN con patas proteicas. Es nanotecnología natural. |
 | 28 | SURI | `parece_construido` | PRIMER PLANO — Suri tocando el cristal de la pantalla, 85 mm | 6 | Suri se acercó a la pantalla. Tocó el cristal. Es... mecánico —dijo—. Parece construido. |
 | 29 | MIGUEL | `barrera_visible` | PRIMER PLANO — Miguel con una sonrisa de asombro, 85 mm | 9 | Lo es, Suri. Por la evolución. Si la naturaleza puede construir máquinas moleculares... nosotros también podemos. Hemos roto la barrera de lo visible. |

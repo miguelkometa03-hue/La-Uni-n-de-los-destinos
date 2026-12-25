@@ -1,4 +1,4 @@
-# Capítulo 69: El Petroleo y el Detector de Wolframita
+# Capítulo 69: El Petróleo y el Detector de Wolframita
 
 Descripción de escenas, plano por plano. 54 planos · duración estimada 7 min 24 s (la real depende de las voces).
 

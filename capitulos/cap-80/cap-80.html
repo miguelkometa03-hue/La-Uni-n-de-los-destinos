@@ -303,7 +303,7 @@
    [quién habla, viñeta, diálogo exacto, tipo de plano/cámara, duración s]
    ============================================================ */
 const planes = [
-["NARRADOR","titulo_mes32",`Mes 32 en Korus. Ubicación: el Sótano Blindado, Nivel −3 de la Torre. Estado: máxima seguridad.`,"PLANO GENERAL — el Sótano Blindado del Nivel −3 de la Torre con ametralladoras automáticas en el techo, 24 mm",7],
+["NARRADOR","titulo_mes32",`Mes 32, Semana 1 en Korus. Ubicación: el Sótano Blindado, Nivel −3 de la Torre. Estado: máxima seguridad.`,"PLANO GENERAL — el Sótano Blindado del Nivel −3 de la Torre con ametralladoras automáticas en el techo, 24 mm",7],
 ["NARRADOR","caja_cristal",`El «Laboratorio de Zarek» no tenía puertas. Era una caja de cristal reforzada suspendida en el centro de una sala vigilada por ametralladoras automáticas.`,"PLANO GENERAL — una caja de cristal reforzada suspendida en el centro de la sala vigilada, 24 mm",9],
 ["NARRADOR","zarek_trabajaba",`Dentro, **Zarek** trabajaba. Llevaba un collarín explosivo, diseño de Kael, pero parecía no importarle. Tenía acceso a los químicos más peligrosos y puros del planeta. Para un adicto a la reacción como él, era el paraíso.`,"PLANO MEDIO — Zarek con collarín explosivo trabajando entre frascos de reactivos dentro de la caja de cristal, 35 mm",13],
 ["NARRADOR","intercomunicador",`Miguel hablaba con él a través de un intercomunicador.`,"PLANO DETALLE — un intercomunicador junto al cristal, 100 mm",4],
@@ -324,7 +324,7 @@ const planes = [
 ["MIGUEL","bacteriofago_t4",`Vamos a probarlo. Zarek ha preparado la muestra: una cápsula de virus **bacteriófago T4**. Zarek envió la muestra por un tubo neumático desde su celda.`,"PLANO DETALLE — una cápsula con la muestra de bacteriófago T4 sobre un tubo neumático, 100 mm",9],
 ["NARRADOR","rejilla_oro",`Miguel colocó la rejilla de oro, Au, con la muestra en la cámara de vacío. Subió el alto voltaje, 50.000 voltios. El zumbido eléctrico llenó la sala.`,"PLANO DETALLE — una rejilla de oro Au con la muestra dentro de la cámara de vacío, 100 mm",10],
 ["NARRADOR","pantalla_verde",`En la pantalla fluorescente verde, apareció la imagen. Era una imagen aún borrosa, pero se reconocía un virus.`,"PLANO MEDIO — el equipo ante una pantalla fluorescente verde, 35 mm",7],
-["NARRADOR","modulo_lunar",`Parecía un módulo de aterrizaje lunar: una cabeza icosaédrica, un cuello y patas de araña. Podían ver las proteínas individuales de sus patas.`,"PLANO DETALLE — el bacteriófago T4 en la pantalla verde con cabeza icosaédrica y patas de araña, 100 mm",9],
+["NARRADOR","modulo_lunar",`Parecía un módulo de aterrizaje lunar: una cabeza icosaédrica, un cuello y patas de araña. Se adivinaban las proteínas individuales de sus patas.`,"PLANO DETALLE — el bacteriófago T4 en la pantalla verde con cabeza icosaédrica y patas de araña, 100 mm",9],
 ["MIGUEL","resolucion",`**Objetivo: 0,2 nanómetros** —susurró Miguel—. Aún no lo alcanzamos: la imagen tiembla. Pero la gravedad compacta las lentes magnéticas, y con ajustes superaremos a los microscopios de la Tierra de 1980. Ya intuyo la cerradura.`,"PRIMER PLANO — Miguel susurrando ante la pantalla, 85 mm",12],
 ["NARRADOR","titulo_escritura_vida",`La Escritura de la Vida (El Sintetizador)`,"PLANO DETALLE — tarjetas perforadas con una secuencia genética, 100 mm",4],
 ["NARRADOR","ver_vs_construir",`Con el microscopio, Miguel podía *ver* dónde fallaba su diseño genético. Ahora Zarek tenía que *construirlo*. Miguel envió los planos digitales, tarjetas perforadas, a la celda de Zarek.`,"PLANO MEDIO — Miguel enviando tarjetas perforadas a la celda de Zarek, 35 mm",10],
@@ -353,7 +353,7 @@ const planes = [
 ["MIGUEL","no_zarek",`Miguel apagó el intercomunicador. No usaremos a Zarek. Lo necesito vivo para la química.`,"PLANO DETALLE — la mano de Miguel apagando el intercomunicador, 100 mm",6],
 ["MIGUEL","limosno_aumentado",`Usaremos al **Limosno**. Pero no a uno cualquiera. Vamos a imprimir un cerebro de Limosno aumentado. Si logramos que una babosa resuelva ecuaciones diferenciales, estaremos listos para el humano.`,"PRIMER PLANO — Miguel con convicción, 85 mm",11],
 ["NARRADOR","mezcla_aterradora",`El laboratorio superior a la Tierra estaba listo. Era una mezcla aterradora de la pureza de Zarek y la ingeniería de Miguel.`,"GRAN PLANO GENERAL — el laboratorio con el microscopio electrónico, la caja de Zarek y la bioimpresora, 18 mm",8],
-["NARRADOR","diez_meses",`Quedaban 10 meses para el final del plazo. Y la biología estaba a punto de dejar de ser natural para volverse sintética.`,"PLANO GENERAL — el laboratorio en penumbra con un reloj de arena sobre una mesa, 24 mm",8],
+["NARRADOR","diez_meses",`Quedaban 16 meses para el final del plazo. Y la biología estaba a punto de dejar de ser natural para volverse sintética.`,"PLANO GENERAL — el laboratorio en penumbra con un reloj de arena sobre una mesa, 24 mm",8],
 ["NARRADOR","negro",`Continuará...`,"PLANO GENERAL — fundido a negro, 24 mm",3]
 ];
 
@@ -2085,7 +2085,7 @@ lanzarPlano();
    CAP. LXXIII — CONTINUIDAD
    - Mes 28, Delta del Río Serpens: Miguel pide a los HIJOS DEL LODO (patriarca Oma) a Lian (8 años, salamandra de dos cabezas); adopta también a Suri (6, huérfana) y acoge al clan (30 personas) en el Piso 3 de la Torre; Tulo protesta. Para amplificar ADN: PCR con la enzima «Kepler-Taq» aislada del pantano (80 °C) y un TERMOCICLADOR a vapor/amoníaco con aluminio y la computadora de tarjetas; millones de copias del genoma de Lian. Siguiente: cultivo celular (37 °C, 5% CO2, pH 7,4; suero de Drakma) e iPSC para reiniciar el reloj biológico. Los Hijos del Lodo trabajan como técnicos.
 
-   CAP. LXXX — CONTINUIDAD
+   CAP. LXXIV — CONTINUIDAD
    - Mes 30: alerta epidemiológica (cáncer por la industria). Quimioterapia con mecloretamina (mostaza nitrogenada) sintetizada por los Hijos del Lodo; radioterapia con COBALTO-60 en «El Cíclope» (esfera de plomo, tres haces). Las legiones de Kael traen el SUDOR ROJO (filovirus tipo Ébola, 90% mortalidad); Lina enferma; los Hijos del Lodo son inmunes (murciélagos): suero de gamma-globulinas la cura. Tulo enfermo; el Senado firma la CIUDADANÍA PLENA para los Hijos del Lodo y tribus «salvajes». Suri venerada. Siguiente: Proyecto Génesis.
 
    CAP. LXXVI — CONTINUIDAD

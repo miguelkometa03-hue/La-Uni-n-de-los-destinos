@@ -1,4 +1,4 @@
-# Capítulo 61: El Tonico Envenenado
+# Capítulo 61: El Tónico Envenenado
 
 Descripción de escenas, plano por plano. 46 planos · duración estimada 8 min 11 s (la real depende de las voces).
 

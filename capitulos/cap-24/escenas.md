@@ -1,4 +1,4 @@
-# Capítulo 24: El Muro que Detuvo al Rio y la Rebelion de la Panza Llena
+# Capítulo 24: El Muro que Detuvo al Río y la Rebelión de la Panza Llena
 
 Descripción de escenas, plano por plano. 68 planos · duración estimada 9 min 35 s (la real depende de las voces).
 

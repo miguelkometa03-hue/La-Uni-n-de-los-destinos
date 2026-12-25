@@ -1,4 +1,4 @@
-# Capítulo 76: El Viento Verde y la Orina de la Salvacion
+# Capítulo 76: El Viento Verde y la Orina de la Salvación
 
 Descripción de escenas, plano por plano. 57 planos · duración estimada 9 min 20 s (la real depende de las voces).
 

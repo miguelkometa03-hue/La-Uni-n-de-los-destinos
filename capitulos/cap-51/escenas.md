@@ -1,4 +1,4 @@
-# Capítulo 51: El Lanzamiento Frio y la Orbita
+# Capítulo 51: El Lanzamiento Frío y la Órbita
 
 Descripción de escenas, plano por plano. 52 planos · duración estimada 7 min 42 s (la real depende de las voces).
 

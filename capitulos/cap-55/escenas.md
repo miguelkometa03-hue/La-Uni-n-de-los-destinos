@@ -1,10 +1,10 @@
 # Capítulo 55: El Hombre de Plomo y las Piedras que Arden
 
-Descripción de escenas, plano por plano. 66 planos · duración estimada 10 min 47 s (la real depende de las voces).
+Descripción de escenas, plano por plano. 66 planos · duración estimada 10 min 52 s (la real depende de las voces).
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
-| 01 | NARRADOR | `titulo_universidad` | PLANO DETALLE — el planeta azul, verde y blanco en la pantalla, 100 mm | 3 | La Universidad: Kepler-452b |
+| 01 | NARRADOR | `titulo_universidad` | PLANO DETALLE — el planeta azul, verde y blanco en la pantalla, 100 mm | 3 | Mes 0. La Universidad: Kepler-452b |
 | 02 | SHIMAITÍN | `no_comodidad` | PRIMER PLANO — Shimaitín argumentando, 85 mm | 5 | No vas a aprender en la comodidad de esta nave —argumentó Shimaitín. |
 | 03 | NARRADOR | `pantalla_cambio` | GRAN PLANO GENERAL — Kepler-452b azul, verde y blanco en la pantalla, 18 mm | 8 | La pantalla cambió. Dejó de mostrar la galaxia y mostró un planeta específico. Era hermoso. Azul, verde y blanco. |
 | 04 | SHIMAITÍN | `primo_mayor` | PRIMER PLANO — Shimaitín presentando a Kepler-452b, 85 mm | 7 | Kepler-452b. Una luz de la Tierra de 1.400 años. Es el «Primo Mayor» de tu planeta. |
@@ -26,7 +26,7 @@ Descripción de escenas, plano por plano. 66 planos · duración estimada 10 min
 | 20 | NARRADOR | `clank_ingeniero` | GRAN PLANO GENERAL — la cápsula disparada hacia la atmósfera de Kepler-452b, 18 mm | 13 | *¡CLANK!* La cápsula se disparó hacia la atmósfera. Miguel Ángel, el filósofo, el político, el viajero, descendía hacia un mundo antiguo para convertirse en lo único que le faltaba ser: **un Ingeniero de la Vida.** |
 | 21 | NARRADOR | `titulo_hombre_plomo` | PLANO DETALLE — hierba azulada bajo una bota, 100 mm | 4 | El Hombre de Plomo y las Piedras que Arden |
 | 22 | NARRADOR | `dia_uno` | PLANO GENERAL — el valle del río Serpens con hierba azulada, 24 mm | 6 | **Día 1 en la Superficie de Kepler-452b. Ubicación:** Valle del Río Serpens. **Gravedad:** 1,98 G. |
-| 23 | NARRADOR | `se_desplomo` | PLANO MEDIO — Miguel desplomado en el suelo junto a la cápsula, 35 mm | 15 | La cápsula de descenso se abrió con un siseo. Miguel cayó al suelo. Literalmente. No tropezó; se desplomó. Sus piernas keplerianas no estaban diseñadas para soportar el doble de su peso. Su corazón latía a 140 pulsaciones por minuto solo para mantenerlo consciente. |
+| 23 | NARRADOR | `se_desplomo` | PLANO MEDIO — Miguel desplomado en el suelo junto a la cápsula, 35 mm | 20 | La cápsula de descenso se abrió con un siseo. Miguel cayó al suelo. Literalmente. No tropezó; se desplomó. Sus piernas keplerianas no estaban diseñadas para soportar el doble de su peso. Su corazón latía a 140 pulsaciones por minuto solo para mantenerlo consciente. Sintió que la sangre se le bajaba a los pies y le costaba llegar al cerebro. |
 | 24 | NARRADOR | `error_shimaitin` | PLANO DETALLE — la cápsula de fabricación biológica con células madre, 100 mm | 16 | *¡Rayos! Olvidé simular la fuerza g en la cápsula de fabricación biológica cuando se generaban las células madre del prototipo.* Shimaitín cometió un error simple pero irreversible, así que pensó: «ese cuerpo se adaptará con el tiempo y de todas formas son solo cuatro años». |
 | 25 | MIGUEL | `caballito` | PRIMER PLANO — Miguel jadeando y arrastrándose por la hierba azulada, 85 mm | 8 | ¡¿Qué carajos?! —jadeó, arrastrándose por la hierba azulada—. Es como llevar a otra persona a caballito todo el tiempo. |
 | 26 | NARRADOR | `capsula_desintegra` | PLANO GENERAL — la cápsula desintegrándose en el valle, 24 mm | 12 | Una vez alejado, la cápsula se desintegró. Regla número uno de Shimaitín: no regalar tecnología. Se quedó solo, vestido con una túnica de tela simple que la nave le había sintetizado para «encajar». |

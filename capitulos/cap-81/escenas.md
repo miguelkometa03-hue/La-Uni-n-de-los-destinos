@@ -4,7 +4,7 @@ Descripción de escenas, plano por plano. 60 planos · duración estimada 7 min 
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
-| 01 | NARRADOR | `titulo_mes32_sem1` | PLANO GENERAL — el laboratorio lleno de cristales rotos con el equipo agotado, 24 mm | 8 | Mes 32, Semana 1. Objetivo: crear un tubo de vacío para el microscopio. Estado de ánimo del equipo: histerismo. |
+| 01 | NARRADOR | `titulo_mes32_sem1` | PLANO GENERAL — el laboratorio lleno de cristales rotos con el equipo agotado, 24 mm | 8 | Mes 32, Semana 2. Objetivo: crear un tubo de vacío definitivo para el microscopio. Estado de ánimo del equipo: histerismo. |
 | 02 | NARRADOR | `crash_tubo` | PLANO DETALLE — un tubo de vidrio de un metro implosionando sobre la mesa de trabajo, 100 mm | 10 | El laboratorio estaba lleno de cristales rotos. Otra vez. *¡CRASH!* Un tubo de vidrio de un metro de largo acababa de implosionar sobre la mesa de trabajo. |
 | 03 | NARRADOR | `lina_gafas` | PRIMER PLANO — Lina quitándose las gafas con polvo de vidrio en el pelo, 85 mm | 6 | Lina se quitó las gafas de protección, sacudiéndose el polvo de vidrio del pelo. |
 | 04 | LINA | `renuncio` | PRIMER PLANO — Lina gritando con los brazos en alto, 85 mm | 12 | ¡Renuncio! ¡Es la quinta vez hoy! El vidrio normal no aguanta la presión del vacío. En cuanto la bomba empieza a chupar, el tubo hace «crac» y se convierte en granadas de mano. |
@@ -40,7 +40,7 @@ Descripción de escenas, plano por plano. 60 planos · duración estimada 7 min 
 | 34 | NARRADOR | `bobina_tesla` | PLANO DETALLE — una bobina de Tesla generando chispas cerca del vidrio, 100 mm | 14 | **Método de detección, estilo chapuza:** Miguel usó **alcohol y una bobina de Tesla**, que generaba chispas de alta frecuencia. Pasaba la bobina cerca del vidrio. Si había un microporo, la chispa «saltaba» hacia adentro del tubo, iluminando el gas residual. |
 | 35 | NARRADOR | `zzzzt_flash` | PLANO DETALLE — una junta de goma brillando en azul junto a la bobina, 100 mm | 5 | *Zzzzt... Zzzzt...* Nada. *Zzzzt...* **¡FLASH!** Una junta de goma brilló en azul. |
 | 36 | MIGUEL | `junta_torica` | PRIMER PLANO — Miguel señalando la junta tórica seca, 85 mm | 10 | ¡Ahí está! ¡La junta tórica está seca! Grasa de vacío. Necesitamos grasa que no se evapore. ¿Qué usamos? ¿Grasa de cerdo? No, hierve en el vacío. |
-| 37 | ZAREK | `cera_abejas` | PRIMER PLANO — Zarek suspirando ruidosamente por el intercomunicador, 85 mm | 8 | Usad cera de abejas destilada mezclada con aceite de petróleo pesado, idiotas. O silicona, si fuerais tan listos como decís. |
+| 37 | ZAREK | `cera_abejas` | PRIMER PLANO — Zarek suspirando ruidosamente por el intercomunicador, 85 mm | 8 | Usad cera de abejas destilada mezclada con aceite de petróleo pesado, idiotas. O silicona, si fueras tan listo como dices. |
 | 38 | NARRADOR | `engrasar_juntas` | PLANO MEDIO — el equipo cubierto de grasa negra engrasando juntas, 35 mm | 13 | Tuvieron que desmontar todo el aparato, engrasar cada junta con una pasta pegajosa que Miguel sintetizó a prisa, y volver a montar. Tardaron 4 días. El equipo estaba cubierto de grasa negra y odiaba la palabra «vacío». |
 | 39 | NARRADOR | `titulo_rayo_muerte` | PLANO DETALLE — un filamento de tungsteno en forma de V, 100 mm | 4 | El «Rayo de la Muerte» (El Cañón de Electrones) |
 | 40 | NARRADOR | `tubo_y_vacio` | PLANO GENERAL — el tubo de Pyrex al vacío junto a las bombas, 24 mm | 6 | Finalmente, tenían el tubo de Pyrex y tenían el vacío. Ahora necesitaban disparar electrones. |

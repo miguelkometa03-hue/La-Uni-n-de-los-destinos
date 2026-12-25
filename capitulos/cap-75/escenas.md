@@ -1,10 +1,10 @@
-# Capítulo 75: Zarek y la Guerra Quimica
+# Capítulo 75: Zarek y la Guerra Química
 
-Descripción de escenas, plano por plano. 47 planos · duración estimada 6 min 57 s (la real depende de las voces).
+Descripción de escenas, plano por plano. 47 planos · duración estimada 7 min 0 s (la real depende de las voces).
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
-| 01 | NARRADOR | `titulo_catacumbas` | PLANO GENERAL — las catacumbas del Palacio de Marfil iluminadas por antorchas, 24 mm | 8 | Ubicación: las Catacumbas del Palacio de Marfil, capital del Reino enemigo. Personaje: Zarek, ex escriba de Korus, ahora Gran Visir de Marfil. |
+| 01 | NARRADOR | `titulo_catacumbas` | PLANO GENERAL — las catacumbas del Palacio de Marfil iluminadas por antorchas, 24 mm | 11 | Mes 30. Ubicación: las Catacumbas del Palacio de Marfil, capital del Reino enemigo. Personaje: Zarek, ex limpiador de la Torre de Korus, apodado «el escriba», ahora Gran Visir de Marfil. |
 | 02 | NARRADOR | `rey_thos` | PRIMER PLANO — el obeso Rey Thos tapándose la nariz con un pañuelo perfumado, 85 mm | 8 | El Rey de Marfil, un hombre obeso y sudoroso llamado **Thos**, se tapaba la nariz con un pañuelo perfumado. |
 | 03 | NARRADOR | `prometiste_arma` | PRIMER PLANO — el Rey Thos reprochando con el pañuelo en la nariz, 85 mm | 8 | Prometiste un arma para matar al Pálido, Zarek —dijo el Rey—. Pero solo veo frascos y huelo a huevos podridos. |
 | 04 | NARRADOR | `zarek_sonrio` | PRIMER PLANO — Zarek, delgado, con quemaduras de ácido en las manos y mirada febril, 85 mm | 10 | Zarek sonrió. Era un hombre delgado, con quemaduras de ácido en las manos y una mirada de inteligencia febril. Llevaba una túnica manchada de amarillo y rojo. |

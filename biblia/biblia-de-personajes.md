@@ -1,6 +1,6 @@
 # Biblia de personajes y mundo — La Unión de los destinos
 
-Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capítulos. Actualizada hasta el Cap. 8.
+Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capítulos. Actualizada hasta el Cap. 85.
 
 
 ## Miguel Ángel
@@ -82,10 +82,11 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 ## Suri (hija adoptiva de Miguel)
 - NIÑA huérfana del pantano (Hijos del Lodo, Delta del Río Serpens). 8 años cuando conoce a Miguel (Mes 28); 9 años en el Mes 33. Alto intelecto (el coeficiente más alto que Miguel ha conocido) y bajos recursos: por eso Miguel la adopta como hija. Estudia con Lina y, desde el Mes 33, con Zarek como tutor no oficial de química.
 - Lleva un vial de veneno de pez globo (se lo da a Miguel en el Cap. 77; en el Cap. 84 lleva otro). La llaman «pequeña del pantano».
+- En el Cap. 85 sigue teniendo 9 años.
 - REGLA: Suri es la niña intelectual; sangre inmune, genoma y células madre son de LIAN.
 
 ## Zarek
-- Contratado como LIMPIADOR de la Torre de Miguel (no era escriba por contrato); copió en secreto el contenido científico con memoria eidética, por eso se le llama «escriba». Robó tres libros. Hoy Gran Visir del Rey THOS de Marfil. Antagonista de la Guerra Química (Cap. 75).
+- Contratado como LIMPIADOR de la Torre de Miguel (no era escriba por contrato); copió en secreto el contenido científico con memoria eidética, por eso se le llama «escriba». Robó tres libros. Fue Gran Visir del Rey THOS de Marfil y antagonista de la Guerra Química (Cap. 75, Mes 30). Capturado en el Cap. 79 (Mes 31); desde el Mes 32 trabaja prisionero en la Torre y es tutor no oficial de Suri.
 
 ## Paleta Global
 
@@ -443,13 +444,13 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 
 - Mes 30: cáncer por la industria. Quimioterapia con mecloretamina y radioterapia con COBALTO-60 en «El Cíclope» (tres haces). Las legiones de Kael traen el SUDOR ROJO (filovirus tipo Ébola, 90% mortalidad); los Hijos del Lodo son inmunes: suero de gamma-globulinas cura a Lina. Tulo enfermo; el Senado firma la CIUDADANÍA PLENA para los Hijos del Lodo. Siguiente: Proyecto Génesis.
 
-## Cap. Lxxvi — Continuidad
-
-- Mes 31: Lian (9 años) se niega a dar sangre. Marfil ataca con pólvora sin humo desde el Bosque Profundo (5 km) y proyectiles de cloro; Miguel manda neutralizarlo con trapos con orina (amoníaco); segunda ola con vidrio y sangre de Sudor Rojo. Lian ofrece su sangre y pide aprender química. Zarek observa desde una colina.
-
 ## Cap. Lxxv — Continuidad
 
 - Catacumbas del Palacio de Marfil: ZAREK (limpiador de la Torre, «escriba» por copiar su ciencia, memoria eidética, robó tres libros) es Gran Visir del Rey THOS. Demuestra el gas cloro con prisioneros, presenta la nitrocelulosa (pólvora sin humo) y cultiva sangre de Sudor Rojo para proyectiles con vidrio. Envía a Miguel un halcón con la fórmula de la nitroglicerina C3H5N3O9: comienza la Guerra Química.
+
+## Cap. Lxxvi — Continuidad
+
+- Mes 31: Lian (9 años) se niega a dar sangre. Marfil ataca con pólvora sin humo desde el Bosque Profundo (5 km) y proyectiles de cloro; Miguel manda neutralizarlo con trapos con orina (amoníaco); segunda ola con vidrio y sangre de Sudor Rojo. Lian ofrece su sangre y pide aprender química. Zarek observa desde una colina.
 
 ## Cap. Lxxvii — Continuidad
 
@@ -483,18 +484,22 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 
 - Mes 35-36, Torre Soberana, Subnivel -5: pechblenda traída; Zarek procesa el mineral (UF6) y Miguel rechaza la bomba («No somos Oppenheimer. Somos Fermi»). Centrífugas en cascada (Suri detecta la resonancia y salva el sector) y reactor de piscina: luz azul de Cherenkov hasta 10 MW. Miguel pide a Suri sepultar el reactor si el Reino de Hierro toma la Torre; ella jura que Korus brillará en la oscuridad durante mil años. El Almirante de Hierro ve el resplandor a 50 km. Falta el láser (puño) y el escáner (cerebro).
 
+## Cap. Lxxxv — Continuidad
+
+- Mes 35, semanas ANTES de la luz azul del Cap. 84 (retroceso): crisis industrial. Humo amarillo, lluvia de vapor y río caliente; Korus teme y odia a la Torre. Zarek dirige el búnker de flúor con los Hijos del Lodo; un operario se quema. Grunk se intoxica; los pescadores protestan y Miguel compra su silencio con pan. La primera cascada falla: el flúor devora la grasa. Suri: «Aquí parece barro, veneno y fuego». Miguel: «Hemos aprendido mil formas de no hacerlo».
+
 ## Línea de tiempo (planeta Kepler-452b)
 
-Mes 0 = caída de Miguel en el valle del Serpens (Cap. 55). Plazo dado por Baltalaw: 4 años (48 meses). Los meses van tal como los fija cada capítulo; «?» = el capítulo no trae encabezado de mes.
+Mes 0 = caída de Miguel en el valle del Serpens (Cap. 55). Plazo dado por Baltalaw: 4 años (48 meses). Los meses van tal como los fija cada capítulo.
 
 | Cap. | Mes | Hito principal |
 |---|---|---|
-| 54 | — (Tierra/Baltalaw) | Shimaitín rompe el frasco; Miguel enviado a Kepler-452b con 4 años de plazo |
-| 55 | 0-1 (?) | Cantera de Korus, antracita, horno de tiro, Maestro Herrero Boro |
+| 54 | — (nave Prometeo, órbita de Drako) | Shimaitín rompe el frasco; Miguel enviado a Kepler-452b con 4 años de plazo |
+| 55 | 0 | Cantera de Korus, antracita, horno de tiro, Maestro Herrero Boro |
 | 56 | 2 | Pólvora, cañón ante el Rey Varik, acero inoxidable, Tratado de Korus |
-| 57 | ? (entre 2 y 9) | Microscopio, jabón, penicilina, pila de Volta, telégrafo Morse; Borek |
+| 57 | 3 | Microscopio, jabón, penicilina, pila de Volta, telégrafo Morse; Borek |
 | 58 | 9 | Victoria con artillería, Kael humillado, sabotaje al Gran Puente de Hierro |
-| 59 | ? (9-12) | Duelo de las Esferas, minas de carbón al Ministerio de Ciencia |
+| 59 | 9 | Duelo de las Esferas, minas de carbón al Ministerio de Ciencia |
 | 60 | 12 | Los Diez discípulos, Gorda Berta, alternador de 110 V |
 | 61 | 14 | Envenenamiento con arsénico y mercurio |
 | 62 | 15 | Espectroscopio, Boro perdona a Miguel, petróleo |
@@ -510,26 +515,37 @@ Mes 0 = caída de Miguel en el valle del Serpens (Cap. 55). Plazo dado por Balta
 | 72 | 27 | Insulina recombinante, censo de sangre |
 | 73 | 28 | Hijos del Lodo; Lian (8) y Suri (8) adoptados; PCR |
 | 74 | 30 | Cáncer industrial, Cobalto-60, Sudor Rojo |
-| 75 | ? (entre 30 y 31) | Zarek, Gran Visir de Marfil; guerra química |
+| 75 | 30 | Zarek, Gran Visir de Marfil; guerra química |
 | 76 | 31 | Ataque de cloro y vidrio con sangre; Lian ofrece su sangre |
 | 77 | 31 (día 3 tras el ataque) | Globo de hidrógeno y cámara infrarroja |
 | 78 | 31 (semana 2) | Paracaídas, visión nocturna, despegue |
 | 79 | 31 (día del asalto) | Captura de Zarek |
-| 80 | 32 | Sótano blindado; primer microscopio, bioimpresora |
-| 81 | 32 (semana 1) | Tubo de vacío, rana del sabotaje, punto verde |
+| 80 | 32 (semana 1) | Sótano blindado; prototipo borroso de microscopio, bioimpresora |
+| 81 | 32 (semana 2) | Tubo de vacío, rana del sabotaje, punto verde |
 | 82 | 33 | Ley de Patentes Estratégicas, estigmatadores, primera imagen nítida |
 | 83 | 34 | Teléfonos espía, Tratado de la Torre, Nova Atlántida |
 | 84 | 35-36 | Reactor, luz de Cherenkov, flota del Reino de Hierro |
+| 85 | 35 (semanas antes de la luz azul) | Retroceso: crisis industrial, flúor, fracaso de la primera cascada |
 
 **Edades:** Miguel 14 al inicio de la serie. Suri 8 en el Mes 28, 9 en el Mes 33. Lian 8 en el Mes 28, 9 en el Mes 31.
 
-**Pendientes de coherencia:**
-- El Cap. 80 (Mes 32) precede en el texto al 81 (Mes 32, semana 1), que construye el tubo que el 80 ya usa; el 80 quedó como prototipo borroso.
-- Mes 35 en el encabezado del Cap. 84, pero su texto salta al Mes 36 en la piscina.
-- Plazo de 4 años (48 meses) en el Cap. 54, pero el Cap. 80 dice «quedaban 10 meses» en el Mes 32.
-- Caps. 54, 55, 57, 59 y 75 no traen mes en el encabezado.
-- El Cap. 54 describe el planeta con 1,2 G y el Cap. 55 con 2 G.
-- Tulo es «Cónsul» desde el Cap. 68 pero en el Cap. 66 era «Voz del Senado».
+**Resuelto el 25-12-2026:** meses de los Caps. 55, 57, 59 y 75; orden 80 → 81 (prototipo, luego tubo definitivo) → 82 (imagen nítida); gravedad 2 G también en el Cap. 54; plazo de 48 meses (en el Mes 32 quedan 16); Tulo asciende de Voz del Senado a Cónsul Mercader en el Mes 20.
+
+**Pendientes (decide el autor):**
+- El Cap. 85 (Mes 35) ocurre antes del final del Cap. 84 (Mes 36); se marcó como retroceso. El borrador del Cap. 86 vuelve a contar el encendido del reactor.
+- El cojinete de aire ya existe desde el Cap. 67; el Cap. 85 debería decir por qué no se usa.
+
+### Antes de Kepler (Caps. 1-53, sin meses fijados en el texto)
+
+| Etapa | Capítulos | Va de… a… |
+|---|---|---|
+| Tierra y nave | 1-2 | La muerte, un fallo biológico → El precio de la cura |
+| Drako: supervivencia y primeras herramientas | 3-13 | Última vez: la muerte es a propósito → El Laboratorio del Volcán y el Vidrio Verde |
+| Drako: pacto con los nativos, medicina y leyes | 14-18 | Los Profetas Silenciosos del Vidrio → El Ala Delta de Bambú |
+| Drako: costa, energía e industria | 19-31 | El Relámpago en la Botella → El Plástico Eterno y los Atletas del Barro |
+| Drako: mar, minería y alianza con los piratas | 32-38 | El Parlamento del Miedo y el Leviatán de Hierro → La Sangre Plateada y el Molino de Bolas |
+| Atlántida: base submarina y cohete | 39-49 | La Atlántida de Hormigón y la Mentira del Senado → El Bloqueo de Borak y la Confesión de Miguel |
+| Lanzamiento, Prometeo y regreso al cuerpo humano | 50-53 | El Ojo de Cíclope y el Corcho de Vapor → La Prometeo y el Regreso al Cuerpo |
 
 ## Reglas De Dirección
 

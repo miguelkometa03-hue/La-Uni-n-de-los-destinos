@@ -1,4 +1,4 @@
-# Capítulo 74: El Sudor Rojo y el Canon de Cobalto
+# Capítulo 74: El Sudor Rojo y el Cañón de Cobalto
 
 Descripción de escenas, plano por plano. 52 planos · duración estimada 7 min 48 s (la real depende de las voces).
 

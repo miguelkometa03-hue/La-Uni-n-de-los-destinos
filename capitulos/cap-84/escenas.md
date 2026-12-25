@@ -7,7 +7,7 @@ Descripción de escenas, plano por plano. 74 planos · duración estimada 8 min 
 | 01 | NARRADOR | `titulo_torre` | GRAN PLANO GENERAL — corte de la Torre bajo el volcán, 18 mm | 8 | Mes 35 en la Torre Soberana. Ubicación: Subnivel -5 (Nuevo sector excavado bajo el volcán). Nivel de Amenaza: Invisible. |
 | 02 | NARRADOR | `geiger_sound` | PRIMERÍSIMO PLANO — contador Geiger en el cinturón, 100 mm | 10 | El sonido no era humano. No era mecánico. Era un clic-clic-clic errático y seco que salía de la caja negra colgada al cinturón de Miguel. Un contador Geiger. |
 | 03 | TOPO | `topo_nervioso` | PLANO MEDIO CORTO — rostro de Topo, 50 mm | 3 | ¿Por qué hace ese ruido, Pálido? |
-| 04 | NARRADOR | `topo_nervioso2` | PLANO MEDIO — Topo en la sala de hormigón y plomo, 35 mm | 10 | preguntó Topo. El enano estaba nervioso. Había pasado su vida en minas oscuras, pero nunca había sentido el miedo que sentía en esa habitación de hormigón y plomo. |
+| 04 | NARRADOR | `topo_nervioso2` | PLANO MEDIO — Topo en la sala de hormigón y plomo, 35 mm | 10 | El enano estaba nervioso. Había pasado su vida en minas oscuras, pero nunca había sentido el miedo que sentía en esa habitación de hormigón y plomo. |
 | 05 | MIGUEL | `miguel_palido` | PLANO MEDIO CORTO — Miguel junto a la mesa, 50 mm | 9 | Porque la piedra que ha traído está gritando, Topo —dijo Miguel—. Grita partículas subatómicas que atraviesan tu piel como si fueras de humo. |
 | 06 | NARRADOR | `pechblenda` | PRIMERÍSIMO PLANO — bloque de pechblenda, 100 mm, fórmula visible: UO₂ | 10 | Sobre la mesa reforzada había un bloque de roca negra y grasienta. Pechblenda (Uraninita). Pesaba tres veces más de lo que su tamaño sugería. Estaba tibia al tacto. |
 | 07 | NARRADOR | `miguel_pechblenda` | PRIMER PLANO — rostro de Miguel, 85 mm | 9 | Miguel la miraba con respeto y terror. Sabía que en esa piedra dormía el dios de la destrucción y el dios de la vida. |
@@ -31,7 +31,7 @@ Descripción de escenas, plano por plano. 74 planos · duración estimada 8 min 
 | 25 | NARRADOR | `titulo_bosque_aluminio` | GRAN PLANO GENERAL — sala de centrífugas, 18 mm | 3 | El Bosque de Aluminio (Enriquecimiento) |
 | 26 | NARRADOR | `centrifugas` | GRAN PLANO GENERAL — hileras de centrífugas, 18 mm | 11 | Entraron en la sala de las centrífugas. Eran las mismas máquinas que usaron para separar el ADN, pero ahora eran millares. Cilindros de aluminio de alta resistencia conectados en «cascada». |
 | 27 | NARRADOR | `centrifugas2` | PLANO DETALLE — cilindros vibrando, 85 mm | 8 | Zumbaban a 60.000 revoluciones por minuto. El sonido era un silbido agudo, al borde de la audición humana, que taladraba los dientes. |
-| 28 | NARRADOR | `centrifugas3` | PLANO MEDIO — esquema de centrífuga y gas, 35 mm | 13 | El gas entraba. La fuerza centrífuga empujaba al U-238 (pesado) hacia la pared. El U-235 (ligero) se quedó en el centro. Tenían que repetir el proceso miles de veces para pasar del 0.7% al 4% de pureza. |
+| 28 | NARRADOR | `centrifugas3` | PLANO MEDIO — esquema de centrífuga y gas, 35 mm | 13 | El gas entraba. La fuerza centrífuga empujaba al U-238 (pesado) hacia la pared. El U-235 (ligero) se quedaba en el centro. Tenían que repetir el proceso miles de veces para pasar del 0.7% al 4% de pureza. |
 | 29 | NARRADOR | `suri_camina` | PLANO MEDIO — Suri entre las máquinas, 35 mm | 6 | Suri caminaba entre las filas de máquinas giratorias. Llevaba un dosímetro en el pecho. |
 | 30 | SURI | `suri_dosimetro` | PRIMER PLANO — rostro de Suri, 85 mm | 4 | Jefe —dijo la niña—. El aire huele a metal. |
 | 31 | MIGUEL | `miguel_panico` | PLANO MEDIO CORTO — Miguel gritando, 50 mm, fórmula visible: HF | 10 | Sal de ahí, Suri —ordenó Miguel con pánico—. Si una centrífuga se rompe, la metralla atravesará el hormigón. Y el gas te convertirá los pulmones en ácido fluorhídrico. |
@@ -60,7 +60,7 @@ Descripción de escenas, plano por plano. 74 planos · duración estimada 8 min 
 | 54 | NARRADOR | `suri_noche` | PLANO MEDIO — Miguel y Suri junto a la piscina, 35 mm | 7 | Esa noche, Miguel se quedó solo mirando el brillo azul de la piscina. Suri se acercó. |
 | 55 | SURI | `suri_libros` | PRIMER PLANO — Suri, 85 mm | 9 | He leído los libros antiguos de la Tierra que escondes, Miguel —dijo la niña—. He leído sobre Hiroshima. Sobre el Cáncer de Tiroides. |
 | 56 | MIGUEL | `miguel_precio` | PRIMER PLANO — Miguel, 85 mm | 3 | Es el precio, Suri. |
-| 57 | SURI | `suri_reino` | PLANO MEDIO CORTO — Suri, 50 mm | 9 | El Reino de Hierro viene. Tienen una flota de acorazados. Si nos atrapan, nos torturarán y usarán esta tecnología para esclavizar al mundo. |
+| 57 | MIGUEL | `miguel_reino` | PLANO MEDIO CORTO — Miguel, 50 mm | 9 | El Reino de Hierro viene. Tienen una flota de acorazados. Si nos atrapan, nos torturarán y usarán esta tecnología para esclavizar al mundo. |
 | 58 | MIGUEL | `miguel_laser` | PRIMER PLANO — Miguel, 85 mm | 6 | Necesito esta energía para el láser. Y la necesito para escanear mi mente. |
 | 59 | NARRADOR | `suri_mira_azul` | PLANO MEDIO — Suri mirando la piscina, 35 mm | 3 | Suri miró el azul mortal. |
 | 60 | SURI | `suri_bomba_lenta` | PLANO MEDIO CORTO — Suri, 50 mm | 12 | Zarek tiene razón en una cosa —dijo—. Esto es una bomba lenta. Si los sistemas de refrigeración fallan, si el agua hierve... el núcleo se fundirá y atravesará la tierra hasta el magma. |
@@ -73,7 +73,7 @@ Descripción de escenas, plano por plano. 74 planos · duración estimada 8 min 
 | 67 | NARRADOR | `titulo_amenaza` | GRAN PLANO GENERAL — río y Torre a 50 km, 18 mm | 3 | La Amenaza Externa |
 | 68 | NARRADOR | `almirante` | GRAN PLANO GENERAL — Almirante con catalejo en el río, 24 mm | 16 | Mientras tanto, en el río, a 50 kilómetros. El Almirante del Reino de Hierro miraba por su catalejo hacia la Torre de Miguel. No veía humo de chimeneas. Pero veía un resplandor extraño en las nubes bajas sobre la Torre. Un aura de ionización. |
 | 69 | ALMIRANTE | `almirante2` | PRIMER PLANO — Almirante, 85 mm | 7 | El Brujo Pálido está cocinando algo nuevo —dijo el Almirante—. Dicen que ha atrapado una estrella. |
-| 70 | ALMIRANTE | `canones` | PLANO MEDIO — cañones de asedio en cubierta, 35 mm | 5 | Preparan los cañones de asedio. Quiero esa estrella para mi Rey. |
+| 70 | ALMIRANTE | `canones` | PLANO MEDIO — cañones de asedio en cubierta, 35 mm | 5 | Preparen los cañones de asedio. Quiero esa estrella para mi Rey. |
 | 71 | NARRADOR | `final_corazon` | GRAN PLANO GENERAL — cielo ionizado sobre la Torre, 18 mm | 7 | La Era Atómica había llegado. Y con ella, la cuenta atrás para el Día del Juicio Final. |
 | 72 | NARRADOR | `final_corazon2` | PLANO MEDIO — Miguel frente a la piscina azul, 35 mm | 5 | Miguel tenía la energía. Ahora necesitaba el arma para defenderla. |
 | 73 | NARRADOR | `final_corazon3` | PRIMERÍSIMO PLANO — símbolos corazón/puño/cerebro, 100 mm | 6 | Tenemos el corazón. Falta el puño (El Láser) y el cerebro (El Escáner). |

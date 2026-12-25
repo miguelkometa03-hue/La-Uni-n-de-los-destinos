@@ -1,4 +1,4 @@
-# Capítulo 65: El Mana del Palido y el Primer Senado
+# Capítulo 65: El Maná del Pálido y el Primer Senado
 
 Descripción de escenas, plano por plano. 46 planos · duración estimada 7 min 10 s (la real depende de las voces).
 

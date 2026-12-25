@@ -1,4 +1,4 @@
-# Capítulo 63: La Nevera de Amoniaco y la Sangre de Cobalto
+# Capítulo 63: La Nevera de Amoníaco y la Sangre de Cobalto
 
 Descripción de escenas, plano por plano. 46 planos · duración estimada 7 min 49 s (la real depende de las voces).
 

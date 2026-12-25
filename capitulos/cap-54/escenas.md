@@ -1,4 +1,4 @@
-# Capítulo 54: La Leccion del Frasco Roto y Kepler-452b
+# Capítulo 54: La Lección del Frasco Roto y Kepler-452b
 
 Descripción de escenas, plano por plano. 39 planos · duración estimada 6 min 24 s (la real depende de las voces).
 
@@ -28,7 +28,7 @@ Descripción de escenas, plano por plano. 39 planos · duración estimada 6 min 
 | 22 | SHIMAITÍN | `solo_cerebro_manos` | PLANO MEDIO — Shimaitín caminando hacia la consola de navegación, 35 mm | 11 | Shimaitín caminó hacia la consola de navegación. Te voy a dejar en un lugar donde no tengas nada. Ni nave, ni manuales, ni profesores. Solo tu cerebro y tus manos. |
 | 23 | NARRADOR | `titulo_kepler452b` | PLANO DETALLE — un planeta rojo y gris en la pantalla, 100 mm | 3 | El Destino: Kepler-452b |
 | 24 | NARRADOR | `planeta_rojo_gris` | GRAN PLANO GENERAL — el planeta rojo y gris con océanos de hierro oxidado y tormentas eléctricas, 18 mm | 12 | En la pantalla apareció un planeta. No era azul y verde como Drako o la Tierra. Era rojo y gris. Tenía océanos de hierro oxidado, atmósfera densa de nitrógeno y tormentas eléctricas constantes. |
-| 25 | SHIMAITÍN | `planeta_kepler452b` | PLANO DETALLE — la ficha de Kepler-452b con gravedad, atmósfera y recursos, 100 mm | 15 | Kepler-452b. Gravedad: 1,2 G, te sentirás pesado. Atmósfera: respirable pero tóxica a largo plazo si no la filtras. Recursos: ilimitados. Es una mina a cielo abierto. Titanio, oro, uranio, silicio. Vida: civilización tipo 0,2. Es un planeta en la edad de hierro. |
+| 25 | SHIMAITÍN | `planeta_kepler452b` | PLANO DETALLE — la ficha de Kepler-452b con gravedad, atmósfera y recursos, 100 mm | 17 | Kepler-452b. Yo lo llamo «El Yunque». Gravedad: 2 G, te sentirás pesado. Atmósfera: respirable pero tóxica a largo plazo si no la filtras. Recursos: ilimitados. Es una mina a cielo abierto. Titanio, oro, uranio, silicio. Vida: civilización tipo 0,2. Es un planeta en la edad de hierro. |
 | 26 | SHIMAITÍN | `que_quieres_que_haga` | PRIMER PLANO — Shimaitín pidiéndole todo a Miguel, 85 mm | 11 | ¿Qué quieres que haga ahí? —Todo —dijo Shimaitín—. Quiero que bajes. Quiero que golpees piedras hasta hacer un martillo. Quiero que fundas arena para hacer vidrio. Quiero que construyas un microscopio. |
 | 27 | SHIMAITÍN | `civilizacion_solo` | PRIMER PLANO — Shimaitín planteando el reto, 85 mm | 11 | Quiero que construyas una civilización industrial tú solo. Y cuando tengas electricidad, laboratorios y ordenadores construidos con tus propias manos... entonces sintetizarás la cura de la vida eterna desde cero. |
 | 28 | NARRADOR | `titulo_desafio_final` | PLANO DETALLE — una cápsula de descenso «tonta» sin ordenador, 100 mm | 3 | El Desafío Final |

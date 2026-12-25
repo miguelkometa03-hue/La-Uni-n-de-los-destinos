@@ -1,10 +1,10 @@
 # Capítulo 59: El Duelo de las Esferas
 
-Descripción de escenas, plano por plano. 43 planos · duración estimada 7 min 21 s (la real depende de las voces).
+Descripción de escenas, plano por plano. 43 planos · duración estimada 7 min 22 s (la real depende de las voces).
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
-| 01 | NARRADOR | `titulo_amanecer_plaza` | GRAN PLANO GENERAL — la Plaza de Armas de Korus al amanecer, 18 mm | 8 | Amanecer en la Plaza de Armas de Korus. Presión Atmosférica Estimada: 1,8 atm, casi el doble que en la Tierra. |
+| 01 | NARRADOR | `titulo_amanecer_plaza` | GRAN PLANO GENERAL — la Plaza de Armas de Korus al amanecer, 18 mm | 9 | Mes 9 en Korus. Amanecer en la Plaza de Armas de Korus. Presión Atmosférica Estimada: 1,8 atm, casi el doble que en la Tierra. |
 | 02 | NARRADOR | `plaza_llena` | PLANO GENERAL — la plaza llena de espectadores, 24 mm | 9 | La plaza estaba llena. Nadie quería perderse el espectáculo del General Kael, el hombre que podía decapitar un *Drakma* de un golpe, destrozando al «Pálido». |
 | 03 | NARRADOR | `kael_aceitado` | PLANO MEDIO — Kael aceitado haciendo flexiones con un brazo, 35 mm | 12 | Kael estaba en el centro de la arena, desnudo de cintura para arriba, aceitado, calentando músculos que parecían cables de acero. Hacía flexiones con un brazo. Gruñía. Miraba al público para recibir aplausos. |
 | 04 | NARRADOR | `miguel_te` | PLANO MEDIO — Miguel sentado bebiendo té y ajustando una esfera de cobre, 35 mm | 10 | En la otra esquina, Miguel estaba sentado en un taburete, bebiendo té de hierbas y ajustando una válvula en una esfera de cobre del tamaño de una sandía. |
