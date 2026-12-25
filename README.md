@@ -85,7 +85,8 @@ herramientas/       Scripts auxiliares (voces)
 | 59 | El Duelo de las Esferas | ✅ | ⏳ | pendiente |
 | 60 | La Gorda Berta y Los Diez | ✅ | ⏳ | pendiente |
 | 61 | El Tonico Envenenado | ✅ | ⏳ | pendiente |
-| 62 a 200 | Por escribir | | | |
+| 62 | El Espectroscopio y la Redencion ante el Gremio | ✅ | ⏳ | pendiente |
+| 63 a 200 | Por escribir | | | |
 
 ✅ listo · ⏳ pendiente.
 

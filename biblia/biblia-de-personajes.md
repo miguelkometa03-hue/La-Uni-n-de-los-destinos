@@ -378,6 +378,10 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 
 - Miguel y tres discípulos se envenenan con arsénico (conicalcita) y mercurio; sangre kepleriana de hemoglobina-cobalto; quelación con huevo y leche; regla de tres pruebas y espectroscopio.
 
+## Cap. Lxii — Continuidad
+
+- Espectroscopio (prisma de cuarzo, rendija de obsidiana): confirma conicalcita con arsénico y azufre en el carbón; Boro perdona a Miguel y Borek recibe pensión; el petróleo como combustible, lubricante y futuro plástico y asfalto.
+
 ## Reglas De Dirección
 
 - Nunca todo plano y desde lejos: alternar primerísimo plano de manos/ objetos, primer plano de rostro, plano por encima del hombro, detalle, contrapicado, reacciones.
