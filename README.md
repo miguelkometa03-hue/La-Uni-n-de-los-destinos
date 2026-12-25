@@ -204,7 +204,17 @@ herramientas/       Scripts auxiliares (voces)
 | 178 | El Minero Baja | ✅ | ⏳ | pendiente |
 | 179 | La Despedida | ✅ | ⏳ | pendiente |
 | 180 | Hasta Dónde | ✅ | ⏳ | pendiente |
-| 181 a 200 | Por escribir | | | |
+| 181 | La Voz en el Cristal | ✅ | ⏳ | pendiente |
+| 182 | La Escuela de la Franja | ✅ | ⏳ | pendiente |
+| 183 | La Espiral y el Cálculo | ✅ | ⏳ | pendiente |
+| 184 | El Cristal y el Ácido | ✅ | ⏳ | pendiente |
+| 185 | El Trineo no es Gratis | ✅ | ⏳ | pendiente |
+| 186 | El Precio de «Compensada» | ✅ | ⏳ | pendiente |
+| 187 | La Biblioteca de los Muertos | ✅ | ⏳ | pendiente |
+| 188 | El Examen | ✅ | ⏳ | pendiente |
+| 189 | El Idioma del Minero | ✅ | ⏳ | pendiente |
+| 190 | La Respuesta de la Escuela | ✅ | ⏳ | pendiente |
+| 191 a 200 | Por escribir (recta final) | | | |
 
 ✅ listo · ⏳ pendiente.
 

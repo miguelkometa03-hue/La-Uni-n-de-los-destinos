@@ -344,3 +344,28 @@ Pendiente para la fase de imágenes: dibujar a Milian como hombre de ~40 (no de 
 - **El Minero (Caps. 171, 178, 180):** plataforma sin tripulación con ~200 drones del tamaño de un perro; extraen hielo, metal y cristales del Lado Noche; derribado un dron por Amplitud; carcasa con hexágono diminuto amarillo (no es de los Auditores, pero se le parece); mensaje en la lengua de Korus: «Este sistema está en proceso de adquisición… La cooperación será compensada». Los Auditores no intervienen.
 - **Regla de ayuda a los Kimati:** ni armas, ni máquinas que piensen por ellos, ni naves; solo cálculo, química y reglas (Cap. 180). Resonancia-Profunda = Primer Círculo (Cap. 180).
 - **Abierto:** quién es el Minero y su relación con los Auditores; qué significa «compensada».
+
+## Canon de los Caps. 181-190 (hoja de ruta completada; «Los Maestros Catedráticos»)
+- **Shimaitín vuelve solo como VOZ** (Cap. 181) por un cristal-antena en espiral tallado por Cero, como **catedrático invitado sin cargo ni rango**; la sonda lo permite porque enseñar no es construir; «no prometo lo que no controlo». Miguel y él son colegas; los alumnos son comunes.
+- **Pedagogía pastoral:** tutores del mundo, no dueños. Los Kimati NO olvidan (caparazón-archivo): se enseña a corregir (falsabilidad), se conserva el error como «cicatriz-lección», se verifica tres veces antes de dictar una vez, y la decisión es siempre de una persona con nombre (observación a Cero, Cap. 188).
+- **Cátedras (académicas, ciencia real):** método y falsabilidad (182); cálculo: derivada e integral por Cero (183); tabla periódica, redox, ley de Faraday, Grietas de Silencio con dos causas (óxido + silicio mal cristalizado) por Isótopo (184); resonancia, ondas estacionarias y eficiencia del trineo 60 %→68 % por Amplitud (185).
+- **Ética:** consentimiento informado frente a la oferta del Minero (186); archivo «los de ayer»: solo se leen caparazones marcados «Leer» (187); «Los Contratistas» dejaron a los Kimati en Penumbra (hipótesis: traídos, dejados o encontrados).
+- **El Minero:** oferta de créditos de energía por 40 años sin desglose, respuesta «La cifra es óptima»; hipótesis: optimizador abierto, sin dueño, que se modifica a sí mismo (cola de ruidos que Cero recuerda entera); equivale a la línea roja de los Auditores. Hexágono amarillo ≠ hexágono rojo.
+- **Respuesta de los alumnos (190):** rechazan la oferta y le envían una regla de cuatro líneas (tarea limitada, registro público, interruptor, «quien no sabe dar razones no puede mandar»); plazo de tres días. Mes 15 de Penumbra.
+- **Recta final (191-200):** respuesta del Minero, línea roja, Contratistas, cierre.
+
+## Apariencias vigentes (para la fase de imágenes, Penumbra)
+| Personaje | Aspecto | Notas |
+|---|---|---|
+| Miguel (Ángel) | Hombre de ~40 años, barba corta, algunas canas, ojos oscuros, cicatriz en la barbilla; ropa sencilla de lana; manos gruesas | Cuerpo original; usted, serio, cortés; nunca sexualizado |
+| Lían | ~34 años, pelo oscuro, naturalista, cangrejo Don Fermín | Traduce a los Kimati; filósofo espiritual |
+| Brenn | ~20 años, flaco, manos manchadas de tinta | Ingeniero del Hierro; aprendiz de Miguel |
+| Elena | ~38 años, alta, pelo oscuro recogido, manos largas | Solo Caps. 176-179; vuelve con las revisiones |
+| Shimaitín | Solo voz (ondas verdes + cristal en espiral) | Masculino; «catedrático invitado» |
+| Kimati (general) | Pentápodo de cristal translúcido, altura a la cintura, cinco ojos en línea, cicatrices en espiral | Lenguaje por golpes/vibración |
+| Isótopo | Caparazón con picaduras de ácido, tono pardo | Químico |
+| Amplitud | Cuerpo ancho, tono azul pálido | Ingeniera |
+| Cero | Delgado, plata clara/dorado | Matemático/filósofo |
+| Resonancia-Profunda | Alta, lenta, espirales de plata | Primer Círculo |
+| Sonda de los Auditores | Hexágono gris, luz ROJA | Sin rostro |
+| El Minero | Plataforma con ~200 drones; luz y hexágono AMARILLOS | Voz plana, sin respiración |
