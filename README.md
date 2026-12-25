@@ -65,7 +65,8 @@ herramientas/       Scripts auxiliares (voces)
 | 39 | La Atlantida de Hormigon y la Mentira del Senado | ✅ | ⏳ | pendiente |
 | 40 | La Leccion de la Luz y el Hilo que no se Funde | ✅ | ⏳ | pendiente |
 | 41 | El Radar y la Muerte del Krakem | ✅ | ⏳ | pendiente |
-| 42 a 200 | Por escribir | | | |
+| 42 | La Alquimia del Concreto y el Domo del Abismo | ✅ | ⏳ | pendiente |
+| 43 a 200 | Por escribir | | | |
 
 ✅ listo · ⏳ pendiente.
 

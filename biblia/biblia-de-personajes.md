@@ -297,6 +297,10 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 
 - Radar de microondas (magnetrón) y sonar de cuarzo. Combate contra el Krakem: cargas de profundidad, defensa galvánica de 400 V (falla) y arpón de termita que lo mata. Sumi recupera hígado y glándulas (esponjas de la inmortalidad). Plan: radares en la montaña para ver a los Auditores.
 
+## Cap. Xlii — Continuidad
+
+- Versión ampliada de la construcción de la Atlántida: clase de Shimaitín (reacción puzolánica, módulos esféricos), remolque del Domo Central con Grak-Tul, hundimiento a 400 m (41 atm), sensores, compresor de tornillo y geotermia con pilotes de bambú. En el Módulo D: plano de un cohete esbelto (subir, entregar y sobrevivir).
+
 ## Reglas De Dirección
 
 - Nunca todo plano y desde lejos: alternar primerísimo plano de manos/ objetos, primer plano de rostro, plano por encima del hombro, detalle, contrapicado, reacciones.
