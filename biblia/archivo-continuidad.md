@@ -733,3 +733,43 @@ Penumbra, mes 5. Amplitud construye el trineo de resonancia; Cero inventa la esp
 ## Cap. Clxvii — Continuidad
 
 Penumbra, mes 2. Hipotesis: el oxido de hierro contamina el cristal Kimati. Experimento de electrolisis sobre un caparazon muerto. Milian no lo aplica: ensena el porque; Isotopo construye su filtro de musgo.
+
+## Cap. Clxxi — Continuidad
+
+Penumbra, mes 5 y medio. Una plataforma con drones raspa una luna exterior sin responder a senales. Hipotesis: mineria. La sonda de los Auditores indica que no intervendra. Penumbra esta sola.
+
+## Cap. Clxxii — Continuidad
+
+Penumbra, mes 6. La sonda entrega un frasco con el genoma original de Miguel: observador sin cuerpo propio no entiende lo que observa. Milian lo consultara con Lian, Brenn y el Coro. La deuda del genoma de Lian se acerca a su cierre.
+
+## Cap. Clxxiii — Continuidad
+
+Penumbra, mes 6 y medio. Milian expone riesgos y pide consentimiento. Lian consiente con condiciones. El Primer Circulo acepta. La transferencia queda pendiente.
+
+## Cap. Clxxiv — Continuidad
+
+Penumbra, mes 7. Se cultiva un cuerpo humano adulto con el genoma original de Miguel. Transferencia como recurso narrativo, sin metodos. Lian vela y el Coro hace un acorde. Una mano nueva se mueve.
+
+## Cap. Clxxv — Continuidad
+
+Penumbra. Miguel despierta en su cuerpo humano original, de unos 40 anos, con fiebre leve por el sistema inmunitario nuevo. Vuelve a llamarse Miguel Angel. El Coro oye su nota: menor y sostenida.
+
+## Cap. Clxxvi — Continuidad
+
+Penumbra, mes 8. Llega Elena, kepleriana de 38 anos, aprendiz de Doc, enviada de Suri con el informe de revision. Debe volver en la misma nave. Entre ella y Miguel hay respeto y algo sin nombre.
+
+## Cap. Clxxvii — Continuidad
+
+Penumbra, mes 8 y medio. Elena trae noticias de Kepler; Zarek abrio su cuaderno antes de tiempo. Trabajan juntos en la hipotesis de las Grietas de Silencio. Un paseo: ambos admiten que les gusta trabajar juntos. Medio metro de aire.
+
+## Cap. Clxxviii — Continuidad
+
+Penumbra, mes 9. Unos doscientos drones mineros bajan al Lado Noche. Amplitud derriba uno. La carcasa lleva un hexagono diminuto que no es el de los Auditores. Los drones los vieron.
+
+## Cap. Clxxix — Continuidad
+
+Penumbra, mes 9 y medio. Elena regresa a Kepler. Pregunta si podria quedarse y Miguel dice que no: en Kepler la esperan y el aun no sabe quien es. Se toman la mano un instante. Fin de la tension romantica.
+
+## Cap. Clxxx — Continuidad
+
+Penumbra, mes 10. Miguel responde al Primer Circulo: ni armas ni naves ni maquinas pensantes; calculo, quimica y reglas. El Minero transmite en la lengua de Korus: sistema en adquisicion, la extraccion continuara. Su hexagono amarillo se parece al de los Auditores.

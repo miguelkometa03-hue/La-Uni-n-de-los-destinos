@@ -194,7 +194,17 @@ herramientas/       Scripts auxiliares (voces)
 | 168 | El Niño de las Grietas | ✅ | ⏳ | pendiente |
 | 169 | Amplitud y Cero | ✅ | ⏳ | pendiente |
 | 170 | La Señal en el Cielo | ✅ | ⏳ | pendiente |
-| 171 a 200 | Por escribir | | | |
+| 171 | El Minero | ✅ | ⏳ | pendiente |
+| 172 | La Regla de los Auditores | ✅ | ⏳ | pendiente |
+| 173 | El Frasco | ✅ | ⏳ | pendiente |
+| 174 | Dos Cuerpos | ✅ | ⏳ | pendiente |
+| 175 | Miguel | ✅ | ⏳ | pendiente |
+| 176 | Elena | ✅ | ⏳ | pendiente |
+| 177 | Cartas de Kepler | ✅ | ⏳ | pendiente |
+| 178 | El Minero Baja | ✅ | ⏳ | pendiente |
+| 179 | La Despedida | ✅ | ⏳ | pendiente |
+| 180 | Hasta Dónde | ✅ | ⏳ | pendiente |
+| 181 a 200 | Por escribir | | | |
 
 ✅ listo · ⏳ pendiente.
 
