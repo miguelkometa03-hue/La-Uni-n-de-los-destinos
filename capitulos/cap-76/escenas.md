@@ -4,7 +4,7 @@ Descripción de escenas, plano por plano. 57 planos · duración estimada 9 min 
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
-| 01 | NARRADOR | `titulo_mes31` | PLANO GENERAL — el apartamento del Piso 3 de la Torre, luminoso y húmedo, 24 mm | 6 | Mes 31 en Korus. Ubicación: el apartamento de Suri, Piso 3 de la Torre. |
+| 01 | NARRADOR | `titulo_mes31` | PLANO GENERAL — el apartamento del Piso 3 de la Torre, luminoso y húmedo, 24 mm | 6 | Mes 31 en Korus. Ubicación: el apartamento de Lian y Suri, Piso 3 de la Torre. |
 | 02 | NARRADOR | `bandeja_impuesto` | PLANO DETALLE — una bandeja con jeringa estéril, algodón con alcohol y chocolate sintético, 100 mm | 10 | Miguel entró con su bandeja de costumbre: una jeringa estéril, un algodón con alcohol y una barra de chocolate sintético. Buenos días, Lian. Hora del «impuesto». |
 | 03 | NARRADOR | `lian_no` | PRIMER PLANO — Lian de 9 años con ropa de lino leyendo un libro sin levantar la vista, 85 mm | 13 | Lian, que ahora tenía 9 años y vestía ropa limpia de lino, no se levantó de su silla. Estaba leyendo un libro de Reyes y política que le había robado. No —dijo sin levantar la vista. |
 | 04 | MIGUEL | `calibrar_secuenciador` | PRIMER PLANO — Miguel ofreciendo el chocolate con la jeringa en la bandeja, 85 mm | 11 | Miguel se detuvo. ¿Cómo que no? Lian, necesito calibrar el secuenciador. Necesito ver si la radiación de fondo del laboratorio ha alterado tus telómeros. Toma el chocolate. No dolerá. |

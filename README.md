@@ -100,7 +100,8 @@ herramientas/       Scripts auxiliares (voces)
 | 74 | El Sudor Rojo y el Canon de Cobalto | ✅ | ⏳ | pendiente |
 | 75 | Zarek y la Guerra Quimica | ✅ | ⏳ | pendiente |
 | 76 | El Viento Verde y la Orina de la Salvacion | ✅ | ⏳ | pendiente |
-| 77 a 200 | Por escribir | | | |
+| 77 | El Globo de Hidrogeno y el Ojo Infrarrojo | ✅ | ⏳ | pendiente |
+| 78 a 200 | Por escribir | | | |
 
 ✅ listo · ⏳ pendiente.
 

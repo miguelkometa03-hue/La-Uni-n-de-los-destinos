@@ -450,6 +450,10 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 
 - Catacumbas del Palacio de Marfil: ZAREK (limpiador de la Torre, «escriba» por copiar su ciencia, memoria eidética, robó tres libros) es Gran Visir del Rey THOS. Demuestra el gas cloro con prisioneros, presenta la nitrocelulosa (pólvora sin humo) y cultiva sangre de Sudor Rojo para proyectiles con vidrio. Envía a Miguel un halcón con la fórmula de la nitroglicerina C3H5N3O9: comienza la Guerra Química.
 
+## Cap. Lxxvii — Continuidad
+
+- Mes 31, día 3 tras el ataque químico: Sala de Guerra; Kael pide napalm, Miguel elige el desarme táctico («castrar» a Zarek). Globo de hidrógeno H2 (electrólisis) con cámara infrarroja (cianina): Sombra la pilota y fotografía una mancha negra en el Valle de la Serpiente (Sector 4). Operación Caballo de Troya con gadgets; Suri (7 años) le da veneno de pez globo; Miguel parte con los Fantasmas de Kael.
+
 ## Reglas De Dirección
 
 - Nunca todo plano y desde lejos: alternar primerísimo plano de manos/ objetos, primer plano de rostro, plano por encima del hombro, detalle, contrapicado, reacciones.
