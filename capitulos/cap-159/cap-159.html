@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>La Unión de los destinos — Cap. CLIX: La Ultima Leccion</title>
+<title>La Unión de los destinos — Cap. CLIX: Cinco Patas e Isótopo</title>
 <style>
   *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
   html,body{margin:0;padding:0;background:#070a0d;color:#e8eef4;
@@ -94,7 +94,7 @@
 
   <header>
     <h1>La Unión de los destinos</h1>
-    <div class="sub">CAP. CLIX · LA ULTIMA LECCION · ANIMATIC</div>
+    <div class="sub">CAP. CLIX · CINCO PATAS E ISÓTOPO · ANIMATIC</div>
   </header>
 
   <div class="stage" id="stage">
@@ -146,8 +146,9 @@
 
   <section class="biblia">
     <h2>Biblia de personajes</h2>
-    <div class="card shim"><h3>LAS TRES COSAS</h3><p>1) No seas el único que decide. 2) Lo que perdiste no vuelve; lo que haces con lo que queda, sí. 3) Te equivocarás; ningún error es la última palabra si lo reconoces.</p></div>
-    <div class="card"><h3>NOTA</h3><p>La parte perdida del cerebro de Milian no se nombra ni se explica; solo se alude a que no vuelve.</p></div>
+    <div class="card"><h3>BIOLOGÍA KIMATI</h3><p>Lenguaje vibracional sin pasado ni futuro («Eterno Ahora»). Caparazón que guarda memoria en cicatrices. Coros de 10-20. Alimentación mineral. Enfermedad: Grietas de Silencio (1 de cada 10; mueren jóvenes).</p></div>
+    <div class="card"><h3>ISÓTOPO</h3><p>Joven Kimati con caparazón marcado por ácido. Hipótesis: el óxido de hierro (hematita) que consumen contamina el cristal. Experimento sobre un caparazón muerto: electrólisis con pila Cu-Zn; el hierro se deposita en una varilla y el cristal vibra mejor. Milian no lo aplica: se lo muestra a Isótopo, que construye su propio filtro de musgo.</p></div>
+
   </section>
 
 </div>
@@ -155,29 +156,53 @@
 <script>
 /* ============================================================
    LA UNIÓN DE LOS DESTINOS — CAP. CLIX
-   "La Ultima Leccion"
+   "Cinco Patas e Isótopo"
    ARREGLO EDITABLE DE PLANOS:
    [quién habla, viñeta, diálogo exacto, tipo de plano/cámara, duración s]
    ============================================================ */
 const planes = [
-["NARRADOR","titulo",`Año 27, mes 2, última noche. Milian subió a la terraza más alta de la Torre. Había luna llena, y la niebla se había ido.`,"PLANO MEDIO — luna llena sin niebla, 35 mm",9],
-["SHIMAITÍN","shim_voz",`Siéntate. Hoy no habrá lecciones largas.`,"PRIMER PLANO — ondas verdes, 85 mm",3],
-["MIGUEL","cara_miguel",`Como usted diga, don Shimaitín.`,"PRIMER PLANO — Miguel, 85 mm",3],
-["NARRADOR","noche",`Estaban solos. A lo lejos, la ciudad encendía sus lámparas una por una.`,"PLANO MEDIO — las lámparas de la ciudad, 35 mm",6],
-["SHIMAITÍN","shim_voz",`Quiero decirte tres cosas. La primera: no seas el único que decide. Eso es lo que te ha salvado hasta ahora.`,"PRIMER PLANO — ondas verdes, 85 mm",8],
-["MIGUEL","cara_miguel",`Lo recordaré.`,"PRIMER PLANO — Miguel, 85 mm",3],
-["SHIMAITÍN","shim_voz",`La segunda: lo que perdiste no vuelve. Lo que haces con lo que queda, sí.`,"PRIMER PLANO — ondas verdes, 85 mm",6],
-["NARRADOR","pausa",`Milian apretó los labios. No dijo nada. No hacía falta preguntar a qué se refería.`,"PLANO MEDIO — lo que perdiste no vuelve, 35 mm",6],
-["SHIMAITÍN","shim_voz",`La tercera: te equivocarás. Habrá errores que dolerán. Ninguno será la última palabra, si los reconoces.`,"PRIMER PLANO — ondas verdes, 85 mm",7],
-["MIGUEL","cara_miguel",`Don Shimaitín, usted ha sido para mí lo más parecido a un padre en este mundo.`,"PRIMER PLANO — Miguel, 85 mm",7],
-["SHIMAITÍN","shim_voz",`Y tú, para mí, lo más parecido a un colega honesto. Es mucho más de lo que esperaba encontrar.`,"PRIMER PLANO — ondas verdes, 85 mm",8],
-["NARRADOR","silencio",`Pasó un largo rato sin palabras. El viento movió las lámparas.`,"PLANO MEDIO — el viento en las lámparas, 35 mm",5],
-["MIGUEL","cara_miguel",`¿Volveremos a hablar?`,"PRIMER PLANO — Miguel, 85 mm",3],
-["SHIMAITÍN","shim_voz",`No lo sé. No lo prometo. No prometo lo que no controlo.`,"PRIMER PLANO — ondas verdes, 85 mm",5],
-["MIGUEL","cara_miguel",`Ese es el método.`,"PRIMER PLANO — Miguel, 85 mm",3],
-["SHIMAITÍN","shim_voz",`Ese es el método.`,"PRIMER PLANO — ondas verdes, 85 mm",3],
-["NARRADOR","abrazo",`Milian se llevó una mano al pecho, a la altura del corazón, y la dejó allí.`,"PLANO MEDIO — la mano en el pecho, 35 mm",7],
-["NARRADOR","cierre",`Amaneció. La luna se puso por el oeste. En el este, el sol lo encontró de pie, solo, con los ojos secos y el pecho lleno.`,"PLANO MEDIO — amanece, 35 mm",10],
+["NARRADOR","titulo",`Penumbra, día 9. Durante nueve días, Lían no habló con palabras. Habló con los pies.`,"PLANO MEDIO — hablar con los pies, 35 mm",6],
+["LIAN","cara_lian",`Su lenguaje no es verbal. Es un conjunto de vibraciones: golpes, zumbidos, roces de espinas. Cada patrón es una palabra.`,"PRIMER PLANO — Lian, 85 mm",8],
+["MIGUEL","cara_miguel",`¿Y los verbos?`,"PRIMER PLANO — Miguel, 85 mm",3],
+["LIAN","cara_lian",`No tienen pasado ni futuro. Todo está en el presente. Para ellos, «ayer» y «mañana» no existen.`,"PRIMER PLANO — Lian, 85 mm",7],
+["BRENN","cara_miguel",`Entonces, ¿cómo planean?`,"PRIMER PLANO — Miguel, 85 mm",3],
+["LIAN","cara_lian",`No planean. Repiten. Hacen hoy lo que su caparazón ya recuerda.`,"PRIMER PLANO — Lian, 85 mm",5],
+["NARRADOR","caparazon",`Lían mostró un dibujo. El caparazón no era solo piel: guardaba marcas de cada herida, cada golpe, cada suceso. Una cicatriz era un dato.`,"PLANO MEDIO — la biblioteca que camina, 35 mm",9],
+["MIGUEL","cara_miguel",`Es una biblioteca.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["LIAN","cara_lian",`Es una biblioteca que camina.`,"PRIMER PLANO — Lian, 85 mm",3],
+["NARRADOR","coro",`Se agrupaban en Coros de diez o veinte, que dormían y trabajaban juntos porque sus vibraciones sonaban bien al unísono. Si una persona cambiaba de carácter, se mudaba de Coro. No había disputas: solo re-sintonización.`,"PLANO MEDIO — un Coro de tres, 35 mm",13],
+["MIGUEL","cara_miguel",`Una sociedad sin divorcio.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["LIAN","cara_lian",`Sin traición, creo. Y sin mentira.`,"PRIMER PLANO — Lian, 85 mm",3],
+["NARRADOR","comida",`Comían minerales: hierro, azufre, sales de silicio. No bebían: lamían la humedad de la roca.`,"PLANO MEDIO — lamen la humedad de la roca, 35 mm",6],
+["BRENN","cara_miguel",`¿Y cómo enferman?`,"PRIMER PLANO — Miguel, 85 mm",3],
+["NARRADOR","joven",`Un joven Kimati se acercó, apoyó una pata sobre Lían y vibró con un patrón largo. Su caparazón tenía grietas oscuras, opacas, sin brillo.`,"PLANO MEDIO — un joven con grietas opacas, 35 mm",9],
+["LIAN","cara_lian",`Dice: «Grietas de Silencio». Es una enfermedad. Los cristales dejan de vibrar.`,"PRIMER PLANO — Lian, 85 mm",5],
+["MIGUEL","cara_miguel",`¿Cuántos la tienen?`,"PRIMER PLANO — Miguel, 85 mm",3],
+["LIAN","cara_lian",`Uno de cada diez. Y todos mueren jóvenes.`,"PRIMER PLANO — Lian, 85 mm",4],
+["NARRADOR","cierre",`El joven se apartó. Su caparazón apenas brillaba. Milian lo miró sin decir nada. Venía a enseñar sin construir; pero allí había alguien que moría.`,"PLANO MEDIO — apenas brilla, 35 mm",9],
+["NARRADOR","coro",`Esa tarde los Coros cantaron un rato largo. Lían grabó el patrón en una tablilla de cera, con la lengua entre los dientes, como cuando era niño.`,"PLANO MEDIO — un Coro de tres, 35 mm",10],
+["LIAN","cara_lian",`No tienen pasado. Entonces, ¿cómo saben lo que somos?`,"PRIMER PLANO — Lian, 85 mm",4],
+["MIGUEL","cara_miguel",`Lo registran. No lo recuerdan: lo llevan puesto.`,"PRIMER PLANO — Miguel, 85 mm",4],
+["NARRADOR","titulo_1",`Penumbra, mes 2. Los Kimati habían aceptado a los extranjeros sin preguntarles nada. Era su manera de ser: aquí, ahora, juntos.`,"PLANO MEDIO — extranjeros aceptados, 35 mm",8],
+["NARRADOR","isotopo_1",`Entre los jóvenes había uno de caparazón lleno de cicatrices oscuras, picaduras de ácido. Los demás lo llamaban, en su idioma de golpes, Isótopo.`,"PLANO MEDIO — Isótopo, caparazón con ácido, 35 mm",9],
+["MIGUEL","cara_miguel",`Lían, pregúntele qué le ocurrió.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["NARRADOR","trad_1",`Lían golpeó el suelo con ritmo lento. Isótopo contestó con un zumbido largo.`,"PLANO MEDIO — Lían traduce el zumbido, 35 mm",6],
+["LIAN","cara_lian",`Dice que comió demasiado mineral rojo. Y que después se le oscurecieron los cristales.`,"PRIMER PLANO — Lian, 85 mm",6],
+["MIGUEL","cara_miguel",`¿Qué mineral rojo?`,"PRIMER PLANO — Miguel, 85 mm",3],
+["NARRADOR","muestra_1",`Isótopo trajo un fragmento. Era hematita: óxido de hierro. Brenn lo analizó con la lupa y el espectroscopio que había traído de Korus.`,"PLANO MEDIO — hematita en la lupa, 35 mm",9],
+["BRENN","cara_miguel",`Tiene más hierro oxidado del que debería. Eso explicaría las manchas.`,"PRIMER PLANO — Miguel, 85 mm",5],
+["MIGUEL","cara_miguel",`Hipótesis: el óxido contamina el cristal y reduce su conductividad vibratoria.`,"PRIMER PLANO — Miguel, 85 mm",5],
+["LIAN","cara_lian",`¿Cómo se comprueba?`,"PRIMER PLANO — Lian, 85 mm",3],
+["MIGUEL","cara_miguel",`Con un experimento. Separamos el hierro de los cristales de un caparazón muerto, sin tocar a nadie vivo.`,"PRIMER PLANO — Miguel, 85 mm",7],
+["NARRADOR","lab_1",`Montaron un laboratorio al aire libre: dos vasos, una disolución salina y dos varillas conectadas a una pila de cobre y zinc. Era una electrólisis sencilla.`,"PLANO MEDIO — el laboratorio al aire libre, 35 mm",10],
+["NARRADOR","prueba_1",`Hundieron un fragmento de caparazón. El hierro se depositó sobre una de las varillas como una película pardusca. Al sacarlo, el cristal brillaba más y vibraba con más claridad al golpearlo.`,"PLANO MEDIO — el cristal brilla más, 35 mm",11],
+["MIGUEL","cara_miguel",`No voy a aplicárselo a nadie. Se lo mostraré a Isótopo, y él decidirá qué hacer con su propio cuerpo.`,"PRIMER PLANO — Miguel, 85 mm",8],
+["NARRADOR","isotopo2_1",`Isótopo observó la varilla, golpeó el suelo con un ritmo rápido, y se alejó. Volvió dos días después con un filtro de musgo y una corriente de electricidad estática que había construido él solo.`,"PLANO MEDIO — su propio filtro de musgo, 35 mm",12],
+["LIAN","cara_lian",`Dice: «La dieta se puede limpiar antes de comer, no después».`,"PRIMER PLANO — Lian, 85 mm",5],
+["MIGUEL","cara_miguel",`Eso es exactamente lo que yo no podía haberle enseñado.`,"PRIMER PLANO — Miguel, 85 mm",5],
+["NARRADOR","cierre_1",`Esa noche, Milian anotó en un cuaderno una frase: «Enseñar es dar el porqué. Lo demás es cosa del alumno». Fuera, Isótopo seguía trabajando con su filtro, bajo la luz roja de una estrella que no se ponía.`,"PLANO MEDIO — Isótopo sigue trabajando, 35 mm",14],
+["NARRADOR","fin",`Al anochecer, Isótopo se acercó al campamento y puso un caparazón fino ante Milian. No dijo nada. Lían tradujo: «Para que la próxima vez sepas con qué cuerpo pensamos».`,"PLANO MEDIO — fin, 35 mm",11],
+["MIGUEL","cara_miguel",`Dígale que lo recibo con respeto.`,"PRIMER PLANO — Miguel, 85 mm",3],
 ["NARRADOR","negro",`Continuará...`,"PLANO GENERAL — fundido a negro, 24 mm",3]
 ];
 
@@ -831,14 +856,23 @@ function notaFig(lines,bg){
 }
 
 const ART = {
-"titulo": baseTorreNoche() + cap("luna llena sin niebla","#9fd8ff"),
-"shim_voz": intercomFig("") + cap("intercomunicador neural","#7ff0b6"),
+"titulo": baseTaller() + lianFig(400,410,1.50,false) + cap("hablar con los pies","#9fd8ff"),
+"cara_lian": caraLian(),
 "cara_miguel": caraMiguel(false),
-"noche": baseTorreNoche() + cap("las lámparas de la ciudad","#9fd8ff"),
-"pausa": baseTaller() + miguelFig(400,410,1.50,false) + cap("lo que perdiste no vuelve","#9fd8ff"),
-"silencio": baseTorreNoche() + cap("el viento en las lámparas","#9fd8ff"),
-"abrazo": baseTaller() + miguelFig(400,410,1.50,false) + cap("la mano en el pecho","#9fd8ff"),
-"cierre": baseTorreNoche() + cap("amanece","#9fd8ff"),
+"caparazon": notaFig(['Cada cicatriz','es un dato.']) + cap("la biblioteca que camina","#9fd8ff"),
+"coro": '<rect width="800" height="450" fill="#1a0a0c"/><circle cx="620" cy="120" r="70" fill="#a8301a" opacity=".85"/><rect y="320" width="800" height="130" fill="#20161a"/><g transform="translate(250,260) scale(1)"><polygon points="0,-60 45,-20 30,35 -30,35 -45,-20" fill="#7fd6e8" fill-opacity=".55" stroke="#bfefff" stroke-width="3"/><line x1="-30.0" y1="35" x2="-72.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="-15.0" y1="35" x2="-36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="0.0" y1="35" x2="0.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="15.0" y1="35" x2="36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="30.0" y1="35" x2="72.0" y2="80" stroke="#bfefff" stroke-width="5"/><circle cx="-24" cy="-18" r="3" fill="#fff"/><circle cx="-12" cy="-18" r="3" fill="#fff"/><circle cx="0" cy="-18" r="3" fill="#fff"/><circle cx="12" cy="-18" r="3" fill="#fff"/><circle cx="24" cy="-18" r="3" fill="#fff"/></g><g transform="translate(400,260) scale(1)"><polygon points="0,-60 45,-20 30,35 -30,35 -45,-20" fill="#7fd6e8" fill-opacity=".55" stroke="#bfefff" stroke-width="3"/><line x1="-30.0" y1="35" x2="-72.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="-15.0" y1="35" x2="-36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="0.0" y1="35" x2="0.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="15.0" y1="35" x2="36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="30.0" y1="35" x2="72.0" y2="80" stroke="#bfefff" stroke-width="5"/><circle cx="-24" cy="-18" r="3" fill="#fff"/><circle cx="-12" cy="-18" r="3" fill="#fff"/><circle cx="0" cy="-18" r="3" fill="#fff"/><circle cx="12" cy="-18" r="3" fill="#fff"/><circle cx="24" cy="-18" r="3" fill="#fff"/></g><g transform="translate(550,260) scale(1)"><polygon points="0,-60 45,-20 30,35 -30,35 -45,-20" fill="#7fd6e8" fill-opacity=".55" stroke="#bfefff" stroke-width="3"/><line x1="-30.0" y1="35" x2="-72.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="-15.0" y1="35" x2="-36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="0.0" y1="35" x2="0.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="15.0" y1="35" x2="36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="30.0" y1="35" x2="72.0" y2="80" stroke="#bfefff" stroke-width="5"/><circle cx="-24" cy="-18" r="3" fill="#fff"/><circle cx="-12" cy="-18" r="3" fill="#fff"/><circle cx="0" cy="-18" r="3" fill="#fff"/><circle cx="12" cy="-18" r="3" fill="#fff"/><circle cx="24" cy="-18" r="3" fill="#fff"/></g>' + cap("un Coro de tres","#9fd8ff"),
+"comida": '<rect width="800" height="450" fill="#1a0a0c"/><circle cx="620" cy="120" r="70" fill="#a8301a" opacity=".85"/><rect y="320" width="800" height="130" fill="#20161a"/><g transform="translate(400,260) scale(1.2)"><polygon points="0,-60 45,-20 30,35 -30,35 -45,-20" fill="#7fd6e8" fill-opacity=".55" stroke="#bfefff" stroke-width="3"/><line x1="-30.0" y1="35" x2="-72.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="-15.0" y1="35" x2="-36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="0.0" y1="35" x2="0.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="15.0" y1="35" x2="36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="30.0" y1="35" x2="72.0" y2="80" stroke="#bfefff" stroke-width="5"/><circle cx="-24" cy="-18" r="3" fill="#fff"/><circle cx="-12" cy="-18" r="3" fill="#fff"/><circle cx="0" cy="-18" r="3" fill="#fff"/><circle cx="12" cy="-18" r="3" fill="#fff"/><circle cx="24" cy="-18" r="3" fill="#fff"/></g>' + cap("lamen la humedad de la roca","#9fd8ff"),
+"joven": '<rect width="800" height="450" fill="#1a0a0c"/><circle cx="620" cy="120" r="70" fill="#a8301a" opacity=".85"/><rect y="320" width="800" height="130" fill="#20161a"/><g transform="translate(400,260) scale(1.4)"><polygon points="0,-60 45,-20 30,35 -30,35 -45,-20" fill="#6a6a6a" fill-opacity=".55" stroke="#bfefff" stroke-width="3"/><line x1="-30.0" y1="35" x2="-72.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="-15.0" y1="35" x2="-36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="0.0" y1="35" x2="0.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="15.0" y1="35" x2="36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="30.0" y1="35" x2="72.0" y2="80" stroke="#bfefff" stroke-width="5"/><circle cx="-24" cy="-18" r="3" fill="#fff"/><circle cx="-12" cy="-18" r="3" fill="#fff"/><circle cx="0" cy="-18" r="3" fill="#fff"/><circle cx="12" cy="-18" r="3" fill="#fff"/><circle cx="24" cy="-18" r="3" fill="#fff"/></g>' + cap("un joven con grietas opacas","#9fd8ff"),
+"cierre": '<rect width="800" height="450" fill="#1a0a0c"/><circle cx="620" cy="120" r="70" fill="#a8301a" opacity=".85"/><rect y="320" width="800" height="130" fill="#20161a"/><g transform="translate(400,260) scale(1.4)"><polygon points="0,-60 45,-20 30,35 -30,35 -45,-20" fill="#6a6a6a" fill-opacity=".55" stroke="#bfefff" stroke-width="3"/><line x1="-30.0" y1="35" x2="-72.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="-15.0" y1="35" x2="-36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="0.0" y1="35" x2="0.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="15.0" y1="35" x2="36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="30.0" y1="35" x2="72.0" y2="80" stroke="#bfefff" stroke-width="5"/><circle cx="-24" cy="-18" r="3" fill="#fff"/><circle cx="-12" cy="-18" r="3" fill="#fff"/><circle cx="0" cy="-18" r="3" fill="#fff"/><circle cx="12" cy="-18" r="3" fill="#fff"/><circle cx="24" cy="-18" r="3" fill="#fff"/></g>' + cap("apenas brilla","#9fd8ff"),
+"titulo_1": '<rect width="800" height="450" fill="#1a0a0c"/><circle cx="620" cy="120" r="70" fill="#a8301a" opacity=".85"/><rect y="320" width="800" height="130" fill="#20161a"/>' + cap("extranjeros aceptados","#9fd8ff"),
+"isotopo_1": '<rect width="800" height="450" fill="#1a0a0c"/><circle cx="620" cy="120" r="70" fill="#a8301a" opacity=".85"/><rect y="320" width="800" height="130" fill="#20161a"/><g transform="translate(400,260) scale(1.4)"><polygon points="0,-60 45,-20 30,35 -30,35 -45,-20" fill="#8a5a4a" fill-opacity=".55" stroke="#bfefff" stroke-width="3"/><line x1="-30.0" y1="35" x2="-72.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="-15.0" y1="35" x2="-36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="0.0" y1="35" x2="0.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="15.0" y1="35" x2="36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="30.0" y1="35" x2="72.0" y2="80" stroke="#bfefff" stroke-width="5"/><circle cx="-24" cy="-18" r="3" fill="#fff"/><circle cx="-12" cy="-18" r="3" fill="#fff"/><circle cx="0" cy="-18" r="3" fill="#fff"/><circle cx="12" cy="-18" r="3" fill="#fff"/><circle cx="24" cy="-18" r="3" fill="#fff"/></g>' + cap("Isótopo, caparazón con ácido","#9fd8ff"),
+"trad_1": baseTaller() + lianFig(400,410,1.50,false) + cap("Lían traduce el zumbido","#9fd8ff"),
+"muestra_1": notaFig(['Hematita:','óxido de hierro.']) + cap("hematita en la lupa","#9fd8ff"),
+"lab_1": notaFig(['Electrólisis:','pila Cu-Zn','varillas','disolución salina']) + cap("el laboratorio al aire libre","#9fd8ff"),
+"prueba_1": '<rect width="800" height="450" fill="#1a0a0c"/><circle cx="620" cy="120" r="70" fill="#a8301a" opacity=".85"/><rect y="320" width="800" height="130" fill="#20161a"/><g transform="translate(400,260) scale(1.4)"><polygon points="0,-60 45,-20 30,35 -30,35 -45,-20" fill="#7fd6e8" fill-opacity=".55" stroke="#bfefff" stroke-width="3"/><line x1="-30.0" y1="35" x2="-72.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="-15.0" y1="35" x2="-36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="0.0" y1="35" x2="0.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="15.0" y1="35" x2="36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="30.0" y1="35" x2="72.0" y2="80" stroke="#bfefff" stroke-width="5"/><circle cx="-24" cy="-18" r="3" fill="#fff"/><circle cx="-12" cy="-18" r="3" fill="#fff"/><circle cx="0" cy="-18" r="3" fill="#fff"/><circle cx="12" cy="-18" r="3" fill="#fff"/><circle cx="24" cy="-18" r="3" fill="#fff"/></g>' + cap("el cristal brilla más","#9fd8ff"),
+"isotopo2_1": '<rect width="800" height="450" fill="#1a0a0c"/><circle cx="620" cy="120" r="70" fill="#a8301a" opacity=".85"/><rect y="320" width="800" height="130" fill="#20161a"/><g transform="translate(400,260) scale(1.4)"><polygon points="0,-60 45,-20 30,35 -30,35 -45,-20" fill="#8a5a4a" fill-opacity=".55" stroke="#bfefff" stroke-width="3"/><line x1="-30.0" y1="35" x2="-72.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="-15.0" y1="35" x2="-36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="0.0" y1="35" x2="0.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="15.0" y1="35" x2="36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="30.0" y1="35" x2="72.0" y2="80" stroke="#bfefff" stroke-width="5"/><circle cx="-24" cy="-18" r="3" fill="#fff"/><circle cx="-12" cy="-18" r="3" fill="#fff"/><circle cx="0" cy="-18" r="3" fill="#fff"/><circle cx="12" cy="-18" r="3" fill="#fff"/><circle cx="24" cy="-18" r="3" fill="#fff"/></g>' + cap("su propio filtro de musgo","#9fd8ff"),
+"cierre_1": '<rect width="800" height="450" fill="#1a0a0c"/><circle cx="620" cy="120" r="70" fill="#a8301a" opacity=".85"/><rect y="320" width="800" height="130" fill="#20161a"/><g transform="translate(400,260) scale(1.4)"><polygon points="0,-60 45,-20 30,35 -30,35 -45,-20" fill="#8a5a4a" fill-opacity=".55" stroke="#bfefff" stroke-width="3"/><line x1="-30.0" y1="35" x2="-72.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="-15.0" y1="35" x2="-36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="0.0" y1="35" x2="0.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="15.0" y1="35" x2="36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="30.0" y1="35" x2="72.0" y2="80" stroke="#bfefff" stroke-width="5"/><circle cx="-24" cy="-18" r="3" fill="#fff"/><circle cx="-12" cy="-18" r="3" fill="#fff"/><circle cx="0" cy="-18" r="3" fill="#fff"/><circle cx="12" cy="-18" r="3" fill="#fff"/><circle cx="24" cy="-18" r="3" fill="#fff"/></g>' + cap("Isótopo sigue trabajando","#9fd8ff"),
+"fin": baseTorreNoche() + cap("fin","#9fd8ff"),
 "negro": '<rect width="800" height="450" fill="#000"/><text x="400" y="240" font-size="46" text-anchor="middle" fill="#8fa8bb" letter-spacing="6">CONTINUARÁ...</text>'
 };
 
@@ -1047,7 +1081,7 @@ lanzarPlano();
 /* ============================================================
    LISTA DE VERIFICACIÓN DE CONSISTENCIA — NO CAMBIAR NUNCA
 
-   CANON — nadie sabe qué parte perdió Milian.
+   REGLA — «enseñar, no construir» se pone a prueba al final.    CIENCIA — hipótesis rotulada como hipótesis; sin curar a nadie directamente. 
    ============================================================ */
 </script>
 </body>

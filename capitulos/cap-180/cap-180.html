@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>La Unión de los destinos — Cap. CLXXX: Hasta Dónde</title>
+<title>La Unión de los destinos — Cap. CLXXX: El Ojo de Cronos</title>
 <style>
   *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
   html,body{margin:0;padding:0;background:#070a0d;color:#e8eef4;
@@ -94,7 +94,7 @@
 
   <header>
     <h1>La Unión de los destinos</h1>
-    <div class="sub">CAP. CLXXX · HASTA DÓNDE · ANIMATIC</div>
+    <div class="sub">CAP. CLXXX · EL OJO DE CRONOS · ANIMATIC</div>
   </header>
 
   <div class="stage" id="stage">
@@ -146,7 +146,8 @@
 
   <section class="biblia">
     <h2>Biblia de personajes</h2>
-    <div class="card"><h3>HASTA DÓNDE</h3><p>Miguel responde a Resonancia-Profunda: sin armas, sin máquinas que piensen por ellos, sin naves; tres cosas: cálculo, química y reglas. Los Kimati aceptan. El Minero transmite en la lengua de Korus: «Este sistema está en proceso de adquisición… La cooperación será compensada». Su hexágono amarillo se parece al de los Auditores.</p></div>
+    <div class="card"><h3>EL OJO DE CRONOS</h3><p>Una estrella puede actuar como lente gravitacional (predicción de Einstein, 1915; medida por Eddington en 1919); la lente enfoca a gran distancia (en el Sol, unas 550 veces la distancia Tierra-Sol). Como la Tierra está a 40 años luz, la luz que llega hoy salió en 2014. Los Auditores permiten mirar, no tocar. Miguel ve Zipaquirá y una ambulancia frente a la casa de sus tíos.</p></div>
+
   </section>
 
 </div>
@@ -154,32 +155,57 @@
 <script>
 /* ============================================================
    LA UNIÓN DE LOS DESTINOS — CAP. CLXXX
-   "Hasta Dónde"
+   "El Ojo de Cronos"
    ARREGLO EDITABLE DE PLANOS:
    [quién habla, viñeta, diálogo exacto, tipo de plano/cámara, duración s]
    ============================================================ */
 const planes = [
-["NARRADOR","titulo",`Penumbra, mes 10. Pasaron diez días sin drones. El Primer Círculo convocó a los extranjeros a la plaza de basalto.`,"PLANO MEDIO — la plaza de basalto, 35 mm",8],
-["NARRADOR","circulo",`Resonancia-Profunda, la mayor de los Kimati, era alta y lenta, con el caparazón cubierto de espirales de plata. Habló con una sola vibración larga.`,"PLANO MEDIO — Resonancia-Profunda, espirales de plata, 35 mm",9],
-["LIAN","cara_lian",`Dice: «Nos habéis dado un porqué. Os pedimos un hasta dónde».`,"PRIMER PLANO — Lian, 85 mm",5],
-["MIGUEL","cara_miguel",`Responderé yo. Lían, traduzca con exactitud.`,"PRIMER PLANO — Miguel, 85 mm",3],
-["MIGUEL","cara_miguel",`No les daré armas. No les daré máquinas que piensen por ustedes. No les daré naves.`,"PRIMER PLANO — Miguel, 85 mm",7],
-["LIAN","cara_lian",`Los ojos de los Kimati se han vuelto hacia usted.`,"PRIMER PLANO — Lian, 85 mm",5],
-["MIGUEL","cara_miguel",`Les daré tres cosas. Cálculo, para que vean antes de que el enemigo actúe. Química, para que fabriquen lo suyo con lo que ya tienen. Y reglas, para que no se parezcan a quien los ataca.`,"PRIMER PLANO — Miguel, 85 mm",13],
-["NARRADOR","cero",`Cero dibujó una espiral en la arena. Amplitud golpeó el suelo y su traducción fue breve.`,"PLANO MEDIO — Cero dibuja una espiral, 35 mm",7],
-["LIAN","cara_lian",`Dicen: «Es poco».`,"PRIMER PLANO — Lian, 85 mm",3],
-["MIGUEL","cara_miguel",`Es poco hoy. Mañana será todo lo que ustedes quieran, porque será de ustedes.`,"PRIMER PLANO — Miguel, 85 mm",6],
-["NARRADOR","silencio",`El Primer Círculo guardó silencio un tiempo largo. Después, una vibración grave que Lían tradujo sin mirar a nadie.`,"PLANO MEDIO — un silencio largo, 35 mm",8],
-["LIAN","cara_lian",`Dicen: «Aceptado. Pero el tiempo no espera».`,"PRIMER PLANO — Lian, 85 mm",4],
-["NARRADOR","zumbido",`En ese instante, una luz amarilla cruzó el cielo. La plataforma del Minero había cambiado de posición. Ahora estaba justo sobre la franja, tan baja que sus aletas se veían a simple vista.`,"PLANO MEDIO — la plataforma, muy baja, 35 mm",12],
-["BRENN","cara_miguel",`Está transmitiendo.`,"PRIMER PLANO — Miguel, 85 mm",3],
-["MIGUEL","cara_miguel",`¿A quién?`,"PRIMER PLANO — Miguel, 85 mm",3],
-["BRENN","cara_miguel",`A nosotros. En la lengua de Korus.`,"PRIMER PLANO — Miguel, 85 mm",4],
-["NARRADOR","mensaje",`La voz que bajó del cielo no era humana ni Kimati. Era plana, sin respiración, sin acento. Hablaba despacio, con la precisión de una máquina.`,"PLANO MEDIO — una voz plana, sin respiración, 35 mm",9],
-["NARRADOR","texto",`«Este sistema está en proceso de adquisición. La extracción continuará. La resistencia será registrada. La cooperación será compensada.»`,"PLANO MEDIO — el mensaje del Minero, 35 mm",7],
-["MIGUEL","cara_miguel",`¿Compensada?`,"PRIMER PLANO — Miguel, 85 mm",3],
-["NARRADOR","cierre",`Miguel miró a Lían, a Brenn, a los Kimati. Nadie habló. Sobre sus cabezas, un hexágono diminuto, amarillo, brillaba en la plataforma. No era el de los Auditores, pero se le parecía demasiado.`,"PLANO MEDIO — un hexágono amarillo, 35 mm",12],
-["NARRADOR","negro",`Fin del bloque. Continuará...`,"PLANO GENERAL — fundido a negro, 24 mm",3]
+["NARRADOR","titulo",`Penumbra, mes 20. Año 29 de Kepler; en la Tierra, 2054. Había una pregunta que Miguel no se había permitido hacer desde que cruzó el mundo de los Auditores: ¿cómo está mi casa?`,"PLANO MEDIO — una pregunta guardada cuarenta años, 35 mm",12],
+["NARRADOR","ojo",`La respuesta se llamaba el Ojo de Cronos. Amplitud lo había construido con medio año de paciencia, el hierro de Borek y la soldadura de Jax: un anillo de espejos de cristal alrededor de la estrella roja, para usar su gravedad como lente.`,"PLANO MEDIO — un anillo de espejos de cristal, 35 mm",15],
+["SHIMAITÍN","shim_voz",`Esto es ciencia real, Miguel. En 1919, Eddington midió cómo el Sol desvía la luz de las estrellas. Einstein lo había predicho en 1915. Una masa curva el espacio y la luz sigue esa curva.`,"PRIMER PLANO — ondas verdes, 85 mm",13],
+["MIGUEL","cara_miguel",`Entonces una estrella es una lupa.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["SHIMAITÍN","shim_voz",`Una lupa muy imperfecta. Para enfocar bien, hay que colocarse lejos de la estrella, a una distancia llamada foco. Para el Sol, unos quinientos cincuenta veces la distancia Tierra-Sol.`,"PRIMER PLANO — ondas verdes, 85 mm",11],
+["NARRADOR","retraso",`Brenn dibujó en la arena un segundo hecho, tan simple que dolía. La Tierra queda a cuarenta años luz. La luz que hoy llega a Penumbra salió de allí hace cuarenta años.`,"PLANO MEDIO — la luz llega con retraso, 35 mm",12],
+["BRENN","cara_miguel",`Maestro, si la lente funciona, no veremos la Tierra de hoy. Veremos la de 2014.`,"PRIMER PLANO — Miguel, 85 mm",6],
+["MIGUEL","cara_miguel",`El año en que me fui.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["NARRADOR","pausa",`Miguel no dijo nada. Se sentó. Los Kimati, que no olvidan, guardaron silencio con él, sin que nadie se lo pidiera.`,"PLANO MEDIO — los Kimati guardan silencio con él, 35 mm",8],
+["SHIMAITÍN","shim_voz",`Los Auditores aprobaron esta observación con una sola condición. Se mira. No se toca.`,"PRIMER PLANO — ondas verdes, 85 mm",6],
+["NARRADOR","encendido",`Amplitud activó el anillo. Cero ajustó la espiral. Durante un minuto, el cielo mostró solo ruido.`,"PLANO MEDIO — un minuto de ruido, 35 mm",7],
+["NARRADOR","imagen",`Entonces, poco a poco, el ruido se ordenó. Un borde de nubes. Un valle verde. Un camino de tierra.`,"PLANO MEDIO — un camino de tierra, un valle verde, 35 mm",8],
+["MIGUEL","cara_miguel",`Zipaquirá.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["NARRADOR","pueblo",`Era una tarde de martes. Se veía una calle, una fila de casas bajas, una iglesia de piedra con una cruz de hierro. Un perro cruzaba la calle sin apuro.`,"PLANO MEDIO — una tarde de martes, 35 mm",11],
+["NARRADOR","recuerdo",`Miguel reconoció el perro. Era del vecino. Se llamaba Capitán y nunca ladraba a nadie.`,"PLANO MEDIO — el perro Capitán, 35 mm",6],
+["SHIMAITÍN","shim_voz",`Quiero decirle algo antes de que mire más. La resolución es baja. Esto no es una película. Es la luz que cae sobre una lente, y cada punto vale por muy poco.`,"PRIMER PLANO — ondas verdes, 85 mm",12],
+["MIGUEL","cara_miguel",`Lo sé. Pero es mi casa.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["NARRADOR","ambulancia",`En una esquina, tres puntos rojos parpadeaban. Era una ambulancia de pueblo, con las luces encendidas. Estaba parada frente a una casa que Miguel conocía de memoria.`,"PLANO MEDIO — tres puntos rojos, 35 mm",10],
+["LIAN","cara_lian",`Lo siento mucho.`,"PRIMER PLANO — Lian, 85 mm",3],
+["MIGUEL","cara_miguel",`No sé qué día es. No sé qué pasa. Pero esa casa es de mis tíos.`,"PRIMER PLANO — Miguel, 85 mm",7],
+["NARRADOR","taller",`Durante semanas, el taller de la Escuela no se apagó. Borek forjaba los marcos de los espejos; Jax los soldaba con su brazo de acero; las Gemelas medían la dilatación del cristal con el calor de la estrella.`,"PLANO MEDIO — taller, 35 mm",14],
+["BOREK","cara_tulo",`Esto es un anillo, patrón. Pero un anillo que no cabe en ninguna mano.`,"PRIMER PLANO — Tulo, 85 mm",6],
+["MIGUEL","cara_miguel",`Cabe en muchas, don Borek. Solo hay que pasarlo de una a otra.`,"PRIMER PLANO — Miguel, 85 mm",6],
+["LYRA","cara_suri",`Mi cálculo dice que la lente no necesita ser tan grande. La estrella es pequeña y roja, así que el foco queda más cerca que el del Sol.`,"PRIMER PLANO — Suri, 85 mm",10],
+["CERO","cara_lian",`Cero dice: «Mi cristal da el mismo resultado. Y una cuarta cifra: por si me equivoco en la masa de la estrella».`,"PRIMER PLANO — Lian, 85 mm",8],
+["LYRA","cara_suri",`Esa cuarta cifra me tiene enamorada de su cristal.`,"PRIMER PLANO — Suri, 85 mm",4],
+["NARRADOR","prueba",`Hicieron una primera prueba de enfoque con una estrella cualquiera. La imagen salió borrosa, doblada en un anillo de luz.`,"PLANO MEDIO — prueba, 35 mm",8],
+["JAX","cara_capataz",`¿Eso es lo que se supone que sea?`,"PRIMER PLANO — Capataz, 85 mm",4],
+["SHIMAITÍN","shim_voz",`Sí, Jax. Se llama anillo de Einstein, y es la forma que toma la luz cuando la lente y el objeto están alineados. Es un fenómeno real y observado en el cielo.`,"PRIMER PLANO — ondas verdes, 85 mm",12],
+["JAX","cara_capataz",`Bonito. Parece un aro de boda.`,"PRIMER PLANO — Capataz, 85 mm",3],
+["NARRADOR","ajuste",`Pasaron otro mes ajustando. Cada noche las Gemelas medían la radiación, Lyra recalculaba y Cero comparaba. Cuando algo no cuadraba, el cristal lo decía en su cifra pálida y nadie lo ocultaba.`,"PLANO MEDIO — ajuste, 35 mm",12],
+["MIGUEL","cara_miguel",`¿Cuánto falta?`,"PRIMER PLANO — Miguel, 85 mm",3],
+["LYRA","cara_suri",`Una semana, si no hay sorpresas.`,"PRIMER PLANO — Suri, 85 mm",3],
+["BOREK","cara_tulo",`Siempre hay sorpresas, mi niña.`,"PRIMER PLANO — Tulo, 85 mm",3],
+["NARRADOR","alinea",`La noche de la alineación, todos subieron a la azotea. Nadie hablaba. El anillo de espejos brillaba, pequeño, contra la estrella roja.`,"PLANO MEDIO — alinea, 35 mm",8],
+["NARRADOR","primera",`Cuando el anillo se encendió, la imagen apareció primero como un resplandor y después, de a poco, como una calle.`,"PLANO MEDIO — primera, 35 mm",8],
+["LYRA","cara_suri",`Es una calle. Es una calle de verdad.`,"PRIMER PLANO — Suri, 85 mm",4],
+["NARRADOR","calle",`Una calle de tierra, un camión viejo, un perro dormido bajo una sombra. Cuarenta años de luz entregaban su cargamento sin ruido.`,"PLANO MEDIO — calle, 35 mm",8],
+["MIGUEL","cara_miguel",`Capitán.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["CERO","cara_lian",`Cero dice: «La cuarta cifra marca un margen del tres por ciento. Es la luz, no la memoria».`,"PRIMER PLANO — Lian, 85 mm",7],
+["SHIMAITÍN","shim_voz",`Está viendo la Tierra de hace cuarenta años, Milian. Comprobado: la luz tarda ese tiempo. Hipótesis: que la imagen sea la de un martes particular. Ficción: que podamos elegir el día.`,"PRIMER PLANO — ondas verdes, 85 mm",11],
+["NARRADOR","llanto",`Nadie dijo nada durante un minuto. Jax miraba el suelo. Borek tenía los ojos rojos y fingía que era polvo.`,"PLANO MEDIO — llanto, 35 mm",8],
+["MIGUEL","cara_miguel",`Gracias. A todos. Esto no es un capricho.`,"PRIMER PLANO — Miguel, 85 mm",4],
+["BOREK","cara_tulo",`Ya lo sé, patrón. Es una casa.`,"PRIMER PLANO — Tulo, 85 mm",4],
+["NARRADOR","cierre",`El Ojo de Cronos siguió mirando. Miguel no apartó los ojos. Por primera vez en cuarenta años, estaba viendo su casa, y ya sabía que había llegado tarde.`,"PLANO MEDIO — llegó tarde, 35 mm",10],
+["NARRADOR","negro",`Continuará...`,"PLANO GENERAL — fundido a negro, 24 mm",3]
 ];
 
 /* ============================================================
@@ -832,16 +858,29 @@ function notaFig(lines,bg){
 }
 
 const ART = {
-"titulo": '<rect width="800" height="450" fill="#1a0a0c"/><circle cx="620" cy="120" r="70" fill="#a8301a" opacity=".85"/><rect y="320" width="800" height="130" fill="#20161a"/><g transform="translate(300,260) scale(1)"><polygon points="0,-60 45,-20 30,35 -30,35 -45,-20" fill="#7fd6e8" fill-opacity=".55" stroke="#bfefff" stroke-width="3"/><line x1="-30.0" y1="35" x2="-72.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="-15.0" y1="35" x2="-36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="0.0" y1="35" x2="0.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="15.0" y1="35" x2="36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="30.0" y1="35" x2="72.0" y2="80" stroke="#bfefff" stroke-width="5"/><circle cx="-24" cy="-18" r="3" fill="#fff"/><circle cx="-12" cy="-18" r="3" fill="#fff"/><circle cx="0" cy="-18" r="3" fill="#fff"/><circle cx="12" cy="-18" r="3" fill="#fff"/><circle cx="24" cy="-18" r="3" fill="#fff"/></g><g transform="translate(500,260) scale(1)"><polygon points="0,-60 45,-20 30,35 -30,35 -45,-20" fill="#7fd6e8" fill-opacity=".55" stroke="#bfefff" stroke-width="3"/><line x1="-30.0" y1="35" x2="-72.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="-15.0" y1="35" x2="-36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="0.0" y1="35" x2="0.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="15.0" y1="35" x2="36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="30.0" y1="35" x2="72.0" y2="80" stroke="#bfefff" stroke-width="5"/><circle cx="-24" cy="-18" r="3" fill="#fff"/><circle cx="-12" cy="-18" r="3" fill="#fff"/><circle cx="0" cy="-18" r="3" fill="#fff"/><circle cx="12" cy="-18" r="3" fill="#fff"/><circle cx="24" cy="-18" r="3" fill="#fff"/></g>' + cap("la plaza de basalto","#9fd8ff"),
-"circulo": '<rect width="800" height="450" fill="#1a0a0c"/><circle cx="620" cy="120" r="70" fill="#a8301a" opacity=".85"/><rect y="320" width="800" height="130" fill="#20161a"/><g transform="translate(400,250) scale(1.9)"><polygon points="0,-60 45,-20 30,35 -30,35 -45,-20" fill="#e8e8f0" fill-opacity=".55" stroke="#bfefff" stroke-width="3"/><line x1="-30.0" y1="35" x2="-72.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="-15.0" y1="35" x2="-36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="0.0" y1="35" x2="0.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="15.0" y1="35" x2="36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="30.0" y1="35" x2="72.0" y2="80" stroke="#bfefff" stroke-width="5"/><circle cx="-24" cy="-18" r="3" fill="#fff"/><circle cx="-12" cy="-18" r="3" fill="#fff"/><circle cx="0" cy="-18" r="3" fill="#fff"/><circle cx="12" cy="-18" r="3" fill="#fff"/><circle cx="24" cy="-18" r="3" fill="#fff"/></g>' + cap("Resonancia-Profunda, espirales de plata","#9fd8ff"),
-"cara_lian": caraLian(),
+"titulo": '<rect width="800" height="450" fill="#1a0a0c"/><circle cx="620" cy="120" r="70" fill="#a8301a" opacity=".85"/><rect y="320" width="800" height="130" fill="#20161a"/>' + cap("una pregunta guardada cuarenta años","#9fd8ff"),
+"ojo": '<rect width="800" height="450" fill="#05080f"/><circle cx="400" cy="225" r="30" fill="#ff5030"/><ellipse cx="400" cy="225" rx="70" ry="24" fill="none" stroke="#9fb0ff" stroke-width="2"/><ellipse cx="400" cy="225" rx="110" ry="38" fill="none" stroke="#9fb0ff" stroke-width="2"/><ellipse cx="400" cy="225" rx="150" ry="52" fill="none" stroke="#9fb0ff" stroke-width="2"/><ellipse cx="400" cy="225" rx="190" ry="66" fill="none" stroke="#9fb0ff" stroke-width="2"/>' + cap("un anillo de espejos de cristal","#9fd8ff"),
+"shim_voz": intercomFig("") + cap("intercomunicador neural","#7ff0b6"),
 "cara_miguel": caraMiguel(false),
-"cero": '<rect width="800" height="450" fill="#1a0a0c"/><circle cx="620" cy="120" r="70" fill="#a8301a" opacity=".85"/><rect y="320" width="800" height="130" fill="#20161a"/><g transform="translate(400,260) scale(1.2)"><polygon points="0,-60 45,-20 30,35 -30,35 -45,-20" fill="#ffd9a0" fill-opacity=".55" stroke="#bfefff" stroke-width="3"/><line x1="-30.0" y1="35" x2="-72.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="-15.0" y1="35" x2="-36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="0.0" y1="35" x2="0.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="15.0" y1="35" x2="36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="30.0" y1="35" x2="72.0" y2="80" stroke="#bfefff" stroke-width="5"/><circle cx="-24" cy="-18" r="3" fill="#fff"/><circle cx="-12" cy="-18" r="3" fill="#fff"/><circle cx="0" cy="-18" r="3" fill="#fff"/><circle cx="12" cy="-18" r="3" fill="#fff"/><circle cx="24" cy="-18" r="3" fill="#fff"/></g>' + cap("Cero dibuja una espiral","#9fd8ff"),
-"silencio": '<rect width="800" height="450" fill="#1a0a0c"/><circle cx="620" cy="120" r="70" fill="#a8301a" opacity=".85"/><rect y="320" width="800" height="130" fill="#20161a"/><g transform="translate(400,250) scale(1.9)"><polygon points="0,-60 45,-20 30,35 -30,35 -45,-20" fill="#e8e8f0" fill-opacity=".55" stroke="#bfefff" stroke-width="3"/><line x1="-30.0" y1="35" x2="-72.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="-15.0" y1="35" x2="-36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="0.0" y1="35" x2="0.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="15.0" y1="35" x2="36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="30.0" y1="35" x2="72.0" y2="80" stroke="#bfefff" stroke-width="5"/><circle cx="-24" cy="-18" r="3" fill="#fff"/><circle cx="-12" cy="-18" r="3" fill="#fff"/><circle cx="0" cy="-18" r="3" fill="#fff"/><circle cx="12" cy="-18" r="3" fill="#fff"/><circle cx="24" cy="-18" r="3" fill="#fff"/></g>' + cap("un silencio largo","#9fd8ff"),
-"zumbido": '<rect width="800" height="450" fill="#04070d"/><circle cx="0" cy="0" r="1.5" fill="#fff"/><circle cx="97" cy="53" r="1.5" fill="#fff"/><circle cx="194" cy="106" r="1.5" fill="#fff"/><circle cx="291" cy="159" r="1.5" fill="#fff"/><circle cx="388" cy="212" r="1.5" fill="#fff"/><circle cx="485" cy="5" r="1.5" fill="#fff"/><circle cx="582" cy="58" r="1.5" fill="#fff"/><circle cx="679" cy="111" r="1.5" fill="#fff"/><circle cx="776" cy="164" r="1.5" fill="#fff"/><circle cx="73" cy="217" r="1.5" fill="#fff"/><circle cx="170" cy="10" r="1.5" fill="#fff"/><circle cx="267" cy="63" r="1.5" fill="#fff"/><circle cx="364" cy="116" r="1.5" fill="#fff"/><circle cx="461" cy="169" r="1.5" fill="#fff"/><circle cx="558" cy="222" r="1.5" fill="#fff"/><circle cx="655" cy="15" r="1.5" fill="#fff"/><circle cx="752" cy="68" r="1.5" fill="#fff"/><circle cx="49" cy="121" r="1.5" fill="#fff"/><circle cx="146" cy="174" r="1.5" fill="#fff"/><circle cx="243" cy="227" r="1.5" fill="#fff"/><circle cx="340" cy="20" r="1.5" fill="#fff"/><circle cx="437" cy="73" r="1.5" fill="#fff"/><circle cx="534" cy="126" r="1.5" fill="#fff"/><circle cx="631" cy="179" r="1.5" fill="#fff"/><circle cx="728" cy="232" r="1.5" fill="#fff"/><circle cx="25" cy="25" r="1.5" fill="#fff"/><circle cx="122" cy="78" r="1.5" fill="#fff"/><circle cx="219" cy="131" r="1.5" fill="#fff"/><circle cx="316" cy="184" r="1.5" fill="#fff"/><circle cx="413" cy="237" r="1.5" fill="#fff"/><circle cx="510" cy="30" r="1.5" fill="#fff"/><circle cx="607" cy="83" r="1.5" fill="#fff"/><circle cx="704" cy="136" r="1.5" fill="#fff"/><circle cx="1" cy="189" r="1.5" fill="#fff"/><circle cx="98" cy="242" r="1.5" fill="#fff"/><circle cx="195" cy="35" r="1.5" fill="#fff"/><circle cx="292" cy="88" r="1.5" fill="#fff"/><circle cx="389" cy="141" r="1.5" fill="#fff"/><circle cx="486" cy="194" r="1.5" fill="#fff"/><circle cx="583" cy="247" r="1.5" fill="#fff"/><polygon points="300,100 500,100 520,140 280,140" fill="#555"/><circle cx="400" cy="120" r="6" fill="#ffd166"/>' + cap("la plataforma, muy baja","#9fd8ff"),
-"mensaje": intercomFig('') + cap("una voz plana, sin respiración","#9fd8ff"),
-"texto": notaFig(['Sistema en adquisición.','La extracción continuará.','La resistencia será registrada.','La cooperación será compensada.']) + cap("el mensaje del Minero","#9fd8ff"),
-"cierre": '<rect width="800" height="450" fill="#04070d"/><circle cx="0" cy="0" r="1.5" fill="#fff"/><circle cx="97" cy="53" r="1.5" fill="#fff"/><circle cx="194" cy="106" r="1.5" fill="#fff"/><circle cx="291" cy="159" r="1.5" fill="#fff"/><circle cx="388" cy="212" r="1.5" fill="#fff"/><circle cx="485" cy="5" r="1.5" fill="#fff"/><circle cx="582" cy="58" r="1.5" fill="#fff"/><circle cx="679" cy="111" r="1.5" fill="#fff"/><circle cx="776" cy="164" r="1.5" fill="#fff"/><circle cx="73" cy="217" r="1.5" fill="#fff"/><circle cx="170" cy="10" r="1.5" fill="#fff"/><circle cx="267" cy="63" r="1.5" fill="#fff"/><circle cx="364" cy="116" r="1.5" fill="#fff"/><circle cx="461" cy="169" r="1.5" fill="#fff"/><circle cx="558" cy="222" r="1.5" fill="#fff"/><circle cx="655" cy="15" r="1.5" fill="#fff"/><circle cx="752" cy="68" r="1.5" fill="#fff"/><circle cx="49" cy="121" r="1.5" fill="#fff"/><circle cx="146" cy="174" r="1.5" fill="#fff"/><circle cx="243" cy="227" r="1.5" fill="#fff"/><circle cx="340" cy="20" r="1.5" fill="#fff"/><circle cx="437" cy="73" r="1.5" fill="#fff"/><circle cx="534" cy="126" r="1.5" fill="#fff"/><circle cx="631" cy="179" r="1.5" fill="#fff"/><circle cx="728" cy="232" r="1.5" fill="#fff"/><circle cx="25" cy="25" r="1.5" fill="#fff"/><circle cx="122" cy="78" r="1.5" fill="#fff"/><circle cx="219" cy="131" r="1.5" fill="#fff"/><circle cx="316" cy="184" r="1.5" fill="#fff"/><circle cx="413" cy="237" r="1.5" fill="#fff"/><circle cx="510" cy="30" r="1.5" fill="#fff"/><circle cx="607" cy="83" r="1.5" fill="#fff"/><circle cx="704" cy="136" r="1.5" fill="#fff"/><circle cx="1" cy="189" r="1.5" fill="#fff"/><circle cx="98" cy="242" r="1.5" fill="#fff"/><circle cx="195" cy="35" r="1.5" fill="#fff"/><circle cx="292" cy="88" r="1.5" fill="#fff"/><circle cx="389" cy="141" r="1.5" fill="#fff"/><circle cx="486" cy="194" r="1.5" fill="#fff"/><circle cx="583" cy="247" r="1.5" fill="#fff"/><polygon points="400,70 440,90 440,130 400,150 360,130 360,90" fill="none" stroke="#ffd166" stroke-width="3"/>' + cap("un hexágono amarillo","#9fd8ff"),
+"retraso": notaFig(['40 años luz =','la luz sale hace 40 años.']) + cap("la luz llega con retraso","#9fd8ff"),
+"pausa": baseTaller() + miguelFig(400,410,1.50,false) + cap("los Kimati guardan silencio con él","#9fd8ff"),
+"encendido": '<rect width="800" height="450" fill="#05080f"/><circle cx="400" cy="225" r="30" fill="#ff5030"/><ellipse cx="400" cy="225" rx="70" ry="24" fill="none" stroke="#9fb0ff" stroke-width="2"/><ellipse cx="400" cy="225" rx="110" ry="38" fill="none" stroke="#9fb0ff" stroke-width="2"/><ellipse cx="400" cy="225" rx="150" ry="52" fill="none" stroke="#9fb0ff" stroke-width="2"/><ellipse cx="400" cy="225" rx="190" ry="66" fill="none" stroke="#9fb0ff" stroke-width="2"/>' + cap("un minuto de ruido","#9fd8ff"),
+"imagen": '<rect width="800" height="450" fill="#9fb4c8"/><rect y="320" width="800" height="130" fill="#6b6256"/><rect x="40" y="170" width="190" height="150" fill="#c9a97a"/><polygon points="30,170 135,110 240,170" fill="#8a4b2a"/><rect x="300" y="200" width="150" height="120" fill="#d8c8a8"/><polygon points="290,200 375,150 460,200" fill="#7a3f22"/><rect x="520" y="180" width="220" height="140" fill="#b9c4a0"/><rect x="590" y="250" width="40" height="70" fill="#5b3a1e"/>' + cap("un camino de tierra, un valle verde","#9fd8ff"),
+"pueblo": '<rect width="800" height="450" fill="#9fb4c8"/><rect y="320" width="800" height="130" fill="#6b6256"/><rect x="40" y="170" width="190" height="150" fill="#c9a97a"/><polygon points="30,170 135,110 240,170" fill="#8a4b2a"/><rect x="300" y="200" width="150" height="120" fill="#d8c8a8"/><polygon points="290,200 375,150 460,200" fill="#7a3f22"/><rect x="520" y="180" width="220" height="140" fill="#b9c4a0"/><rect x="590" y="250" width="40" height="70" fill="#5b3a1e"/>' + cap("una tarde de martes","#9fd8ff"),
+"recuerdo": '<rect width="800" height="450" fill="#9fb4c8"/><rect y="320" width="800" height="130" fill="#6b6256"/><rect x="40" y="170" width="190" height="150" fill="#c9a97a"/><polygon points="30,170 135,110 240,170" fill="#8a4b2a"/><rect x="300" y="200" width="150" height="120" fill="#d8c8a8"/><polygon points="290,200 375,150 460,200" fill="#7a3f22"/><rect x="520" y="180" width="220" height="140" fill="#b9c4a0"/><rect x="590" y="250" width="40" height="70" fill="#5b3a1e"/>' + cap("el perro Capitán","#9fd8ff"),
+"ambulancia": '<rect width="800" height="450" fill="#9fb4c8"/><rect y="320" width="800" height="130" fill="#6b6256"/><rect x="40" y="170" width="190" height="150" fill="#c9a97a"/><polygon points="30,170 135,110 240,170" fill="#8a4b2a"/><rect x="300" y="200" width="150" height="120" fill="#d8c8a8"/><polygon points="290,200 375,150 460,200" fill="#7a3f22"/><rect x="520" y="180" width="220" height="140" fill="#b9c4a0"/><rect x="590" y="250" width="40" height="70" fill="#5b3a1e"/><circle cx="260" cy="290" r="5" fill="#ff3030"/><circle cx="280" cy="290" r="5" fill="#ff3030"/>' + cap("tres puntos rojos","#9fd8ff"),
+"cara_lian": caraLian(),
+"taller": baseTorreNoche() + cap("taller","#9fd8ff"),
+"cara_tulo": caraTulo(),
+"cara_suri": caraSuri(),
+"prueba": baseTorreNoche() + cap("prueba","#9fd8ff"),
+"cara_capataz": caraCapataz(),
+"ajuste": baseTorreNoche() + cap("ajuste","#9fd8ff"),
+"alinea": baseTorreNoche() + cap("alinea","#9fd8ff"),
+"primera": baseTorreNoche() + cap("primera","#9fd8ff"),
+"calle": baseTorreNoche() + cap("calle","#9fd8ff"),
+"llanto": baseTorreNoche() + cap("llanto","#9fd8ff"),
+"cierre": baseTaller() + miguelFig(170,410,1.15,false) + suriFig(630,410,1.15,false) + cap("llegó tarde","#9fd8ff"),
 "negro": '<rect width="800" height="450" fill="#000"/><text x="400" y="240" font-size="46" text-anchor="middle" fill="#8fa8bb" letter-spacing="6">CONTINUARÁ...</text>'
 };
 
@@ -1050,8 +1089,7 @@ lanzarPlano();
 /* ============================================================
    LISTA DE VERIFICACIÓN DE CONSISTENCIA — NO CAMBIAR NUNCA
 
-   MINERO — voz plana: pista abierta (¿derivado de los Auditores o imitación?).
-   REGLA — «enseñar, no construir» se mantiene.
+   ACADÉMICO — lente gravitacional y retraso de la luz: ciencia real. Inicio del arco «El Martes en Zipaquirá». 
    ============================================================ */
 </script>
 </body>

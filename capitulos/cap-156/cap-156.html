@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>La Unión de los destinos — Cap. CLVI: El Regente</title>
+<title>La Unión de los destinos — Cap. CLVI: El Primer Silencio y la Respuesta</title>
 <style>
   *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
   html,body{margin:0;padding:0;background:#070a0d;color:#e8eef4;
@@ -94,7 +94,7 @@
 
   <header>
     <h1>La Unión de los destinos</h1>
-    <div class="sub">CAP. CLVI · EL REGENTE · ANIMATIC</div>
+    <div class="sub">CAP. CLVI · EL PRIMER SILENCIO Y LA RESPUESTA · ANIMATIC</div>
   </header>
 
   <div class="stage" id="stage">
@@ -146,7 +146,11 @@
 
   <section class="biblia">
     <h2>Biblia de personajes</h2>
-    <div class="card"><h3>EL REGENTE</h3><p>Antiguo herrero, ahora soldado; manos quemadas. Milian le explica que la sanción de los Auditores alcanzaría a todo el planeta. Acepta ver el programa mañana.</p></div>
+    <div class="card shim"><h3>EL CIERRE</h3><p>Año 27, mes 2. El intercomunicador se corta: Shimaitín se va con «Cuida a Kepler». Milian queda con silencio y su propia cabeza.</p></div>
+    <div class="card"><h3>PRIMERA DECISIÓN SOLO</h3><p>Enseñar la regla (interruptor) antes que la máquina. Suri anota.</p></div>
+    <div class="card"><h3>GANCHO</h3><p>Llega una tablilla hexagonal, sin remitente: «Milian. Responda cuando esté listo». Los Auditores quieren hablar directamente con él.</p></div>
+    <div class="card"><h3>LA RESPUESTA</h3><p>Milian responde a los Auditores con el método de siete pasos: decir la verdad, decir poco, prometer solo lo que controla. Ellos contestan con un mapa: una enana roja a 1.400 años luz y la pregunta «¿Puede enseñar sin construir?». Sin regreso y sin mensajes. Lían quiere ir.</p></div>
+
   </section>
 
 </div>
@@ -154,31 +158,69 @@
 <script>
 /* ============================================================
    LA UNIÓN DE LOS DESTINOS — CAP. CLVI
-   "El Regente"
+   "El Primer Silencio y la Respuesta"
    ARREGLO EDITABLE DE PLANOS:
    [quién habla, viñeta, diálogo exacto, tipo de plano/cámara, duración s]
    ============================================================ */
 const planes = [
-["NARRADOR","titulo",`Año 27, mes 1. El regente los recibió en un salón sin ventanas. En la pared, un mapa de caminos con hilos de colores.`,"PLANO MEDIO — el mapa de caminos, 35 mm",9],
-["EMBAJADOR","cara_emb",`Señor regente, el señor Milian.`,"PRIMER PLANO — Emb, 85 mm",3],
-["MIGUEL","cara_miguel",`Con su permiso, señor regente. Vengo a hablar con franqueza.`,"PRIMER PLANO — Miguel, 85 mm",5],
-["NARRADOR","regente",`El regente era un hombre grande, de manos quemadas, que había sido herrero antes de ser soldado. No se levantó.`,"PLANO MEDIO — un herrero hecho soldado, 35 mm",8],
-["EMBAJADOR","cara_emb",`Hable.`,"PRIMER PLANO — Emb, 85 mm",3],
-["MIGUEL","cara_miguel",`Han copiado nuestro programa sin su interruptor ni su sello. Eso puede costar la vida de todos los mundos que lo rodean.`,"PRIMER PLANO — Miguel, 85 mm",8],
-["EMBAJADOR","cara_emb",`Sus Auditores no mandan aquí.`,"PRIMER PLANO — Emb, 85 mm",3],
-["MIGUEL","cara_miguel",`No mandan, señor. Esterilizan.`,"PRIMER PLANO — Miguel, 85 mm",3],
-["NARRADOR","silencio",`El regente miró a Milian largo rato. Luego, con un gesto, despidió a los guardias.`,"PLANO MEDIO — el regente despide a los guardias, 35 mm",6],
-["EMBAJADOR","cara_emb",`Cuénteme eso.`,"PRIMER PLANO — Emb, 85 mm",3],
-["MIGUEL","cara_miguel",`Hace un año nos preguntaron si éramos un peligro para nosotros mismos. Dijimos la verdad. Pusimos reglas. Aceptamos un sello. Si el Hierro hace lo contrario, la sanción alcanzará a todos.`,"PRIMER PLANO — Miguel, 85 mm",11],
-["EMBAJADOR","cara_emb",`¿A los dos reinos?`,"PRIMER PLANO — Emb, 85 mm",3],
-["MIGUEL","cara_miguel",`A todo el planeta.`,"PRIMER PLANO — Miguel, 85 mm",3],
-["NARRADOR","pausa",`El regente apretó las manos. Se veía en su cara que la palabra «planeta» le pesaba más que «reino».`,"PLANO MEDIO — la palabra planeta, 35 mm",8],
-["EMBAJADOR","cara_emb",`Mi ingeniero dice que su programa es excelente.`,"PRIMER PLANO — Emb, 85 mm",4],
-["MIGUEL","cara_miguel",`Quisiera verlo.`,"PRIMER PLANO — Miguel, 85 mm",3],
-["EMBAJADOR","cara_emb",`Mañana. Hoy descansen.`,"PRIMER PLANO — Emb, 85 mm",3],
-["NARRADOR","cierre",`Esa noche, en una habitación sin llave, Zarek y Milian hablaron en voz muy baja. Fuera, los pasos de los guardias iban y venían.`,"PLANO MEDIO — hablan bajo, pasos afuera, 35 mm",9],
-["ZAREK","cara_zarek",`Casi lo convence.`,"PRIMER PLANO — Zarek, 85 mm",3],
-["MIGUEL","cara_miguel",`Casi no basta, don Zarek.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["NARRADOR","titulo",`Año 27, mes 2, el día de la retirada. El intercomunicador, que durante más de veinte años había sido una voz dentro de la cabeza, hizo un sonido que Milian no conocía.`,"PLANO MEDIO — un sonido desconocido, 35 mm",12],
+["SHIMAITÍN","shim_voz",`Es el cierre. Treinta segundos.`,"PRIMER PLANO — ondas verdes, 85 mm",3],
+["MIGUEL","cara_miguel",`Entendido.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["SHIMAITÍN","shim_voz",`Veinte.`,"PRIMER PLANO — ondas verdes, 85 mm",3],
+["NARRADOR","silencio",`Milian se puso de pie. Los tres lo habían acompañado: Suri, Lían, Zarek. Nadie habló.`,"PLANO MEDIO — los tres lo acompañan, 35 mm",6],
+["SHIMAITÍN","shim_voz",`Diez.`,"PRIMER PLANO — ondas verdes, 85 mm",3],
+["MIGUEL","cara_miguel",`Gracias, don Shimaitín.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["SHIMAITÍN","shim_voz",`De nada, Milian. Cuida a Kepler.`,"PRIMER PLANO — ondas verdes, 85 mm",3],
+["NARRADOR","corte",`La línea verde se apagó. Un zumbido corto, un clic seco. Después, nada. Ni siquiera un eco.`,"PLANO MEDIO — la línea verde se apaga, 35 mm",7],
+["NARRADOR","vacio",`Milian tocó la sien con la punta de los dedos. Estaba tibia, igual que siempre. Solo que ahora era solamente su cabeza.`,"PLANO MEDIO — la sien tibia, 35 mm",8],
+["LIAN","cara_lian",`¿Qué se siente?`,"PRIMER PLANO — Lian, 85 mm",3],
+["MIGUEL","cara_miguel",`Silencio.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["NARRADOR","cierre",`A la mañana siguiente, a las seis, Suri llamó a la puerta de la sala del Consejo.`,"PLANO MEDIO — la mañana siguiente, 35 mm",7],
+["SURI","cara_suri",`Hay una decisión. Una sola. El gremio de los maestros pide que se enseñe en las escuelas cómo funciona el Ábaco.`,"PRIMER PLANO — Suri, 85 mm",8],
+["MIGUEL","cara_miguel",`Lo consulto con ustedes.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["SURI","cara_suri",`Ya no hay a quien consultar. Decídelo tú.`,"PRIMER PLANO — Suri, 85 mm",4],
+["NARRADOR","decide",`Milian miró la mesa, el registro, el sello hexagonal en un dibujo clavado a la pared. Respiró hondo.`,"PLANO MEDIO — el sello en un dibujo, 35 mm",7],
+["MIGUEL","cara_miguel",`Enseñaremos cómo funciona la regla, no cómo se construye la máquina. Primero que entiendan el interruptor. Después, si quieren, el resto.`,"PRIMER PLANO — Miguel, 85 mm",8],
+["SURI","cara_suri",`Anoto.`,"PRIMER PLANO — Suri, 85 mm",3],
+["NARRADOR","mensaje",`Esa tarde, un mensajero llegó con una tablilla hexagonal, sin remitente. Tenía grabada una sola frase, en la lengua de Korus, trazada con una caligrafía perfecta y desconocida: «Milian. Responda cuando esté listo».`,"PLANO MEDIO — la tablilla hexagonal sin remitente, 35 mm",12],
+["MIGUEL","cara_miguel",`Don Zarek. Anote que hemos recibido esto.`,"PRIMER PLANO — Miguel, 85 mm",4],
+["ZAREK","cara_zarek",`¿Y la respuesta?`,"PRIMER PLANO — Zarek, 85 mm",3],
+["MIGUEL","cara_miguel",`Aún no estoy listo.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["NARRADOR","puente",`Pasaron los días sin la voz. Milian se sorprendió hablándole al vacío del cuarto, por costumbre, y se detuvo a medias, con la boca abierta.`,"PLANO MEDIO — puente, 35 mm",9],
+["LINA","cara_lina",`Maestro, ¿le pasa algo?`,"PRIMER PLANO — Lina, 85 mm",3],
+["MIGUEL","cara_miguel",`Nada, Lina. Me acostumbré a que alguien me contestara.`,"PRIMER PLANO — Miguel, 85 mm",4],
+["LINA","cara_lina",`Yo le contesto.`,"PRIMER PLANO — Lina, 85 mm",3],
+["MIGUEL","cara_miguel",`Gracias. Pero no es lo mismo, y usted lo sabe.`,"PRIMER PLANO — Miguel, 85 mm",5],
+["BOREK","cara_tulo",`Patrón, hay que decirlo: el aparato del cuarto se apagó solo. Yo no lo toqué.`,"PRIMER PLANO — Tulo, 85 mm",6],
+["MIGUEL","cara_miguel",`No se apagó solo, don Borek. Lo cerraron los que tienen derecho a cerrarlo.`,"PRIMER PLANO — Miguel, 85 mm",6],
+["NARRADOR","zarek2",`Zarek anotó la fecha del silencio en el registro: «Año 27, mes 2. Primer día sin Shimaitín». Después lo tachó, lo anotó otra vez, y lo dejó.`,"PLANO MEDIO — zarek2, 35 mm",10],
+["NARRADOR","titulo_1",`Año 27, mes 3. Milian tardó treinta días en responder. Cuando lo hizo, escribió la respuesta a mano, con la letra de un campesino.`,"PLANO MEDIO — una respuesta a mano, 35 mm",9],
+["NARRADOR","mesa_1",`La tablilla hexagonal estaba sobre la mesa del Consejo. Suri, Lían y Zarek la rodeaban sin tocarla.`,"PLANO MEDIO — la tablilla sobre la mesa, 35 mm",7],
+["MIGUEL","cara_miguel",`«Respondo. No sé qué son ustedes. Sé qué hemos hecho. Lo diré poco y sin adornos.»`,"PRIMER PLANO — Miguel, 85 mm",7],
+["ZAREK","cara_zarek",`Primer paso del método. Decir la verdad.`,"PRIMER PLANO — Zarek, 85 mm",4],
+["MIGUEL","cara_miguel",`«Nuestras máquinas tienen sello. Nuestros errores están en el registro. No prometemos no equivocarnos. Prometemos decirlo.»`,"PRIMER PLANO — Miguel, 85 mm",7],
+["NARRADOR","envio_1",`Colocó la tablilla en la terraza más alta. A la medianoche se calentó, vibró y se levantó sola, como si alguien la hubiera recogido desde muy lejos.`,"PLANO MEDIO — la tablilla se levanta sola, 35 mm",10],
+["NARRADOR","espera_1",`Tres días después llegó la contestación. No fue un mensaje: fue un mapa. Una esfera de estrellas, y en una de ellas, un punto rojo débil.`,"PLANO MEDIO — un mapa de estrellas con un punto rojo, 35 mm",10],
+["LIAN","cara_lian",`¿Qué estrella es?`,"PRIMER PLANO — Lian, 85 mm",3],
+["MIGUEL","cara_miguel",`No la conozco. Es pequeña. Es roja.`,"PRIMER PLANO — Miguel, 85 mm",4],
+["NARRADOR","texto_1",`Debajo del mapa, la tablilla repetía una sola pregunta en la lengua de Korus: «¿Puede enseñar sin construir?».`,"PLANO MEDIO — la pregunta de los Auditores, 35 mm",7],
+["SURI","cara_suri",`Es una prueba.`,"PRIMER PLANO — Suri, 85 mm",3],
+["MIGUEL","cara_miguel",`Es una oferta. Y es una prueba.`,"PRIMER PLANO — Miguel, 85 mm",4],
+["NARRADOR","datos_1",`La sonda proyectó los datos. Estrella enana roja. Siete planetas rocosos, uno de ellos con agua líquida en una franja estrecha. Una especie joven. Mil cuatrocientos años luz de Kepler.`,"PLANO MEDIO — enana roja y siete mundos, 35 mm",11],
+["ZAREK","cara_zarek",`Mil cuatrocientos. Aquí eso significa que no hay regreso.`,"PRIMER PLANO — Zarek, 85 mm",4],
+["MIGUEL","cara_miguel",`Significa que no habrá mensajes. Ni cartas, ni ayuda, ni consejo.`,"PRIMER PLANO — Miguel, 85 mm",5],
+["SURI","cara_suri",`Y si no vas.`,"PRIMER PLANO — Suri, 85 mm",3],
+["MIGUEL","cara_miguel",`Los Auditores entenderán que Kepler eligió quedarse en lo que ya sabe. No habrá castigo. Pero tampoco habrá otro puesto vacante.`,"PRIMER PLANO — Miguel, 85 mm",8],
+["NARRADOR","silencio_1",`Nadie dijo lo que todos pensaban: Shimaitín se había ido y un hueco había quedado. Los Auditores lo ofrecían a quien supiera llenarlo sin hacerse dueño de él.`,"PLANO MEDIO — el puesto vacante, 35 mm",10],
+["LIAN","cara_lian",`Yo quiero ir.`,"PRIMER PLANO — Lian, 85 mm",3],
+["MIGUEL","cara_miguel",`Lían, no es un viaje.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["LIAN","cara_lian",`Sé que no lo es. Quiero ir.`,"PRIMER PLANO — Lian, 85 mm",4],
+["NARRADOR","cierre_1",`Esa noche, Milian no durmió. Miró el mapa hasta que el punto rojo se confundió con el cansancio. Era la primera vez en veintitrés años que debía decidir sin una voz que lo contradijera.`,"PLANO MEDIO — el punto rojo y el cansancio, 35 mm",12],
+["NARRADOR","noche3",`Esa noche Milian leyó la tablilla hexagonal bajo la luz de la lámpara. Respondo cuando esté listo, decía. No decía cuándo vendría la pregunta. Por eso mismo no se podía postergar.`,"PLANO MEDIO — noche3, 35 mm",11],
+["SURI","cara_suri",`¿Y si no estamos listos?`,"PRIMER PLANO — Suri, 85 mm",3],
+["MIGUEL","cara_miguel",`Entonces responderemos que no estamos listos. Es una respuesta verdadera.`,"PRIMER PLANO — Miguel, 85 mm",5],
+["LIAN","cara_lian",`¿Eso basta?`,"PRIMER PLANO — Lian, 85 mm",3],
+["MIGUEL","cara_miguel",`Con ellos, creo que sí. Es lo único que han pedido siempre.`,"PRIMER PLANO — Miguel, 85 mm",5],
 ["NARRADOR","negro",`Continuará...`,"PLANO GENERAL — fundido a negro, 24 mm",3]
 ];
 
@@ -832,14 +874,31 @@ function notaFig(lines,bg){
 }
 
 const ART = {
-"titulo": '<rect width="800" height="450" fill="#0d0d12"/><line x1="100" y1="100" x2="700" y2="300" stroke="#c33" stroke-width="3"/><line x1="100" y1="300" x2="700" y2="120" stroke="#38c" stroke-width="3"/>' + cap("el mapa de caminos","#9fd8ff"),
-"cara_emb": caraEmb(),
+"titulo": intercomFig('') + cap("un sonido desconocido","#9fd8ff"),
+"shim_voz": intercomFig("") + cap("intercomunicador neural","#7ff0b6"),
 "cara_miguel": caraMiguel(false),
-"regente": baseTaller() + miguelFig(400,410,1.50,false) + cap("un herrero hecho soldado","#9fd8ff"),
-"silencio": baseTaller() + miguelFig(400,410,1.50,false) + cap("el regente despide a los guardias","#9fd8ff"),
-"pausa": baseTaller() + miguelFig(400,410,1.50,false) + cap("la palabra planeta","#9fd8ff"),
-"cierre": baseTaller() + miguelFig(170,410,1.15,false) + zarekFig(630,410,1.15,false) + cap("hablan bajo, pasos afuera","#9fd8ff"),
+"silencio": baseTaller() + miguelFig(400,410,1.50,false) + cap("los tres lo acompañan","#9fd8ff"),
+"corte": '<rect width="800" height="450" fill="#000"/>' + cap("la línea verde se apaga","#9fd8ff"),
+"vacio": baseTaller() + miguelFig(400,410,1.50,false) + cap("la sien tibia","#9fd8ff"),
+"cara_lian": caraLian(),
+"cierre": baseTorreNoche() + cap("la mañana siguiente","#9fd8ff"),
+"cara_suri": caraSuri(),
+"decide": baseTaller() + miguelFig(400,410,1.50,false) + cap("el sello en un dibujo","#9fd8ff"),
+"mensaje": '<rect width="800" height="450" fill="#0a1118"/><polygon points="400,110 520,180 520,320 400,390 280,320 280,180" fill="#222" stroke="#ff3030" stroke-width="4"/>' + cap("la tablilla hexagonal sin remitente","#9fd8ff"),
 "cara_zarek": caraZarek(),
+"puente": baseTorreNoche() + cap("puente","#9fd8ff"),
+"cara_lina": caraLina(),
+"cara_tulo": caraTulo(),
+"zarek2": baseTorreNoche() + cap("zarek2","#9fd8ff"),
+"titulo_1": baseTorreNoche() + cap("una respuesta a mano","#9fd8ff"),
+"mesa_1": baseTaller() + miguelFig(400,410,1.50,false) + cap("la tablilla sobre la mesa","#9fd8ff"),
+"envio_1": baseTorreNoche() + cap("la tablilla se levanta sola","#9fd8ff"),
+"espera_1": '<rect width="800" height="450" fill="#04070d"/><circle cx="0" cy="0" r="1.5" fill="#fff"/><circle cx="97" cy="53" r="1.5" fill="#fff"/><circle cx="194" cy="106" r="1.5" fill="#fff"/><circle cx="291" cy="159" r="1.5" fill="#fff"/><circle cx="388" cy="212" r="1.5" fill="#fff"/><circle cx="485" cy="5" r="1.5" fill="#fff"/><circle cx="582" cy="58" r="1.5" fill="#fff"/><circle cx="679" cy="111" r="1.5" fill="#fff"/><circle cx="776" cy="164" r="1.5" fill="#fff"/><circle cx="73" cy="217" r="1.5" fill="#fff"/><circle cx="170" cy="10" r="1.5" fill="#fff"/><circle cx="267" cy="63" r="1.5" fill="#fff"/><circle cx="364" cy="116" r="1.5" fill="#fff"/><circle cx="461" cy="169" r="1.5" fill="#fff"/><circle cx="558" cy="222" r="1.5" fill="#fff"/><circle cx="655" cy="15" r="1.5" fill="#fff"/><circle cx="752" cy="68" r="1.5" fill="#fff"/><circle cx="49" cy="121" r="1.5" fill="#fff"/><circle cx="146" cy="174" r="1.5" fill="#fff"/><circle cx="243" cy="227" r="1.5" fill="#fff"/><circle cx="340" cy="20" r="1.5" fill="#fff"/><circle cx="437" cy="73" r="1.5" fill="#fff"/><circle cx="534" cy="126" r="1.5" fill="#fff"/><circle cx="631" cy="179" r="1.5" fill="#fff"/><circle cx="728" cy="232" r="1.5" fill="#fff"/><circle cx="25" cy="25" r="1.5" fill="#fff"/><circle cx="122" cy="78" r="1.5" fill="#fff"/><circle cx="219" cy="131" r="1.5" fill="#fff"/><circle cx="316" cy="184" r="1.5" fill="#fff"/><circle cx="413" cy="237" r="1.5" fill="#fff"/><circle cx="510" cy="30" r="1.5" fill="#fff"/><circle cx="607" cy="83" r="1.5" fill="#fff"/><circle cx="704" cy="136" r="1.5" fill="#fff"/><circle cx="1" cy="189" r="1.5" fill="#fff"/><circle cx="98" cy="242" r="1.5" fill="#fff"/><circle cx="195" cy="35" r="1.5" fill="#fff"/><circle cx="292" cy="88" r="1.5" fill="#fff"/><circle cx="389" cy="141" r="1.5" fill="#fff"/><circle cx="486" cy="194" r="1.5" fill="#fff"/><circle cx="583" cy="247" r="1.5" fill="#fff"/><circle cx="540" cy="200" r="7" fill="#b02a1a"/>' + cap("un mapa de estrellas con un punto rojo","#9fd8ff"),
+"texto_1": notaFig(['¿Puede enseñar','sin construir?']) + cap("la pregunta de los Auditores","#9fd8ff"),
+"datos_1": '<rect width="800" height="450" fill="#1a0a0c"/><circle cx="620" cy="120" r="70" fill="#a8301a" opacity=".85"/><rect y="320" width="800" height="130" fill="#20161a"/>' + cap("enana roja y siete mundos","#9fd8ff"),
+"silencio_1": baseTaller() + miguelFig(400,410,1.50,false) + cap("el puesto vacante","#9fd8ff"),
+"cierre_1": baseTorreNoche() + cap("el punto rojo y el cansancio","#9fd8ff"),
+"noche3": baseTorreNoche() + cap("noche3","#9fd8ff"),
 "negro": '<rect width="800" height="450" fill="#000"/><text x="400" y="240" font-size="46" text-anchor="middle" fill="#8fa8bb" letter-spacing="6">CONTINUARÁ...</text>'
 };
 
@@ -1048,7 +1107,9 @@ lanzarPlano();
 /* ============================================================
    LISTA DE VERIFICACIÓN DE CONSISTENCIA — NO CAMBIAR NUNCA
 
-   REGENTE — el Embajador habla por él en los diálogos de este cap. (voz de Hierro).
+   TIEMPO — Año 27, mes 2. Intercomunicador cerrado.
+   SHIMAITÍN — ya no aparece (salvo recuerdo).    MILIAN — cuerpo de ~40 años (canon corregido).
+   DISTANCIA — 1.402 años luz (no hay comunicación con Kepler). 
    ============================================================ */
 </script>
 </body>

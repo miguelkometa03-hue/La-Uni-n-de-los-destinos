@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>La Unión de los destinos — Cap. CLXXXVII: La Biblioteca de los Muertos</title>
+<title>La Unión de los destinos — Cap. CLXXXVII: Félix</title>
 <style>
   *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
   html,body{margin:0;padding:0;background:#070a0d;color:#e8eef4;
@@ -94,7 +94,7 @@
 
   <header>
     <h1>La Unión de los destinos</h1>
-    <div class="sub">CAP. CLXXXVII · LA BIBLIOTECA DE LOS MUERTOS · ANIMATIC</div>
+    <div class="sub">CAP. CLXXXVII · FÉLIX · ANIMATIC</div>
   </header>
 
   <div class="stage" id="stage">
@@ -146,7 +146,8 @@
 
   <section class="biblia">
     <h2>Biblia de personajes</h2>
-    <div class="card"><h3>LA BIBLIOTECA DE LOS MUERTOS</h3><p>Cámara con caparazones de fallecidos («los de ayer»). Regla: cada Kimati dejó marca «Leer» o «No leer»; se lee solo a quien eligió ser leído. Memoria de un minero Kimati antiguo: una nave grande dejó a su gente en este mundo sin explicar nada; «los Contratistas». Hipótesis: los Kimati fueron traídos, dejados o encontrados.</p></div>
+    <div class="card"><h3>FÉLIX</h3><p>Cero propone que el fallo fue de información, no de energía (hipótesis coherente con la decoherencia). Segundo ensayo: el gato Félix viaja cuatro minutos hacia atrás con Miguel como «observador constante». Éxito: durante cuatro minutos hay dos gatos. Principio de autoconsistencia de Novikov (hipótesis): lo que ocurre ya incluye al viajero. La estrella se oscurece un poco.</p></div>
+
   </section>
 
 </div>
@@ -154,31 +155,53 @@
 <script>
 /* ============================================================
    LA UNIÓN DE LOS DESTINOS — CAP. CLXXXVII
-   "La Biblioteca de los Muertos"
+   "Félix"
    ARREGLO EDITABLE DE PLANOS:
    [quién habla, viñeta, diálogo exacto, tipo de plano/cámara, duración s]
    ============================================================ */
 const planes = [
-["NARRADOR","titulo",`Penumbra, mes 13 y medio, tercera noche. Antes del voto, Lían descubrió algo en el cementerio de los Kimati: una cámara con cientos de caparazones dispuestos como libros en estantes.`,"PLANO MEDIO — los de ayer, en estantes, 35 mm",11],
-["LIAN","cara_lian",`Les llaman «los de ayer». Los conservan sin enterrar. Es su archivo.`,"PRIMER PLANO — Lian, 85 mm",5],
-["MIGUEL","cara_miguel",`¿Se pueden leer?`,"PRIMER PLANO — Miguel, 85 mm",3],
-["LIAN","cara_lian",`Isótopo dice que sí. Con una aguja de cristal que recorre las cicatrices y las convierte en vibraciones.`,"PRIMER PLANO — Lian, 85 mm",7],
-["NARRADOR","duda",`Miguel guardó silencio. Había una pregunta anterior a todas.`,"PLANO MEDIO — una pregunta anterior, 35 mm",4],
-["MIGUEL","cara_miguel",`¿Han dado permiso?`,"PRIMER PLANO — Miguel, 85 mm",3],
-["LIAN","cara_lian",`Los muertos no pueden.`,"PRIMER PLANO — Lian, 85 mm",3],
-["MIGUEL","cara_miguel",`Entonces habrá que preguntarle a los vivos, que los recuerdan.`,"PRIMER PLANO — Miguel, 85 mm",5],
-["SHIMAITÍN","shim_voz",`Un archivo de memorias de difuntos es un bien frágil. Leerlo sin consentimiento sería una forma de robo.`,"PRIMER PLANO — ondas verdes, 85 mm",7],
-["NARRADOR","coro",`Al amanecer, el Primer Círculo convocó a los Coros. Resonancia-Profunda explicó con una vibración larga que, según su tradición, cada Kimati dejaba su caparazón con una marca: «Leer» o «No leer». La mayoría había elegido «Leer».`,"PLANO MEDIO — «Leer» o «No leer», 35 mm",13],
-["LIAN","cara_lian",`Dice: «Quien eligió leer quiere ser leído. Quien no, debe dormir».`,"PRIMER PLANO — Lian, 85 mm",5],
-["NARRADOR","aguja",`Isótopo recorrió la aguja sobre uno de los caparazones marcados. Un sonido bajo, pausado, llenó la cámara: una voz vibrada, una historia.`,"PLANO MEDIO — la aguja recorre las cicatrices, 35 mm",8],
-["NARRADOR","memoria",`Era la memoria de un minero Kimati, muerto hacía mucho. Hablaba de un cielo distinto, de otra estrella, de una nave grande que había dejado a su gente en este mundo y se había ido sin explicar nada.`,"PLANO MEDIO — un cielo distinto, otra estrella, 35 mm",14],
-["MIGUEL","cara_miguel",`¿Dice quién?`,"PRIMER PLANO — Miguel, 85 mm",3],
-["LIAN","cara_lian",`Dice: «Los Contratistas».`,"PRIMER PLANO — Lian, 85 mm",3],
-["NARRADOR","pausa",`El nombre cayó en la cámara como una piedra en agua quieta.`,"PLANO MEDIO — un nombre, 35 mm",5],
-["SHIMAITÍN","shim_voz",`Hipótesis: la historia de los Kimati no empieza aquí. Los trajeron, o los dejaron, hace mucho.`,"PRIMER PLANO — ondas verdes, 85 mm",7],
-["MIGUEL","cara_miguel",`O los encontraron.`,"PRIMER PLANO — Miguel, 85 mm",3],
-["SHIMAITÍN","shim_voz",`O los encontraron. Hay que verificarlo.`,"PRIMER PLANO — ondas verdes, 85 mm",3],
-["NARRADOR","cierre",`Esa noche, Miguel apuntó en el cuaderno: «Ni hemos descubierto nada, ni hemos terminado de preguntar. Los Contratistas tienen nombre. El Minero, quizá también».`,"PLANO MEDIO — el cuaderno, 35 mm",9],
+["NARRADOR","titulo",`Penumbra, mes 22. Dos semanas después, Cero trajo una hipótesis. Era la primera vez que hablaba sin que nadie le preguntara.`,"PLANO MEDIO — Cero habla sin que le pregunten, 35 mm",8],
+["LIAN","cara_lian",`Cero dice: «El fallo no fue de energía. Fue de información. Cada parte del perro llegó a un tiempo distinto».`,"PRIMER PLANO — Lian, 85 mm",8],
+["SHIMAITÍN","shim_voz",`Es una hipótesis coherente con lo que sabemos de decoherencia: los sistemas grandes pierden su estado cuántico muy rápido. Mantenerlo estable exigiría una «ancla».`,"PRIMER PLANO — ondas verdes, 85 mm",9],
+["NARRADOR","ancla",`La idea era sencilla de decir y dura de hacer: que alguien, durante todo el salto, sostuviera la imagen del viajero. Un observador constante. No como magia, sino como un sistema de medición que no deja de medir.`,"PLANO MEDIO — la idea del ancla, 35 mm",14],
+["MIGUEL","cara_miguel",`Yo puedo hacerlo.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["SHIMAITÍN","shim_voz",`Con mi ayuda, sí. Yo mantengo el registro. Usted mantiene la atención. No le va a gustar.`,"PRIMER PLANO — ondas verdes, 85 mm",7],
+["NARRADOR","felix",`El segundo sujeto fue un gato negro, Félix. Pequeño, curioso, con un cascabel que Jorge le había puesto sin permiso. Miguel lo sostuvo un momento y le habló en voz baja, como a un niño que va al médico.`,"PLANO MEDIO — un gato con cascabel, 35 mm",14],
+["MIGUEL","cara_miguel",`Vas a hacer algo muy corto, Félix. Y vas a volver.`,"PRIMER PLANO — Miguel, 85 mm",5],
+["NARRADOR","vinculo",`Miguel se sentó ante la consola con un cable fino, conectado a un casco de cristal. Cerró los ojos. Imaginó cada parte del gato, con la paciencia con que se cuentan semillas.`,"PLANO MEDIO — cuenta cada parte, como semillas, 35 mm",12],
+["SHIMAITÍN","shim_voz",`Iniciamos. Cuatro minutos hacia atrás. La plataforma de este mismo laboratorio.`,"PRIMER PLANO — ondas verdes, 85 mm",5],
+["NARRADOR","salto",`Afuera, el anillo se encendió. Dentro de la sala, las luces bajaron. Algo en la estrella roja vaciló, como una llama que respira.`,"PLANO MEDIO — la estrella vacila, 35 mm",9],
+["NARRADOR","aparece",`Cuando Jorge rebobinó las cámaras de seguridad, vio en la pantalla algo imposible: de la nada, cuatro minutos antes, apareció la cápsula. La puerta se abrió. Félix salió, sacudiendo la cola.`,"PLANO MEDIO — en la cámara, 35 mm",11],
+["JORGE","cara_tulo",`¡Funcionó! ¡Está vivo! ¡Y no se ve ni un rasguño!`,"PRIMER PLANO — Tulo, 85 mm",5],
+["NARRADOR","dos",`Durante cuatro minutos, en el laboratorio hubo dos gatos. El que esperaba en la jaula y el que había vuelto. El gato del futuro miró al de la jaula, le bufó, y se fue a esconder debajo de una mesa.`,"PLANO MEDIO — dos gatos durante cuatro minutos, 35 mm",14],
+["MIGUEL","cara_miguel",`No se cambió nada. El que vuelve ya había vuelto.`,"PRIMER PLANO — Miguel, 85 mm",5],
+["SHIMAITÍN","shim_voz",`Eso se llama autoconsistencia. Es una propuesta de Novikov para evitar paradojas: lo que ocurre ya incluye al viajero. Sigue siendo una hipótesis.`,"PRIMER PLANO — ondas verdes, 85 mm",9],
+["NARRADOR","aviso",`En la pared, la tabla de siempre. En «Ficción», alguien había añadido con un trazo más grueso: «Este éxito».`,"PLANO MEDIO — tres etiquetas, 35 mm",8],
+["NARRADOR","ancla",`Cero y Lyra pasaron tres noches diseñando el «ancla»: un sistema de medición que mantuviera el registro del viajero durante el salto. Lyra se negó a llamarlo «magia» y Cero a llamarlo «conciencia».`,"PLANO MEDIO — la idea del ancla, 35 mm",12],
+["LYRA","cara_suri",`Es un cronómetro con memoria.`,"PRIMER PLANO — Suri, 85 mm",3],
+["LIAN","cara_lian",`Cero dice: «Es una promesa con reloj».`,"PRIMER PLANO — Lian, 85 mm",4],
+["JAX","cara_capataz",`Eso suena mejor. Anótalo.`,"PRIMER PLANO — Capataz, 85 mm",3],
+["NARRADOR","felix",`Fabricaron un gato, Félix, negro, de ojos verdes, con la misma serenidad que un viejo mayordomo. Emilio le puso nombre y le dio un cuenco de leche.`,"PLANO MEDIO — un gato con cascabel, 35 mm",10],
+["EMILIO","cara_tulo",`No le hagan nada malo.`,"PRIMER PLANO — Tulo, 85 mm",3],
+["MIGUEL","cara_miguel",`Voy a cuidarlo yo mismo, Emilio.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["NARRADOR","cuatro",`El salto de prueba fueron cuatro minutos. En el registro, la cápsula apareció antes de partir, y dos gatos negros se miraron durante cuatro minutos con desconfianza.`,"PLANO MEDIO — cuatro, 35 mm",10],
+["NARRADOR","hipotesis",`Dos semanas después, Cero trajo una hipótesis. Era la primera vez que hablaba sin que nadie le preguntara.`,"PLANO MEDIO — hipotesis, 35 mm",7],
+["LIAN","cara_lian",`Cero dice: «El fallo no fue de energía. Cada parte del perro llegó a un tiempo distinto».`,"PRIMER PLANO — Lian, 85 mm",7],
+["SHIMAITÍN","shim_voz",`Es coherente con lo que se sabe de decoherencia: los sistemas grandes pierden su estado cuántico muy rápido. Mantenerlo exigiría un observador constante.`,"PRIMER PLANO — ondas verdes, 85 mm",9],
+["MIGUEL","cara_miguel",`Yo puedo hacerlo.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["LYRA","cara_suri",`Abuelo, no.`,"PRIMER PLANO — Suri, 85 mm",3],
+["MIGUEL","cara_miguel",`Lyra. Es una función de medición, no un sacrificio.`,"PRIMER PLANO — Miguel, 85 mm",4],
+["JAX","cara_capataz",`Eso mismo dijo mi compañero antes del derrumbe.`,"PRIMER PLANO — Capataz, 85 mm",4],
+["MIGUEL","cara_miguel",`Por eso va a tener un interruptor.`,"PRIMER PLANO — Miguel, 85 mm",4],
+["NARRADOR","interr",`Lyra y Cero diseñaron un interruptor del observador: si Miguel sentía que algo se rompía, apretaba un anillo del dedo y el salto se cancelaba. Borek forjó el anillo con cobre de Kepler.`,"PLANO MEDIO — interr, 35 mm",12],
+["EMILIO","cara_tulo",`¡Son dos!`,"PRIMER PLANO — Tulo, 85 mm",3],
+["SHIMAITÍN","shim_voz",`Es una hipótesis de Novikov: el gato del futuro no cambia el pasado, lo completa. Es una hipótesis. No está probada.`,"PRIMER PLANO — ondas verdes, 85 mm",8],
+["NARRADOR","noche2",`La noche anterior al ensayo, Emilio no pudo dormir. Fue a la sala del gato y se sentó junto a la jaula.`,"PLANO MEDIO — noche2, 35 mm",8],
+["EMILIO","cara_tulo",`Félix, si me oyes, no tengas miedo.`,"PRIMER PLANO — Tulo, 85 mm",4],
+["NARRADOR","felix2",`El gato negro lo miró con sus ojos verdes y se acomodó sobre sus propias patas, con la dignidad de un mayordomo.`,"PLANO MEDIO — felix2, 35 mm",8],
+["MIGUEL","cara_miguel",`Si sale bien, le pondremos una medalla.`,"PRIMER PLANO — Miguel, 85 mm",4],
+["EMILIO","cara_tulo",`Mejor un cuenco de leche.`,"PRIMER PLANO — Tulo, 85 mm",3],
+["NARRADOR","cierre",`Nadie aplaudió. En el borde de la sala, Amplitud tenía la vista fija en la estrella. Y la estrella, por primera vez, se veía un poco más oscura.`,"PLANO MEDIO — la estrella, más oscura, 35 mm",10],
 ["NARRADOR","negro",`Continuará...`,"PLANO GENERAL — fundido a negro, 24 mm",3]
 ];
 
@@ -832,16 +855,26 @@ function notaFig(lines,bg){
 }
 
 const ART = {
-"titulo": '<rect width="800" height="450" fill="#1a0a0c"/><circle cx="620" cy="120" r="70" fill="#a8301a" opacity=".85"/><rect y="320" width="800" height="130" fill="#20161a"/><g transform="translate(250,260) scale(0.8)"><polygon points="0,-60 45,-20 30,35 -30,35 -45,-20" fill="#7fd6e8" fill-opacity=".55" stroke="#bfefff" stroke-width="3"/><line x1="-30.0" y1="35" x2="-72.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="-15.0" y1="35" x2="-36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="0.0" y1="35" x2="0.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="15.0" y1="35" x2="36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="30.0" y1="35" x2="72.0" y2="80" stroke="#bfefff" stroke-width="5"/><circle cx="-24" cy="-18" r="3" fill="#fff"/><circle cx="-12" cy="-18" r="3" fill="#fff"/><circle cx="0" cy="-18" r="3" fill="#fff"/><circle cx="12" cy="-18" r="3" fill="#fff"/><circle cx="24" cy="-18" r="3" fill="#fff"/></g><g transform="translate(400,260) scale(0.8)"><polygon points="0,-60 45,-20 30,35 -30,35 -45,-20" fill="#7fd6e8" fill-opacity=".55" stroke="#bfefff" stroke-width="3"/><line x1="-30.0" y1="35" x2="-72.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="-15.0" y1="35" x2="-36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="0.0" y1="35" x2="0.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="15.0" y1="35" x2="36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="30.0" y1="35" x2="72.0" y2="80" stroke="#bfefff" stroke-width="5"/><circle cx="-24" cy="-18" r="3" fill="#fff"/><circle cx="-12" cy="-18" r="3" fill="#fff"/><circle cx="0" cy="-18" r="3" fill="#fff"/><circle cx="12" cy="-18" r="3" fill="#fff"/><circle cx="24" cy="-18" r="3" fill="#fff"/></g><g transform="translate(550,260) scale(0.8)"><polygon points="0,-60 45,-20 30,35 -30,35 -45,-20" fill="#7fd6e8" fill-opacity=".55" stroke="#bfefff" stroke-width="3"/><line x1="-30.0" y1="35" x2="-72.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="-15.0" y1="35" x2="-36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="0.0" y1="35" x2="0.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="15.0" y1="35" x2="36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="30.0" y1="35" x2="72.0" y2="80" stroke="#bfefff" stroke-width="5"/><circle cx="-24" cy="-18" r="3" fill="#fff"/><circle cx="-12" cy="-18" r="3" fill="#fff"/><circle cx="0" cy="-18" r="3" fill="#fff"/><circle cx="12" cy="-18" r="3" fill="#fff"/><circle cx="24" cy="-18" r="3" fill="#fff"/></g>' + cap("los de ayer, en estantes","#9fd8ff"),
+"titulo": '<rect width="800" height="450" fill="#1a0a0c"/><circle cx="620" cy="120" r="70" fill="#a8301a" opacity=".85"/><rect y="320" width="800" height="130" fill="#20161a"/><g transform="translate(400,260) scale(1.4)"><polygon points="0,-60 45,-20 30,35 -30,35 -45,-20" fill="#ffd9a0" fill-opacity=".55" stroke="#bfefff" stroke-width="3"/><line x1="-30.0" y1="35" x2="-72.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="-15.0" y1="35" x2="-36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="0.0" y1="35" x2="0.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="15.0" y1="35" x2="36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="30.0" y1="35" x2="72.0" y2="80" stroke="#bfefff" stroke-width="5"/><circle cx="-24" cy="-18" r="3" fill="#fff"/><circle cx="-12" cy="-18" r="3" fill="#fff"/><circle cx="0" cy="-18" r="3" fill="#fff"/><circle cx="12" cy="-18" r="3" fill="#fff"/><circle cx="24" cy="-18" r="3" fill="#fff"/></g>' + cap("Cero habla sin que le pregunten","#9fd8ff"),
 "cara_lian": caraLian(),
-"cara_miguel": caraMiguel(false),
-"duda": baseTaller() + miguelFig(400,410,1.50,false) + cap("una pregunta anterior","#9fd8ff"),
 "shim_voz": intercomFig("") + cap("intercomunicador neural","#7ff0b6"),
-"coro": '<rect width="800" height="450" fill="#1a0a0c"/><circle cx="620" cy="120" r="70" fill="#a8301a" opacity=".85"/><rect y="320" width="800" height="130" fill="#20161a"/><g transform="translate(400,250) scale(1.9)"><polygon points="0,-60 45,-20 30,35 -30,35 -45,-20" fill="#e8e8f0" fill-opacity=".55" stroke="#bfefff" stroke-width="3"/><line x1="-30.0" y1="35" x2="-72.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="-15.0" y1="35" x2="-36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="0.0" y1="35" x2="0.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="15.0" y1="35" x2="36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="30.0" y1="35" x2="72.0" y2="80" stroke="#bfefff" stroke-width="5"/><circle cx="-24" cy="-18" r="3" fill="#fff"/><circle cx="-12" cy="-18" r="3" fill="#fff"/><circle cx="0" cy="-18" r="3" fill="#fff"/><circle cx="12" cy="-18" r="3" fill="#fff"/><circle cx="24" cy="-18" r="3" fill="#fff"/></g>' + cap("«Leer» o «No leer»","#9fd8ff"),
-"aguja": '<rect width="800" height="450" fill="#1a0a0c"/><circle cx="620" cy="120" r="70" fill="#a8301a" opacity=".85"/><rect y="320" width="800" height="130" fill="#20161a"/><g transform="translate(400,260) scale(1.4)"><polygon points="0,-60 45,-20 30,35 -30,35 -45,-20" fill="#8a5a4a" fill-opacity=".55" stroke="#bfefff" stroke-width="3"/><line x1="-30.0" y1="35" x2="-72.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="-15.0" y1="35" x2="-36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="0.0" y1="35" x2="0.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="15.0" y1="35" x2="36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="30.0" y1="35" x2="72.0" y2="80" stroke="#bfefff" stroke-width="5"/><circle cx="-24" cy="-18" r="3" fill="#fff"/><circle cx="-12" cy="-18" r="3" fill="#fff"/><circle cx="0" cy="-18" r="3" fill="#fff"/><circle cx="12" cy="-18" r="3" fill="#fff"/><circle cx="24" cy="-18" r="3" fill="#fff"/></g>' + cap("la aguja recorre las cicatrices","#9fd8ff"),
-"memoria": '<rect width="800" height="450" fill="#04070d"/><circle cx="0" cy="0" r="1.5" fill="#fff"/><circle cx="97" cy="53" r="1.5" fill="#fff"/><circle cx="194" cy="106" r="1.5" fill="#fff"/><circle cx="291" cy="159" r="1.5" fill="#fff"/><circle cx="388" cy="212" r="1.5" fill="#fff"/><circle cx="485" cy="5" r="1.5" fill="#fff"/><circle cx="582" cy="58" r="1.5" fill="#fff"/><circle cx="679" cy="111" r="1.5" fill="#fff"/><circle cx="776" cy="164" r="1.5" fill="#fff"/><circle cx="73" cy="217" r="1.5" fill="#fff"/><circle cx="170" cy="10" r="1.5" fill="#fff"/><circle cx="267" cy="63" r="1.5" fill="#fff"/><circle cx="364" cy="116" r="1.5" fill="#fff"/><circle cx="461" cy="169" r="1.5" fill="#fff"/><circle cx="558" cy="222" r="1.5" fill="#fff"/><circle cx="655" cy="15" r="1.5" fill="#fff"/><circle cx="752" cy="68" r="1.5" fill="#fff"/><circle cx="49" cy="121" r="1.5" fill="#fff"/><circle cx="146" cy="174" r="1.5" fill="#fff"/><circle cx="243" cy="227" r="1.5" fill="#fff"/><circle cx="340" cy="20" r="1.5" fill="#fff"/><circle cx="437" cy="73" r="1.5" fill="#fff"/><circle cx="534" cy="126" r="1.5" fill="#fff"/><circle cx="631" cy="179" r="1.5" fill="#fff"/><circle cx="728" cy="232" r="1.5" fill="#fff"/><circle cx="25" cy="25" r="1.5" fill="#fff"/><circle cx="122" cy="78" r="1.5" fill="#fff"/><circle cx="219" cy="131" r="1.5" fill="#fff"/><circle cx="316" cy="184" r="1.5" fill="#fff"/><circle cx="413" cy="237" r="1.5" fill="#fff"/><circle cx="510" cy="30" r="1.5" fill="#fff"/><circle cx="607" cy="83" r="1.5" fill="#fff"/><circle cx="704" cy="136" r="1.5" fill="#fff"/><circle cx="1" cy="189" r="1.5" fill="#fff"/><circle cx="98" cy="242" r="1.5" fill="#fff"/><circle cx="195" cy="35" r="1.5" fill="#fff"/><circle cx="292" cy="88" r="1.5" fill="#fff"/><circle cx="389" cy="141" r="1.5" fill="#fff"/><circle cx="486" cy="194" r="1.5" fill="#fff"/><circle cx="583" cy="247" r="1.5" fill="#fff"/><circle cx="540" cy="120" r="4" fill="#fff"/>' + cap("un cielo distinto, otra estrella","#9fd8ff"),
-"pausa": notaFig(['Los Contratistas.']) + cap("un nombre","#9fd8ff"),
-"cierre": baseTaller() + miguelFig(400,410,1.50,false) + cap("el cuaderno","#9fd8ff"),
+"ancla": notaFig(['Un observador constante:','alguien que no deja de medir.']) + cap("la idea del ancla","#9fd8ff"),
+"cara_miguel": caraMiguel(false),
+"felix": baseTaller() + miguelFig(400,410,1.50,false) + cap("un gato con cascabel","#9fd8ff"),
+"vinculo": baseTaller() + miguelFig(170,410,1.15,false) + suriFig(630,410,1.15,false) + cap("cuenta cada parte, como semillas","#9fd8ff"),
+"salto": '<rect width="800" height="450" fill="#05080f"/><circle cx="400" cy="225" r="30" fill="#ff5030"/><ellipse cx="400" cy="225" rx="70" ry="24" fill="none" stroke="#9fb0ff" stroke-width="2"/><ellipse cx="400" cy="225" rx="110" ry="38" fill="none" stroke="#9fb0ff" stroke-width="2"/><ellipse cx="400" cy="225" rx="150" ry="52" fill="none" stroke="#9fb0ff" stroke-width="2"/><ellipse cx="400" cy="225" rx="190" ry="66" fill="none" stroke="#9fb0ff" stroke-width="2"/>' + cap("la estrella vacila","#9fd8ff"),
+"aparece": notaFig(['Cuatro minutos antes,','aparece la cápsula.']) + cap("en la cámara","#9fd8ff"),
+"cara_tulo": caraTulo(),
+"dos": baseTaller() + miguelFig(400,410,1.50,false) + cap("dos gatos durante cuatro minutos","#9fd8ff"),
+"aviso": notaFig(['Comprobado','Hipótesis (Novikov)','Ficción: este éxito.']) + cap("tres etiquetas","#9fd8ff"),
+"cara_suri": caraSuri(),
+"cara_capataz": caraCapataz(),
+"cuatro": baseTorreNoche() + cap("cuatro","#9fd8ff"),
+"hipotesis": baseTorreNoche() + cap("hipotesis","#9fd8ff"),
+"interr": baseTorreNoche() + cap("interr","#9fd8ff"),
+"noche2": baseTorreNoche() + cap("noche2","#9fd8ff"),
+"felix2": baseTorreNoche() + cap("felix2","#9fd8ff"),
+"cierre": '<rect width="800" height="450" fill="#05080f"/><circle cx="400" cy="225" r="30" fill="#ff5030"/><ellipse cx="400" cy="225" rx="70" ry="24" fill="none" stroke="#9fb0ff" stroke-width="2"/><ellipse cx="400" cy="225" rx="110" ry="38" fill="none" stroke="#9fb0ff" stroke-width="2"/><ellipse cx="400" cy="225" rx="150" ry="52" fill="none" stroke="#9fb0ff" stroke-width="2"/><ellipse cx="400" cy="225" rx="190" ry="66" fill="none" stroke="#9fb0ff" stroke-width="2"/>' + cap("la estrella, más oscura","#9fd8ff"),
 "negro": '<rect width="800" height="450" fill="#000"/><text x="400" y="240" font-size="46" text-anchor="middle" fill="#8fa8bb" letter-spacing="6">CONTINUARÁ...</text>'
 };
 
@@ -1050,8 +1083,7 @@ lanzarPlano();
 /* ============================================================
    LISTA DE VERIFICACIÓN DE CONSISTENCIA — NO CAMBIAR NUNCA
 
-   ÉTICA — lectura de memorias solo con consentimiento previo.
-   CANON NUEVO — «Los Contratistas».
+   ACADÉMICO — decoherencia (real); autoconsistencia de Novikov (hipótesis); el salto es ficción rotulada. 
    ============================================================ */
 </script>
 </body>

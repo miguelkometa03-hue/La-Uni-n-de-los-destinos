@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>La Unión de los destinos — Cap. CLVII: El Ingeniero</title>
+<title>La Unión de los destinos — Cap. CLVII: El Consejo y Lo que se Deja</title>
 <style>
   *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
   html,body{margin:0;padding:0;background:#070a0d;color:#e8eef4;
@@ -94,7 +94,7 @@
 
   <header>
     <h1>La Unión de los destinos</h1>
-    <div class="sub">CAP. CLVII · EL INGENIERO · ANIMATIC</div>
+    <div class="sub">CAP. CLVII · EL CONSEJO Y LO QUE SE DEJA · ANIMATIC</div>
   </header>
 
   <div class="stage" id="stage">
@@ -146,7 +146,9 @@
 
   <section class="biblia">
     <h2>Biblia de personajes</h2>
-    <div class="card"><h3>BRENN</h3><p>Joven ingeniero de 19 años. Su programa propuso atajos que cruzaban un pueblo; no tenía interruptor, solo una cuerda que cortaba el aceite de una lámpara. Milian lo corta y le pide ayuda para corregir. El regente firma: palanca, sello propio, registro público, y ningún camino sin aprobación de una persona con nombre.</p></div>
+    <div class="card"><h3>EL CONSEJO</h3><p>Votan a favor del viaje (4-0, una abstención de Zarek). Suri gobierna y hablará con los Auditores. Milian reconoce sus dos primeros errores: la pólvora y el ritmo. Brenn pide unirse. Viajan tres: Milian, Lían y Brenn.</p></div>
+    <div class="card"><h3>LO QUE SE DEJA</h3><p>Registro revisado hoja por hoja; Zarek entrega su cuaderno 47 (se abre en un año); Lina enseña primero la palanca; Suri cambia la inscripción de la Torre a «Se enseña»; Milian firma la carta a su madre. Parten tres.</p></div>
+
   </section>
 
 </div>
@@ -154,29 +156,60 @@
 <script>
 /* ============================================================
    LA UNIÓN DE LOS DESTINOS — CAP. CLVII
-   "El Ingeniero"
+   "El Consejo y Lo que se Deja"
    ARREGLO EDITABLE DE PLANOS:
    [quién habla, viñeta, diálogo exacto, tipo de plano/cámara, duración s]
    ============================================================ */
 const planes = [
-["NARRADOR","titulo",`Año 27, mes 1, al día siguiente. En un taller subterráneo, junto a una mesa de planos, esperaba un muchacho flaco de manos manchadas de tinta.`,"PLANO MEDIO — un muchacho de manos manchadas, 35 mm",10],
-["NARRADOR","brenn",`Se llamaba Brenn. Tenía diecinueve años, dos más que el aprendiz más joven de Zarek.`,"PLANO MEDIO — Brenn, diecinueve años, 35 mm",6],
-["MIGUEL","cara_miguel",`Soy Milian. Vengo a ver lo que hizo.`,"PRIMER PLANO — Miguel, 85 mm",4],
-["NARRADOR","brenn2",`Brenn tragó saliva. Habló rápido, como quien lleva meses sin confesar.`,"PLANO MEDIO — confesión rápida, 35 mm",5],
-["NARRADOR","programa",`El programa calculaba caminos con una exactitud sorprendente. Había leído las rutas del reino y propuesto atajos. Dos de ellos cruzaban un pueblo.`,"PLANO MEDIO — atajos que cruzan un pueblo, 35 mm",9],
-["MIGUEL","cara_miguel",`¿Quién decidió que cruzaran un pueblo?`,"PRIMER PLANO — Miguel, 85 mm",3],
-["NARRADOR","silencio",`Brenn bajó la mirada.`,"PLANO MEDIO — Brenn baja la mirada, 35 mm",3],
-["NARRADOR","brenn3",`Nadie. El programa lo propuso. Yo solo lo vi cuando ya habían empezado a marcar la ruta.`,"PLANO MEDIO — lo vio tarde, 35 mm",7],
-["MIGUEL","cara_miguel",`¿Dónde está su interruptor?`,"PRIMER PLANO — Miguel, 85 mm",3],
-["NARRADOR","vacio",`No tenía. Brenn lo había omitido porque el regente quería rapidez. Solo había una cuerda que cortaba el aceite de una lámpara.`,"PLANO MEDIO — una cuerda y una lámpara, 35 mm",8],
-["ZAREK","cara_zarek",`Una cuerda no es un interruptor, muchacho.`,"PRIMER PLANO — Zarek, 85 mm",4],
-["NARRADOR","pausa",`Milian miró la mesa de planos, el pueblo marcado con una cruz fina. Se puso de pie.`,"PLANO MEDIO — el pueblo con una cruz, 35 mm",7],
-["MIGUEL","cara_miguel",`Voy a pedirle algo difícil. Venga conmigo a apagarlo.`,"PRIMER PLANO — Miguel, 85 mm",4],
-["NARRADOR","apagon",`Cruzaron el taller. En una pared, un tablero de cobre. Milian lo cortó con su navaja. El programa se detuvo. Brenn lloró en silencio.`,"PLANO MEDIO — el tablero de cobre, 35 mm",9],
-["MIGUEL","cara_miguel",`No lloro por el programa. Lloro porque pude haber cruzado ese pueblo sin saberlo.`,"PRIMER PLANO — Miguel, 85 mm",6],
-["NARRADOR","decide",`Milian le puso una mano en el hombro.`,"PLANO MEDIO — mano en el hombro, 35 mm",4],
-["MIGUEL","cara_miguel",`Usted lo vio. Eso cuenta. Ahora escribamos juntos lo que falta.`,"PRIMER PLANO — Miguel, 85 mm",5],
-["NARRADOR","cierre",`Esa tarde, el regente firmó. El programa del Hierro tendría interruptor de palanca, sello propio y registro público. Ningún camino cruzaría un pueblo sin que una persona con nombre lo aprobara.`,"PLANO MEDIO — la regla firmada, 35 mm",11],
+["NARRADOR","titulo",`Año 27, mes 4. El Consejo se reunió una sola vez, en la sala de siempre, bajo la luz de las lámparas de aceite.`,"PLANO MEDIO — la sala de siempre, 35 mm",9],
+["SURI","cara_suri",`Quiero oír los argumentos. Después votaremos.`,"PRIMER PLANO — Suri, 85 mm",3],
+["ZAREK","cara_zarek",`A favor: Kepler vive. Los Auditores quedan satisfechos. Un hombre que sabe enseñar va a un mundo que no sabe.`,"PRIMER PLANO — Zarek, 85 mm",8],
+["LIAN","cara_lian",`En contra: perdemos a quien ya conocemos. Nos quedamos sin quien habló con ellos.`,"PRIMER PLANO — Lian, 85 mm",6],
+["MIGUEL","cara_miguel",`Yo propongo que Suri hable con ellos. Ya conoce el método de los siete pasos.`,"PRIMER PLANO — Miguel, 85 mm",6],
+["SURI","cara_suri",`Lo sé de memoria. Dime algo que no sepa.`,"PRIMER PLANO — Suri, 85 mm",4],
+["MIGUEL","cara_miguel",`Que usted gobierna mejor que yo. Desde hace años.`,"PRIMER PLANO — Miguel, 85 mm",4],
+["NARRADOR","pausa",`Suri bajó la vista. No era un elogio. Era un hecho dicho con respeto.`,"PLANO MEDIO — un hecho dicho con respeto, 35 mm",6],
+["SURI","cara_suri",`Entonces voto sí. Pero con una condición.`,"PRIMER PLANO — Suri, 85 mm",4],
+["MIGUEL","cara_miguel",`Dígala.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["SURI","cara_suri",`Que vuelvas a decirme, antes de irte, cuál fue tu primer error aquí.`,"PRIMER PLANO — Suri, 85 mm",6],
+["MIGUEL","cara_miguel",`La pólvora, doña Suri. Se la enseñé a un rey.`,"PRIMER PLANO — Miguel, 85 mm",5],
+["SURI","cara_suri",`Y el segundo.`,"PRIMER PLANO — Suri, 85 mm",3],
+["MIGUEL","cara_miguel",`El ritmo. Creer que más rápido era mejor.`,"PRIMER PLANO — Miguel, 85 mm",4],
+["NARRADOR","voto",`Votaron. Cuatro a favor, ninguno en contra, una abstención: Zarek, que dijo estar demasiado viejo para decidir sobre algo tan lejano.`,"PLANO MEDIO — el voto del Consejo, 35 mm",8],
+["NARRADOR","brenn",`Esa tarde, un joven llegó de la capital del Hierro con una mochila y una carta del regente. Era Brenn.`,"PLANO MEDIO — Brenn, con una mochila, 35 mm",8],
+["MIGUEL","cara_miguel",`¿Qué hace aquí?`,"PRIMER PLANO — Miguel, 85 mm",3],
+["NARRADOR","brenn2",`Brenn tragó saliva. Dijo que quería aprender a enseñar lo que había aprendido por las malas.`,"PLANO MEDIO — aprender a enseñar por las malas, 35 mm",7],
+["MIGUEL","cara_miguel",`Va a un lugar sin retorno.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["NARRADOR","brenn3",`Brenn contestó que el pueblo que casi cruza su programa tampoco volvería.`,"PLANO MEDIO — el pueblo que casi cruza, 35 mm",5],
+["NARRADOR","cierre",`Milian lo miró largo. Después asintió. Eran tres: él, Lían y un ingeniero de veinte años que sabía lo que costaba equivocarse.`,"PLANO MEDIO — tres viajeros, 35 mm",8],
+["NARRADOR","calle",`Mientras el Consejo deliberaba, en la calle la noticia corrió más rápido que el pan. Unos decían que Milian los abandonaba; otros, que iba a hablar con las estrellas.`,"PLANO MEDIO — calle, 35 mm",11],
+["BOREK","cara_tulo",`Yo le dije a mi mujer: el patrón se va, pero deja la palanca. Y la palanca es lo que cuenta.`,"PRIMER PLANO — Tulo, 85 mm",8],
+["LINA","cara_lina",`¿Y si no vuelve?`,"PRIMER PLANO — Lina, 85 mm",3],
+["BOREK","cara_tulo",`Entonces la palanca sigue. Para eso se forja.`,"PRIMER PLANO — Tulo, 85 mm",4],
+["NARRADOR","titulo_1",`Año 27, mes 5. Faltaban cuarenta días para el viaje. Milian los dedicó a entregar, no a enseñar.`,"PLANO MEDIO — cuarenta días para entregar, 35 mm",7],
+["NARRADOR","registro_1",`Zarek y él recorrieron el registro público hoja por hoja. Cada programa, cada palanca, cada responsable. No quedó ninguno sin nombre.`,"PLANO MEDIO — el registro, hoja por hoja, 35 mm",8],
+["ZAREK","cara_zarek",`He anotado todo. Si algo se pierde, no será por falta de tinta.`,"PRIMER PLANO — Zarek, 85 mm",6],
+["MIGUEL","cara_miguel",`Don Zarek, usted ha sido mi memoria durante veintitrés años.`,"PRIMER PLANO — Miguel, 85 mm",5],
+["ZAREK","cara_zarek",`Y usted, mi paciencia. Se la devuelvo con intereses.`,"PRIMER PLANO — Zarek, 85 mm",4],
+["NARRADOR","cuaderno_1",`Le entregó el cuaderno número cuarenta y siete, el último, cerrado con una cinta de cuero.`,"PLANO MEDIO — el cuaderno cuarenta y siete, 35 mm",7],
+["ZAREK","cara_zarek",`No lo abra hasta que haya pasado un año. Es mi consejo y mi despedida.`,"PRIMER PLANO — Zarek, 85 mm",6],
+["MIGUEL","cara_miguel",`Lo haré.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["NARRADOR","maestros_1",`En las escuelas, Lina reunió a los maestros. Les dio la lección de la palanca antes que la de la máquina. Les dijo que enseñar a apagar era más difícil que enseñar a encender.`,"PLANO MEDIO — la lección de la palanca, 35 mm",12],
+["NARRADOR","torre_1",`Suri hizo cambiar la inscripción de la puerta de la Torre. Dejó el nombre antiguo y añadió dos palabras nuevas: «Se enseña».`,"PLANO MEDIO — la inscripción nueva, 35 mm",8],
+["SURI","cara_suri",`No dice «se construye». Dice «se enseña».`,"PRIMER PLANO — Suri, 85 mm",4],
+["MIGUEL","cara_miguel",`Es lo mejor que ha escrito.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["SURI","cara_suri",`Es lo único que he escrito. El resto lo gobierno.`,"PRIMER PLANO — Suri, 85 mm",5],
+["NARRADOR","despedida_1",`La última noche, Suri lo acompañó hasta el borde de la terraza. No hubo abrazo. Hubo un silencio compartido.`,"PLANO MEDIO — la última noche, 35 mm",8],
+["SURI","cara_suri",`Dime una cosa. ¿Tienes miedo?`,"PRIMER PLANO — Suri, 85 mm",3],
+["MIGUEL","cara_miguel",`Sí.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["SURI","cara_suri",`Yo también. Es buena señal.`,"PRIMER PLANO — Suri, 85 mm",3],
+["NARRADOR","carta_1",`Antes de irse, Milian dejó una carta para su madre, la que había guardado cuatro años sin firmar. La firmó. La dejó en el cofre del Plan de Cenizas.`,"PLANO MEDIO — la carta, ahora firmada, 35 mm",11],
+["NARRADOR","cierre_1",`Al amanecer, el hexágono apareció sobre Korus, esta vez sin niebla, sin sombra. Tres figuras subieron por la rampa de luz. La ciudad entera miraba.`,"PLANO MEDIO — tres figuras suben por la rampa, 35 mm",9],
+["NARRADOR","ultima",`Antes de partir, Milian recorrió la Torre sala por sala, con la mano rozando las paredes. En el sótano saludó al sello. En el patio, a los aprendices. En la terraza, al cielo.`,"PLANO MEDIO — ultima, 35 mm",12],
+["SURI","cara_suri",`Vuelve.`,"PRIMER PLANO — Suri, 85 mm",3],
+["MIGUEL","cara_miguel",`No lo prometo, Suri. No prometo lo que no controlo.`,"PRIMER PLANO — Miguel, 85 mm",5],
+["SURI","cara_suri",`Entonces promete intentarlo.`,"PRIMER PLANO — Suri, 85 mm",3],
+["MIGUEL","cara_miguel",`Eso sí.`,"PRIMER PLANO — Miguel, 85 mm",3],
 ["NARRADOR","negro",`Continuará...`,"PLANO GENERAL — fundido a negro, 24 mm",3]
 ];
 
@@ -830,19 +863,29 @@ function notaFig(lines,bg){
 }
 
 const ART = {
-"titulo": baseTaller() + miguelFig(400,410,1.50,false) + cap("un muchacho de manos manchadas","#9fd8ff"),
-"brenn": baseTaller() + miguelFig(400,410,1.50,false) + cap("Brenn, diecinueve años","#9fd8ff"),
-"cara_miguel": caraMiguel(false),
-"brenn2": baseTaller() + miguelFig(400,410,1.50,false) + cap("confesión rápida","#9fd8ff"),
-"programa": maquinaFig() + cap("atajos que cruzan un pueblo","#9fd8ff"),
-"silencio": baseTaller() + miguelFig(400,410,1.50,false) + cap("Brenn baja la mirada","#9fd8ff"),
-"brenn3": baseTaller() + miguelFig(400,410,1.50,false) + cap("lo vio tarde","#9fd8ff"),
-"vacio": baseTaller() + miguelFig(170,410,1.15,false) + zarekFig(630,410,1.15,false) + cap("una cuerda y una lámpara","#9fd8ff"),
+"titulo": baseTaller() + suriFig(170,410,1.15,false) + lianFig(630,410,1.15,true) + cap("la sala de siempre","#9fd8ff"),
+"cara_suri": caraSuri(),
 "cara_zarek": caraZarek(),
-"pausa": baseTaller() + miguelFig(400,410,1.50,false) + cap("el pueblo con una cruz","#9fd8ff"),
-"apagon": baseTaller() + miguelFig(400,410,1.50,false) + cap("el tablero de cobre","#9fd8ff"),
-"decide": baseTaller() + miguelFig(400,410,1.50,false) + cap("mano en el hombro","#9fd8ff"),
-"cierre": notaFig(['Una persona con nombre','aprueba cada camino.']) + cap("la regla firmada","#9fd8ff"),
+"cara_lian": caraLian(),
+"cara_miguel": caraMiguel(false),
+"pausa": baseTaller() + suriFig(400,410,1.50,false) + cap("un hecho dicho con respeto","#9fd8ff"),
+"voto": notaFig(['Votos:','4 a favor','0 en contra','1 abstención']) + cap("el voto del Consejo","#9fd8ff"),
+"brenn": baseTaller() + miguelFig(400,410,1.50,false) + cap("Brenn, con una mochila","#9fd8ff"),
+"brenn2": baseTaller() + miguelFig(400,410,1.50,false) + cap("aprender a enseñar por las malas","#9fd8ff"),
+"brenn3": baseTaller() + miguelFig(400,410,1.50,false) + cap("el pueblo que casi cruza","#9fd8ff"),
+"cierre": baseTaller() + miguelFig(170,410,1.15,false) + lianFig(630,410,1.15,true) + cap("tres viajeros","#9fd8ff"),
+"calle": baseTorreNoche() + cap("calle","#9fd8ff"),
+"cara_tulo": caraTulo(),
+"cara_lina": caraLina(),
+"titulo_1": baseTorreNoche() + cap("cuarenta días para entregar","#9fd8ff"),
+"registro_1": notaFig(['Registro público','cada programa','cada palanca','cada responsable']) + cap("el registro, hoja por hoja","#9fd8ff"),
+"cuaderno_1": baseTaller() + zarekFig(170,410,1.15,false) + miguelFig(630,410,1.15,false) + cap("el cuaderno cuarenta y siete","#9fd8ff"),
+"maestros_1": baseTaller() + lianFig(400,410,1.50,false) + cap("la lección de la palanca","#9fd8ff"),
+"torre_1": notaFig(['Torre de Korus','Se enseña.']) + cap("la inscripción nueva","#9fd8ff"),
+"despedida_1": baseTorreNoche() + cap("la última noche","#9fd8ff"),
+"carta_1": notaFig(['Mamá:','no te abandoné.']) + cap("la carta, ahora firmada","#9fd8ff"),
+"cierre_1": baseTorreNoche()+'<polygon points="600,60 640,80 640,120 600,140 560,120 560,80" fill="none" stroke="#ff3030" stroke-width="3"/>' + cap("tres figuras suben por la rampa","#9fd8ff"),
+"ultima": baseTorreNoche() + cap("ultima","#9fd8ff"),
 "negro": '<rect width="800" height="450" fill="#000"/><text x="400" y="240" font-size="46" text-anchor="middle" fill="#8fa8bb" letter-spacing="6">CONTINUARÁ...</text>'
 };
 
@@ -1051,7 +1094,7 @@ lanzarPlano();
 /* ============================================================
    LISTA DE VERIFICACIÓN DE CONSISTENCIA — NO CAMBIAR NUNCA
 
-   BRENN — masculino, 19 años, sin cara asignada (se usa TAL).
+   EQUIPO — Milian, Lían, Brenn (≈20).    CARTA — la de su madre; la madre no aparece (canon). 
    ============================================================ */
 </script>
 </body>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>La Unión de los destinos — Cap. CXCIII: El Puerto de Mantenimiento</title>
+<title>La Unión de los destinos — Cap. CXCIII: Quién Sube a la Cápsula</title>
 <style>
   *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
   html,body{margin:0;padding:0;background:#070a0d;color:#e8eef4;
@@ -94,7 +94,7 @@
 
   <header>
     <h1>La Unión de los destinos</h1>
-    <div class="sub">CAP. CXCIII · EL PUERTO DE MANTENIMIENTO · ANIMATIC</div>
+    <div class="sub">CAP. CXCIII · QUIÉN SUBE A LA CÁPSULA · ANIMATIC</div>
   </header>
 
   <div class="stage" id="stage">
@@ -146,7 +146,7 @@
 
   <section class="biblia">
     <h2>Biblia de personajes</h2>
-    <div class="card"><h3>EL PUERTO DE MANTENIMIENTO</h3><p>Amplitud detecta un latido grave cada once horas desde el centro de la plataforma. Isótopo halla una aleación ajena a Penumbra. Hipótesis: un ciclo de mantenimiento y una cerradura de sonido con tres notas en un orden. Nadie sabe quién tiene la llave.</p></div>
+    <div class="card shim"><h3>REGLAS DEL SALTO</h3><p>Una hora. Se observa; no se toca nada que no se fuera a tocar de todos modos. Se firma el consentimiento. Y la quinta, de los Auditores: nadie sale de su tiempo.</p></div>
   </section>
 
 </div>
@@ -154,27 +154,52 @@
 <script>
 /* ============================================================
    LA UNIÓN DE LOS DESTINOS — CAP. CXCIII
-   "El Puerto de Mantenimiento"
+   "Quién Sube a la Cápsula"
    ARREGLO EDITABLE DE PLANOS:
    [quién habla, viñeta, diálogo exacto, tipo de plano/cámara, duración s]
    ============================================================ */
 const planes = [
-["NARRADOR","titulo",`Penumbra, mes 15 y medio. Amplitud no confiaba en las palabras. Confiaba en lo que vibra.`,"PLANO MEDIO — Amplitud escucha el suelo, 35 mm",7],
-["NARRADOR","instrumento",`Colocó sus varillas de cristal en la arena, afinadas una a una, y las dejó escuchando el suelo de la Franja.`,"PLANO MEDIO — varillas de cristal afinadas, 35 mm",8],
-["LIAN","cara_lian",`Amplitud dice: «Hay un latido. Muy grave. Cada once horas».`,"PRIMER PLANO — Lian, 85 mm",5],
-["MIGUEL","cara_miguel",`¿Viene de la plataforma?`,"PRIMER PLANO — Miguel, 85 mm",3],
-["LIAN","cara_lian",`«Del centro. Siempre del mismo punto».`,"PRIMER PLANO — Lian, 85 mm",3],
-["NARRADOR","latido",`El latido era regular, como el de una guardia que cambia de turno. Cero lo recordó entero y lo comparó con la cola de ruidos del Minero. No coincidían.`,"PLANO MEDIO — un ciclo regular, 35 mm",11],
-["SHIMAITÍN","shim_voz",`Hipótesis: es un ciclo de mantenimiento. Algo que se revisa a sí mismo, o que espera ser revisado.`,"PRIMER PLANO — ondas verdes, 85 mm",7],
-["MIGUEL","cara_miguel",`Una máquina que espera a su dueño.`,"PRIMER PLANO — Miguel, 85 mm",4],
-["NARRADOR","aleacion",`Isótopo había examinado una esquirla caída de un dron. La aleación no estaba en Penumbra. No coincidía con ningún mineral que los Kimati conocieran.`,"PLANO MEDIO — una aleación que no es de aquí, 35 mm",9],
-["LIAN","cara_lian",`Isótopo dice: «Esto no se hizo aquí. Se trajo».`,"PRIMER PLANO — Lian, 85 mm",4],
-["BRENN","cara_miguel",`Entonces alguien lo trajo. Y alguien dejó una forma de detenerlo.`,"PRIMER PLANO — Miguel, 85 mm",5],
-["NARRADOR","puerto",`Amplitud trazó un esquema de lo que sentía: una cavidad en el centro de la plataforma, y una respuesta que cambiaba si se golpeaba con tres notas, en un orden.`,"PLANO MEDIO — una cerradura de sonido, 35 mm",11],
-["LIAN","cara_lian",`«Es una cerradura. No de metal. De sonido».`,"PRIMER PLANO — Lian, 85 mm",4],
-["MIGUEL","cara_miguel",`Una cerradura de tres notas. ¿Y la llave?`,"PRIMER PLANO — Miguel, 85 mm",4],
-["SHIMAITÍN","shim_voz",`No lo sabemos. Lo único que tenemos son hipótesis y las tres notas que nadie ha oído.`,"PRIMER PLANO — ondas verdes, 85 mm",7],
-["NARRADOR","cierre",`Esa noche, Miguel miró el esquema largo rato. Las cerraduras no existen por maldad. Existen porque alguien pensó que algún día habría que abrir.`,"PLANO MEDIO — una cerradura existe porque alguien pensó en abrir, 35 mm",9],
+["NARRADOR","titulo",`Penumbra, mes 24. La noche antes del salto, en la sala 104, Jorge pidió algo que Miguel ya sabía que le iba a pedir.`,"PLANO MEDIO — titulo, 35 mm",9],
+["JORGE","cara_tulo",`Tío, tengo diecisiete años en un mes. Déjame ir en tu lugar.`,"PRIMER PLANO — Tulo, 85 mm",5],
+["MIGUEL","cara_miguel",`No.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["JORGE","cara_tulo",`¿Por qué no?`,"PRIMER PLANO — Tulo, 85 mm",3],
+["MIGUEL","cara_miguel",`Porque yo quiero ir, y no voy a mandar a un muchacho a pagar una cuenta mía.`,"PRIMER PLANO — Miguel, 85 mm",7],
+["JORGE","cara_tulo",`Tú tampoco tienes catorce años.`,"PRIMER PLANO — Tulo, 85 mm",3],
+["MIGUEL","cara_miguel",`Voy a tenerlos una hora.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["NARRADOR","arturo",`Arturo escuchaba desde la puerta. Se sentó junto al hijo y le puso la mano en el hombro, áspera y tibia.`,"PLANO MEDIO — arturo, 35 mm",8],
+["ARTURO","cara_capataz",`Eso es lo que yo te quise enseñar sin saber cómo decirlo: que hay cosas que se hacen uno mismo.`,"PRIMER PLANO — Capataz, 85 mm",8],
+["NARRADOR","jorge",`Jorge bajó la cabeza. Emilio le tocó el brazo. No era una derrota. Era la primera vez que Jorge entendía que decir no también es una forma de cuidar.`,"PLANO MEDIO — jorge, 35 mm",11],
+["JORGE","cara_tulo",`Entonces voy contigo hasta la puerta. Y te espero ahí.`,"PRIMER PLANO — Tulo, 85 mm",5],
+["MIGUEL","cara_miguel",`Ahí sí.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["NARRADOR","reglas",`Revisaron las reglas una última vez, en voz alta. Una hora. Se observa. No se toca ninguna cosa que no se vaya a tocar de todos modos. Y la quinta: nadie sale de su tiempo. Ni Lisset, ni el niño, ni nadie.`,"PLANO MEDIO — reglas, 35 mm",15],
+["LYRA","cara_suri",`Esa última la agregaron los Auditores.`,"PRIMER PLANO — Suri, 85 mm",3],
+["MIGUEL","cara_miguel",`Es la mejor de todas.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["NARRADOR","lisset",`Hubo un silencio incómodo. Lyra lo rompió.`,"PLANO MEDIO — lisset, 35 mm",4],
+["LYRA","cara_suri",`Abuelo, ¿qué le vas a decir a Lisset?`,"PRIMER PLANO — Suri, 85 mm",4],
+["MIGUEL","cara_miguel",`No sé.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["LYRA","cara_suri",`¿No sabes?`,"PRIMER PLANO — Suri, 85 mm",3],
+["MIGUEL","cara_miguel",`Voy a escucharla primero. Siempre hay que escuchar primero.`,"PRIMER PLANO — Miguel, 85 mm",4],
+["JAX","cara_capataz",`Eso me lo enseñó un capataz. Pero tenía más barba.`,"PRIMER PLANO — Capataz, 85 mm",5],
+["NARRADOR","consentimiento",`Miguel firmó el consentimiento con su nombre completo, ante los Auditores, ante la familia y ante la Escuela. Cero lo guardó en su caparazón.`,"PLANO MEDIO — consentimiento, 35 mm",9],
+["NARRADOR","ancla",`Cero y Lyra comprobaron el ancla por última vez. El cristal de Cero registró todo en su cuarta cifra pálida: la posición, la hora y lo que no sabía.`,"PLANO MEDIO — ancla, 35 mm",11],
+["LIAN","cara_lian",`Cero dice: «El margen de error es del tres por ciento. Eso significa que hay tres posibilidades en cien de que yo no pueda traerte».`,"PRIMER PLANO — Lian, 85 mm",9],
+["MIGUEL","cara_miguel",`Anótelo.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["NARRADOR","despedida",`Esperanza se acercó con una cobija de lana. Era la que había tejido en su cama, esa noche, sin saber que era para esto.`,"PLANO MEDIO — despedida, 35 mm",9],
+["ESPERANZA","cara_lina",`Para que no tengas frío.`,"PRIMER PLANO — Lina, 85 mm",3],
+["MIGUEL","cara_miguel",`No hará frío, mamá.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["ESPERANZA","cara_lina",`Para que lo lleves igual.`,"PRIMER PLANO — Lina, 85 mm",3],
+["NARRADOR","cuenta",`Brenn hizo el último cálculo en voz alta. La ventana de salto estaba abierta. El anillo había tomado la energía. Faltaba que el hombre subiera a la cápsula.`,"PLANO MEDIO — cuenta, 35 mm",10],
+["NARRADOR","sube",`Miguel miró a su padre. Le sonrió. Le dijo, con la voz más sencilla que tenía: «Vuelvo para la cena».`,"PLANO MEDIO — sube, 35 mm",8],
+["NARRADOR","plegaria",`Esa noche Esperanza rezó una oración corta, de las que se dicen sin pedir nada. Arturo la acompañó con la cabeza gacha.`,"PLANO MEDIO — plegaria, 35 mm",8],
+["ESPERANZA","cara_lina",`Que vuelva.`,"PRIMER PLANO — Lina, 85 mm",3],
+["ARTURO","cara_capataz",`Que vuelva con hambre.`,"PRIMER PLANO — Capataz, 85 mm",3],
+["NARRADOR","jardin",`Antes del amanecer, Miguel bajó al Jardín de Cristal. Se arrodilló junto al tanque donde dormía el cuerpo de catorce años.`,"PLANO MEDIO — jardin, 35 mm",8],
+["MIGUEL","cara_miguel",`Voy a usarte una hora. Y después, descansarás.`,"PRIMER PLANO — Miguel, 85 mm",4],
+["NARRADOR","silencio",`El tanque no respondió. Lían, que lo había seguido, se quedó atrás, sin interrumpir.`,"PLANO MEDIO — silencio, 35 mm",6],
+["LIAN","cara_lian",`Papá, ¿estás seguro?`,"PRIMER PLANO — Lian, 85 mm",3],
+["MIGUEL","cara_miguel",`No. Pero estoy decidido, que es otra cosa.`,"PRIMER PLANO — Miguel, 85 mm",4],
+["NARRADOR","ultima",`Esperanza dejó sobre el tanque una pequeña flor del Jardín. Nadie dijo quién la había traído.`,"PLANO MEDIO — ultima, 35 mm",7],
+["NARRADOR","cierre",`Arturo no respondió. Le apretó el brazo, y le dijo que no se demorara.`,"PLANO MEDIO — cierre, 35 mm",6],
 ["NARRADOR","negro",`Continuará...`,"PLANO GENERAL — fundido a negro, 24 mm",3]
 ];
 
@@ -828,15 +853,27 @@ function notaFig(lines,bg){
 }
 
 const ART = {
-"titulo": '<rect width="800" height="450" fill="#04070d"/><circle cx="0" cy="0" r="1.5" fill="#fff"/><circle cx="97" cy="53" r="1.5" fill="#fff"/><circle cx="194" cy="106" r="1.5" fill="#fff"/><circle cx="291" cy="159" r="1.5" fill="#fff"/><circle cx="388" cy="212" r="1.5" fill="#fff"/><circle cx="485" cy="5" r="1.5" fill="#fff"/><circle cx="582" cy="58" r="1.5" fill="#fff"/><circle cx="679" cy="111" r="1.5" fill="#fff"/><circle cx="776" cy="164" r="1.5" fill="#fff"/><circle cx="73" cy="217" r="1.5" fill="#fff"/><circle cx="170" cy="10" r="1.5" fill="#fff"/><circle cx="267" cy="63" r="1.5" fill="#fff"/><circle cx="364" cy="116" r="1.5" fill="#fff"/><circle cx="461" cy="169" r="1.5" fill="#fff"/><circle cx="558" cy="222" r="1.5" fill="#fff"/><circle cx="655" cy="15" r="1.5" fill="#fff"/><circle cx="752" cy="68" r="1.5" fill="#fff"/><circle cx="49" cy="121" r="1.5" fill="#fff"/><circle cx="146" cy="174" r="1.5" fill="#fff"/><circle cx="243" cy="227" r="1.5" fill="#fff"/><circle cx="340" cy="20" r="1.5" fill="#fff"/><circle cx="437" cy="73" r="1.5" fill="#fff"/><circle cx="534" cy="126" r="1.5" fill="#fff"/><circle cx="631" cy="179" r="1.5" fill="#fff"/><circle cx="728" cy="232" r="1.5" fill="#fff"/><circle cx="25" cy="25" r="1.5" fill="#fff"/><circle cx="122" cy="78" r="1.5" fill="#fff"/><circle cx="219" cy="131" r="1.5" fill="#fff"/><circle cx="316" cy="184" r="1.5" fill="#fff"/><circle cx="413" cy="237" r="1.5" fill="#fff"/><circle cx="510" cy="30" r="1.5" fill="#fff"/><circle cx="607" cy="83" r="1.5" fill="#fff"/><circle cx="704" cy="136" r="1.5" fill="#fff"/><circle cx="1" cy="189" r="1.5" fill="#fff"/><circle cx="98" cy="242" r="1.5" fill="#fff"/><circle cx="195" cy="35" r="1.5" fill="#fff"/><circle cx="292" cy="88" r="1.5" fill="#fff"/><circle cx="389" cy="141" r="1.5" fill="#fff"/><circle cx="486" cy="194" r="1.5" fill="#fff"/><circle cx="583" cy="247" r="1.5" fill="#fff"/>' + cap("Amplitud escucha el suelo","#9fd8ff"),
-"instrumento": '<rect width="800" height="450" fill="#1a0a0c"/><circle cx="620" cy="120" r="70" fill="#a8301a" opacity=".85"/><rect y="320" width="800" height="130" fill="#20161a"/><g transform="translate(400,270) scale(1.3)"><polygon points="0,-60 45,-20 30,35 -30,35 -45,-20" fill="#9fb0ff" fill-opacity=".55" stroke="#bfefff" stroke-width="3"/><line x1="-30.0" y1="35" x2="-72.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="-15.0" y1="35" x2="-36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="0.0" y1="35" x2="0.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="15.0" y1="35" x2="36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="30.0" y1="35" x2="72.0" y2="80" stroke="#bfefff" stroke-width="5"/><circle cx="-24" cy="-18" r="3" fill="#fff"/><circle cx="-12" cy="-18" r="3" fill="#fff"/><circle cx="0" cy="-18" r="3" fill="#fff"/><circle cx="12" cy="-18" r="3" fill="#fff"/><circle cx="24" cy="-18" r="3" fill="#fff"/></g>' + cap("varillas de cristal afinadas","#9fd8ff"),
-"cara_lian": caraLian(),
+"titulo": baseTorreNoche() + cap("titulo","#9fd8ff"),
+"cara_tulo": caraTulo(),
 "cara_miguel": caraMiguel(false),
-"latido": notaFig(['Latido grave.','Cada once horas.']) + cap("un ciclo regular","#9fd8ff"),
-"shim_voz": intercomFig("") + cap("intercomunicador neural","#7ff0b6"),
-"aleacion": '<rect width="800" height="450" fill="#1a0a0c"/><circle cx="620" cy="120" r="70" fill="#a8301a" opacity=".85"/><rect y="320" width="800" height="130" fill="#20161a"/><g transform="translate(400,270) scale(1.3)"><polygon points="0,-60 45,-20 30,35 -30,35 -45,-20" fill="#8a5a4a" fill-opacity=".55" stroke="#bfefff" stroke-width="3"/><line x1="-30.0" y1="35" x2="-72.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="-15.0" y1="35" x2="-36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="0.0" y1="35" x2="0.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="15.0" y1="35" x2="36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="30.0" y1="35" x2="72.0" y2="80" stroke="#bfefff" stroke-width="5"/><circle cx="-24" cy="-18" r="3" fill="#fff"/><circle cx="-12" cy="-18" r="3" fill="#fff"/><circle cx="0" cy="-18" r="3" fill="#fff"/><circle cx="12" cy="-18" r="3" fill="#fff"/><circle cx="24" cy="-18" r="3" fill="#fff"/></g>' + cap("una aleación que no es de aquí","#9fd8ff"),
-"puerto": notaFig(['Cavidad central.','Tres notas, un orden.']) + cap("una cerradura de sonido","#9fd8ff"),
-"cierre": baseTaller() + miguelFig(400,410,1.50,false) + cap("una cerradura existe porque alguien pensó en abrir","#9fd8ff"),
+"arturo": baseTorreNoche() + cap("arturo","#9fd8ff"),
+"cara_capataz": caraCapataz(),
+"jorge": baseTorreNoche() + cap("jorge","#9fd8ff"),
+"reglas": baseTorreNoche() + cap("reglas","#9fd8ff"),
+"cara_suri": caraSuri(),
+"lisset": baseTorreNoche() + cap("lisset","#9fd8ff"),
+"consentimiento": baseTorreNoche() + cap("consentimiento","#9fd8ff"),
+"ancla": baseTorreNoche() + cap("ancla","#9fd8ff"),
+"cara_lian": caraLian(),
+"despedida": baseTorreNoche() + cap("despedida","#9fd8ff"),
+"cara_lina": caraLina(),
+"cuenta": baseTorreNoche() + cap("cuenta","#9fd8ff"),
+"sube": baseTorreNoche() + cap("sube","#9fd8ff"),
+"plegaria": baseTorreNoche() + cap("plegaria","#9fd8ff"),
+"jardin": baseTorreNoche() + cap("jardin","#9fd8ff"),
+"silencio": baseTorreNoche() + cap("silencio","#9fd8ff"),
+"ultima": baseTorreNoche() + cap("ultima","#9fd8ff"),
+"cierre": baseTorreNoche() + cap("cierre","#9fd8ff"),
 "negro": '<rect width="800" height="450" fill="#000"/><text x="400" y="240" font-size="46" text-anchor="middle" fill="#8fa8bb" letter-spacing="6">CONTINUARÁ...</text>'
 };
 
@@ -1045,7 +1082,7 @@ lanzarPlano();
 /* ============================================================
    LISTA DE VERIFICACIÓN DE CONSISTENCIA — NO CAMBIAR NUNCA
 
-   HIPÓTESIS — latido, aleación y cerradura se presentan como hipótesis.
+   CANON — Jorge pide ir; Miguel dice no y se lo explica; el cuerpo de 14 años es el que viaja.
    ============================================================ */
 </script>
 </body>

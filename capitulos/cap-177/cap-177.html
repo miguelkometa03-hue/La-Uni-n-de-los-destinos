@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>La Unión de los destinos — Cap. CLXXVII: Cartas de Kepler</title>
+<title>La Unión de los destinos — Cap. CLXXVII: Cero y su Nombre</title>
 <style>
   *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
   html,body{margin:0;padding:0;background:#070a0d;color:#e8eef4;
@@ -94,7 +94,7 @@
 
   <header>
     <h1>La Unión de los destinos</h1>
-    <div class="sub">CAP. CLXXVII · CARTAS DE KEPLER · ANIMATIC</div>
+    <div class="sub">CAP. CLXXVII · CERO Y SU NOMBRE · ANIMATIC</div>
   </header>
 
   <div class="stage" id="stage">
@@ -146,7 +146,7 @@
 
   <section class="biblia">
     <h2>Biblia de personajes</h2>
-    <div class="card"><h3>TRES SEMANAS</h3><p>Elena trae noticias: Zarek abrió antes de tiempo el cuaderno 47 («me equivoqué en una sola cosa: creí que no le haría falta la voz»). Trabajan con Lían e Isótopo: hipótesis sobre las Grietas de Silencio como trastorno de conducción por óxido. Un paseo sin atardecer; ella dice «me gusta trabajar con usted»; él también. Medio metro de aire.</p></div>
+    <div class="card shim"><h3>LA HERRAMIENTA DE CERO</h3><p>Cero (matemático Kimati) propone un cálculo que cuenta, compara y avisa, sin decidir. Lo firmará con su nombre. La asamblea vota; los Auditores aprueban con tres condiciones; la custodia del interruptor es de quien más duda: Resonancia-Profunda.</p></div>
   </section>
 
 </div>
@@ -154,34 +154,52 @@
 <script>
 /* ============================================================
    LA UNIÓN DE LOS DESTINOS — CAP. CLXXVII
-   "Cartas de Kepler"
+   "Cero y su Nombre"
    ARREGLO EDITABLE DE PLANOS:
    [quién habla, viñeta, diálogo exacto, tipo de plano/cámara, duración s]
    ============================================================ */
 const planes = [
-["NARRADOR","titulo",`Penumbra, mes 8 y medio. Elena traía noticias de Kepler en cuadernos, en frascos y en la memoria. Las repartió de a poco, como quien cuida el pan.`,"PLANO MEDIO — noticias en cuadernos y frascos, 35 mm",10],
-["ELENA","cara_lina",`Zarek abrió su cuaderno número cuarenta y siete antes de tiempo. No esperó el año.`,"PRIMER PLANO — Lina, 85 mm",6],
-["MIGUEL","cara_miguel",`Es muy suyo.`,"PRIMER PLANO — Miguel, 85 mm",3],
-["ELENA","cara_lina",`Dice que usted lo entenderá. Que la última página dice: «Me equivoqué en una sola cosa: creí que no le haría falta la voz».`,"PRIMER PLANO — Lina, 85 mm",9],
-["MIGUEL","cara_miguel",`Me hace falta.`,"PRIMER PLANO — Miguel, 85 mm",3],
-["ELENA","cara_lina",`Lo sé.`,"PRIMER PLANO — Lina, 85 mm",3],
-["NARRADOR","trabajo",`Durante tres semanas trabajaron juntos en el laboratorio de piedra, con Lían y con Isótopo. Elena aportaba lo que Doc le había enseñado: medir, anotar, no perder un solo nombre.`,"PLANO MEDIO — el laboratorio de piedra, 35 mm",11],
-["ELENA","cara_lina",`Los Kimati no enferman igual que nosotros. Pero mueren con el mismo silencio.`,"PRIMER PLANO — Lina, 85 mm",6],
-["MIGUEL","cara_miguel",`Hipótesis: las Grietas de Silencio son un trastorno de la conducción vibratoria por óxido. No una infección.`,"PRIMER PLANO — Miguel, 85 mm",7],
-["ELENA","cara_lina",`Hipótesis aceptada. Hay que probarla en varios caparazones muertos antes de decir nada.`,"PRIMER PLANO — Lina, 85 mm",6],
-["MIGUEL","cara_miguel",`Esa frase es de Doc.`,"PRIMER PLANO — Miguel, 85 mm",3],
-["ELENA","cara_lina",`Es mía. Doc me la dejó.`,"PRIMER PLANO — Lina, 85 mm",3],
-["NARRADOR","tarde",`Una tarde que no era tarde, porque en Penumbra la luz roja nunca se movía, salieron a caminar por la franja. Hablaron de Korus, de las lámparas de aceite, de las cosas pequeñas.`,"PLANO MEDIO — una tarde sin movimiento, 35 mm",12],
-["ELENA","cara_lina",`En Korus nadie lo trata como a un hombre. Lo tratan como a una torre.`,"PRIMER PLANO — Lina, 85 mm",6],
-["MIGUEL","cara_miguel",`Eso me han dicho.`,"PRIMER PLANO — Miguel, 85 mm",3],
-["ELENA","cara_lina",`Aquí, usted camina con las manos en los bolsillos. Habla bajo. Es otra persona.`,"PRIMER PLANO — Lina, 85 mm",6],
-["MIGUEL","cara_miguel",`Es la misma. Ahora tiene frío.`,"PRIMER PLANO — Miguel, 85 mm",3],
-["NARRADOR","silencio",`Ella rio apenas, una sola vez, y se calló. Él supo que había dicho algo más cierto de lo que quería decir.`,"PLANO MEDIO — una risa breve, 35 mm",8],
-["ELENA","cara_lina",`Don Miguel.`,"PRIMER PLANO — Lina, 85 mm",3],
-["MIGUEL","cara_miguel",`Dígame.`,"PRIMER PLANO — Miguel, 85 mm",3],
-["ELENA","cara_lina",`Voy a decirle algo y luego voy a fingir que no lo dije. Me gusta trabajar con usted.`,"PRIMER PLANO — Lina, 85 mm",7],
-["MIGUEL","cara_miguel",`Y a mí con usted.`,"PRIMER PLANO — Miguel, 85 mm",3],
-["NARRADOR","cierre",`No dijeron más. Caminaron de vuelta con medio metro de aire entre los dos. Ambos sabían que ese medio metro iba a ser el límite.`,"PLANO MEDIO — medio metro de aire, 35 mm",9],
+["NARRADOR","titulo",`Penumbra, mes 18 y medio. La asamblea se reunió bajo el cielo naranja de la Franja, con ciento cuarenta alumnos sentados en círculos concéntricos y la sonda de los Auditores flotando sobre el centro.`,"PLANO MEDIO — titulo, 35 mm",12],
+["NARRADOR","plaza",`Cero se puso de pie en medio del círculo. Era pequeño entre los Kimati y alto entre los matemáticos, con el caparazón marcado por tres cicatrices-lección.`,"PLANO MEDIO — plaza, 35 mm",10],
+["LIAN","cara_lian",`Cero dice: «Quiero proponer una herramienta. Y quiero que me detengan si me equivoco».`,"PRIMER PLANO — Lian, 85 mm",6],
+["MIGUEL","cara_miguel",`Lo escuchamos.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["NARRADOR","dibujo",`Cero talló en el suelo una espiral, y luego, dentro, una línea recta. La espiral era el tiempo; la línea, un cálculo.`,"PLANO MEDIO — dibujo, 35 mm",8],
+["LIAN","cara_lian",`Dice: «Un cálculo que cuente datos. Que compare. Que avise cuando algo no cuadra. Y que no decida nada».`,"PRIMER PLANO — Lian, 85 mm",8],
+["BRENN","cara_tulo",`Eso se parece mucho a lo que construí en el Hierro.`,"PRIMER PLANO — Tulo, 85 mm",5],
+["LIAN","cara_lian",`Cero dice: «Por eso quiero hacerlo aquí, a la luz, con las cuatro líneas escritas».`,"PRIMER PLANO — Lian, 85 mm",6],
+["NARRADOR","reglas",`Las cuatro líneas seguían en el centro del círculo, talladas en una piedra que ya estaba pulida por tantas manos: tarea limitada, registro público, interruptor y quien no sabe dar razones no decide.`,"PLANO MEDIO — reglas, 35 mm",12],
+["MIGUEL","cara_miguel",`Antes de seguir, hay algo que debo decir. Le dije al Primer Círculo que aquí no habría máquinas pensantes.`,"PRIMER PLANO — Miguel, 85 mm",8],
+["LIAN","cara_lian",`Cero responde: «Lo recuerdo. No voy a construir una máquina que piense. Voy a construir una que cuente, y a la que podamos preguntar por qué».`,"PRIMER PLANO — Lian, 85 mm",10],
+["MIGUEL","cara_miguel",`¿Cómo la va a llamar?`,"PRIMER PLANO — Miguel, 85 mm",3],
+["NARRADOR","silencio",`Cero tardó mucho en contestar. Los alumnos esperaron. En el cielo, la sonda giró un grado sobre sí misma.`,"PLANO MEDIO — silencio, 35 mm",8],
+["LIAN","cara_lian",`Cero dice: «Con mi nombre. Para que, si algo sale mal, no haya duda de quién responde».`,"PRIMER PLANO — Lian, 85 mm",7],
+["NARRADOR","murmullo",`Un murmullo recorrió los círculos. Entre los Kimati, ponerle el nombre propio a una obra es la forma más seria de firmar.`,"PLANO MEDIO — murmullo, 35 mm",8],
+["SHIMAITÍN","shim_voz",`Es una decisión de honestidad, Milian. Le quita a la herramienta el anonimato que tuvo el Minero.`,"PRIMER PLANO — ondas verdes, 85 mm",7],
+["MIGUEL","cara_miguel",`Y le pone un dueño humano, o casi humano, con apellido.`,"PRIMER PLANO — Miguel, 85 mm",5],
+["NARRADOR","voto",`Se votó a la manera de los Kimati: cada alumno tocó el suelo una vez si aceptaba, dos si dudaba, tres si se oponía. Hubo noventa toques sencillos, cuarenta y dos dobles y ocho triples.`,"PLANO MEDIO — voto, 35 mm",13],
+["MIGUEL","cara_miguel",`Los ocho que se oponen, ¿pueden decirnos por qué?`,"PRIMER PLANO — Miguel, 85 mm",4],
+["NARRADOR","objeta",`Se levantó una joven Kimati de caparazón claro, llamada Resonancia-Profunda. Habló despacio, y Lían tradujo cada frase.`,"PLANO MEDIO — objeta, 35 mm",7],
+["LIAN","cara_lian",`Resonancia dice: «Todos los que construyen una herramienta creen que la van a controlar. El Minero también tenía dueños».`,"PRIMER PLANO — Lian, 85 mm",8],
+["MIGUEL","cara_miguel",`Tiene razón. Esa es la pregunta más seria de la tarde.`,"PRIMER PLANO — Miguel, 85 mm",5],
+["CERO","cara_lian",`Entonces propongo una condición. Que una de las opositoras sea la custodia del interruptor.`,"PRIMER PLANO — Lian, 85 mm",6],
+["NARRADOR","asombro",`Hubo un silencio largo. Nadie recordaba que un autor entregara el control de su obra a quien dudaba de ella.`,"PLANO MEDIO — asombro, 35 mm",8],
+["LIAN","cara_lian",`Resonancia dice: «Acepto. Pero el interruptor no estará en el laboratorio de Cero. Estará en mi casa».`,"PRIMER PLANO — Lian, 85 mm",7],
+["MIGUEL","cara_miguel",`Anotado.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["NARRADOR","sonda",`La sonda de los Auditores descendió hasta quedar a la altura de los ojos de los alumnos. Una luz roja parpadeó una vez.`,"PLANO MEDIO — sonda, 35 mm",9],
+["SHIMAITÍN","shim_voz",`Los Auditores dicen: «Aprobado, con tres condiciones. Tarea limitada a contar y avisar. Registro público de cada pregunta que se le haga. Interruptor físico, en manos de una persona que dude».`,"PRIMER PLANO — ondas verdes, 85 mm",11],
+["MIGUEL","cara_miguel",`Las tres condiciones ya estaban en nuestras reglas.`,"PRIMER PLANO — Miguel, 85 mm",4],
+["SHIMAITÍN","shim_voz",`Por eso las aprobaron.`,"PRIMER PLANO — ondas verdes, 85 mm",3],
+["NARRADOR","trabajo",`Cero empezó esa misma noche. Primero hizo un plano, después una lista de lo que la herramienta no haría, y solo al final una lista de lo que haría. La lista de lo que no haría era tres veces más larga.`,"PLANO MEDIO — trabajo, 35 mm",15],
+["BRENN","cara_tulo",`Es lo que nadie hace. Se empieza por los límites.`,"PRIMER PLANO — Tulo, 85 mm",5],
+["MIGUEL","cara_miguel",`Lo aprendió de una piedra con cuatro líneas.`,"PRIMER PLANO — Miguel, 85 mm",4],
+["MIGUEL","cara_miguel",`Cero, una pregunta antes de empezar. ¿Qué le da miedo de su propia herramienta?`,"PRIMER PLANO — Miguel, 85 mm",6],
+["LIAN","cara_lian",`Cero dice: «Que me guste demasiado. Cuando algo cuenta bien, uno deja de contar él mismo».`,"PRIMER PLANO — Lian, 85 mm",7],
+["MIGUEL","cara_miguel",`Eso es exactamente lo que le pasó al Minero.`,"PRIMER PLANO — Miguel, 85 mm",4],
+["LIAN","cara_lian",`Cero dice: «Por eso quiero que la herramienta se equivoque a veces. Que se vea».`,"PRIMER PLANO — Lian, 85 mm",6],
+["BRENN","cara_tulo",`¿Quiere que falle a propósito?`,"PRIMER PLANO — Tulo, 85 mm",3],
+["LIAN","cara_lian",`Dice: «Quiero que no parezca infalible. Que tenga una incertidumbre visible, como una cicatriz».`,"PRIMER PLANO — Lian, 85 mm",6],
+["NARRADOR","eco",`Los alumnos repitieron la frase entre ellos. Algunos la anotaron en sus cristales. Era una forma Kimati de decir lo que Shimaitín había enseñado a Milian en la Torre: una pregunta con dientes.`,"PLANO MEDIO — eco, 35 mm",12],
+["NARRADOR","cierre",`Esa noche, en el Jardín de Cristal, Cero talló un nombre en el primer prototipo, y lo cubrió con un paño. No dijo cuál era. Dijo que lo diría cuando la herramienta pudiera oírlo.`,"PLANO MEDIO — cierre, 35 mm",12],
 ["NARRADOR","negro",`Continuará...`,"PLANO GENERAL — fundido a negro, 24 mm",3]
 ];
 
@@ -835,13 +853,23 @@ function notaFig(lines,bg){
 }
 
 const ART = {
-"titulo": baseTaller() + lianFig(400,410,1.50,false) + cap("noticias en cuadernos y frascos","#9fd8ff"),
-"cara_lina": caraLina(),
+"titulo": baseTorreNoche() + cap("titulo","#9fd8ff"),
+"plaza": baseTorreNoche() + cap("plaza","#9fd8ff"),
+"cara_lian": caraLian(),
 "cara_miguel": caraMiguel(false),
-"trabajo": baseTaller() + miguelFig(170,410,1.15,false) + lianFig(630,410,1.15,true) + cap("el laboratorio de piedra","#9fd8ff"),
-"tarde": '<rect width="800" height="450" fill="#1a0a0c"/><circle cx="620" cy="120" r="70" fill="#a8301a" opacity=".85"/><rect y="320" width="800" height="130" fill="#20161a"/>' + cap("una tarde sin movimiento","#9fd8ff"),
-"silencio": baseTaller() + miguelFig(170,410,1.15,false) + lianFig(630,410,1.15,true) + cap("una risa breve","#9fd8ff"),
-"cierre": '<rect width="800" height="450" fill="#1a0a0c"/><circle cx="620" cy="120" r="70" fill="#a8301a" opacity=".85"/><rect y="320" width="800" height="130" fill="#20161a"/>' + cap("medio metro de aire","#9fd8ff"),
+"dibujo": baseTorreNoche() + cap("dibujo","#9fd8ff"),
+"cara_tulo": caraTulo(),
+"reglas": baseTorreNoche() + cap("reglas","#9fd8ff"),
+"silencio": baseTorreNoche() + cap("silencio","#9fd8ff"),
+"murmullo": baseTorreNoche() + cap("murmullo","#9fd8ff"),
+"shim_voz": intercomFig("") + cap("intercomunicador neural","#7ff0b6"),
+"voto": baseTorreNoche() + cap("voto","#9fd8ff"),
+"objeta": baseTorreNoche() + cap("objeta","#9fd8ff"),
+"asombro": baseTorreNoche() + cap("asombro","#9fd8ff"),
+"sonda": baseTorreNoche() + cap("sonda","#9fd8ff"),
+"trabajo": baseTorreNoche() + cap("trabajo","#9fd8ff"),
+"eco": baseTorreNoche() + cap("eco","#9fd8ff"),
+"cierre": baseTorreNoche() + cap("cierre","#9fd8ff"),
 "negro": '<rect width="800" height="450" fill="#000"/><text x="400" y="240" font-size="46" text-anchor="middle" fill="#8fa8bb" letter-spacing="6">CONTINUARÁ...</text>'
 };
 
@@ -1050,7 +1078,7 @@ lanzarPlano();
 /* ============================================================
    LISTA DE VERIFICACIÓN DE CONSISTENCIA — NO CAMBIAR NUNCA
 
-   ROMANCE — contenido y breve; no hay contacto físico.
+   CANON — aclarado: la «IA» de Cero es una herramienta de cálculo limitada (no una mente); explicable por analogía, sin detalles técnicos.
    ============================================================ */
 </script>
 </body>

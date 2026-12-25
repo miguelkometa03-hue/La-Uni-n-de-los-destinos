@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>La Unión de los destinos — Cap. CLXVIII: El Niño de las Grietas</title>
+<title>La Unión de los destinos — Cap. CLXVIII: El Cristal y el Ácido y el Trineo</title>
 <style>
   *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
   html,body{margin:0;padding:0;background:#070a0d;color:#e8eef4;
@@ -94,7 +94,7 @@
 
   <header>
     <h1>La Unión de los destinos</h1>
-    <div class="sub">CAP. CLXVIII · EL NIÑO DE LAS GRIETAS · ANIMATIC</div>
+    <div class="sub">CAP. CLXVIII · EL CRISTAL Y EL ÁCIDO Y EL TRINEO · ANIMATIC</div>
   </header>
 
   <div class="stage" id="stage">
@@ -146,7 +146,9 @@
 
   <section class="biblia">
     <h2>Biblia de personajes</h2>
-    <div class="card"><h3>EL DILEMA</h3><p>Un niño Kimati con las grietas ya extendidas: diez días de vida. Lían quiere tratarlo; Milian dice que no sin permiso: si la cura viene de fuera, se pierde el registro y el consentimiento. Es la segunda discusión sobre consentimiento entre ambos (la primera fue el genoma de Lían). Deciden preguntar al Coro.</p></div>
+    <div class="card"><h3>ISÓTOPO ENSEÑA</h3><p>Tabla periódica construida por él mismo (ordenada por propiedades). Redox y electrólisis; ley de Faraday (masa depositada ∝ carga). Prueba de la hipótesis de las Grietas de Silencio en 10 caparazones de fallecidos: 8 recuperan brillo, 2 no → hipótesis incompleta: hay una segunda causa (silicio mal cristalizado). Primera publicación de Isótopo.</p></div>
+    <div class="card"><h3>AMPLITUD ENSEÑA</h3><p>Resonancia y ondas estacionarias (modos normales). El trineo licúa la arcilla por vibración, pero la energía no se crea: eficiencia 60 % (10 entra, 6 mueve, 4 se pierde). Un alumno propone «energía gratis»; la respuesta: no hay truco, hay cuenta. Amplitud mejora a 68 % y anota el margen de error.</p></div>
+
   </section>
 
 </div>
@@ -154,32 +156,54 @@
 <script>
 /* ============================================================
    LA UNIÓN DE LOS DESTINOS — CAP. CLXVIII
-   "El Niño de las Grietas"
+   "El Cristal y el Ácido y el Trineo"
    ARREGLO EDITABLE DE PLANOS:
    [quién habla, viñeta, diálogo exacto, tipo de plano/cámara, duración s]
    ============================================================ */
 const planes = [
-["NARRADOR","titulo",`Penumbra, mes 3. El filtro de Isótopo funcionaba. Tres jóvenes de su Coro comían ahora minerales purificados y sus cristales volvían a brillar.`,"PLANO MEDIO — tres jóvenes que vuelven a brillar, 35 mm",9],
-["NARRADOR","nino",`Pero un cuarto, un niño del Coro vecino, tenía las grietas ya extendidas por más de la mitad del caparazón.`,"PLANO MEDIO — el niño, apagándose, 35 mm",8],
-["LIAN","cara_lian",`Se está apagando. En diez días estará mudo.`,"PRIMER PLANO — Lian, 85 mm",4],
-["MIGUEL","cara_miguel",`Lo sé.`,"PRIMER PLANO — Miguel, 85 mm",3],
-["LIAN","cara_lian",`Puedo tratarlo. Con lo que Brenn y yo hemos hecho. Con electrólisis directa sobre su caparazón.`,"PRIMER PLANO — Lian, 85 mm",7],
-["MIGUEL","cara_miguel",`No.`,"PRIMER PLANO — Miguel, 85 mm",3],
-["LIAN","cara_lian",`Es un niño.`,"PRIMER PLANO — Lian, 85 mm",3],
-["MIGUEL","cara_miguel",`Lo sé.`,"PRIMER PLANO — Miguel, 85 mm",3],
-["NARRADOR","pausa",`Los dos se miraron en silencio. A su alrededor, los Kimati golpeaban suave y rítmico, sin entender del todo.`,"PLANO MEDIO — dos hombres callados, 35 mm",8],
-["LIAN","cara_lian",`Usted me dijo en Kepler que lo que no se puede deshacer exige más cuidado. Esto no se puede deshacer.`,"PRIMER PLANO — Lian, 85 mm",8],
-["MIGUEL","cara_miguel",`Y usted me dijo que la ciencia no es buena para todos. Que hay que preguntar a quién ayuda y a quién desplaza.`,"PRIMER PLANO — Miguel, 85 mm",9],
-["LIAN","cara_lian",`También le dije que a veces hay que actuar.`,"PRIMER PLANO — Lian, 85 mm",4],
-["MIGUEL","cara_miguel",`Lían, si lo curamos nosotros, le enseñamos que la cura viene de fuera. Y no sabremos si funcionó por la electrólisis o por otra cosa. Sin registro. Sin su permiso.`,"PRIMER PLANO — Miguel, 85 mm",11],
-["LIAN","cara_lian",`¿Su permiso? ¿Qué permiso?`,"PRIMER PLANO — Lian, 85 mm",3],
-["MIGUEL","cara_miguel",`El suyo. El de su Coro. El de Isótopo.`,"PRIMER PLANO — Miguel, 85 mm",4],
-["NARRADOR","silencio",`Lían se quedó callado. Era la segunda vez que discutían este asunto. La primera fue sobre su propio genoma, hacía más de veinte años.`,"PLANO MEDIO — la segunda discusión, 35 mm",9],
-["LIAN","cara_lian",`Yo no estaba de acuerdo con usted entonces.`,"PRIMER PLANO — Lian, 85 mm",4],
-["MIGUEL","cara_miguel",`Lo sé. Tenía razón.`,"PRIMER PLANO — Miguel, 85 mm",3],
-["LIAN","cara_lian",`¿Y ahora?`,"PRIMER PLANO — Lian, 85 mm",3],
-["MIGUEL","cara_miguel",`Ahora le pido que me ayude a hacerlo bien. Preguntemos primero.`,"PRIMER PLANO — Miguel, 85 mm",5],
-["NARRADOR","cierre",`Fueron los tres al Coro del niño. Golpearon el suelo, esperaron, y expusieron en vibraciones lo que sabían y lo que no sabían. El Coro tardó un día entero en responder.`,"PLANO MEDIO — el Coro entero delibera, 35 mm",11],
+["NARRADOR","titulo",`Penumbra, mes 12 y medio. La cátedra de Isótopo fue en el laboratorio de piedra, entre varillas, pilas de cobre y vasos de disolución.`,"PLANO MEDIO — el laboratorio de piedra, 35 mm",9],
+["LIAN","cara_lian",`Isótopo me pidió que tradujera tal cual: «Hoy no enseño lo que sé. Enseño cómo lo supe».`,"PRIMER PLANO — Lian, 85 mm",7],
+["MIGUEL","cara_miguel",`Adelante.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["NARRADOR","tabla",`Isótopo había dibujado en la pared una tabla con columnas. En cada casilla, un elemento. Había ordenado hierro, cobre, zinc, azufre, silicio, según el número de sus capas.`,"PLANO MEDIO — la tabla de Isótopo, 35 mm",10],
+["SHIMAITÍN","shim_voz",`Esa es la tabla periódica. Él la construyó solo, sin que se la diéramos. Ordenó por propiedades, y descubrió que las propiedades se repiten.`,"PRIMER PLANO — ondas verdes, 85 mm",9],
+["NARRADOR","redox",`Isótopo explicó con golpes y un gesto: algunos átomos ceden electrones, otros los toman. El hierro oxidado los había perdido. La electrólisis se los devolvía.`,"PLANO MEDIO — redox, 35 mm",9],
+["SHIMAITÍN","shim_voz",`Es una reacción de oxidación-reducción.`,"PRIMER PLANO — ondas verdes, 85 mm",3],
+["MIGUEL","cara_miguel",`Pregúntale por la ley de Faraday. ¿Cuánta masa se deposita?`,"PRIMER PLANO — Miguel, 85 mm",5],
+["NARRADOR","faraday",`Isótopo pesó la varilla antes y después, midió la corriente y el tiempo. Anotó en espirales que la masa del hierro depositado crecía en proporción a la carga eléctrica que había pasado.`,"PLANO MEDIO — la ley de Faraday, 35 mm",12],
+["SHIMAITÍN","shim_voz",`Esa es la ley de Faraday. Descubierta de nuevo, por otro, en otro planeta.`,"PRIMER PLANO — ondas verdes, 85 mm",6],
+["NARRADOR","prueba",`Entonces probaron la hipótesis sobre las Grietas de Silencio con diez caparazones de Kimati fallecidos. En ocho, al retirar el hierro, el cristal recuperaba brillo. En dos, no.`,"PLANO MEDIO — la prueba, 35 mm",10],
+["LIAN","cara_lian",`Dos que no.`,"PRIMER PLANO — Lian, 85 mm",3],
+["MIGUEL","cara_miguel",`Dos que no. Eso es lo que hace falta para saber que la hipótesis es incompleta.`,"PRIMER PLANO — Miguel, 85 mm",7],
+["SHIMAITÍN","shim_voz",`Si hubieran sido diez de diez, habría que desconfiar.`,"PRIMER PLANO — ondas verdes, 85 mm",4],
+["NARRADOR","nueva",`Isótopo midió los dos casos distintos. Tenían un depósito de silicio mal cristalizado. Había otra causa, además del óxido.`,"PLANO MEDIO — una segunda causa, 35 mm",8],
+["LIAN","cara_lian",`Dice: «Entonces la enfermedad tiene dos caminos».`,"PRIMER PLANO — Lian, 85 mm",4],
+["MIGUEL","cara_miguel",`Y un solo maestro, que aprendió de los dos casos que no cuadraban.`,"PRIMER PLANO — Miguel, 85 mm",6],
+["NARRADOR","cierre",`Isótopo escribió ambos resultados en espirales sobre su caparazón, con la misma letra, sin tachar nada. Era su primera publicación.`,"PLANO MEDIO — su primera publicación, 35 mm",8],
+["NARRADOR","tabla",`La tabla periódica de Isótopo tenía una columna que no existía en ninguna de las tablas humanas. Brenn la copió con cuidado, anotando al margen: «Hipótesis. Sin comprobar».`,"PLANO MEDIO — la tabla de Isótopo, 35 mm",10],
+["NARRADOR","titulo_1",`Penumbra, mes 13. Amplitud llevó a los alumnos a un llano de arcilla seca y dejó el trineo en el centro. Todos miraron el cristal que vibraba bajo la base.`,"PLANO MEDIO — el trineo sobre la arcilla, 35 mm",11],
+["LIAN","cara_lian",`Dice: «Hoy explico por qué el trineo se mueve. Y por qué no se mueve más de lo que se mueve».`,"PRIMER PLANO — Lian, 85 mm",8],
+["SHIMAITÍN","shim_voz",`Primera pregunta. ¿Qué es resonar?`,"PRIMER PLANO — ondas verdes, 85 mm",3],
+["NARRADOR","resona_1",`Amplitud tomó una cuerda tensa y la pulsó. Después acercó otra cuerda idéntica. La segunda empezó a vibrar sola.`,"PLANO MEDIO — resonancia, 35 mm",8],
+["SHIMAITÍN","shim_voz",`Dos sistemas con la misma frecuencia natural intercambian energía con facilidad. Eso es resonancia.`,"PRIMER PLANO — ondas verdes, 85 mm",6],
+["MIGUEL","cara_miguel",`Pregunte por la onda estacionaria.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["NARRADOR","onda_1",`Amplitud ató una cuerda a un poste y la sacudió a distintas frecuencias. En algunas, la cuerda dibujaba un número entero de arcos que no se desplazaban. Los nodos quedaban quietos.`,"PLANO MEDIO — modos normales, 35 mm",11],
+["SHIMAITÍN","shim_voz",`Son modos normales. Cada uno es una frecuencia permitida. Las demás se apagan.`,"PRIMER PLANO — ondas verdes, 85 mm",6],
+["NARRADOR","trineo_1",`Entonces Amplitud explicó el trineo: el núcleo de cristal vibraba a una frecuencia que licuaba la arcilla bajo la base, y la propia vibración empujaba el trineo hacia delante.`,"PLANO MEDIO — el núcleo de cristal licúa la arcilla, 35 mm",11],
+["NARRADOR","alumno_1",`Un alumno joven, ansioso, levantó una pata. Lían tradujo con una media sonrisa.`,"PLANO MEDIO — el alumno ansioso, 35 mm",6],
+["LIAN","cara_lian",`Dice: «Si resonamos con el planeta entero, ¿la energía no se acaba nunca?».`,"PRIMER PLANO — Lian, 85 mm",6],
+["SHIMAITÍN","shim_voz",`Muy buena pregunta. Y la respuesta es no.`,"PRIMER PLANO — ondas verdes, 85 mm",4],
+["MIGUEL","cara_miguel",`La energía no se crea ni se destruye. Solo se transforma. El trineo toma energía de la pila de cristal y la gasta en mover tierra y calentarla.`,"PRIMER PLANO — Miguel, 85 mm",10],
+["NARRADOR","numero_1",`Amplitud midió. De cada diez unidades de energía que entraban, apenas seis movían el trineo. Las otras cuatro se perdían en calor y ruido.`,"PLANO MEDIO — la cuenta, 35 mm",9],
+["SHIMAITÍN","shim_voz",`Eficiencia, sesenta por ciento. Nadie, en ninguna máquina, llega al cien.`,"PRIMER PLANO — ondas verdes, 85 mm",5],
+["NARRADOR","pausa_1",`El alumno guardó silencio. Había pensado que existía un truco. Entendió que lo que existía era una cuenta.`,"PLANO MEDIO — una cuenta y no un truco, 35 mm",7],
+["MIGUEL","cara_miguel",`Hay una forma muy vieja de decirlo: no hay comida gratis. Pero hay comida bien repartida.`,"PRIMER PLANO — Miguel, 85 mm",7],
+["NARRADOR","cierre_1",`Esa noche, Amplitud rediseñó el núcleo para recuperar parte del calor. Subió la eficiencia al sesenta y ocho por ciento. Escribió la cifra en su caparazón, con el margen de error.`,"PLANO MEDIO — la cifra con su margen, 35 mm",11],
+["NARRADOR","trineo",`El Trineo de Resonancia se deslizó por la Franja con un zumbido grave. Amplitud lo guiaba con tres notas. Nadie habló en el recorrido.`,"PLANO MEDIO — trineo, 35 mm",9],
+["LIAN","cara_lian",`¿Ocho de diez es mucho?`,"PRIMER PLANO — Lian, 85 mm",3],
+["MIGUEL","cara_miguel",`Es lo que dicen los datos. Y los dos que no recuperaron brillo también son datos.`,"PRIMER PLANO — Miguel, 85 mm",7],
+["NARRADOR","diez",`Isótopo anotó los diez resultados en la columna nueva de su tabla, sin adornos. Los dos fallos ocuparon el mismo espacio que los ocho aciertos.`,"PLANO MEDIO — diez, 35 mm",9],
+["BRENN","cara_tulo",`Aquí nadie hace trampa con los números.`,"PRIMER PLANO — Tulo, 85 mm",4],
+["MIGUEL","cara_miguel",`Por eso podemos confiar en ellos.`,"PRIMER PLANO — Miguel, 85 mm",3],
 ["NARRADOR","negro",`Continuará...`,"PLANO GENERAL — fundido a negro, 24 mm",3]
 ];
 
@@ -833,13 +857,27 @@ function notaFig(lines,bg){
 }
 
 const ART = {
-"titulo": '<rect width="800" height="450" fill="#1a0a0c"/><circle cx="620" cy="120" r="70" fill="#a8301a" opacity=".85"/><rect y="320" width="800" height="130" fill="#20161a"/><g transform="translate(300,260) scale(1.1)"><polygon points="0,-60 45,-20 30,35 -30,35 -45,-20" fill="#7fd6e8" fill-opacity=".55" stroke="#bfefff" stroke-width="3"/><line x1="-30.0" y1="35" x2="-72.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="-15.0" y1="35" x2="-36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="0.0" y1="35" x2="0.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="15.0" y1="35" x2="36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="30.0" y1="35" x2="72.0" y2="80" stroke="#bfefff" stroke-width="5"/><circle cx="-24" cy="-18" r="3" fill="#fff"/><circle cx="-12" cy="-18" r="3" fill="#fff"/><circle cx="0" cy="-18" r="3" fill="#fff"/><circle cx="12" cy="-18" r="3" fill="#fff"/><circle cx="24" cy="-18" r="3" fill="#fff"/></g><g transform="translate(500,260) scale(1.1)"><polygon points="0,-60 45,-20 30,35 -30,35 -45,-20" fill="#7fd6e8" fill-opacity=".55" stroke="#bfefff" stroke-width="3"/><line x1="-30.0" y1="35" x2="-72.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="-15.0" y1="35" x2="-36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="0.0" y1="35" x2="0.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="15.0" y1="35" x2="36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="30.0" y1="35" x2="72.0" y2="80" stroke="#bfefff" stroke-width="5"/><circle cx="-24" cy="-18" r="3" fill="#fff"/><circle cx="-12" cy="-18" r="3" fill="#fff"/><circle cx="0" cy="-18" r="3" fill="#fff"/><circle cx="12" cy="-18" r="3" fill="#fff"/><circle cx="24" cy="-18" r="3" fill="#fff"/></g>' + cap("tres jóvenes que vuelven a brillar","#9fd8ff"),
-"nino": '<rect width="800" height="450" fill="#1a0a0c"/><circle cx="620" cy="120" r="70" fill="#a8301a" opacity=".85"/><rect y="320" width="800" height="130" fill="#20161a"/><g transform="translate(400,280) scale(0.8)"><polygon points="0,-60 45,-20 30,35 -30,35 -45,-20" fill="#5a5a5a" fill-opacity=".55" stroke="#bfefff" stroke-width="3"/><line x1="-30.0" y1="35" x2="-72.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="-15.0" y1="35" x2="-36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="0.0" y1="35" x2="0.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="15.0" y1="35" x2="36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="30.0" y1="35" x2="72.0" y2="80" stroke="#bfefff" stroke-width="5"/><circle cx="-24" cy="-18" r="3" fill="#fff"/><circle cx="-12" cy="-18" r="3" fill="#fff"/><circle cx="0" cy="-18" r="3" fill="#fff"/><circle cx="12" cy="-18" r="3" fill="#fff"/><circle cx="24" cy="-18" r="3" fill="#fff"/></g>' + cap("el niño, apagándose","#9fd8ff"),
+"titulo": notaFig(['Varillas, pilas de cobre,','vasos de disolución.']) + cap("el laboratorio de piedra","#9fd8ff"),
 "cara_lian": caraLian(),
 "cara_miguel": caraMiguel(false),
-"pausa": baseTaller() + miguelFig(170,410,1.15,false) + lianFig(630,410,1.15,true) + cap("dos hombres callados","#9fd8ff"),
-"silencio": baseTaller() + lianFig(400,410,1.50,false) + cap("la segunda discusión","#9fd8ff"),
-"cierre": '<rect width="800" height="450" fill="#1a0a0c"/><circle cx="620" cy="120" r="70" fill="#a8301a" opacity=".85"/><rect y="320" width="800" height="130" fill="#20161a"/><g transform="translate(300,260) scale(1)"><polygon points="0,-60 45,-20 30,35 -30,35 -45,-20" fill="#7fd6e8" fill-opacity=".55" stroke="#bfefff" stroke-width="3"/><line x1="-30.0" y1="35" x2="-72.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="-15.0" y1="35" x2="-36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="0.0" y1="35" x2="0.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="15.0" y1="35" x2="36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="30.0" y1="35" x2="72.0" y2="80" stroke="#bfefff" stroke-width="5"/><circle cx="-24" cy="-18" r="3" fill="#fff"/><circle cx="-12" cy="-18" r="3" fill="#fff"/><circle cx="0" cy="-18" r="3" fill="#fff"/><circle cx="12" cy="-18" r="3" fill="#fff"/><circle cx="24" cy="-18" r="3" fill="#fff"/></g><g transform="translate(420,260) scale(1)"><polygon points="0,-60 45,-20 30,35 -30,35 -45,-20" fill="#7fd6e8" fill-opacity=".55" stroke="#bfefff" stroke-width="3"/><line x1="-30.0" y1="35" x2="-72.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="-15.0" y1="35" x2="-36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="0.0" y1="35" x2="0.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="15.0" y1="35" x2="36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="30.0" y1="35" x2="72.0" y2="80" stroke="#bfefff" stroke-width="5"/><circle cx="-24" cy="-18" r="3" fill="#fff"/><circle cx="-12" cy="-18" r="3" fill="#fff"/><circle cx="0" cy="-18" r="3" fill="#fff"/><circle cx="12" cy="-18" r="3" fill="#fff"/><circle cx="24" cy="-18" r="3" fill="#fff"/></g><g transform="translate(540,260) scale(1)"><polygon points="0,-60 45,-20 30,35 -30,35 -45,-20" fill="#7fd6e8" fill-opacity=".55" stroke="#bfefff" stroke-width="3"/><line x1="-30.0" y1="35" x2="-72.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="-15.0" y1="35" x2="-36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="0.0" y1="35" x2="0.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="15.0" y1="35" x2="36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="30.0" y1="35" x2="72.0" y2="80" stroke="#bfefff" stroke-width="5"/><circle cx="-24" cy="-18" r="3" fill="#fff"/><circle cx="-12" cy="-18" r="3" fill="#fff"/><circle cx="0" cy="-18" r="3" fill="#fff"/><circle cx="12" cy="-18" r="3" fill="#fff"/><circle cx="24" cy="-18" r="3" fill="#fff"/></g>' + cap("el Coro entero delibera","#9fd8ff"),
+"tabla": notaFig(['Fe  Cu  Zn','S   Si','ordenados por capas']) + cap("la tabla de Isótopo","#9fd8ff"),
+"shim_voz": intercomFig("") + cap("intercomunicador neural","#7ff0b6"),
+"redox": notaFig(['Oxidación:','pierde electrones.','Reducción:','los gana.']) + cap("redox","#9fd8ff"),
+"faraday": notaFig(['Masa depositada','proporcional','a la carga.']) + cap("la ley de Faraday","#9fd8ff"),
+"prueba": notaFig(['10 caparazones:','8 recuperan brillo,','2 no.']) + cap("la prueba","#9fd8ff"),
+"nueva": '<rect width="800" height="450" fill="#1a0a0c"/><circle cx="620" cy="120" r="70" fill="#a8301a" opacity=".85"/><rect y="320" width="800" height="130" fill="#20161a"/><g transform="translate(400,260) scale(1.3)"><polygon points="0,-60 45,-20 30,35 -30,35 -45,-20" fill="#8a5a4a" fill-opacity=".55" stroke="#bfefff" stroke-width="3"/><line x1="-30.0" y1="35" x2="-72.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="-15.0" y1="35" x2="-36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="0.0" y1="35" x2="0.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="15.0" y1="35" x2="36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="30.0" y1="35" x2="72.0" y2="80" stroke="#bfefff" stroke-width="5"/><circle cx="-24" cy="-18" r="3" fill="#fff"/><circle cx="-12" cy="-18" r="3" fill="#fff"/><circle cx="0" cy="-18" r="3" fill="#fff"/><circle cx="12" cy="-18" r="3" fill="#fff"/><circle cx="24" cy="-18" r="3" fill="#fff"/></g>' + cap("una segunda causa","#9fd8ff"),
+"cierre": '<rect width="800" height="450" fill="#1a0a0c"/><circle cx="620" cy="120" r="70" fill="#a8301a" opacity=".85"/><rect y="320" width="800" height="130" fill="#20161a"/><g transform="translate(400,260) scale(1.4)"><polygon points="0,-60 45,-20 30,35 -30,35 -45,-20" fill="#8a5a4a" fill-opacity=".55" stroke="#bfefff" stroke-width="3"/><line x1="-30.0" y1="35" x2="-72.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="-15.0" y1="35" x2="-36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="0.0" y1="35" x2="0.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="15.0" y1="35" x2="36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="30.0" y1="35" x2="72.0" y2="80" stroke="#bfefff" stroke-width="5"/><circle cx="-24" cy="-18" r="3" fill="#fff"/><circle cx="-12" cy="-18" r="3" fill="#fff"/><circle cx="0" cy="-18" r="3" fill="#fff"/><circle cx="12" cy="-18" r="3" fill="#fff"/><circle cx="24" cy="-18" r="3" fill="#fff"/></g>' + cap("su primera publicación","#9fd8ff"),
+"titulo_1": '<rect width="800" height="450" fill="#1a0a0c"/><circle cx="620" cy="120" r="70" fill="#a8301a" opacity=".85"/><rect y="320" width="800" height="130" fill="#20161a"/><polygon points="260,300 540,300 500,350 300,350" fill="#bfefff" stroke="#fff" stroke-width="3"/>' + cap("el trineo sobre la arcilla","#9fd8ff"),
+"resona_1": notaFig(['Dos cuerdas idénticas:','una vibra,','la otra responde.']) + cap("resonancia","#9fd8ff"),
+"onda_1": notaFig(['Onda estacionaria:','nodos quietos.']) + cap("modos normales","#9fd8ff"),
+"trineo_1": '<rect width="800" height="450" fill="#1a0a0c"/><circle cx="620" cy="120" r="70" fill="#a8301a" opacity=".85"/><rect y="320" width="800" height="130" fill="#20161a"/><polygon points="260,300 540,300 500,350 300,350" fill="#bfefff" stroke="#fff" stroke-width="3"/>' + cap("el núcleo de cristal licúa la arcilla","#9fd8ff"),
+"alumno_1": '<rect width="800" height="450" fill="#1a0a0c"/><circle cx="620" cy="120" r="70" fill="#a8301a" opacity=".85"/><rect y="320" width="800" height="130" fill="#20161a"/><g transform="translate(400,260) scale(1.2)"><polygon points="0,-60 45,-20 30,35 -30,35 -45,-20" fill="#d8e6ee" fill-opacity=".55" stroke="#bfefff" stroke-width="3"/><line x1="-30.0" y1="35" x2="-72.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="-15.0" y1="35" x2="-36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="0.0" y1="35" x2="0.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="15.0" y1="35" x2="36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="30.0" y1="35" x2="72.0" y2="80" stroke="#bfefff" stroke-width="5"/><circle cx="-24" cy="-18" r="3" fill="#fff"/><circle cx="-12" cy="-18" r="3" fill="#fff"/><circle cx="0" cy="-18" r="3" fill="#fff"/><circle cx="12" cy="-18" r="3" fill="#fff"/><circle cx="24" cy="-18" r="3" fill="#fff"/></g>' + cap("el alumno ansioso","#9fd8ff"),
+"numero_1": notaFig(['Entra: 10','Mueve: 6','Se pierde: 4','Eficiencia: 60%']) + cap("la cuenta","#9fd8ff"),
+"pausa_1": '<rect width="800" height="450" fill="#1a0a0c"/><circle cx="620" cy="120" r="70" fill="#a8301a" opacity=".85"/><rect y="320" width="800" height="130" fill="#20161a"/><g transform="translate(400,260) scale(1.2)"><polygon points="0,-60 45,-20 30,35 -30,35 -45,-20" fill="#d8e6ee" fill-opacity=".55" stroke="#bfefff" stroke-width="3"/><line x1="-30.0" y1="35" x2="-72.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="-15.0" y1="35" x2="-36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="0.0" y1="35" x2="0.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="15.0" y1="35" x2="36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="30.0" y1="35" x2="72.0" y2="80" stroke="#bfefff" stroke-width="5"/><circle cx="-24" cy="-18" r="3" fill="#fff"/><circle cx="-12" cy="-18" r="3" fill="#fff"/><circle cx="0" cy="-18" r="3" fill="#fff"/><circle cx="12" cy="-18" r="3" fill="#fff"/><circle cx="24" cy="-18" r="3" fill="#fff"/></g>' + cap("una cuenta y no un truco","#9fd8ff"),
+"cierre_1": notaFig(['Eficiencia 68 %','± margen de error']) + cap("la cifra con su margen","#9fd8ff"),
+"trineo": baseTorreNoche() + cap("trineo","#9fd8ff"),
+"diez": baseTorreNoche() + cap("diez","#9fd8ff"),
+"cara_tulo": caraTulo(),
 "negro": '<rect width="800" height="450" fill="#000"/><text x="400" y="240" font-size="46" text-anchor="middle" fill="#8fa8bb" letter-spacing="6">CONTINUARÁ...</text>'
 };
 
@@ -1048,7 +1086,7 @@ lanzarPlano();
 /* ============================================================
    LISTA DE VERIFICACIÓN DE CONSISTENCIA — NO CAMBIAR NUNCA
 
-   LÍAN — retoma el consentimiento (deuda de los Caps. 100-113); coherente con el canon.
+   QUÍMICA — real; pruebas solo en caparazones de fallecidos, con consentimiento del Coro.    FÍSICA — conservación de la energía y eficiencia < 100 %. 
    ============================================================ */
 </script>
 </body>

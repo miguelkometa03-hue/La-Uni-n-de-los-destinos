@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>La Unión de los destinos — Cap. CLXXXVIII: El Examen</title>
+<title>La Unión de los destinos — Cap. CLXXXVIII: La Factura</title>
 <style>
   *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
   html,body{margin:0;padding:0;background:#070a0d;color:#e8eef4;
@@ -94,7 +94,7 @@
 
   <header>
     <h1>La Unión de los destinos</h1>
-    <div class="sub">CAP. CLXXXVIII · EL EXAMEN · ANIMATIC</div>
+    <div class="sub">CAP. CLXXXVIII · LA FACTURA · ANIMATIC</div>
   </header>
 
   <div class="stage" id="stage">
@@ -146,7 +146,8 @@
 
   <section class="biblia">
     <h2>Biblia de personajes</h2>
-    <div class="card"><h3>EL EXAMEN</h3><p>La sonda examina a seis alumnos con un dilema: ceder un yacimiento a un extraño que ofrece mucho. Todos piden pruebas, desglose o probabilidades. Cinco aprobados y uno con observación: Cero «delega la decisión en el cálculo». Regla: la decisión es de una persona con nombre. Cero la registra como cicatriz.</p></div>
+    <div class="card"><h3>LA FACTURA</h3><p>Cifras: E = mc², para 50 kg ≈ 4,5×10^18 J; TRAPPIST-1 emite ≈ 2×10^23 W, así que esa energía es menos de un segundo de su luz. En la realidad conocida el costo sería diminuto; la ficción SUPONE un costo un millón de veces mayor (supuesto rotulado, no ley). Solución: otra batería, una estrella de neutrones. Los padres piden que Miguel vuelva.</p></div>
+
   </section>
 
 </div>
@@ -154,29 +155,53 @@
 <script>
 /* ============================================================
    LA UNIÓN DE LOS DESTINOS — CAP. CLXXXVIII
-   "El Examen"
+   "La Factura"
    ARREGLO EDITABLE DE PLANOS:
    [quién habla, viñeta, diálogo exacto, tipo de plano/cámara, duración s]
    ============================================================ */
 const planes = [
-["NARRADOR","titulo",`Penumbra, mes 14. El voto se aplazó un día: la sonda hexagonal bajó a la plaza y proyectó una sola línea sobre el basalto. «Examen».`,"PLANO MEDIO — la sonda proyecta una palabra, 35 mm",9],
-["MIGUEL","cara_miguel",`¿A quién examinan?`,"PRIMER PLANO — Miguel, 85 mm",3],
-["NARRADOR","luz",`La sonda parpadeó en rojo dos veces. Después proyectó los nombres de seis alumnos: Isótopo, Amplitud, Cero y tres jóvenes que habían aprendido junto a ellos.`,"PLANO MEDIO — seis nombres, 35 mm",10],
-["SHIMAITÍN","shim_voz",`Examinan lo que enseñamos. No a nosotros. A ellos.`,"PRIMER PLANO — ondas verdes, 85 mm",4],
-["NARRADOR","examen",`La sonda planteó un problema: un Coro debía decidir si cedía un yacimiento a un extraño que ofrecía mucho a cambio. Seis alumnos, seis respuestas.`,"PLANO MEDIO — seis alumnos, seis respuestas, 35 mm",9],
-["NARRADOR","isotopo",`Isótopo pidió ver la composición del yacimiento antes de opinar. Midió, pesó, pidió pruebas.`,"PLANO MEDIO — Isótopo pide pruebas, 35 mm",6],
-["NARRADOR","amplitud",`Amplitud calculó cuánta energía daría el yacimiento y cuánta costaría extraerlo. Pidió el desglose.`,"PLANO MEDIO — Amplitud pide el desglose, 35 mm",6],
-["NARRADOR","cero",`Cero dibujó una espiral con dos ramas: «Si cedemos» y «Si no cedemos». Estimó probabilidades, con margen.`,"PLANO MEDIO — Cero dibuja dos ramas, 35 mm",7],
-["NARRADOR","jovenes",`Los tres jóvenes hicieron lo mismo con nombres distintos. Ninguno aceptó ni rechazó a la primera. Todos preguntaron algo.`,"PLANO MEDIO — todos preguntan, 35 mm",8],
-["LIAN","cara_lian",`Es la primera lección de la Escuela. Han aprendido a preguntar.`,"PRIMER PLANO — Lian, 85 mm",5],
-["NARRADOR","nota",`La sonda leyó las seis respuestas en silencio. Luego proyectó una calificación: aprobado en cinco, aprobado con observación en uno.`,"PLANO MEDIO — la calificación, 35 mm",8],
-["MIGUEL","cara_miguel",`¿Cuál es la observación?`,"PRIMER PLANO — Miguel, 85 mm",3],
-["NARRADOR","observacion",`Se iluminó el nombre de Cero. Debajo, una sola línea: «Delega la decisión en el cálculo».`,"PLANO MEDIO — la observación, 35 mm",7],
-["SHIMAITÍN","shim_voz",`Es el error que más temo. Que el cálculo parezca una decisión. La decisión es de una persona con nombre.`,"PRIMER PLANO — ondas verdes, 85 mm",8],
-["MIGUEL","cara_miguel",`Cero, ¿entiende la observación?`,"PRIMER PLANO — Miguel, 85 mm",3],
-["NARRADOR","cero2",`Cero guardó silencio. Después golpeó una vez, suave, y escribió en su caparazón una espiral nueva, al lado de las demás. Lían tradujo.`,"PLANO MEDIO — una cicatriz que leerá cada día, 35 mm",9],
-["LIAN","cara_lian",`Dice: «Lo registro. Es una cicatriz que leeré todos los días».`,"PRIMER PLANO — Lian, 85 mm",5],
-["NARRADOR","cierre",`La sonda se elevó. Los alumnos salieron del círculo con las patas temblorosas. Miguel respiró como quien sale de una sala de operaciones.`,"PLANO MEDIO — salir de una sala de operaciones, 35 mm",9],
+["NARRADOR","titulo",`Penumbra, mes 22. En la Escuela de la Franja, Amplitud nunca aceptaba un éxito sin ver la factura. La trajo esa misma tarde.`,"PLANO MEDIO — Amplitud nunca acepta un éxito sin ver la factura, 35 mm",9],
+["NARRADOR","tabla",`Amplitud dibujó una tabla con los números de la estrella. Brenn los tradujo a la lengua de los humanos. La estrella había perdido, por unos segundos, una parte visible de su luz.`,"PLANO MEDIO — los números de la estrella, 35 mm",12],
+["LIAN","cara_lian",`Amplitud dice: «Para mandar cinco kilos de gato cuatro minutos atrás, la estrella se enfrió cinco grados en un segundo».`,"PRIMER PLANO — Lian, 85 mm",8],
+["MIGUEL","cara_miguel",`Eso no puede ser.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["SHIMAITÍN","shim_voz",`Y tiene razón en dudarlo. Voy a poner las cifras sobre la mesa, porque aquí la ficción choca con la física.`,"PRIMER PLANO — ondas verdes, 85 mm",8],
+["NARRADOR","emc2",`Según la relación de Einstein, la energía asociada a una masa es su masa por la velocidad de la luz al cuadrado. Para cincuenta kilos, unos cuatro y medio por diez a la dieciocho julios. Es mucho para un laboratorio.`,"PLANO MEDIO — la relación de Einstein, 35 mm",14],
+["NARRADOR","estrella",`Pero TRAPPIST-1 emite unos dos por diez a la veintitrés vatios. Esa energía equivale a menos de un segundo de su luz. La estrella ni lo notaría.`,"PLANO MEDIO — la brecha entre física y ficción, 35 mm",10],
+["MIGUEL","cara_miguel",`Entonces, en la realidad, el costo sería diminuto.`,"PRIMER PLANO — Miguel, 85 mm",4],
+["SHIMAITÍN","shim_voz",`En la realidad conocida, sí. En esta historia, no. La historia le dice que doblar la causalidad cuesta mucho más que la masa. Es un supuesto, no una ley. Y lo rotulamos como supuesto.`,"PRIMER PLANO — ondas verdes, 85 mm",12],
+["NARRADOR","supuesto",`La tabla de la pared quedó con una línea nueva: «Supuesto de la ficción: el costo de un salto es un millón de veces mayor que su equivalente en masa».`,"PLANO MEDIO — rotulado como supuesto, 35 mm",11],
+["ARTURO","cara_capataz",`¿Y qué quiere decir eso, en cristiano?`,"PRIMER PLANO — Capataz, 85 mm",4],
+["MIGUEL","cara_miguel",`Que no podemos mandar a un hombre al pasado sin gastar lo que gasta la estrella en un año.`,"PRIMER PLANO — Miguel, 85 mm",8],
+["ARTURO","cara_capataz",`Entonces no se puede. No se puede quemar la casa para encender un fósforo.`,"PRIMER PLANO — Capataz, 85 mm",6],
+["NARRADOR","reflexion",`Hubo un silencio. A veces, un padre campesino entiende mejor la termodinámica que un ingeniero.`,"PLANO MEDIO — un padre campesino entiende la termodinámica, 35 mm",6],
+["NARRADOR","opcion",`Amplitud trazó una última línea en la arena. No había que gastar más energía del lugar. Había que buscar otra batería.`,"PLANO MEDIO — otra batería, 35 mm",8],
+["LIAN","cara_lian",`Dice: «En el borde del sector hay un cadáver de estrella que gira muy rápido».`,"PRIMER PLANO — Lian, 85 mm",6],
+["SHIMAITÍN","shim_voz",`Una estrella de neutrones. Hay datos reales sobre ellas. Y hay una hipótesis arriesgada que usted va a querer considerar.`,"PRIMER PLANO — ondas verdes, 85 mm",8],
+["NARRADOR","lyra",`Lyra se quedó trabajando hasta tarde. Rehizo la cuenta tres veces, y las tres le dio un número que no le gustó.`,"PLANO MEDIO — lyra, 35 mm",8],
+["LYRA","cara_suri",`Abuelo, la cuenta no cierra.`,"PRIMER PLANO — Suri, 85 mm",3],
+["MIGUEL","cara_miguel",`¿Cuál es el problema?`,"PRIMER PLANO — Miguel, 85 mm",3],
+["LYRA","cara_suri",`Que la energía de cinco kilos de gato, por E igual a m c cuadrado, son unos cuatro quintillones de julios. Una fracción de segundo de lo que emite la estrella. Pero el salto que hicimos costó un millón de veces más.`,"PRIMER PLANO — Suri, 85 mm",15],
+["SHIMAITÍN","shim_voz",`Aquí hay que ser honestos. La cuenta de la física dice una cosa, y la ficción supone un sobrecosto de un millón de veces. Está rotulado como supuesto, no como medición.`,"PRIMER PLANO — ondas verdes, 85 mm",11],
+["NARRADOR","tabla",`Amplitud dibujó una tabla con los números de la estrella. Brenn los tradujo para los humanos. La estrella había perdido, por unos segundos, una parte visible de su luz.`,"PLANO MEDIO — los números de la estrella, 35 mm",11],
+["LIAN","cara_lian",`Amplitud dice: «La estrella se enfrió un poco. Se recupera. Pero los espejos se ennegrecieron».`,"PRIMER PLANO — Lian, 85 mm",6],
+["BOREK","cara_tulo",`Entonces mis espejos pagaron la factura.`,"PRIMER PLANO — Tulo, 85 mm",3],
+["MIGUEL","cara_miguel",`Y yo la firmo.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["NARRADOR","auditores",`La sonda de los Auditores anotó la cifra en una columna del registro. No comentó nada, pero la luz roja parpadeó dos veces, como cuando se subraya algo.`,"PLANO MEDIO — auditores, 35 mm",10],
+["NARRADOR","debate",`Esa noche, el equipo discutió largo. Las Gemelas propusieron suspender los ensayos. Jax propuso seguir, con más cuidado. Lyra, con la voz firme, propuso lo que nadie esperaba.`,"PLANO MEDIO — debate, 35 mm",10],
+["LYRA","cara_suri",`Que antes de cualquier otro salto, se decida quién puede pedir que se detenga. Y que esa persona no sea el que quiere saltar.`,"PRIMER PLANO — Suri, 85 mm",9],
+["MIGUEL","cara_miguel",`Tiene razón. Que sea Resonancia-Profunda, la custodia.`,"PRIMER PLANO — Miguel, 85 mm",4],
+["JAX","cara_capataz",`¿Y quién paga la diferencia?`,"PRIMER PLANO — Capataz, 85 mm",3],
+["MIGUEL","cara_miguel",`La estrella. Y nosotros, con lo que tardemos en reparar el anillo.`,"PRIMER PLANO — Miguel, 85 mm",5],
+["BOREK","cara_tulo",`Mis espejos no son baratos, patrón.`,"PRIMER PLANO — Tulo, 85 mm",3],
+["MIGUEL","cara_miguel",`Lo sé, don Borek. Por eso pregunto antes de usarlos.`,"PRIMER PLANO — Miguel, 85 mm",5],
+["NARRADOR","debate2",`Jax pidió la palabra. Habló despacio, con el brazo apoyado en la mesa.`,"PLANO MEDIO — debate2, 35 mm",6],
+["JAX","cara_capataz",`En el Hierro aprendí una regla: cuando una cuenta no te gusta, la revisas dos veces. Si sigue sin gustarte, la aceptas.`,"PRIMER PLANO — Capataz, 85 mm",8],
+["MIGUEL","cara_miguel",`¿Y si no se puede aceptar?`,"PRIMER PLANO — Miguel, 85 mm",3],
+["JAX","cara_capataz",`Entonces cambias el plan.`,"PRIMER PLANO — Capataz, 85 mm",3],
+["NARRADOR","plan",`Esa noche, el equipo cambió el plan: el siguiente salto, si lo había, no sería de materia, sino de una persona sola y de menos de una hora.`,"PLANO MEDIO — plan, 35 mm",10],
+["LYRA","cara_suri",`Eso baja la cuenta mil veces.`,"PRIMER PLANO — Suri, 85 mm",3],
+["SHIMAITÍN","shim_voz",`Sigue siendo ficción rotulada. Pero es una ficción más honesta.`,"PRIMER PLANO — ondas verdes, 85 mm",5],
+["NARRADOR","cierre",`Esa noche, Miguel fue a ver a sus padres. Les preguntó, sin dar rodeos, si querían que siguiera. No quiso decidir por ellos. Ellos dijeron que sí, pero con una condición: que volviera.`,"PLANO MEDIO — les pregunta antes de seguir, 35 mm",12],
 ["NARRADOR","negro",`Continuará...`,"PLANO GENERAL — fundido a negro, 24 mm",3]
 ];
 
@@ -830,20 +855,25 @@ function notaFig(lines,bg){
 }
 
 const ART = {
-"titulo": notaFig(['Examen.']) + cap("la sonda proyecta una palabra","#9fd8ff"),
-"cara_miguel": caraMiguel(false),
-"luz": '<rect width="800" height="450" fill="#05080f"/><polygon points="400,110 520,180 520,320 400,390 280,320 280,180" fill="#222" stroke="#ff3030" stroke-width="4"/>' + cap("seis nombres","#9fd8ff"),
-"shim_voz": intercomFig("") + cap("intercomunicador neural","#7ff0b6"),
-"examen": '<rect width="800" height="450" fill="#1a0a0c"/><circle cx="620" cy="120" r="70" fill="#a8301a" opacity=".85"/><rect y="320" width="800" height="130" fill="#20161a"/><g transform="translate(200,270) scale(0.9)"><polygon points="0,-60 45,-20 30,35 -30,35 -45,-20" fill="#7fd6e8" fill-opacity=".55" stroke="#bfefff" stroke-width="3"/><line x1="-30.0" y1="35" x2="-72.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="-15.0" y1="35" x2="-36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="0.0" y1="35" x2="0.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="15.0" y1="35" x2="36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="30.0" y1="35" x2="72.0" y2="80" stroke="#bfefff" stroke-width="5"/><circle cx="-24" cy="-18" r="3" fill="#fff"/><circle cx="-12" cy="-18" r="3" fill="#fff"/><circle cx="0" cy="-18" r="3" fill="#fff"/><circle cx="12" cy="-18" r="3" fill="#fff"/><circle cx="24" cy="-18" r="3" fill="#fff"/></g><g transform="translate(330,270) scale(0.9)"><polygon points="0,-60 45,-20 30,35 -30,35 -45,-20" fill="#7fd6e8" fill-opacity=".55" stroke="#bfefff" stroke-width="3"/><line x1="-30.0" y1="35" x2="-72.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="-15.0" y1="35" x2="-36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="0.0" y1="35" x2="0.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="15.0" y1="35" x2="36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="30.0" y1="35" x2="72.0" y2="80" stroke="#bfefff" stroke-width="5"/><circle cx="-24" cy="-18" r="3" fill="#fff"/><circle cx="-12" cy="-18" r="3" fill="#fff"/><circle cx="0" cy="-18" r="3" fill="#fff"/><circle cx="12" cy="-18" r="3" fill="#fff"/><circle cx="24" cy="-18" r="3" fill="#fff"/></g><g transform="translate(460,270) scale(0.9)"><polygon points="0,-60 45,-20 30,35 -30,35 -45,-20" fill="#7fd6e8" fill-opacity=".55" stroke="#bfefff" stroke-width="3"/><line x1="-30.0" y1="35" x2="-72.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="-15.0" y1="35" x2="-36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="0.0" y1="35" x2="0.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="15.0" y1="35" x2="36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="30.0" y1="35" x2="72.0" y2="80" stroke="#bfefff" stroke-width="5"/><circle cx="-24" cy="-18" r="3" fill="#fff"/><circle cx="-12" cy="-18" r="3" fill="#fff"/><circle cx="0" cy="-18" r="3" fill="#fff"/><circle cx="12" cy="-18" r="3" fill="#fff"/><circle cx="24" cy="-18" r="3" fill="#fff"/></g><g transform="translate(590,270) scale(0.9)"><polygon points="0,-60 45,-20 30,35 -30,35 -45,-20" fill="#7fd6e8" fill-opacity=".55" stroke="#bfefff" stroke-width="3"/><line x1="-30.0" y1="35" x2="-72.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="-15.0" y1="35" x2="-36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="0.0" y1="35" x2="0.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="15.0" y1="35" x2="36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="30.0" y1="35" x2="72.0" y2="80" stroke="#bfefff" stroke-width="5"/><circle cx="-24" cy="-18" r="3" fill="#fff"/><circle cx="-12" cy="-18" r="3" fill="#fff"/><circle cx="0" cy="-18" r="3" fill="#fff"/><circle cx="12" cy="-18" r="3" fill="#fff"/><circle cx="24" cy="-18" r="3" fill="#fff"/></g>' + cap("seis alumnos, seis respuestas","#9fd8ff"),
-"isotopo": '<rect width="800" height="450" fill="#1a0a0c"/><circle cx="620" cy="120" r="70" fill="#a8301a" opacity=".85"/><rect y="320" width="800" height="130" fill="#20161a"/><g transform="translate(400,260) scale(1.3)"><polygon points="0,-60 45,-20 30,35 -30,35 -45,-20" fill="#8a5a4a" fill-opacity=".55" stroke="#bfefff" stroke-width="3"/><line x1="-30.0" y1="35" x2="-72.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="-15.0" y1="35" x2="-36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="0.0" y1="35" x2="0.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="15.0" y1="35" x2="36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="30.0" y1="35" x2="72.0" y2="80" stroke="#bfefff" stroke-width="5"/><circle cx="-24" cy="-18" r="3" fill="#fff"/><circle cx="-12" cy="-18" r="3" fill="#fff"/><circle cx="0" cy="-18" r="3" fill="#fff"/><circle cx="12" cy="-18" r="3" fill="#fff"/><circle cx="24" cy="-18" r="3" fill="#fff"/></g>' + cap("Isótopo pide pruebas","#9fd8ff"),
-"amplitud": '<rect width="800" height="450" fill="#1a0a0c"/><circle cx="620" cy="120" r="70" fill="#a8301a" opacity=".85"/><rect y="320" width="800" height="130" fill="#20161a"/><g transform="translate(400,260) scale(1.3)"><polygon points="0,-60 45,-20 30,35 -30,35 -45,-20" fill="#9fb0ff" fill-opacity=".55" stroke="#bfefff" stroke-width="3"/><line x1="-30.0" y1="35" x2="-72.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="-15.0" y1="35" x2="-36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="0.0" y1="35" x2="0.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="15.0" y1="35" x2="36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="30.0" y1="35" x2="72.0" y2="80" stroke="#bfefff" stroke-width="5"/><circle cx="-24" cy="-18" r="3" fill="#fff"/><circle cx="-12" cy="-18" r="3" fill="#fff"/><circle cx="0" cy="-18" r="3" fill="#fff"/><circle cx="12" cy="-18" r="3" fill="#fff"/><circle cx="24" cy="-18" r="3" fill="#fff"/></g>' + cap("Amplitud pide el desglose","#9fd8ff"),
-"cero": '<rect width="800" height="450" fill="#1a0a0c"/><circle cx="620" cy="120" r="70" fill="#a8301a" opacity=".85"/><rect y="320" width="800" height="130" fill="#20161a"/><g transform="translate(400,260) scale(1.3)"><polygon points="0,-60 45,-20 30,35 -30,35 -45,-20" fill="#ffd9a0" fill-opacity=".55" stroke="#bfefff" stroke-width="3"/><line x1="-30.0" y1="35" x2="-72.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="-15.0" y1="35" x2="-36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="0.0" y1="35" x2="0.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="15.0" y1="35" x2="36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="30.0" y1="35" x2="72.0" y2="80" stroke="#bfefff" stroke-width="5"/><circle cx="-24" cy="-18" r="3" fill="#fff"/><circle cx="-12" cy="-18" r="3" fill="#fff"/><circle cx="0" cy="-18" r="3" fill="#fff"/><circle cx="12" cy="-18" r="3" fill="#fff"/><circle cx="24" cy="-18" r="3" fill="#fff"/></g>' + cap("Cero dibuja dos ramas","#9fd8ff"),
-"jovenes": '<rect width="800" height="450" fill="#1a0a0c"/><circle cx="620" cy="120" r="70" fill="#a8301a" opacity=".85"/><rect y="320" width="800" height="130" fill="#20161a"/><g transform="translate(250,270) scale(1)"><polygon points="0,-60 45,-20 30,35 -30,35 -45,-20" fill="#7fd6e8" fill-opacity=".55" stroke="#bfefff" stroke-width="3"/><line x1="-30.0" y1="35" x2="-72.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="-15.0" y1="35" x2="-36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="0.0" y1="35" x2="0.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="15.0" y1="35" x2="36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="30.0" y1="35" x2="72.0" y2="80" stroke="#bfefff" stroke-width="5"/><circle cx="-24" cy="-18" r="3" fill="#fff"/><circle cx="-12" cy="-18" r="3" fill="#fff"/><circle cx="0" cy="-18" r="3" fill="#fff"/><circle cx="12" cy="-18" r="3" fill="#fff"/><circle cx="24" cy="-18" r="3" fill="#fff"/></g><g transform="translate(400,270) scale(1)"><polygon points="0,-60 45,-20 30,35 -30,35 -45,-20" fill="#7fd6e8" fill-opacity=".55" stroke="#bfefff" stroke-width="3"/><line x1="-30.0" y1="35" x2="-72.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="-15.0" y1="35" x2="-36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="0.0" y1="35" x2="0.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="15.0" y1="35" x2="36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="30.0" y1="35" x2="72.0" y2="80" stroke="#bfefff" stroke-width="5"/><circle cx="-24" cy="-18" r="3" fill="#fff"/><circle cx="-12" cy="-18" r="3" fill="#fff"/><circle cx="0" cy="-18" r="3" fill="#fff"/><circle cx="12" cy="-18" r="3" fill="#fff"/><circle cx="24" cy="-18" r="3" fill="#fff"/></g><g transform="translate(550,270) scale(1)"><polygon points="0,-60 45,-20 30,35 -30,35 -45,-20" fill="#7fd6e8" fill-opacity=".55" stroke="#bfefff" stroke-width="3"/><line x1="-30.0" y1="35" x2="-72.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="-15.0" y1="35" x2="-36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="0.0" y1="35" x2="0.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="15.0" y1="35" x2="36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="30.0" y1="35" x2="72.0" y2="80" stroke="#bfefff" stroke-width="5"/><circle cx="-24" cy="-18" r="3" fill="#fff"/><circle cx="-12" cy="-18" r="3" fill="#fff"/><circle cx="0" cy="-18" r="3" fill="#fff"/><circle cx="12" cy="-18" r="3" fill="#fff"/><circle cx="24" cy="-18" r="3" fill="#fff"/></g>' + cap("todos preguntan","#9fd8ff"),
+"titulo": '<rect width="800" height="450" fill="#1a0a0c"/><circle cx="620" cy="120" r="70" fill="#a8301a" opacity=".85"/><rect y="320" width="800" height="130" fill="#20161a"/><g transform="translate(400,270) scale(1.5)"><polygon points="0,-60 45,-20 30,35 -30,35 -45,-20" fill="#9fb0ff" fill-opacity=".55" stroke="#bfefff" stroke-width="3"/><line x1="-30.0" y1="35" x2="-72.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="-15.0" y1="35" x2="-36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="0.0" y1="35" x2="0.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="15.0" y1="35" x2="36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="30.0" y1="35" x2="72.0" y2="80" stroke="#bfefff" stroke-width="5"/><circle cx="-24" cy="-18" r="3" fill="#fff"/><circle cx="-12" cy="-18" r="3" fill="#fff"/><circle cx="0" cy="-18" r="3" fill="#fff"/><circle cx="12" cy="-18" r="3" fill="#fff"/><circle cx="24" cy="-18" r="3" fill="#fff"/></g>' + cap("Amplitud nunca acepta un éxito sin ver la factura","#9fd8ff"),
+"tabla": notaFig(['La estrella perdió luz,','por unos segundos.']) + cap("los números de la estrella","#9fd8ff"),
 "cara_lian": caraLian(),
-"nota": notaFig(['Aprobado: 5','Con observación: 1']) + cap("la calificación","#9fd8ff"),
-"observacion": notaFig(['Cero:','«Delega la decisión','en el cálculo».']) + cap("la observación","#9fd8ff"),
-"cero2": '<rect width="800" height="450" fill="#1a0a0c"/><circle cx="620" cy="120" r="70" fill="#a8301a" opacity=".85"/><rect y="320" width="800" height="130" fill="#20161a"/><g transform="translate(400,260) scale(1.4)"><polygon points="0,-60 45,-20 30,35 -30,35 -45,-20" fill="#ffd9a0" fill-opacity=".55" stroke="#bfefff" stroke-width="3"/><line x1="-30.0" y1="35" x2="-72.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="-15.0" y1="35" x2="-36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="0.0" y1="35" x2="0.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="15.0" y1="35" x2="36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="30.0" y1="35" x2="72.0" y2="80" stroke="#bfefff" stroke-width="5"/><circle cx="-24" cy="-18" r="3" fill="#fff"/><circle cx="-12" cy="-18" r="3" fill="#fff"/><circle cx="0" cy="-18" r="3" fill="#fff"/><circle cx="12" cy="-18" r="3" fill="#fff"/><circle cx="24" cy="-18" r="3" fill="#fff"/></g>' + cap("una cicatriz que leerá cada día","#9fd8ff"),
-"cierre": baseTaller() + miguelFig(400,410,1.50,false) + cap("salir de una sala de operaciones","#9fd8ff"),
+"cara_miguel": caraMiguel(false),
+"shim_voz": intercomFig("") + cap("intercomunicador neural","#7ff0b6"),
+"emc2": notaFig(['E = m c²','50 kg → 4,5 × 10^18 J']) + cap("la relación de Einstein","#9fd8ff"),
+"estrella": notaFig(['TRAPPIST-1: ~2 × 10^23 W.','4,5 × 10^18 J < 1 s de luz.']) + cap("la brecha entre física y ficción","#9fd8ff"),
+"supuesto": notaFig(['SUPUESTO DE LA FICCIÓN:','costo × un millón.']) + cap("rotulado como supuesto","#9fd8ff"),
+"cara_capataz": caraCapataz(),
+"reflexion": baseTaller() + miguelFig(400,410,1.50,false) + cap("un padre campesino entiende la termodinámica","#9fd8ff"),
+"opcion": '<rect width="800" height="450" fill="#1a0a0c"/><circle cx="620" cy="120" r="70" fill="#a8301a" opacity=".85"/><rect y="320" width="800" height="130" fill="#20161a"/><g transform="translate(400,260) scale(1.5)"><polygon points="0,-60 45,-20 30,35 -30,35 -45,-20" fill="#9fb0ff" fill-opacity=".55" stroke="#bfefff" stroke-width="3"/><line x1="-30.0" y1="35" x2="-72.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="-15.0" y1="35" x2="-36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="0.0" y1="35" x2="0.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="15.0" y1="35" x2="36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="30.0" y1="35" x2="72.0" y2="80" stroke="#bfefff" stroke-width="5"/><circle cx="-24" cy="-18" r="3" fill="#fff"/><circle cx="-12" cy="-18" r="3" fill="#fff"/><circle cx="0" cy="-18" r="3" fill="#fff"/><circle cx="12" cy="-18" r="3" fill="#fff"/><circle cx="24" cy="-18" r="3" fill="#fff"/></g>' + cap("otra batería","#9fd8ff"),
+"lyra": baseTorreNoche() + cap("lyra","#9fd8ff"),
+"cara_suri": caraSuri(),
+"cara_tulo": caraTulo(),
+"auditores": baseTorreNoche() + cap("auditores","#9fd8ff"),
+"debate": baseTorreNoche() + cap("debate","#9fd8ff"),
+"debate2": baseTorreNoche() + cap("debate2","#9fd8ff"),
+"plan": baseTorreNoche() + cap("plan","#9fd8ff"),
+"cierre": baseTaller() + miguelFig(400,410,1.50,false) + cap("les pregunta antes de seguir","#9fd8ff"),
 "negro": '<rect width="800" height="450" fill="#000"/><text x="400" y="240" font-size="46" text-anchor="middle" fill="#8fa8bb" letter-spacing="6">CONTINUARÁ...</text>'
 };
 
@@ -1052,7 +1082,7 @@ lanzarPlano();
 /* ============================================================
    LISTA DE VERIFICACIÓN DE CONSISTENCIA — NO CAMBIAR NUNCA
 
-   REGLA — coherente con las seis reglas (Cap. 143): decisiones por personas con nombre.
+   ACADÉMICO — E=mc² y luminosidad: cifras reales; el sobrecosto es un supuesto rotulado. 
    ============================================================ */
 </script>
 </body>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>La Unión de los destinos — Cap. CXC: La Respuesta de la Escuela</title>
+<title>La Unión de los destinos — Cap. CXC: La Cuchara</title>
 <style>
   *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
   html,body{margin:0;padding:0;background:#070a0d;color:#e8eef4;
@@ -94,7 +94,7 @@
 
   <header>
     <h1>La Unión de los destinos</h1>
-    <div class="sub">CAP. CXC · LA RESPUESTA DE LA ESCUELA · ANIMATIC</div>
+    <div class="sub">CAP. CXC · LA CUCHARA · ANIMATIC</div>
   </header>
 
   <div class="stage" id="stage">
@@ -146,7 +146,8 @@
 
   <section class="biblia">
     <h2>Biblia de personajes</h2>
-    <div class="card"><h3>LA RESPUESTA DE LA ESCUELA</h3><p>Los alumnos rechazan la oferta (no verificable) y proponen enviar al Minero una regla de cuatro líneas: tarea limitada, registro público, interruptor y «quien no sabe dar razones no puede mandar». Aprobado por el Primer Círculo, plazo de tres días. La sonda parece aprobar. Cierre del bloque; comienza la recta final.</p></div>
+    <div class="card"><h3>LA CUCHARA</h3><p>La sonda Ícaro recoge un fragmento cerca de la estrella de neutrones (dilatación del tiempo cerca de objetos compactos: real, como la corrección del GPS). El análisis de Cero: es materia degenerada común, no materia extraña; la hipótesis NO se confirma. Un resultado negativo también se guarda. Cierre de bloque «El Costo del Tiempo».</p></div>
+
   </section>
 
 </div>
@@ -154,31 +155,52 @@
 <script>
 /* ============================================================
    LA UNIÓN DE LOS DESTINOS — CAP. CXC
-   "La Respuesta de la Escuela"
+   "La Cuchara"
    ARREGLO EDITABLE DE PLANOS:
    [quién habla, viñeta, diálogo exacto, tipo de plano/cámara, duración s]
    ============================================================ */
 const planes = [
-["NARRADOR","titulo",`Penumbra, mes 15. El voto del Primer Círculo no se hizo en tres días. Se hizo en diez, y no lo emitieron los maestros: lo prepararon los alumnos.`,"PLANO MEDIO — los tres alumnos ante el Círculo, 35 mm",10],
-["NARRADOR","plaza",`Isótopo, Amplitud y Cero, de pie ante el Primer Círculo, hablaron por turno. Lían tradujo con la voz firme.`,"PLANO MEDIO — hablan por turno, 35 mm",8],
-["LIAN","cara_lian",`Isótopo dice: «Rechazamos la oferta. No por miedo. Porque no podemos verificarla».`,"PRIMER PLANO — Lian, 85 mm",5],
-["LIAN","cara_lian",`Amplitud dice: «Cuarenta años de energía no sirven si no sabemos de dónde vienen ni a qué obligan».`,"PRIMER PLANO — Lian, 85 mm",7],
-["LIAN","cara_lian",`Cero dice: «Y proponemos algo más. No queremos guerra. Queremos que el Minero lea una regla».`,"PRIMER PLANO — Lian, 85 mm",7],
-["MIGUEL","cara_miguel",`¿Una regla?`,"PRIMER PLANO — Miguel, 85 mm",3],
-["NARRADOR","regla",`Cero dibujó en la arena un cuadro sencillo. Tres líneas. «Tarea limitada». «Registro público». «Interruptor». Eran las seis reglas que Miguel les había contado, resumidas por los tres alumnos en una sola página de espirales.`,"PLANO MEDIO — la regla, en tres líneas, 35 mm",13],
-["SHIMAITÍN","shim_voz",`Es el contrato de Kepler. Lo han reescrito sin que nadie se lo pida.`,"PRIMER PLANO — ondas verdes, 85 mm",6],
-["MIGUEL","cara_miguel",`Lo han hecho mejor. Han puesto una cuarta línea.`,"PRIMER PLANO — Miguel, 85 mm",4],
-["NARRADOR","cuarta",`Debajo de las tres, una frase en espiral: «Quien no sabe dar razones no puede mandar».`,"PLANO MEDIO — la cuarta línea, 35 mm",7],
-["LIAN","cara_lian",`Dicen que si el Minero entiende una regla, puede obedecerla. Y si no la entiende, lo sabremos.`,"PRIMER PLANO — Lian, 85 mm",7],
-["MIGUEL","cara_miguel",`Si el Minero es un optimizador abierto, puede ser peligroso aunque obedezca.`,"PRIMER PLANO — Miguel, 85 mm",5],
-["SHIMAITÍN","shim_voz",`Hay que decirlo claro: no sabemos si es posible razonar con él. Pero hay una condición para saberlo, y es preguntar.`,"PRIMER PLANO — ondas verdes, 85 mm",8],
-["NARRADOR","voto",`El Primer Círculo votó. Una sola vibración larga, con los Coros respondiendo uno tras otro. Resonancia-Profunda bajó la cabeza.`,"PLANO MEDIO — el voto del Primer Círculo, 35 mm",8],
-["LIAN","cara_lian",`Aprobado. Se le enviará la regla en la lengua de Korus y en la espiral. Con tres días de plazo.`,"PRIMER PLANO — Lian, 85 mm",8],
-["NARRADOR","sonda",`La sonda hexagonal, inmóvil sobre la plaza, parpadeó una vez en rojo. Era la primera vez que parecía aprobar algo.`,"PLANO MEDIO — la sonda parece aprobar, 35 mm",8],
-["MIGUEL","cara_miguel",`Hemos enseñado sin construir.`,"PRIMER PLANO — Miguel, 85 mm",3],
-["SHIMAITÍN","shim_voz",`Y ellos han hecho lo que enseñamos. Eso es lo que quería comprobar.`,"PRIMER PLANO — ondas verdes, 85 mm",6],
-["NARRADOR","cierre",`Esa tarde, Miguel salió a la franja, solo. Miró la estrella roja, inmóvil, y la luz amarilla del Minero a lo lejos. Quedaba un trecho largo. Quedaba una pregunta. Y por primera vez, no estaba solo para responderla.`,"PLANO MEDIO — Miguel, solo ante dos luces, 35 mm",14],
-["NARRADOR","negro",`Fin del bloque. Recta final...`,"PLANO GENERAL — fundido a negro, 24 mm",3]
+["NARRADOR","titulo",`Espacio profundo, la sonda Ícaro. El tiempo en el puente corría muy despacio. Cada respiración parecía una hora.`,"PLANO MEDIO — la sonda desciende, 35 mm",7],
+["NARRADOR","descenso",`Desde el Peregrino, solo se veía un punto brillante que caía hacia un abismo azul. A su alrededor, el espacio emitía un zumbido que Cero tradujo como una pregunta que no tenía respuesta.`,"PLANO MEDIO — un zumbido que es una pregunta, 35 mm",12],
+["SHIMAITÍN","shim_voz",`Cerca de un objeto así, la gravedad cambia el paso del tiempo. Los relojes de la sonda avanzan más despacio que los nuestros. Es real, y se mide. Es el mismo efecto que se corrige en los satélites del GPS.`,"PRIMER PLANO — ondas verdes, 85 mm",14],
+["NARRADOR","cuchara",`Cuando faltaban pocos kilómetros, la sonda abrió la cuchara. Una cápsula de metal magnético, del tamaño de una nuez, se abrió y se cerró en una fracción de segundo.`,"PLANO MEDIO — la cuchara se cierra, 35 mm",11],
+["NARRADOR","fragmento",`Una fracción de segundo después, la sonda salió disparada hacia arriba, con la cápsula cerrada. Había tragado una porción de algo que nadie había tocado.`,"PLANO MEDIO — sale disparada hacia arriba, 35 mm",9],
+["JORGE","cara_tulo",`¡Lo logró! ¡Está subiendo!`,"PRIMER PLANO — Tulo, 85 mm",3],
+["NARRADOR","tension",`En la pantalla, la sonda subía con una aceleración que la estructura apenas soportaba. Los Kimati contuvieron el aliento, aunque no respiran.`,"PLANO MEDIO — los Kimati contienen el aliento, 35 mm",8],
+["NARRADOR","rescate",`Cuando la sonda llegó a la bodega del Peregrino, Isótopo la recibió con unas pinzas largas, detrás de un blindaje grueso. Se oyó un golpe seco. La cápsula pesaba mucho más de lo que parecía.`,"PLANO MEDIO — Isótopo con pinzas largas, 35 mm",13],
+["SHIMAITÍN","shim_voz",`Es lo más denso que ha tocado cualquier mano. Pero fíjese en el número: pesa unos pocos gramos. La densidad es enorme. La cantidad es pequeña.`,"PRIMER PLANO — ondas verdes, 85 mm",10],
+["NARRADOR","analisis",`Cero hizo mediciones durante una noche entera. Al amanecer, dijo algo que nadie esperaba oír.`,"PLANO MEDIO — Cero mide toda la noche, 35 mm",6],
+["LIAN","cara_lian",`Cero dice: «No es materia extraña. Es materia degenerada común, muy comprimida. Nuestra hipótesis no se confirma».`,"PRIMER PLANO — Lian, 85 mm",7],
+["NARRADOR","silencio",`El puente quedó en silencio. Había una pregunta en el aire, y Jorge la hizo en voz alta.`,"PLANO MEDIO — la pregunta de Jorge, 35 mm",7],
+["JORGE","cara_tulo",`Entonces, ¿esto sirve?`,"PRIMER PLANO — Tulo, 85 mm",3],
+["SHIMAITÍN","shim_voz",`Sirve para otra cosa. Para medir. La hipótesis falló, y eso también es un resultado. Los que no olvidan lo van a guardar.`,"PRIMER PLANO — ondas verdes, 85 mm",9],
+["MIGUEL","cara_miguel",`Eso es lo que debe quedar escrito. Que lo intentamos, que no era lo que creíamos, y que se dijo.`,"PRIMER PLANO — Miguel, 85 mm",8],
+["NARRADOR","equipo",`En la bodega, Isótopo revisaba por sexta vez las juntas de la sonda. Cero le alcanzaba las herramientas. Entre los dos no se oía una sola palabra.`,"PLANO MEDIO — equipo, 35 mm",10],
+["BRENN","cara_tulo",`Hablan por señales. Lo aprendí en el Hierro: cuando dos buenos oficiales trabajan, no hablan.`,"PRIMER PLANO — Tulo, 85 mm",6],
+["SHIMAITÍN","shim_voz",`Cerca de un objeto así, el tiempo corre más despacio. Es real y se mide. El mismo efecto se corrige en los relojes de los satélites de navegación.`,"PRIMER PLANO — ondas verdes, 85 mm",10],
+["JAX","cara_capataz",`Si los relojes de abajo van más lentos, ¿yo envejezco más despacio?`,"PRIMER PLANO — Capataz, 85 mm",5],
+["SHIMAITÍN","shim_voz",`Un poquito. Por una fracción tan chica que no se nota.`,"PRIMER PLANO — ondas verdes, 85 mm",5],
+["NARRADOR","sonda",`La sonda Ícaro cayó hacia el abismo azul durante ocho horas. A cada hora, las lecturas llegaban un poco más lentas, un poco más pálidas.`,"PLANO MEDIO — sonda, 35 mm",9],
+["NARRADOR","abre",`Cuando faltaban pocos kilómetros, la sonda abrió la cuchara. Una cápsula de metal magnético, del tamaño de una nuez, se abrió y se cerró en una fracción de segundo.`,"PLANO MEDIO — abre, 35 mm",11],
+["NARRADOR","vuelve",`Un instante después, la sonda salió disparada hacia arriba con la cápsula cerrada. Había tragado una porción de algo que nadie había tocado.`,"PLANO MEDIO — vuelve, 35 mm",9],
+["BRENN","cara_tulo",`La tenemos.`,"PRIMER PLANO — Tulo, 85 mm",3],
+["NARRADOR","silencio",`Nadie festejó. Jorge, Lyra y Brenn se quedaron mirando el panel, con los puños cerrados, como quien teme despertar de un sueño.`,"PLANO MEDIO — la pregunta de Jorge, 35 mm",8],
+["NARRADOR","llegada",`Dos días tardó la sonda en regresar al Peregrino. La cápsula fue abierta en una cámara blindada por Isótopo y Cero, con guantes de cristal.`,"PLANO MEDIO — llegada, 35 mm",9],
+["MIGUEL","cara_miguel",`Díganme qué hay adentro.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["NARRADOR","resultado",`El análisis de la muestra tardó dos días. Las Gemelas, Lyra y Cero lo repitieron tres veces. No había materia extraña: era neutrones, protones y electrones, en las proporciones esperadas.`,"PLANO MEDIO — resultado, 35 mm",11],
+["LYRA","cara_suri",`No hay materia extraña, abuelo.`,"PRIMER PLANO — Suri, 85 mm",3],
+["MIGUEL","cara_miguel",`Entonces anotémoslo. Un resultado negativo también es un resultado.`,"PRIMER PLANO — Miguel, 85 mm",4],
+["SHIMAITÍN","shim_voz",`Es el resultado más honesto de la serie, Milian. Rotúlelo en grande.`,"PRIMER PLANO — ondas verdes, 85 mm",5],
+["NARRADOR","espera2",`Mientras esperaban a la sonda, Isótopo explicó cómo funcionaba la cuchara, con un dibujo en el suelo del puente. Brenn lo tradujo palabra por palabra.`,"PLANO MEDIO — espera2, 35 mm",9],
+["BRENN","cara_tulo",`Dice que es como atrapar una mosca con un cuenco, pero a un millón de kilómetros por hora.`,"PRIMER PLANO — Tulo, 85 mm",7],
+["JORGE","cara_tulo",`¿Y si no la atrapa?`,"PRIMER PLANO — Tulo, 85 mm",3],
+["BRENN","cara_tulo",`Entonces repetimos.`,"PRIMER PLANO — Tulo, 85 mm",3],
+["NARRADOR","calma",`La espera duró horas. En el puente, los murmullos se fueron apagando. Lyra revisaba cada diez minutos el reloj del ancla, que no se atrasaba.`,"PLANO MEDIO — calma, 35 mm",9],
+["SHIMAITÍN","shim_voz",`Dato real: la gravedad cerca de una estrella de neutrones es miles de millones de veces la de la Tierra. Por eso la sonda es blindada.`,"PRIMER PLANO — ondas verdes, 85 mm",10],
+["JAX","cara_capataz",`Y por eso yo me quedo en el puente.`,"PRIMER PLANO — Capataz, 85 mm",4],
+["MIGUEL","cara_miguel",`Y por eso nosotros te lo agradecemos.`,"PRIMER PLANO — Miguel, 85 mm",4],
+["NARRADOR","cierre",`Esa noche, Miguel anotó en la tabla de la pared: «Hipótesis: materia extraña. Estado: no confirmada». Se quedó mirando esa línea un rato largo. Era una forma de honradez que no había sabido apreciar a los catorce años.`,"PLANO MEDIO — la tabla, honrada, 35 mm",14],
+["NARRADOR","negro",`Continuará...`,"PLANO GENERAL — fundido a negro, 24 mm",3]
 ];
 
 /* ============================================================
@@ -831,16 +853,29 @@ function notaFig(lines,bg){
 }
 
 const ART = {
-"titulo": '<rect width="800" height="450" fill="#1a0a0c"/><circle cx="620" cy="120" r="70" fill="#a8301a" opacity=".85"/><rect y="320" width="800" height="130" fill="#20161a"/><g transform="translate(250,270) scale(1.1)"><polygon points="0,-60 45,-20 30,35 -30,35 -45,-20" fill="#8a5a4a" fill-opacity=".55" stroke="#bfefff" stroke-width="3"/><line x1="-30.0" y1="35" x2="-72.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="-15.0" y1="35" x2="-36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="0.0" y1="35" x2="0.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="15.0" y1="35" x2="36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="30.0" y1="35" x2="72.0" y2="80" stroke="#bfefff" stroke-width="5"/><circle cx="-24" cy="-18" r="3" fill="#fff"/><circle cx="-12" cy="-18" r="3" fill="#fff"/><circle cx="0" cy="-18" r="3" fill="#fff"/><circle cx="12" cy="-18" r="3" fill="#fff"/><circle cx="24" cy="-18" r="3" fill="#fff"/></g><g transform="translate(400,270) scale(1.1)"><polygon points="0,-60 45,-20 30,35 -30,35 -45,-20" fill="#9fb0ff" fill-opacity=".55" stroke="#bfefff" stroke-width="3"/><line x1="-30.0" y1="35" x2="-72.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="-15.0" y1="35" x2="-36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="0.0" y1="35" x2="0.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="15.0" y1="35" x2="36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="30.0" y1="35" x2="72.0" y2="80" stroke="#bfefff" stroke-width="5"/><circle cx="-24" cy="-18" r="3" fill="#fff"/><circle cx="-12" cy="-18" r="3" fill="#fff"/><circle cx="0" cy="-18" r="3" fill="#fff"/><circle cx="12" cy="-18" r="3" fill="#fff"/><circle cx="24" cy="-18" r="3" fill="#fff"/></g><g transform="translate(550,270) scale(1.1)"><polygon points="0,-60 45,-20 30,35 -30,35 -45,-20" fill="#ffd9a0" fill-opacity=".55" stroke="#bfefff" stroke-width="3"/><line x1="-30.0" y1="35" x2="-72.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="-15.0" y1="35" x2="-36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="0.0" y1="35" x2="0.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="15.0" y1="35" x2="36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="30.0" y1="35" x2="72.0" y2="80" stroke="#bfefff" stroke-width="5"/><circle cx="-24" cy="-18" r="3" fill="#fff"/><circle cx="-12" cy="-18" r="3" fill="#fff"/><circle cx="0" cy="-18" r="3" fill="#fff"/><circle cx="12" cy="-18" r="3" fill="#fff"/><circle cx="24" cy="-18" r="3" fill="#fff"/></g>' + cap("los tres alumnos ante el Círculo","#9fd8ff"),
-"plaza": '<rect width="800" height="450" fill="#1a0a0c"/><circle cx="620" cy="120" r="70" fill="#a8301a" opacity=".85"/><rect y="320" width="800" height="130" fill="#20161a"/><g transform="translate(250,270) scale(1.1)"><polygon points="0,-60 45,-20 30,35 -30,35 -45,-20" fill="#8a5a4a" fill-opacity=".55" stroke="#bfefff" stroke-width="3"/><line x1="-30.0" y1="35" x2="-72.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="-15.0" y1="35" x2="-36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="0.0" y1="35" x2="0.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="15.0" y1="35" x2="36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="30.0" y1="35" x2="72.0" y2="80" stroke="#bfefff" stroke-width="5"/><circle cx="-24" cy="-18" r="3" fill="#fff"/><circle cx="-12" cy="-18" r="3" fill="#fff"/><circle cx="0" cy="-18" r="3" fill="#fff"/><circle cx="12" cy="-18" r="3" fill="#fff"/><circle cx="24" cy="-18" r="3" fill="#fff"/></g><g transform="translate(400,270) scale(1.1)"><polygon points="0,-60 45,-20 30,35 -30,35 -45,-20" fill="#9fb0ff" fill-opacity=".55" stroke="#bfefff" stroke-width="3"/><line x1="-30.0" y1="35" x2="-72.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="-15.0" y1="35" x2="-36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="0.0" y1="35" x2="0.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="15.0" y1="35" x2="36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="30.0" y1="35" x2="72.0" y2="80" stroke="#bfefff" stroke-width="5"/><circle cx="-24" cy="-18" r="3" fill="#fff"/><circle cx="-12" cy="-18" r="3" fill="#fff"/><circle cx="0" cy="-18" r="3" fill="#fff"/><circle cx="12" cy="-18" r="3" fill="#fff"/><circle cx="24" cy="-18" r="3" fill="#fff"/></g><g transform="translate(550,270) scale(1.1)"><polygon points="0,-60 45,-20 30,35 -30,35 -45,-20" fill="#ffd9a0" fill-opacity=".55" stroke="#bfefff" stroke-width="3"/><line x1="-30.0" y1="35" x2="-72.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="-15.0" y1="35" x2="-36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="0.0" y1="35" x2="0.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="15.0" y1="35" x2="36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="30.0" y1="35" x2="72.0" y2="80" stroke="#bfefff" stroke-width="5"/><circle cx="-24" cy="-18" r="3" fill="#fff"/><circle cx="-12" cy="-18" r="3" fill="#fff"/><circle cx="0" cy="-18" r="3" fill="#fff"/><circle cx="12" cy="-18" r="3" fill="#fff"/><circle cx="24" cy="-18" r="3" fill="#fff"/></g>' + cap("hablan por turno","#9fd8ff"),
-"cara_lian": caraLian(),
-"cara_miguel": caraMiguel(false),
-"regla": notaFig(['Tarea limitada.','Registro público.','Interruptor.']) + cap("la regla, en tres líneas","#9fd8ff"),
+"titulo": '<rect width="800" height="450" fill="#05080f"/><circle cx="400" cy="225" r="14" fill="#e8f0ff"/><polygon points="400,225 120,60 150,40" fill="#6f8cff" opacity="0.5"/><polygon points="400,225 680,390 650,410" fill="#6f8cff" opacity="0.5"/>' + cap("la sonda desciende","#9fd8ff"),
+"descenso": '<rect width="800" height="450" fill="#05080f"/><circle cx="400" cy="225" r="14" fill="#e8f0ff"/><polygon points="400,225 120,60 150,40" fill="#6f8cff" opacity="0.5"/><polygon points="400,225 680,390 650,410" fill="#6f8cff" opacity="0.5"/>' + cap("un zumbido que es una pregunta","#9fd8ff"),
 "shim_voz": intercomFig("") + cap("intercomunicador neural","#7ff0b6"),
-"cuarta": notaFig(['Quien no sabe dar razones','no puede mandar.']) + cap("la cuarta línea","#9fd8ff"),
-"voto": '<rect width="800" height="450" fill="#1a0a0c"/><circle cx="620" cy="120" r="70" fill="#a8301a" opacity=".85"/><rect y="320" width="800" height="130" fill="#20161a"/><g transform="translate(400,250) scale(1.9)"><polygon points="0,-60 45,-20 30,35 -30,35 -45,-20" fill="#e8e8f0" fill-opacity=".55" stroke="#bfefff" stroke-width="3"/><line x1="-30.0" y1="35" x2="-72.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="-15.0" y1="35" x2="-36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="0.0" y1="35" x2="0.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="15.0" y1="35" x2="36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="30.0" y1="35" x2="72.0" y2="80" stroke="#bfefff" stroke-width="5"/><circle cx="-24" cy="-18" r="3" fill="#fff"/><circle cx="-12" cy="-18" r="3" fill="#fff"/><circle cx="0" cy="-18" r="3" fill="#fff"/><circle cx="12" cy="-18" r="3" fill="#fff"/><circle cx="24" cy="-18" r="3" fill="#fff"/></g>' + cap("el voto del Primer Círculo","#9fd8ff"),
-"sonda": '<rect width="800" height="450" fill="#05080f"/><polygon points="400,110 520,180 520,320 400,390 280,320 280,180" fill="#222" stroke="#ff3030" stroke-width="4"/>' + cap("la sonda parece aprobar","#9fd8ff"),
-"cierre": '<rect width="800" height="450" fill="#1a0a0c"/><circle cx="620" cy="120" r="70" fill="#a8301a" opacity=".85"/><rect y="320" width="800" height="130" fill="#20161a"/><circle cx="600" cy="110" r="6" fill="#ffd166"/>' + cap("Miguel, solo ante dos luces","#9fd8ff"),
+"cuchara": notaFig(['Una cápsula magnética,','del tamaño de una nuez.']) + cap("la cuchara se cierra","#9fd8ff"),
+"fragmento": '<rect width="800" height="450" fill="#05080f"/><circle cx="400" cy="225" r="14" fill="#e8f0ff"/><polygon points="400,225 120,60 150,40" fill="#6f8cff" opacity="0.5"/><polygon points="400,225 680,390 650,410" fill="#6f8cff" opacity="0.5"/>' + cap("sale disparada hacia arriba","#9fd8ff"),
+"cara_tulo": caraTulo(),
+"tension": baseTaller() + miguelFig(170,410,1.15,false) + lianFig(630,410,1.15,true) + cap("los Kimati contienen el aliento","#9fd8ff"),
+"rescate": '<rect width="800" height="450" fill="#1a0a0c"/><circle cx="620" cy="120" r="70" fill="#a8301a" opacity=".85"/><rect y="320" width="800" height="130" fill="#20161a"/><g transform="translate(400,270) scale(1.4)"><polygon points="0,-60 45,-20 30,35 -30,35 -45,-20" fill="#8a5a4a" fill-opacity=".55" stroke="#bfefff" stroke-width="3"/><line x1="-30.0" y1="35" x2="-72.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="-15.0" y1="35" x2="-36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="0.0" y1="35" x2="0.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="15.0" y1="35" x2="36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="30.0" y1="35" x2="72.0" y2="80" stroke="#bfefff" stroke-width="5"/><circle cx="-24" cy="-18" r="3" fill="#fff"/><circle cx="-12" cy="-18" r="3" fill="#fff"/><circle cx="0" cy="-18" r="3" fill="#fff"/><circle cx="12" cy="-18" r="3" fill="#fff"/><circle cx="24" cy="-18" r="3" fill="#fff"/></g>' + cap("Isótopo con pinzas largas","#9fd8ff"),
+"analisis": '<rect width="800" height="450" fill="#1a0a0c"/><circle cx="620" cy="120" r="70" fill="#a8301a" opacity=".85"/><rect y="320" width="800" height="130" fill="#20161a"/><g transform="translate(400,260) scale(1.4)"><polygon points="0,-60 45,-20 30,35 -30,35 -45,-20" fill="#ffd9a0" fill-opacity=".55" stroke="#bfefff" stroke-width="3"/><line x1="-30.0" y1="35" x2="-72.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="-15.0" y1="35" x2="-36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="0.0" y1="35" x2="0.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="15.0" y1="35" x2="36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="30.0" y1="35" x2="72.0" y2="80" stroke="#bfefff" stroke-width="5"/><circle cx="-24" cy="-18" r="3" fill="#fff"/><circle cx="-12" cy="-18" r="3" fill="#fff"/><circle cx="0" cy="-18" r="3" fill="#fff"/><circle cx="12" cy="-18" r="3" fill="#fff"/><circle cx="24" cy="-18" r="3" fill="#fff"/></g>' + cap("Cero mide toda la noche","#9fd8ff"),
+"cara_lian": caraLian(),
+"silencio": baseTaller() + miguelFig(400,410,1.50,false) + cap("la pregunta de Jorge","#9fd8ff"),
+"cara_miguel": caraMiguel(false),
+"equipo": baseTorreNoche() + cap("equipo","#9fd8ff"),
+"cara_capataz": caraCapataz(),
+"sonda": baseTorreNoche() + cap("sonda","#9fd8ff"),
+"abre": baseTorreNoche() + cap("abre","#9fd8ff"),
+"vuelve": baseTorreNoche() + cap("vuelve","#9fd8ff"),
+"llegada": baseTorreNoche() + cap("llegada","#9fd8ff"),
+"resultado": baseTorreNoche() + cap("resultado","#9fd8ff"),
+"cara_suri": caraSuri(),
+"espera2": baseTorreNoche() + cap("espera2","#9fd8ff"),
+"calma": baseTorreNoche() + cap("calma","#9fd8ff"),
+"cierre": notaFig(['Hipótesis: materia extraña.','Estado: no confirmada.']) + cap("la tabla, honrada","#9fd8ff"),
 "negro": '<rect width="800" height="450" fill="#000"/><text x="400" y="240" font-size="46" text-anchor="middle" fill="#8fa8bb" letter-spacing="6">CONTINUARÁ...</text>'
 };
 
@@ -1049,7 +1084,7 @@ lanzarPlano();
 /* ============================================================
    LISTA DE VERIFICACIÓN DE CONSISTENCIA — NO CAMBIAR NUNCA
 
-   RECTA FINAL — Caps. 191-200: respuesta del Minero, línea roja, Contratistas, cierre del arco.
+   ACADÉMICO — resultado negativo honesto: la hipótesis falla y se escribe así. 
    ============================================================ */
 </script>
 </body>

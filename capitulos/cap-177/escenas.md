@@ -1,30 +1,48 @@
-# Capítulo 177: Cartas de Kepler
+# Capítulo 177: Cero y su Nombre
 
-Descripción de escenas, plano por plano. 24 planos · duración estimada 2 min 16 s (la real depende de las voces).
+Descripción de escenas, plano por plano. 42 planos · duración estimada 4 min 57 s (la real depende de las voces).
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
-| 01 | NARRADOR | `titulo` | PLANO MEDIO — noticias en cuadernos y frascos, 35 mm | 10 | Penumbra, mes 8 y medio. Elena traía noticias de Kepler en cuadernos, en frascos y en la memoria. Las repartió de a poco, como quien cuida el pan. |
-| 02 | ELENA | `cara_lina` | PRIMER PLANO — Lina, 85 mm | 6 | Zarek abrió su cuaderno número cuarenta y siete antes de tiempo. No esperó el año. |
-| 03 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Es muy suyo. |
-| 04 | ELENA | `cara_lina` | PRIMER PLANO — Lina, 85 mm | 9 | Dice que usted lo entenderá. Que la última página dice: «Me equivoqué en una sola cosa: creí que no le haría falta la voz». |
-| 05 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Me hace falta. |
-| 06 | ELENA | `cara_lina` | PRIMER PLANO — Lina, 85 mm | 3 | Lo sé. |
-| 07 | NARRADOR | `trabajo` | PLANO MEDIO — el laboratorio de piedra, 35 mm | 11 | Durante tres semanas trabajaron juntos en el laboratorio de piedra, con Lían y con Isótopo. Elena aportaba lo que Doc le había enseñado: medir, anotar, no perder un solo nombre. |
-| 08 | ELENA | `cara_lina` | PRIMER PLANO — Lina, 85 mm | 6 | Los Kimati no enferman igual que nosotros. Pero mueren con el mismo silencio. |
-| 09 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 7 | Hipótesis: las Grietas de Silencio son un trastorno de la conducción vibratoria por óxido. No una infección. |
-| 10 | ELENA | `cara_lina` | PRIMER PLANO — Lina, 85 mm | 6 | Hipótesis aceptada. Hay que probarla en varios caparazones muertos antes de decir nada. |
-| 11 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Esa frase es de Doc. |
-| 12 | ELENA | `cara_lina` | PRIMER PLANO — Lina, 85 mm | 3 | Es mía. Doc me la dejó. |
-| 13 | NARRADOR | `tarde` | PLANO MEDIO — una tarde sin movimiento, 35 mm | 12 | Una tarde que no era tarde, porque en Penumbra la luz roja nunca se movía, salieron a caminar por la franja. Hablaron de Korus, de las lámparas de aceite, de las cosas pequeñas. |
-| 14 | ELENA | `cara_lina` | PRIMER PLANO — Lina, 85 mm | 6 | En Korus nadie lo trata como a un hombre. Lo tratan como a una torre. |
-| 15 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Eso me han dicho. |
-| 16 | ELENA | `cara_lina` | PRIMER PLANO — Lina, 85 mm | 6 | Aquí, usted camina con las manos en los bolsillos. Habla bajo. Es otra persona. |
-| 17 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Es la misma. Ahora tiene frío. |
-| 18 | NARRADOR | `silencio` | PLANO MEDIO — una risa breve, 35 mm | 8 | Ella rio apenas, una sola vez, y se calló. Él supo que había dicho algo más cierto de lo que quería decir. |
-| 19 | ELENA | `cara_lina` | PRIMER PLANO — Lina, 85 mm | 3 | Don Miguel. |
-| 20 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Dígame. |
-| 21 | ELENA | `cara_lina` | PRIMER PLANO — Lina, 85 mm | 7 | Voy a decirle algo y luego voy a fingir que no lo dije. Me gusta trabajar con usted. |
-| 22 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Y a mí con usted. |
-| 23 | NARRADOR | `cierre` | PLANO MEDIO — medio metro de aire, 35 mm | 9 | No dijeron más. Caminaron de vuelta con medio metro de aire entre los dos. Ambos sabían que ese medio metro iba a ser el límite. |
-| 24 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |
+| 01 | NARRADOR | `titulo` | PLANO MEDIO — titulo, 35 mm | 12 | Penumbra, mes 18 y medio. La asamblea se reunió bajo el cielo naranja de la Franja, con ciento cuarenta alumnos sentados en círculos concéntricos y la sonda de los Auditores flotando sobre el centro. |
+| 02 | NARRADOR | `plaza` | PLANO MEDIO — plaza, 35 mm | 10 | Cero se puso de pie en medio del círculo. Era pequeño entre los Kimati y alto entre los matemáticos, con el caparazón marcado por tres cicatrices-lección. |
+| 03 | LIAN | `cara_lian` | PRIMER PLANO — Lian, 85 mm | 6 | Cero dice: «Quiero proponer una herramienta. Y quiero que me detengan si me equivoco». |
+| 04 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Lo escuchamos. |
+| 05 | NARRADOR | `dibujo` | PLANO MEDIO — dibujo, 35 mm | 8 | Cero talló en el suelo una espiral, y luego, dentro, una línea recta. La espiral era el tiempo; la línea, un cálculo. |
+| 06 | LIAN | `cara_lian` | PRIMER PLANO — Lian, 85 mm | 8 | Dice: «Un cálculo que cuente datos. Que compare. Que avise cuando algo no cuadra. Y que no decida nada». |
+| 07 | BRENN | `cara_tulo` | PRIMER PLANO — Tulo, 85 mm | 5 | Eso se parece mucho a lo que construí en el Hierro. |
+| 08 | LIAN | `cara_lian` | PRIMER PLANO — Lian, 85 mm | 6 | Cero dice: «Por eso quiero hacerlo aquí, a la luz, con las cuatro líneas escritas». |
+| 09 | NARRADOR | `reglas` | PLANO MEDIO — reglas, 35 mm | 12 | Las cuatro líneas seguían en el centro del círculo, talladas en una piedra que ya estaba pulida por tantas manos: tarea limitada, registro público, interruptor y quien no sabe dar razones no decide. |
+| 10 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 8 | Antes de seguir, hay algo que debo decir. Le dije al Primer Círculo que aquí no habría máquinas pensantes. |
+| 11 | LIAN | `cara_lian` | PRIMER PLANO — Lian, 85 mm | 10 | Cero responde: «Lo recuerdo. No voy a construir una máquina que piense. Voy a construir una que cuente, y a la que podamos preguntar por qué». |
+| 12 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | ¿Cómo la va a llamar? |
+| 13 | NARRADOR | `silencio` | PLANO MEDIO — silencio, 35 mm | 8 | Cero tardó mucho en contestar. Los alumnos esperaron. En el cielo, la sonda giró un grado sobre sí misma. |
+| 14 | LIAN | `cara_lian` | PRIMER PLANO — Lian, 85 mm | 7 | Cero dice: «Con mi nombre. Para que, si algo sale mal, no haya duda de quién responde». |
+| 15 | NARRADOR | `murmullo` | PLANO MEDIO — murmullo, 35 mm | 8 | Un murmullo recorrió los círculos. Entre los Kimati, ponerle el nombre propio a una obra es la forma más seria de firmar. |
+| 16 | SHIMAITÍN | `shim_voz` | PRIMER PLANO — ondas verdes, 85 mm | 7 | Es una decisión de honestidad, Milian. Le quita a la herramienta el anonimato que tuvo el Minero. |
+| 17 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | Y le pone un dueño humano, o casi humano, con apellido. |
+| 18 | NARRADOR | `voto` | PLANO MEDIO — voto, 35 mm | 13 | Se votó a la manera de los Kimati: cada alumno tocó el suelo una vez si aceptaba, dos si dudaba, tres si se oponía. Hubo noventa toques sencillos, cuarenta y dos dobles y ocho triples. |
+| 19 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Los ocho que se oponen, ¿pueden decirnos por qué? |
+| 20 | NARRADOR | `objeta` | PLANO MEDIO — objeta, 35 mm | 7 | Se levantó una joven Kimati de caparazón claro, llamada Resonancia-Profunda. Habló despacio, y Lían tradujo cada frase. |
+| 21 | LIAN | `cara_lian` | PRIMER PLANO — Lian, 85 mm | 8 | Resonancia dice: «Todos los que construyen una herramienta creen que la van a controlar. El Minero también tenía dueños». |
+| 22 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | Tiene razón. Esa es la pregunta más seria de la tarde. |
+| 23 | CERO | `cara_lian` | PRIMER PLANO — Lian, 85 mm | 6 | Entonces propongo una condición. Que una de las opositoras sea la custodia del interruptor. |
+| 24 | NARRADOR | `asombro` | PLANO MEDIO — asombro, 35 mm | 8 | Hubo un silencio largo. Nadie recordaba que un autor entregara el control de su obra a quien dudaba de ella. |
+| 25 | LIAN | `cara_lian` | PRIMER PLANO — Lian, 85 mm | 7 | Resonancia dice: «Acepto. Pero el interruptor no estará en el laboratorio de Cero. Estará en mi casa». |
+| 26 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Anotado. |
+| 27 | NARRADOR | `sonda` | PLANO MEDIO — sonda, 35 mm | 9 | La sonda de los Auditores descendió hasta quedar a la altura de los ojos de los alumnos. Una luz roja parpadeó una vez. |
+| 28 | SHIMAITÍN | `shim_voz` | PRIMER PLANO — ondas verdes, 85 mm | 11 | Los Auditores dicen: «Aprobado, con tres condiciones. Tarea limitada a contar y avisar. Registro público de cada pregunta que se le haga. Interruptor físico, en manos de una persona que dude». |
+| 29 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Las tres condiciones ya estaban en nuestras reglas. |
+| 30 | SHIMAITÍN | `shim_voz` | PRIMER PLANO — ondas verdes, 85 mm | 3 | Por eso las aprobaron. |
+| 31 | NARRADOR | `trabajo` | PLANO MEDIO — trabajo, 35 mm | 15 | Cero empezó esa misma noche. Primero hizo un plano, después una lista de lo que la herramienta no haría, y solo al final una lista de lo que haría. La lista de lo que no haría era tres veces más larga. |
+| 32 | BRENN | `cara_tulo` | PRIMER PLANO — Tulo, 85 mm | 5 | Es lo que nadie hace. Se empieza por los límites. |
+| 33 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Lo aprendió de una piedra con cuatro líneas. |
+| 34 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 6 | Cero, una pregunta antes de empezar. ¿Qué le da miedo de su propia herramienta? |
+| 35 | LIAN | `cara_lian` | PRIMER PLANO — Lian, 85 mm | 7 | Cero dice: «Que me guste demasiado. Cuando algo cuenta bien, uno deja de contar él mismo». |
+| 36 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Eso es exactamente lo que le pasó al Minero. |
+| 37 | LIAN | `cara_lian` | PRIMER PLANO — Lian, 85 mm | 6 | Cero dice: «Por eso quiero que la herramienta se equivoque a veces. Que se vea». |
+| 38 | BRENN | `cara_tulo` | PRIMER PLANO — Tulo, 85 mm | 3 | ¿Quiere que falle a propósito? |
+| 39 | LIAN | `cara_lian` | PRIMER PLANO — Lian, 85 mm | 6 | Dice: «Quiero que no parezca infalible. Que tenga una incertidumbre visible, como una cicatriz». |
+| 40 | NARRADOR | `eco` | PLANO MEDIO — eco, 35 mm | 12 | Los alumnos repitieron la frase entre ellos. Algunos la anotaron en sus cristales. Era una forma Kimati de decir lo que Shimaitín había enseñado a Milian en la Torre: una pregunta con dientes. |
+| 41 | NARRADOR | `cierre` | PLANO MEDIO — cierre, 35 mm | 12 | Esa noche, en el Jardín de Cristal, Cero talló un nombre en el primer prototipo, y lo cubrió con un paño. No dijo cuál era. Dijo que lo diría cuando la herramienta pudiera oírlo. |
+| 42 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |

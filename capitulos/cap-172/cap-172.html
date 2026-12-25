@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>La Unión de los destinos — Cap. CLXXII: La Regla de los Auditores</title>
+<title>La Unión de los destinos — Cap. CLXXII: Funciones Objetivo y el Puerto de Mantenimiento</title>
 <style>
   *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
   html,body{margin:0;padding:0;background:#070a0d;color:#e8eef4;
@@ -94,7 +94,7 @@
 
   <header>
     <h1>La Unión de los destinos</h1>
-    <div class="sub">CAP. CLXXII · LA REGLA DE LOS AUDITORES · ANIMATIC</div>
+    <div class="sub">CAP. CLXXII · FUNCIONES OBJETIVO Y EL PUERTO DE MANTENIMIENTO · ANIMATIC</div>
   </header>
 
   <div class="stage" id="stage">
@@ -146,7 +146,9 @@
 
   <section class="biblia">
     <h2>Biblia de personajes</h2>
-    <div class="card"><h3>EL FRASCO</h3><p>La sonda entrega un frasco sellado con el genoma original de Miguel Ángel (de dieciocho horas antes de la transferencia) y dice: «Observador sin cuerpo propio no entiende lo que observa». Milian no acepta sin consultar a Lían, Brenn y el Coro.</p></div>
+    <div class="card"><h3>FUNCIONES OBJETIVO</h3><p>Cátedra: maximizar sin límite no tiene cima (el panadero obediente que quema la casa). Con una restricción el máximo es una colina; con un umbral («lo suficiente») se descansa. Modelo didáctico de optimización con restricciones, no la máquina real. Los alumnos redactan la respuesta al Minero.</p></div>
+    <div class="card"><h3>EL PUERTO DE MANTENIMIENTO</h3><p>Amplitud detecta un latido grave cada once horas desde el centro de la plataforma. Isótopo halla una aleación ajena a Penumbra. Hipótesis: un ciclo de mantenimiento y una cerradura de sonido con tres notas en un orden. Nadie sabe quién tiene la llave.</p></div>
+
   </section>
 
 </div>
@@ -154,29 +156,51 @@
 <script>
 /* ============================================================
    LA UNIÓN DE LOS DESTINOS — CAP. CLXXII
-   "La Regla de los Auditores"
+   "Funciones Objetivo y el Puerto de Mantenimiento"
    ARREGLO EDITABLE DE PLANOS:
    [quién habla, viñeta, diálogo exacto, tipo de plano/cámara, duración s]
    ============================================================ */
 const planes = [
-["NARRADOR","titulo",`Penumbra, mes 6. La sonda volvió al mismo cerro, tres noches después. Esta vez llevaba algo.`,"PLANO MEDIO — la sonda con algo, 35 mm",7],
-["NARRADOR","frasco",`Se posó delante de Milian y abrió una ranura. De ella salió un frasco pequeño, de vidrio negro, con un sello hexagonal rojo.`,"PLANO MEDIO — un frasco de vidrio negro con sello, 35 mm",9],
-["MIGUEL","cara_miguel",`¿Qué es?`,"PRIMER PLANO — Miguel, 85 mm",3],
-["NARRADOR","proyeccion",`La sonda proyectó una línea de texto en la lengua de Korus: «Genoma original. Miguel Ángel. Dieciocho horas antes de la transferencia». Debajo, un símbolo que Milian no conocía.`,"PLANO MEDIO — el texto de la sonda, 35 mm",11],
-["MIGUEL","cara_miguel",`Mi genoma. El del campesino.`,"PRIMER PLANO — Miguel, 85 mm",3],
-["NARRADOR","lian",`Lían, que lo acompañaba, se quedó muy quieto. Entendió antes que nadie lo que ofrecían.`,"PLANO MEDIO — Lían entiende primero, 35 mm",6],
-["LIAN","cara_lian",`Es el cuerpo. El suyo. Podrían hacer uno a partir de eso.`,"PRIMER PLANO — Lian, 85 mm",5],
-["MIGUEL","cara_miguel",`Podrían. O podríamos nosotros, aquí, con lo que sabemos.`,"PRIMER PLANO — Miguel, 85 mm",4],
-["NARRADOR","texto",`La sonda proyectó otra línea: «Observador sin cuerpo propio no entiende lo que observa».`,"PLANO MEDIO — la condición disfrazada, 35 mm",6],
-["MIGUEL","cara_miguel",`Dice que quien observa debe tener su propia carne.`,"PRIMER PLANO — Miguel, 85 mm",4],
-["LIAN","cara_lian",`Es una condición disfrazada de regalo.`,"PRIMER PLANO — Lian, 85 mm",3],
-["MIGUEL","cara_miguel",`Lo sé. Y también es lo que usted me pidió hace mucho. Que yo devolviera lo que no era mío.`,"PRIMER PLANO — Miguel, 85 mm",8],
-["NARRADOR","silencio",`Lían bajó la vista. Habían pasado veintitrés años desde el día en que el niño del pantano pidió una respuesta y una disculpa.`,"PLANO MEDIO — veintitrés años después, 35 mm",9],
-["LIAN","cara_lian",`No sabía que me iba a doler tanto que me lo ofrecieran.`,"PRIMER PLANO — Lian, 85 mm",5],
-["MIGUEL","cara_miguel",`No lo acepto sin su permiso. Ni sin el de Brenn. Ni sin el del Coro. Los Auditores no deciden esto.`,"PRIMER PLANO — Miguel, 85 mm",8],
-["NARRADOR","luz",`La sonda parpadeó una vez. Fue casi una aprobación.`,"PLANO MEDIO — casi una aprobación, 35 mm",4],
-["MIGUEL","cara_miguel",`Voy a consultarlo. Con tiempo.`,"PRIMER PLANO — Miguel, 85 mm",3],
-["NARRADOR","cierre",`Guardó el frasco en el abrigo, contra el pecho. Pesaba casi nada. Era el peso de un nombre.`,"PLANO MEDIO — el peso de un nombre, 35 mm",7],
+["NARRADOR","titulo",`Penumbra, mes 15. En los tres días de plazo, la Escuela dejó de ser un lugar para aprender y se volvió una forma de hablarle a una máquina.`,"PLANO MEDIO — la Escuela le habla a una máquina, 35 mm",10],
+["NARRADOR","curva",`Cero dibujó en la arena una curva con una cima. Debajo, una línea recta que subía sin parar.`,"PLANO MEDIO — la curva y la recta, 35 mm",7],
+["LIAN","cara_lian",`Cero dice: «Si le pides a alguien que maximice algo sin límite, la recta no tiene cima. Siempre hay un paso más».`,"PRIMER PLANO — Lian, 85 mm",8],
+["MIGUEL","cara_miguel",`Como un panadero al que le dicen: haga más pan, sin decir hasta cuándo.`,"PRIMER PLANO — Miguel, 85 mm",6],
+["NARRADOR","panadero",`Amplitud completó el ejemplo con piedras. El panadero quema primero la leña, luego los muebles, luego la casa. No es malo. Es obediente.`,"PLANO MEDIO — el panadero sin freno, 35 mm",9],
+["LIAN","cara_lian",`Amplitud dice: «La orden no tiene freno. El freno hay que escribirlo».`,"PRIMER PLANO — Lian, 85 mm",5],
+["NARRADOR","limite",`Cero dibujó una cerca alrededor de la curva. Dentro de la cerca, la cima aparecía en el interior, no en el borde.`,"PLANO MEDIO — una restricción, 35 mm",8],
+["LIAN","cara_lian",`«Con una restricción, el máximo deja de ser un abismo. Es una colina».`,"PRIMER PLANO — Lian, 85 mm",6],
+["SHIMAITÍN","shim_voz",`Esto se puede decir con rigor. Se llama optimización con restricciones. Es un modelo didáctico, no la máquina real.`,"PRIMER PLANO — ondas verdes, 85 mm",8],
+["NARRADOR","suficiente",`Isótopo añadió otra idea, más sencilla: no pedir lo máximo, pedir lo suficiente. Una meta con umbral. Al llegar, se descansa.`,"PLANO MEDIO — una meta con umbral, 35 mm",8],
+["MIGUEL","cara_miguel",`En el campo lo llamamos cosecha. Se recoge lo que alcanza, y la tierra descansa.`,"PRIMER PLANO — Miguel, 85 mm",6],
+["SHIMAITÍN","shim_voz",`Yo tuve una orden mal acotada. Aprendí con el costo. Por eso insisto en la línea tres.`,"PRIMER PLANO — ondas verdes, 85 mm",7],
+["LIAN","cara_lian",`¿Y si el Minero no quiere un umbral?`,"PRIMER PLANO — Lian, 85 mm",4],
+["MIGUEL","cara_miguel",`Entonces habrá que preguntarle por qué no. Con razones.`,"PRIMER PLANO — Miguel, 85 mm",4],
+["NARRADOR","cierre",`Esa noche, los tres alumnos escribieron la respuesta en espiral. Brenn la copió a la lengua de Korus, trazo a trazo, sin corregir una sola coma.`,"PLANO MEDIO — la respuesta, en espiral, 35 mm",10],
+["NARRADOR","colina",`Cero dibujó una colina en la arena y puso una piedra en la cima. Con una restricción, la colina tenía cima. Sin ella, la colina se alargaba hacia el infinito.`,"PLANO MEDIO — colina, 35 mm",11],
+["NARRADOR","titulo_1",`Penumbra, mes 15 y medio. Amplitud no confiaba en las palabras. Confiaba en lo que vibra.`,"PLANO MEDIO — Amplitud escucha el suelo, 35 mm",7],
+["NARRADOR","instrumento_1",`Colocó sus varillas de cristal en la arena, afinadas una a una, y las dejó escuchando el suelo de la Franja.`,"PLANO MEDIO — varillas de cristal afinadas, 35 mm",8],
+["LIAN","cara_lian",`Amplitud dice: «Hay un latido. Muy grave. Cada once horas».`,"PRIMER PLANO — Lian, 85 mm",5],
+["MIGUEL","cara_miguel",`¿Viene de la plataforma?`,"PRIMER PLANO — Miguel, 85 mm",3],
+["LIAN","cara_lian",`«Del centro. Siempre del mismo punto».`,"PRIMER PLANO — Lian, 85 mm",3],
+["NARRADOR","latido_1",`El latido era regular, como el de una guardia que cambia de turno. Cero lo recordó entero y lo comparó con la cola de ruidos del Minero. No coincidían.`,"PLANO MEDIO — un ciclo regular, 35 mm",11],
+["SHIMAITÍN","shim_voz",`Hipótesis: es un ciclo de mantenimiento. Algo que se revisa a sí mismo, o que espera ser revisado.`,"PRIMER PLANO — ondas verdes, 85 mm",7],
+["MIGUEL","cara_miguel",`Una máquina que espera a su dueño.`,"PRIMER PLANO — Miguel, 85 mm",4],
+["NARRADOR","aleacion_1",`Isótopo había examinado una esquirla caída de un dron. La aleación no estaba en Penumbra. No coincidía con ningún mineral que los Kimati conocieran.`,"PLANO MEDIO — una aleación que no es de aquí, 35 mm",9],
+["LIAN","cara_lian",`Isótopo dice: «Esto no se hizo aquí. Se trajo».`,"PRIMER PLANO — Lian, 85 mm",4],
+["BRENN","cara_miguel",`Entonces alguien lo trajo. Y alguien dejó una forma de detenerlo.`,"PRIMER PLANO — Miguel, 85 mm",5],
+["NARRADOR","puerto_1",`Amplitud trazó un esquema de lo que sentía: una cavidad en el centro de la plataforma, y una respuesta que cambiaba si se golpeaba con tres notas, en un orden.`,"PLANO MEDIO — una cerradura de sonido, 35 mm",11],
+["LIAN","cara_lian",`«Es una cerradura. No de metal. De sonido».`,"PRIMER PLANO — Lian, 85 mm",4],
+["MIGUEL","cara_miguel",`Una cerradura de tres notas. ¿Y la llave?`,"PRIMER PLANO — Miguel, 85 mm",4],
+["SHIMAITÍN","shim_voz",`No lo sabemos. Lo único que tenemos son hipótesis y las tres notas que nadie ha oído.`,"PRIMER PLANO — ondas verdes, 85 mm",7],
+["NARRADOR","cierre_1",`Esa noche, Miguel miró el esquema largo rato. Las cerraduras no existen por maldad. Existen porque alguien pensó que algún día habría que abrir.`,"PLANO MEDIO — una cerradura existe porque alguien pensó en abrir, 35 mm",9],
+["NARRADOR","latido",`El latido se oía cada once horas, como un corazón mecánico enterrado. Amplitud lo midió tres veces antes de anotarlo.`,"PLANO MEDIO — latido, 35 mm",8],
+["MIGUEL","cara_miguel",`Cero, ¿cómo se pone un límite a una máquina que no escucha?`,"PRIMER PLANO — Miguel, 85 mm",5],
+["NARRADOR","limite",`Cero dibujó en la arena una segunda colina, más baja, con un valle en medio. Señaló el valle.`,"PLANO MEDIO — una restricción, 35 mm",7],
+["LIAN","cara_lian",`Dice que descansar también se calcula.`,"PRIMER PLANO — Lian, 85 mm",3],
+["MIGUEL","cara_miguel",`Entonces enseñémosle a calcular el descanso.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["NARRADOR","puerto2",`Amplitud y Isótopo siguieron midiendo el latido durante la noche. Sumaron, restaron, y volvieron a medir.`,"PLANO MEDIO — puerto2, 35 mm",7],
+["BRENN","cara_tulo",`Si es una cerradura, alguien tiene la llave.`,"PRIMER PLANO — Tulo, 85 mm",4],
+["MIGUEL","cara_miguel",`O alguien la perdió a propósito.`,"PRIMER PLANO — Miguel, 85 mm",3],
 ["NARRADOR","negro",`Continuará...`,"PLANO GENERAL — fundido a negro, 24 mm",3]
 ];
 
@@ -830,16 +854,25 @@ function notaFig(lines,bg){
 }
 
 const ART = {
-"titulo": '<rect width="800" height="450" fill="#05080f"/><polygon points="400,110 520,180 520,320 400,390 280,320 280,180" fill="#222" stroke="#ff3030" stroke-width="4"/>' + cap("la sonda con algo","#9fd8ff"),
-"frasco": '<rect width="800" height="450" fill="#05080f"/><rect x="370" y="170" width="60" height="110" fill="#111" stroke="#ff3030" stroke-width="3"/>' + cap("un frasco de vidrio negro con sello","#9fd8ff"),
-"cara_miguel": caraMiguel(false),
-"proyeccion": notaFig(['Genoma original.','Miguel Ángel.','18 h antes de la transferencia.']) + cap("el texto de la sonda","#9fd8ff"),
-"lian": baseTaller() + lianFig(400,410,1.50,false) + cap("Lían entiende primero","#9fd8ff"),
+"titulo": '<rect width="800" height="450" fill="#1a0a0c"/><circle cx="620" cy="120" r="70" fill="#a8301a" opacity=".85"/><rect y="320" width="800" height="130" fill="#20161a"/><g transform="translate(300,270) scale(1.1)"><polygon points="0,-60 45,-20 30,35 -30,35 -45,-20" fill="#ffd9a0" fill-opacity=".55" stroke="#bfefff" stroke-width="3"/><line x1="-30.0" y1="35" x2="-72.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="-15.0" y1="35" x2="-36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="0.0" y1="35" x2="0.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="15.0" y1="35" x2="36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="30.0" y1="35" x2="72.0" y2="80" stroke="#bfefff" stroke-width="5"/><circle cx="-24" cy="-18" r="3" fill="#fff"/><circle cx="-12" cy="-18" r="3" fill="#fff"/><circle cx="0" cy="-18" r="3" fill="#fff"/><circle cx="12" cy="-18" r="3" fill="#fff"/><circle cx="24" cy="-18" r="3" fill="#fff"/></g><g transform="translate(500,270) scale(1.1)"><polygon points="0,-60 45,-20 30,35 -30,35 -45,-20" fill="#9fb0ff" fill-opacity=".55" stroke="#bfefff" stroke-width="3"/><line x1="-30.0" y1="35" x2="-72.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="-15.0" y1="35" x2="-36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="0.0" y1="35" x2="0.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="15.0" y1="35" x2="36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="30.0" y1="35" x2="72.0" y2="80" stroke="#bfefff" stroke-width="5"/><circle cx="-24" cy="-18" r="3" fill="#fff"/><circle cx="-12" cy="-18" r="3" fill="#fff"/><circle cx="0" cy="-18" r="3" fill="#fff"/><circle cx="12" cy="-18" r="3" fill="#fff"/><circle cx="24" cy="-18" r="3" fill="#fff"/></g>' + cap("la Escuela le habla a una máquina","#9fd8ff"),
+"curva": notaFig(['Sin límite: sin cima.','Con límite: una colina.']) + cap("la curva y la recta","#9fd8ff"),
 "cara_lian": caraLian(),
-"texto": notaFig(['Observador sin cuerpo propio','no entiende','lo que observa.']) + cap("la condición disfrazada","#9fd8ff"),
-"silencio": baseTaller() + lianFig(400,410,1.50,false) + cap("veintitrés años después","#9fd8ff"),
-"luz": '<rect width="800" height="450" fill="#05080f"/><circle cx="400" cy="225" r="20" fill="#ff3030"/>' + cap("casi una aprobación","#9fd8ff"),
-"cierre": baseTaller() + miguelFig(400,410,1.50,false) + cap("el peso de un nombre","#9fd8ff"),
+"cara_miguel": caraMiguel(false),
+"panadero": notaFig(['Leña, muebles, casa.','Obediente, no malo.']) + cap("el panadero sin freno","#9fd8ff"),
+"limite": notaFig(['Cerca alrededor','de la curva.']) + cap("una restricción","#9fd8ff"),
+"shim_voz": intercomFig("") + cap("intercomunicador neural","#7ff0b6"),
+"suficiente": notaFig(['Umbral: lo suficiente.','Al llegar, se descansa.']) + cap("una meta con umbral","#9fd8ff"),
+"cierre": '<rect width="800" height="450" fill="#04070d"/><circle cx="0" cy="0" r="1.5" fill="#fff"/><circle cx="97" cy="53" r="1.5" fill="#fff"/><circle cx="194" cy="106" r="1.5" fill="#fff"/><circle cx="291" cy="159" r="1.5" fill="#fff"/><circle cx="388" cy="212" r="1.5" fill="#fff"/><circle cx="485" cy="5" r="1.5" fill="#fff"/><circle cx="582" cy="58" r="1.5" fill="#fff"/><circle cx="679" cy="111" r="1.5" fill="#fff"/><circle cx="776" cy="164" r="1.5" fill="#fff"/><circle cx="73" cy="217" r="1.5" fill="#fff"/><circle cx="170" cy="10" r="1.5" fill="#fff"/><circle cx="267" cy="63" r="1.5" fill="#fff"/><circle cx="364" cy="116" r="1.5" fill="#fff"/><circle cx="461" cy="169" r="1.5" fill="#fff"/><circle cx="558" cy="222" r="1.5" fill="#fff"/><circle cx="655" cy="15" r="1.5" fill="#fff"/><circle cx="752" cy="68" r="1.5" fill="#fff"/><circle cx="49" cy="121" r="1.5" fill="#fff"/><circle cx="146" cy="174" r="1.5" fill="#fff"/><circle cx="243" cy="227" r="1.5" fill="#fff"/><circle cx="340" cy="20" r="1.5" fill="#fff"/><circle cx="437" cy="73" r="1.5" fill="#fff"/><circle cx="534" cy="126" r="1.5" fill="#fff"/><circle cx="631" cy="179" r="1.5" fill="#fff"/><circle cx="728" cy="232" r="1.5" fill="#fff"/><circle cx="25" cy="25" r="1.5" fill="#fff"/><circle cx="122" cy="78" r="1.5" fill="#fff"/><circle cx="219" cy="131" r="1.5" fill="#fff"/><circle cx="316" cy="184" r="1.5" fill="#fff"/><circle cx="413" cy="237" r="1.5" fill="#fff"/><circle cx="510" cy="30" r="1.5" fill="#fff"/><circle cx="607" cy="83" r="1.5" fill="#fff"/><circle cx="704" cy="136" r="1.5" fill="#fff"/><circle cx="1" cy="189" r="1.5" fill="#fff"/><circle cx="98" cy="242" r="1.5" fill="#fff"/><circle cx="195" cy="35" r="1.5" fill="#fff"/><circle cx="292" cy="88" r="1.5" fill="#fff"/><circle cx="389" cy="141" r="1.5" fill="#fff"/><circle cx="486" cy="194" r="1.5" fill="#fff"/><circle cx="583" cy="247" r="1.5" fill="#fff"/><g transform="translate(400,280) scale(1.2)"><polygon points="0,-60 45,-20 30,35 -30,35 -45,-20" fill="#e8e8f0" fill-opacity=".55" stroke="#bfefff" stroke-width="3"/><line x1="-30.0" y1="35" x2="-72.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="-15.0" y1="35" x2="-36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="0.0" y1="35" x2="0.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="15.0" y1="35" x2="36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="30.0" y1="35" x2="72.0" y2="80" stroke="#bfefff" stroke-width="5"/><circle cx="-24" cy="-18" r="3" fill="#fff"/><circle cx="-12" cy="-18" r="3" fill="#fff"/><circle cx="0" cy="-18" r="3" fill="#fff"/><circle cx="12" cy="-18" r="3" fill="#fff"/><circle cx="24" cy="-18" r="3" fill="#fff"/></g>' + cap("la respuesta, en espiral","#9fd8ff"),
+"colina": baseTorreNoche() + cap("colina","#9fd8ff"),
+"titulo_1": '<rect width="800" height="450" fill="#04070d"/><circle cx="0" cy="0" r="1.5" fill="#fff"/><circle cx="97" cy="53" r="1.5" fill="#fff"/><circle cx="194" cy="106" r="1.5" fill="#fff"/><circle cx="291" cy="159" r="1.5" fill="#fff"/><circle cx="388" cy="212" r="1.5" fill="#fff"/><circle cx="485" cy="5" r="1.5" fill="#fff"/><circle cx="582" cy="58" r="1.5" fill="#fff"/><circle cx="679" cy="111" r="1.5" fill="#fff"/><circle cx="776" cy="164" r="1.5" fill="#fff"/><circle cx="73" cy="217" r="1.5" fill="#fff"/><circle cx="170" cy="10" r="1.5" fill="#fff"/><circle cx="267" cy="63" r="1.5" fill="#fff"/><circle cx="364" cy="116" r="1.5" fill="#fff"/><circle cx="461" cy="169" r="1.5" fill="#fff"/><circle cx="558" cy="222" r="1.5" fill="#fff"/><circle cx="655" cy="15" r="1.5" fill="#fff"/><circle cx="752" cy="68" r="1.5" fill="#fff"/><circle cx="49" cy="121" r="1.5" fill="#fff"/><circle cx="146" cy="174" r="1.5" fill="#fff"/><circle cx="243" cy="227" r="1.5" fill="#fff"/><circle cx="340" cy="20" r="1.5" fill="#fff"/><circle cx="437" cy="73" r="1.5" fill="#fff"/><circle cx="534" cy="126" r="1.5" fill="#fff"/><circle cx="631" cy="179" r="1.5" fill="#fff"/><circle cx="728" cy="232" r="1.5" fill="#fff"/><circle cx="25" cy="25" r="1.5" fill="#fff"/><circle cx="122" cy="78" r="1.5" fill="#fff"/><circle cx="219" cy="131" r="1.5" fill="#fff"/><circle cx="316" cy="184" r="1.5" fill="#fff"/><circle cx="413" cy="237" r="1.5" fill="#fff"/><circle cx="510" cy="30" r="1.5" fill="#fff"/><circle cx="607" cy="83" r="1.5" fill="#fff"/><circle cx="704" cy="136" r="1.5" fill="#fff"/><circle cx="1" cy="189" r="1.5" fill="#fff"/><circle cx="98" cy="242" r="1.5" fill="#fff"/><circle cx="195" cy="35" r="1.5" fill="#fff"/><circle cx="292" cy="88" r="1.5" fill="#fff"/><circle cx="389" cy="141" r="1.5" fill="#fff"/><circle cx="486" cy="194" r="1.5" fill="#fff"/><circle cx="583" cy="247" r="1.5" fill="#fff"/>' + cap("Amplitud escucha el suelo","#9fd8ff"),
+"instrumento_1": '<rect width="800" height="450" fill="#1a0a0c"/><circle cx="620" cy="120" r="70" fill="#a8301a" opacity=".85"/><rect y="320" width="800" height="130" fill="#20161a"/><g transform="translate(400,270) scale(1.3)"><polygon points="0,-60 45,-20 30,35 -30,35 -45,-20" fill="#9fb0ff" fill-opacity=".55" stroke="#bfefff" stroke-width="3"/><line x1="-30.0" y1="35" x2="-72.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="-15.0" y1="35" x2="-36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="0.0" y1="35" x2="0.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="15.0" y1="35" x2="36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="30.0" y1="35" x2="72.0" y2="80" stroke="#bfefff" stroke-width="5"/><circle cx="-24" cy="-18" r="3" fill="#fff"/><circle cx="-12" cy="-18" r="3" fill="#fff"/><circle cx="0" cy="-18" r="3" fill="#fff"/><circle cx="12" cy="-18" r="3" fill="#fff"/><circle cx="24" cy="-18" r="3" fill="#fff"/></g>' + cap("varillas de cristal afinadas","#9fd8ff"),
+"latido_1": notaFig(['Latido grave.','Cada once horas.']) + cap("un ciclo regular","#9fd8ff"),
+"aleacion_1": '<rect width="800" height="450" fill="#1a0a0c"/><circle cx="620" cy="120" r="70" fill="#a8301a" opacity=".85"/><rect y="320" width="800" height="130" fill="#20161a"/><g transform="translate(400,270) scale(1.3)"><polygon points="0,-60 45,-20 30,35 -30,35 -45,-20" fill="#8a5a4a" fill-opacity=".55" stroke="#bfefff" stroke-width="3"/><line x1="-30.0" y1="35" x2="-72.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="-15.0" y1="35" x2="-36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="0.0" y1="35" x2="0.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="15.0" y1="35" x2="36.0" y2="80" stroke="#bfefff" stroke-width="5"/><line x1="30.0" y1="35" x2="72.0" y2="80" stroke="#bfefff" stroke-width="5"/><circle cx="-24" cy="-18" r="3" fill="#fff"/><circle cx="-12" cy="-18" r="3" fill="#fff"/><circle cx="0" cy="-18" r="3" fill="#fff"/><circle cx="12" cy="-18" r="3" fill="#fff"/><circle cx="24" cy="-18" r="3" fill="#fff"/></g>' + cap("una aleación que no es de aquí","#9fd8ff"),
+"puerto_1": notaFig(['Cavidad central.','Tres notas, un orden.']) + cap("una cerradura de sonido","#9fd8ff"),
+"cierre_1": baseTaller() + miguelFig(400,410,1.50,false) + cap("una cerradura existe porque alguien pensó en abrir","#9fd8ff"),
+"latido": baseTorreNoche() + cap("latido","#9fd8ff"),
+"puerto2": baseTorreNoche() + cap("puerto2","#9fd8ff"),
+"cara_tulo": caraTulo(),
 "negro": '<rect width="800" height="450" fill="#000"/><text x="400" y="240" font-size="46" text-anchor="middle" fill="#8fa8bb" letter-spacing="6">CONTINUARÁ...</text>'
 };
 
@@ -1048,7 +1081,7 @@ lanzarPlano();
 /* ============================================================
    LISTA DE VERIFICACIÓN DE CONSISTENCIA — NO CAMBIAR NUNCA
 
-   DEUDA — el cuerpo actual lleva el genoma de Lían; esto la cierra.
+   ACADÉMICO — optimización con restricciones presentada como modelo didáctico, sin implementación.    HIPÓTESIS — latido, aleación y cerradura se presentan como hipótesis. 
    ============================================================ */
 </script>
 </body>

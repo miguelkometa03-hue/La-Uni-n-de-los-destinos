@@ -1,25 +1,48 @@
-# Capítulo 185: El Trineo no es Gratis
+# Capítulo 185: Los Primos
 
-Descripción de escenas, plano por plano. 19 planos · duración estimada 2 min 15 s (la real depende de las voces).
+Descripción de escenas, plano por plano. 42 planos · duración estimada 4 min 22 s (la real depende de las voces).
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
-| 01 | NARRADOR | `titulo` | PLANO MEDIO — el trineo sobre la arcilla, 35 mm | 11 | Penumbra, mes 13. Amplitud llevó a los alumnos a un llano de arcilla seca y dejó el trineo en el centro. Todos miraron el cristal que vibraba bajo la base. |
-| 02 | LIAN | `cara_lian` | PRIMER PLANO — Lian, 85 mm | 8 | Dice: «Hoy explico por qué el trineo se mueve. Y por qué no se mueve más de lo que se mueve». |
-| 03 | SHIMAITÍN | `shim_voz` | PRIMER PLANO — ondas verdes, 85 mm | 3 | Primera pregunta. ¿Qué es resonar? |
-| 04 | NARRADOR | `resona` | PLANO MEDIO — resonancia, 35 mm | 8 | Amplitud tomó una cuerda tensa y la pulsó. Después acercó otra cuerda idéntica. La segunda empezó a vibrar sola. |
-| 05 | SHIMAITÍN | `shim_voz` | PRIMER PLANO — ondas verdes, 85 mm | 6 | Dos sistemas con la misma frecuencia natural intercambian energía con facilidad. Eso es resonancia. |
-| 06 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Pregunte por la onda estacionaria. |
-| 07 | NARRADOR | `onda` | PLANO MEDIO — modos normales, 35 mm | 11 | Amplitud ató una cuerda a un poste y la sacudió a distintas frecuencias. En algunas, la cuerda dibujaba un número entero de arcos que no se desplazaban. Los nodos quedaban quietos. |
-| 08 | SHIMAITÍN | `shim_voz` | PRIMER PLANO — ondas verdes, 85 mm | 6 | Son modos normales. Cada uno es una frecuencia permitida. Las demás se apagan. |
-| 09 | NARRADOR | `trineo` | PLANO MEDIO — el núcleo de cristal licúa la arcilla, 35 mm | 11 | Entonces Amplitud explicó el trineo: el núcleo de cristal vibraba a una frecuencia que licuaba la arcilla bajo la base, y la propia vibración empujaba el trineo hacia delante. |
-| 10 | NARRADOR | `alumno` | PLANO MEDIO — el alumno ansioso, 35 mm | 6 | Un alumno joven, ansioso, levantó una pata. Lían tradujo con una media sonrisa. |
-| 11 | LIAN | `cara_lian` | PRIMER PLANO — Lian, 85 mm | 6 | Dice: «Si resonamos con el planeta entero, ¿la energía no se acaba nunca?». |
-| 12 | SHIMAITÍN | `shim_voz` | PRIMER PLANO — ondas verdes, 85 mm | 4 | Muy buena pregunta. Y la respuesta es no. |
-| 13 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 10 | La energía no se crea ni se destruye. Solo se transforma. El trineo toma energía de la pila de cristal y la gasta en mover tierra y calentarla. |
-| 14 | NARRADOR | `numero` | PLANO MEDIO — la cuenta, 35 mm | 9 | Amplitud midió. De cada diez unidades de energía que entraban, apenas seis movían el trineo. Las otras cuatro se perdían en calor y ruido. |
-| 15 | SHIMAITÍN | `shim_voz` | PRIMER PLANO — ondas verdes, 85 mm | 5 | Eficiencia, sesenta por ciento. Nadie, en ninguna máquina, llega al cien. |
-| 16 | NARRADOR | `pausa` | PLANO MEDIO — una cuenta y no un truco, 35 mm | 7 | El alumno guardó silencio. Había pensado que existía un truco. Entendió que lo que existía era una cuenta. |
-| 17 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 7 | Hay una forma muy vieja de decirlo: no hay comida gratis. Pero hay comida bien repartida. |
-| 18 | NARRADOR | `cierre` | PLANO MEDIO — la cifra con su margen, 35 mm | 11 | Esa noche, Amplitud rediseñó el núcleo para recuperar parte del calor. Subió la eficiencia al sesenta y ocho por ciento. Escribió la cifra en su caparazón, con el margen de error. |
-| 19 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |
+| 01 | NARRADOR | `titulo` | PLANO MEDIO — titulo, 35 mm | 11 | Penumbra, mes 21. Quedaban dos nombres en la arena: Jorge y Emilio. Dieciséis años y quince. Los dos habían cruzado, sin saberlo, una cerca de alambre en una finca de Zipaquirá. |
+| 02 | NARRADOR | `plan` | PLANO MEDIO — plan, 35 mm | 14 | Esta vez Miguel no habló solo. Convocó a Arturo y a Esperanza, que ya sabían todo, y les explicó con cuidado lo que quería: invitar a los primos con la misma pregunta que a ellos, sin presión ni engaño. |
+| 03 | ARTURO | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 7 | Jorge es un muchacho que lee hasta debajo de las piedras. Emilio, un soñador que no calla. |
+| 04 | ESPERANZA | `cara_lina` | PRIMER PLANO — Lina, 85 mm | 5 | Y los dos le deben a usted más de lo que saben. |
+| 05 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | No me deben nada. Solo les pregunto. |
+| 06 | NARRADOR | `hospital` | PLANO MEDIO — hospital, 35 mm | 12 | El Ojo mostró la imagen: un cuarto de hospital, dos camas, dos muchachos con fiebre. Era el martes de 2014. Los dos habían estado enfermos por una infección de una herida en la finca. |
+| 07 | LYRA | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 3 | ¿Qué se les puede ofrecer, abuelo? |
+| 08 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 9 | Lo mismo que a todos. Una invitación en el último instante, con consentimiento, y sin promesas falsas. Si dicen que no, el Ojo se apaga. |
+| 09 | SHIMAITÍN | `shim_voz` | PRIMER PLANO — ondas verdes, 85 mm | 9 | Esto es ficción rotulada. En la realidad, no existe un modo de traer de vuelta a nadie. Lo que sigue es un recurso narrativo. |
+| 10 | NARRADOR | `sala` | PLANO MEDIO — sala, 35 mm | 11 | Prepararon la sala 104 otra vez. Dos camas de hierro, dos mesas de noche, una ventana a un patio. Borek puso un jarrón con flores de plástico y se quedó mirándolo. |
+| 11 | BOREK | `cara_tulo` | PRIMER PLANO — Tulo, 85 mm | 3 | Parecen de verdad. Qué raro. |
+| 12 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Tampoco son de verdad. Eso se lo diremos. |
+| 13 | NARRADOR | `despiertan` | PLANO MEDIO — despiertan, 35 mm | 10 | Jorge despertó primero. Se incorporó de golpe, miró alrededor y preguntó dónde estaba el suero. Emilio, a su lado, abrió un ojo y volvió a cerrarlo. |
+| 14 | JORGE | `cara_tulo` | PRIMER PLANO — Tulo, 85 mm | 3 | ¿Tío Arturo? ¿Quiénes son estos? |
+| 15 | ARTURO | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 3 | Gente buena, sobrino. Espera y escucha. |
+| 16 | NARRADOR | `verdad` | PLANO MEDIO — verdad, 35 mm | 13 | Miguel les dijo la verdad. Despacio, con las palabras más simples que tenía. Que habían estado muy enfermos. Que lo que veían no era un hospital. Que les estaban ofreciendo algo, y que podían decir que no. |
+| 17 | EMILIO | `cara_tulo` | PRIMER PLANO — Tulo, 85 mm | 3 | ¿Esto es un sueño? |
+| 18 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | No. Pero si quieres, lo podemos tratar como uno. |
+| 19 | NARRADOR | `preguntas` | PLANO MEDIO — preguntas, 35 mm | 8 | Jorge hizo quince preguntas seguidas. Algunas, tan buenas que Shimaitín tuvo que parar la conversación para responderlas con cuidado. |
+| 20 | JORGE | `cara_tulo` | PRIMER PLANO — Tulo, 85 mm | 3 | ¿Si digo que no, qué pasa? |
+| 21 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | Nada. Se apaga la luz y todo sigue como estaba. |
+| 22 | JORGE | `cara_tulo` | PRIMER PLANO — Tulo, 85 mm | 3 | ¿Y si digo que sí? |
+| 23 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 7 | Entonces tendrás que aprender mucho. Y tendrás que cuidar a alguien: a ti mismo y a tu hermano. |
+| 24 | NARRADOR | `silencio` | PLANO MEDIO — silencio, 35 mm | 7 | Jorge miró a Emilio. Emilio miró el techo. Era un silencio que se parecía mucho a una oración. |
+| 25 | EMILIO | `cara_tulo` | PRIMER PLANO — Tulo, 85 mm | 4 | Yo digo que sí. Si Jorge dice que sí. |
+| 26 | JORGE | `cara_tulo` | PRIMER PLANO — Tulo, 85 mm | 4 | Yo digo que sí si me enseñan todo. |
+| 27 | LYRA | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 3 | Todo no se puede. Pero casi. |
+| 28 | NARRADOR | `risa` | PLANO MEDIO — risa, 35 mm | 8 | Jorge se rio, y esa risa, tan joven, fue el primer sonido ligero que oyeron en la sala 104. |
+| 29 | NARRADOR | `bienvenida` | PLANO MEDIO — bienvenida, 35 mm | 12 | Los instalaron en un cuarto de la Escuela, con camas nuevas y una ventana al Jardín de Cristal. Brenn les enseñó a usar la mesa de tablillas; Borek, a limar un trozo de hierro. |
+| 30 | BOREK | `cara_tulo` | PRIMER PLANO — Tulo, 85 mm | 7 | Esto es un lima. Esto, una mano. Y esto es lo que se hace cuando algo no sale. |
+| 31 | EMILIO | `cara_tulo` | PRIMER PLANO — Tulo, 85 mm | 3 | ¿Qué se hace? |
+| 32 | BOREK | `cara_tulo` | PRIMER PLANO — Tulo, 85 mm | 3 | Se vuelve a empezar. |
+| 33 | NARRADOR | `ciencia` | PLANO MEDIO — ciencia, 35 mm | 10 | Esa tarde, las Gemelas les hicieron una revisión médica completa, como a cualquier persona. Les explicaron lo que podían explicar y callaron lo que no entendían. |
+| 34 | NARRADOR | `noche` | PLANO MEDIO — noche, 35 mm | 12 | Esa noche, Jorge y Emilio se asomaron a la azotea y vieron el cielo de Penumbra por primera vez. Eran dos muchachos de una finca de Cundinamarca frente a una estrella roja. |
+| 35 | JORGE | `cara_tulo` | PRIMER PLANO — Tulo, 85 mm | 3 | Tío, ¿eso es una estrella? |
+| 36 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Es una enana roja. Se llama TRAPPIST-1. |
+| 37 | JORGE | `cara_tulo` | PRIMER PLANO — Tulo, 85 mm | 3 | Qué pequeña. |
+| 38 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Pequeña y vieja. Dura más que la nuestra. |
+| 39 | EMILIO | `cara_tulo` | PRIMER PLANO — Tulo, 85 mm | 4 | ¿Y tú dónde estás en todo esto? |
+| 40 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | En el medio, Emilio. Como siempre. |
+| 41 | NARRADOR | `cierre` | PLANO MEDIO — cierre, 35 mm | 11 | Se quedaron los tres mirando el cielo. Era la primera vez en cuarenta años que Miguel tenía a su familia entera frente a un horizonte que no se explicaba con tablas. |
+| 42 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |
