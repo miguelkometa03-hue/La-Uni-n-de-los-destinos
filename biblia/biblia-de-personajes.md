@@ -109,6 +109,14 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 - Problema abierto: el FRÍO. Sin ropa ni pieles. Plan: cazar algo con piel o tejer el musgo lanudo ("Industria Textil").
 - Perdieron lanzas envenenadas, pieles y malaquita (quedaron en la cueva ocupada).
 
+## Cap. X — Continuidad
+
+- BREA = resina + carbón molido + cera de colmena + fibras de estiércol; endurece como roca negra. Herramientas: hachas de mano, cuchillos de precisión, palas de omóplato.
+- CASA de BAREQUE sobre la plataforma: red de cañas + revoque de barro, paja y estiércol de hexápodo; paredes ocre cálido, interior tibio (el amoníaco repele insectos).
+- Comida pasiva: NASA en el río (5 peces plateados, crustáceo azulado de 10 patas) y conos de hoja con brea para aves.
+- JABÓN: lejía de ceniza (pH 12) + sebo. Shimaitín, obsesionado con limpiarse una mancha del brazo.
+- Miguel sueña una ciudad de bambú y cristal; ya no sueña con su madre.
+
 ## Reglas De Dirección
 
 - Nunca todo plano y desde lejos: alternar primerísimo plano de manos/ objetos, primer plano de rostro, plano por encima del hombro, detalle, contrapicado, reacciones.

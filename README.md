@@ -33,7 +33,8 @@ herramientas/       Scripts auxiliares (voces)
 | 07 | El carbón mágico y los vecinos del humo | ✅ | ⏳ | pendiente |
 | 08 | Cenizas y fantasmas | ✅ | ⏳ | pendiente |
 | 09 | El Arquitecto de Bambú y la Doma de la Bestia | ✅ | ⏳ | pendiente |
-| 10 a 200 | Por escribir | | | |
+| 10 | La Química del Pegante y las Paredes de Estiércol | ✅ | ⏳ | pendiente |
+| 11 a 200 | Por escribir | | | |
 
 ✅ listo · ⏳ pendiente.
 
