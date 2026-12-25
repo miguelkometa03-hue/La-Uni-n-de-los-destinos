@@ -474,6 +474,10 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 
 - Mes 33: PIB +400%, corrupción crítica; Tulo y el cemento de mala calidad. Zarek (tutor no oficial de Suri, 10 años) sugiere estigmatadores; el TEM da una imagen nítida del bacteriófago T4. Tulo impone la Ley de Patentes Estratégicas (penicilina vendida al Reino de Hierro) y amenaza con ejecutar a Zarek en un mes. Miguel decide regalar al Senado teléfonos privados con transistor de escucha.
 
+## Cap. Lxxxiii — Continuidad
+
+- Mes 34: Tulo presume los teléfonos (50 terminales) que Miguel intercepta con un telegráfono de hilo de acero; capta a Tulo vendiendo nitrocelulosa y Taq-polimerasa al Reino de Hierro (muelle 4). Miguel renuncia como Cónsul, reproduce la grabación en el Senado y obliga a Tulo a firmar el Tratado de la Torre: Nova Atlántida, territorio soberano neutral con bandera de prisma. Siguiente: Proyecto Lázaro (transferir su mente).
+
 ## Reglas De Dirección
 
 - Nunca todo plano y desde lejos: alternar primerísimo plano de manos/ objetos, primer plano de rostro, plano por encima del hombro, detalle, contrapicado, reacciones.
