@@ -86,10 +86,17 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 - REGLA: Suri es la niña intelectual; sangre inmune, genoma y células madre son de LIAN.
 
 ## El cuerpo nuevo (clon de Miguel)
-- Cuerpo femenino adulto (unos 18 años) con la genética y las células madre de SURI; mitad cultivado con hormonas de Drakma en el tanque, mitad impreso en 3D e implantado. Nunca ha tenido un pensamiento: la corteza se bloqueó mientras se formaba («Tábula Rasa», EEG en línea plana). Tiene tronco encefálico: respira, late, regula su temperatura.
+- Cuerpo MASCULINO adulto (unos 18 años) con la genética y las células madre de LIAN, el niño del pantano; mitad cultivado con hormonas de Drakma en el tanque, mitad impreso en 3D e implantado. Los genes del pantano le dan el sistema inmune.
+- Nunca ha tenido un pensamiento: la corteza se bloqueó mientras se formaba («Tábula Rasa», EEG en línea plana). Tiene tronco encefálico: respira, late, regula su temperatura.
 - Sin ombligo; cicatriz en el esternón. Esqueleto de hidroxiapatita con titanio; músculos con miostatina editada; corazón con válvulas de polímero-zirconio.
-- REGLA: no habla, no mira, no reacciona; nunca dibujarla despierta, desnuda ni sexualizada: siempre sumergida, en silueta y a contraluz.
-- Suri lo llama «mi hermana» y «un golem»; ha amenazado con romper el tanque si al abrir los ojos no hay nadie dentro.
+- REGLA: no habla, no mira, no reacciona; nunca dibujarlo despierto, desnudo ni sexualizado: siempre sumergido, en silueta y a contraluz.
+- REGLA FIJA: el cuerpo NO es femenino y NO lleva el genoma de Suri. Cuando Miguel despierte en él sigue siendo Miguel, varón, y la historia NUNCA usa su cuerpo como objeto de deseo ni para el humor de vestuario.
+- Suri lo llama «mi hermano» y «un golem»; ha amenazado con romper el tanque si al abrir los ojos no hay nadie dentro.
+- CONFLICTO ABIERTO: Lian se negó a dar su sangre en el Cap. 76. Usar su genoma para fabricar el cuerpo está sin resolver con él.
+
+## Fuera del canon
+- Los capítulos del hilo «Mila» (el cuerpo femenino de Miguel, el humor de vestuario y las reacciones de los hombres) quedan ELIMINADOS del canon y no se adaptan.
+- La transferencia de conciencia es un recurso narrativo: no existe un método científico real para copiar una mente. Los SQUID NO entrelazan neuronas; en la historia son la excusa técnica, y lo que sí es cierto de ellos es que leen campos magnéticos minúsculos y que la vibración arruina la lectura.
 
 ## Hijos del Lodo
 - Gente del pantano (Delta del Río Serpens), el sector de donde vienen Lian y Suri. Patriarca: Oma, abuelo de Lian. Fuertes, pescadores de cangrejos, resistentes a tóxicos. Ciudadanos de Honor desde el Mes 30.
@@ -563,7 +570,9 @@ Mes 0 = caída de Miguel en el valle del Serpens (Cap. 55). Plazo dado por Balta
 
 **Resuelto el 25-12-2026:** meses de los Caps. 55, 57, 59 y 75; orden 80 → 81 (prototipo, luego tubo definitivo) → 82 (imagen nítida); gravedad 2 G también en el Cap. 54; plazo de 48 meses (en el Mes 32 quedan 16); Tulo asciende de Voz del Senado a Cónsul Mercader en el Mes 20.
 
-**Decidido por el autor el 25-12-2026:** el reactor se enciende SOLO en el Cap. 86; los Caps. 88 y 89 se ordenan así: en el 88 (Mes 38) el cuerpo ya ha crecido en el tanque y en el 89 (Mes 39) se le imprimen e implantan los órganos; el cuerpo es MITAD CULTIVADO (células y hormonas de Drakma) Y MITAD IMPRESO. El cojinete de aire no se usa en el Cap. 85 porque el único compresor capaz mueve la centrífuga de sangre del hospital; la leche para Grunk es un error de Miguel que Zarek corrige.
+**Numeración:** el canon del autor (sus documentos de Drive) llama XCVIII al capítulo del asedio y la transferencia. En el repositorio ese capítulo será el 98, y los números 90 a 97 se llenan con el ARCO DE COMPUTACIÓN (algoritmos, logaritmos, compuertas analógicas, Turing).
+
+**Decidido por el autor el 25-12-2026:** el reactor se enciende SOLO en el Cap. 86; los Caps. 88 y 89 se ordenan así: en el 88 (Mes 38) el cuerpo ya ha crecido en el tanque y en el 89 (Mes 39) se le imprimen e implantan los órganos; el cuerpo es MITAD CULTIVADO (células y hormonas de Drakma) Y MITAD IMPRESO, es MASCULINO y lleva el genoma de LIAN, no el de Suri. El cojinete de aire no se usa en el Cap. 85 porque el único compresor capaz mueve la centrífuga de sangre del hospital; la leche para Grunk es un error de Miguel que Zarek corrige.
 
 ### Antes de Kepler (Caps. 1-53, sin meses fijados en el texto)
 

@@ -37,10 +37,10 @@ Descripción de escenas, plano por plano. 102 planos · duración estimada 8 min
 | 31 | NARRADOR | `zzzt` | PRIMERÍSIMO PLANO — la boquilla depositando polvo, 100 mm | 3 | Zzzzt... Zzzzt... |
 | 32 | NARRADOR | `capas` | PLANO DETALLE — capas de polvo blanco, 85 mm | 4 | Depositaba capas de polvo blanco y un aglutinante. |
 | 33 | NARRADOR | `una_semana` | GRAN PLANO GENERAL — el esqueleto completo sobre la mesa, 18 mm | 9 | En una semana tenían los huesos nuevos, blancos y brillantes, tendidos sobre la mesa de operaciones, listos para sustituir a los del tanque. |
-| 34 | NARRADOR | `gorila` | PLANO DETALLE — corte de un fémur con varilla de titanio, 85 mm | 8 | Era el esqueleto de una mujer, basado en el ADN de Suri, pero con la densidad de un gorila. |
+| 34 | NARRADOR | `gorila` | PLANO DETALLE — corte de un fémur con varilla de titanio, 85 mm | 8 | Era el esqueleto de un muchacho, basado en el ADN de Lian, pero con la densidad de un gorila. |
 | 35 | NARRADOR | `titulo_telar` | PLANO DETALLE — título sobre la impresora, 85 mm | 3 | El Telar de Músculos |
 | 36 | NARRADOR | `magia_kepler` | PLANO DETALLE — hélice de ADN de tres hebras, 85 mm | 3 | Aquí venía la magia de Kepler-452b. |
-| 37 | NARRADOR | `celulas_suri` | PLANO DETALLE — vial de células madre, 100 mm | 4 | Miguel tomó las células madre de Suri. |
+| 37 | NARRADOR | `celulas_suri` | PLANO DETALLE — vial de células madre, 100 mm | 4 | Miguel tomó las células madre de Lian. |
 | 38 | NARRADOR | `crispr` | PLANO DETALLE — esquema de corte del gen de la miostatina, 85 mm | 8 | Usó la técnica CRISPR-Cas9, con la enzima Cas9 que habían aislado trabajosamente, para editar un gen específico: la miostatina. |
 | 39 | MIGUEL | `inhibir` | PRIMER PLANO — Miguel ante el esquema, 85 mm | 6 | Al inhibir la miostatina, los músculos no dejan de crecer. Se vuelven densos y compactos. |
 | 40 | MIGUEL | `cuatro_veces` | PLANO DETALLE — fibras musculares densas, 85 mm | 8 | Combinado con la estructura de triple hélice del ADN nativo, estas fibras musculares serán cuatro veces más fuertes que las humanas. |
@@ -55,7 +55,7 @@ Descripción de escenas, plano por plano. 102 planos · duración estimada 8 min
 | 49 | NARRADOR | `no_normal` | PLANO DETALLE — esquema del corazón reforzado, 85 mm | 9 | El corazón no podía ser normal. Un corazón humano normal fallaría al intentar bombear sangre a través de músculos tan densos en gravedad 2 G. |
 | 50 | MIGUEL | `cuatro_camaras` | PLANO DETALLE — corte del corazón con paredes gruesas, 85 mm | 4 | Cuatro cámaras, sí. Pero paredes ventriculares reforzadas. |
 | 51 | MIGUEL | `valvulas` | PLANO DETALLE — válvula de polímero-zirconio, 100 mm, fórmula visible: Zr | 4 | Y válvulas de polímero-zirconio. No se desgastarán. |
-| 52 | MIGUEL | `hibrido` | PRIMER PLANO — Miguel sosteniendo el órgano, 85 mm | 5 | Es un corazón híbrido. Mitad carne de Suri, mitad ingeniería de Zarek. |
+| 52 | MIGUEL | `hibrido` | PRIMER PLANO — Miguel sosteniendo el órgano, 85 mm | 5 | Es un corazón híbrido. Mitad carne de Lian, mitad ingeniería de Zarek. |
 | 53 | NARRADOR | `inerte` | PLANO DETALLE — el corazón inmóvil sobre la mesa, 100 mm | 5 | Cuando lo terminaron de imprimir, era un órgano inerte sobre la mesa. |
 | 54 | NARRADOR | `perfusion` | PLANO MEDIO — el corazón conectado a la perfusión, 35 mm | 5 | Miguel lo conectó a una máquina de perfusión, un corazón-pulmón artificial. |
 | 55 | NARRADOR | `descarga` | PRIMERÍSIMO PLANO — electrodos sobre el músculo, 100 mm | 3 | Le dio una descarga eléctrica. |
@@ -83,7 +83,7 @@ Descripción de escenas, plano por plano. 102 planos · duración estimada 8 min
 | 77 | MIGUEL | `tabula_rasa` | PRIMER PLANO — Miguel susurrando ante la pantalla, 85 mm | 3 | Tábula Rasa. |
 | 78 | NARRADOR | `titulo_despertar` | PLANO DETALLE — título sobre el tanque de maduración, 85 mm | 3 | El Despertar de la Carne |
 | 79 | NARRADOR | `completo` | GRAN PLANO GENERAL — el cuerpo en el tanque de maduración, 18 mm | 3 | El cuerpo estaba completo. |
-| 80 | NARRADOR | `figura` | PLANO MEDIO — silueta sumergida a contraluz, 35 mm | 7 | Era una figura femenina adulta, con la genética de Suri, sumergida en el tanque de maduración. |
+| 80 | NARRADOR | `figura` | PLANO MEDIO — silueta sumergida a contraluz, 35 mm | 7 | Era una figura masculina adulta, con la genética de Lian, sumergida en el tanque de maduración. |
 | 81 | NARRADOR | `translucida` | PLANO DETALLE — piel translúcida bajo la luz, 85 mm | 4 | La piel era translúcida todavía: necesitaba curtirse. |
 | 82 | NARRADOR | `sin_ombligo` | PLANO DETALLE — la cicatriz del esternón, 85 mm | 9 | No tenía ombligo: no había nacido de madre. Tenía una cicatriz en el pecho donde cerraron la caja torácica tras meter el corazón. |
 | 83 | NARRADOR | `activo` | PLANO DETALLE — la palanca de circulación, 100 mm | 3 | Miguel activó la circulación. |

@@ -1,4 +1,4 @@
-# Capítulo 88: El Cartografo de la Mente
+# Capítulo 88: El Cartógrafo de la Mente
 
 Descripción de escenas, plano por plano. 110 planos · duración estimada 8 min 48 s (la real depende de las voces).
 
@@ -19,9 +19,9 @@ Descripción de escenas, plano por plano. 110 planos · duración estimada 8 min
 | 13 | NARRADOR | `bajaron` | PLANO GENERAL — escalera descendiendo al nivel -4, 24 mm | 3 | Bajaron al laboratorio biológico. |
 | 14 | NARRADOR | `tanque` | GRAN PLANO GENERAL — el tanque cilíndrico en el centro de la sala estéril, 18 mm | 8 | Allí, en el centro de la sala, había un tanque cilíndrico de vidrio lleno de líquido amniótico sintético, amarillo pálido. |
 | 15 | NARRADOR | `cuerpo` | PLANO MEDIO — el cuerpo flotando con tubos umbilicales, 35 mm | 5 | Flotando en el líquido, conectado a tubos umbilicales, había un cuerpo. |
-| 16 | NARRADOR | `mujer_joven` | PLANO MEDIO — el cuerpo adulto en el tanque, 35 mm | 6 | Parecía una mujer joven, de unos 18 años: crecimiento acelerado mediante hormonas de Drakma. |
+| 16 | NARRADOR | `mujer_joven` | PLANO MEDIO — el cuerpo adulto en el tanque, 35 mm | 6 | Parecía un muchacho de unos 18 años: crecimiento acelerado mediante hormonas de Drakma. |
 | 17 | NARRADOR | `pelo_algas` | PLANO DETALLE — el pelo negro flotando en el líquido, 100 mm | 4 | Tenía el pelo negro flotando como algas. |
-| 18 | NARRADOR | `identica` | PRIMER PLANO — el rostro adulto tras el cristal, 85 mm | 4 | Era idéntica a Suri, pero en versión adulta. |
+| 18 | NARRADOR | `identica` | PRIMER PLANO — el rostro adulto tras el cristal, 85 mm | 4 | Era idéntico a Lian, pero en versión adulta. |
 | 19 | NARRADOR | `hermosa` | PRIMER PLANO — el rostro sereno en el líquido, 85 mm | 3 | Era hermosa y perfecta. |
 | 20 | NARRADOR | `algo_mal` | PRIMERÍSIMO PLANO — un ojo cerrado tras el cristal, 100 mm | 3 | Pero había algo mal. |
 | 21 | NARRADOR | `no_se_mueve` | PLANO MEDIO — el cuerpo absolutamente quieto, 35 mm | 3 | No se mueve. |
@@ -35,11 +35,11 @@ Descripción de escenas, plano por plano. 110 planos · duración estimada 8 min
 | 29 | ZAREK | `no_hay_yo` | PRIMER PLANO — el rostro dormido, 85 mm | 8 | Pero no hay «yo». Su corteza es virgen. No ha tenido ni un solo pensamiento. No sueña. No siente. |
 | 30 | ZAREK | `disco_duro` | PLANO MEDIO CORTO — Zarek, 50 mm | 4 | Es un disco duro formateado, esperando tus datos. |
 | 31 | NARRADOR | `suri_entra` | PLANO MEDIO — Suri frente al tanque, 35 mm | 6 | Suri entró en la sala. Miró al tanque. Miró su propio rostro adulto flotando allí. |
-| 32 | SURI | `mi_hermana` | PRIMER PLANO — rostro de Suri reflejado en el cristal, 85 mm | 6 | Es mi hermana —susurró—. Y le habéis robado el alma antes de nacer. |
+| 32 | SURI | `mi_hermana` | PRIMER PLANO — rostro de Suri reflejado en el cristal, 85 mm | 6 | Es Lian —susurró—. Es mi hermano. Y le habéis robado el alma antes de nacer. |
 | 33 | MIGUEL | `no_es_persona` | PLANO MEDIO CORTO — Miguel junto a Suri, 50 mm | 7 | No es una persona, Suri —dijo Miguel suavemente, aunque se sentía culpable—. Es un traje biológico. |
 | 34 | MIGUEL | `si_tuviera_mente` | PRIMER PLANO — Miguel, 85 mm | 6 | Si tuviera mente, sería un asesinato ocuparla. Al mantenerla vacía... es solo carne. |
 | 35 | NARRADOR | `toco_vidrio` | PRIMERÍSIMO PLANO — la mano pequeña de Suri sobre el cristal, 100 mm | 3 | Suri tocó el vidrio. |
-| 36 | SURI | `ojos_tuyos` | PRIMER PLANO — Suri mirando hacia arriba, 85 mm | 7 | Se parece a mí. Pero sus ojos... cuando los abra, quiero que sean los tuyos, Miguel. |
+| 36 | SURI | `ojos_tuyos` | PRIMER PLANO — Suri mirando hacia arriba, 85 mm | 7 | Se parece a él. Pero sus ojos... cuando los abra, quiero que sean los tuyos, Miguel. |
 | 37 | SURI | `rompere` | PRIMER PLANO — Suri con mirada dura, 85 mm | 4 | Si veo vacío ahí dentro, romperé el tanque. |
 | 38 | NARRADOR | `titulo_lectura` | PLANO DETALLE — título sobre la pizarra, 85 mm | 4 | La Física: el Problema de la Lectura |
 | 39 | NARRADOR | `hardware` | PLANO MEDIO — el tanque y la pizarra en el mismo encuadre, 35 mm | 5 | Tenían el cuerpo: el hardware. Faltaba el software: la mente de Miguel. |
