@@ -114,7 +114,7 @@ herramientas/       Scripts auxiliares (voces)
 | 88 | El Cartógrafo de la Mente | ✅ | ⏳ | pendiente |
 | 89 | El Telar de Carne | ✅ | ⏳ | pendiente |
 | 90 | El Fin del Decimal | ✅ | ⏳ | pendiente |
-| 91 | Las Compuertas | ⏳ | — | arco de computación |
+| 91 | Las Compuertas | ✅ | ⏳ | pendiente |
 | 92 | El Acarreo y la Regla de Calculo | ⏳ | — | arco de computación |
 | 93 | Donde Duerme un Numero | ⏳ | — | arco de computación |
 | 94 | La Cinta Infinita | ⏳ | — | arco de computación |

@@ -533,6 +533,10 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 
 - Mes 39, días antes del asedio, sala estéril del nivel 1: los órganos impresos se necrosan por hipoxia. Suri da la clave: el oxígeno solo difunde 200 micras desde un capilar, así que hay que imprimir primero los vasos. Miguel abandona la clonación acelerada y pasa a la bioimpresión capa por capa con TINTA DE SACRIFICIO (hilos de azúcar que luego se lavan). Esqueleto de hidroxiapatita con varillas de titanio por los 2 G; músculos con miostatina editada por CRISPR-Cas9 y triple hélice nativa; corazón híbrido con válvulas de polímero-zirconio que late a la primera descarga; cerebro impreso con bloqueadores NMDA y tetrodotoxina: EEG en línea plana. Cuatro meses de impresión. Suri: «Está viva, pero no hay nadie en casa. Es un golem».
 
+## Cap. Xci — Continuidad
+
+- Mes 39, semana 2: con relés de las centrales y tubos de vacío montan la lógica física. Y en serie, O en paralelo, NO invertido. Misfar no entiende de electricidad pero traduce las tres reglas a artículos de la ley de impuestos y se vuelve insoportable. Suri suelda la primera sumadora de un bit: 1+1 da cero y se lleva una, igual que en el ábaco. Zarek: «una máquina no piensa, abre y cierra puertas». El biestable (dos relés que se sostienen el uno al otro) guarda un uno ocho horas; a las 2:10 el reactor baja a mantenimiento y medio segundo de apagón lo borra. Misfar: «mi ábaco no necesita carbón». Queda escrito en la pared: la memoria que se borra no es memoria. Marcador: Misfar 1 - La Máquina 0.
+
 ## Línea de tiempo (planeta Kepler-452b)
 
 Mes 0 = caída de Miguel en el valle del Serpens (Cap. 55). Plazo dado por Baltalaw: 4 años (48 meses). Los meses van tal como los fija cada capítulo.
