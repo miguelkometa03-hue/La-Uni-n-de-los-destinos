@@ -46,7 +46,8 @@ herramientas/       Scripts auxiliares (voces)
 | 20 | El Leviatan de Cuatro Corazones y el Mamut que Odiaba la Fisica | ✅ | ⏳ | pendiente |
 | 21 | La Farmacopea de Piedra y la Quimica de los Suenos | ✅ | ⏳ | pendiente |
 | 22 | La Piedra Liquida y el Acero Vegetal | ✅ | ⏳ | pendiente |
-| 23 a 200 | Por escribir | | | |
+| 23 | El Cementerio Negro y la Torre de los Vapores | ✅ | ⏳ | pendiente |
+| 24 a 200 | Por escribir | | | |
 
 ✅ listo · ⏳ pendiente.
 

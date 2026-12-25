@@ -202,6 +202,12 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 - Bambú-creto: bambú de más de 4 años, ahumado, barnizado con asfalto natural y resina. Muro de contención de prueba; las huellas de seis dedos de Newton quedan fosilizadas como firma. Resiste el martillo de hierro; vida útil estimada 500 años.
 - Aldea de casas cuadradas grises, silo, sótano-refugio y muro defensivo de 3 m con vidrio roto. Próximo: buscar el aceite negro para pavimentar.
 
+## Cap. Xxiii — Continuidad
+
+- Carretas hundidas en el barro. Lago de brea al este (buitres de cuatro alas, tigre hexápodo momificado). Betún extraído con pasarelas tipo esquí. Alfa: Agua maldita.
+- La Torre: destilación fraccionada en columna de cerámica sobre caldera de hierro: kerosén/nafta (farolas) y asfalto puro. Macadam asfáltico y AVENIDA UNO.
+- Newton pegado al asfalto, bañado en kerosén (Gato mecánico). Alfa: Sharmu brillante. Próximo: construir una presa para energía masiva.
+
 ## Reglas De Dirección
 
 - Nunca todo plano y desde lejos: alternar primerísimo plano de manos/ objetos, primer plano de rostro, plano por encima del hombro, detalle, contrapicado, reacciones.
