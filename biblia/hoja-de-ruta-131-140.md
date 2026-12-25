@@ -25,3 +25,6 @@
 | 140 | La Pregunta del Visitante | La sonda envía una señal: «¿Quién vive?». Responder o callar. Milian elige. Gancho. | Primer contacto; verdad y riesgo |
 
 **Reglas:** la fiebre sigue sin culpable villano; nadie manipula genéticamente nada. Shimaitín (él) solo voz. Milian canónico (usted, serio). Lían y Suri adultos jóvenes, no sexualizados. IA útil: aún pendiente.
+
+## Estado (25-12-2026)
+Caps. 131–140 construidos y subidos. Canon fijado: la fiebre fue consecuencia del ritmo de crecimiento (Shimaitín lo calculó y calló); condiciones de Milian a Shimaitín; «Ritmo con Registro» aprobado (Cap. 133); regente de Hierro y su inspección (134); diamantes solo con certificado de origen, un año de retraso (137); sonda de escucha de los Auditores y silencio de radio de 30 días (138-139); Milian respondió «Aquí vive gente. Estamos aprendiendo. No les deseamos mal.» (140). Siguiente bloque: 141-150 (por diseñar).

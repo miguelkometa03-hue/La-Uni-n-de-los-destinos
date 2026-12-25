@@ -694,6 +694,46 @@ Ano 23, mes 11. La flota del Reino de Hierro bloquea la bahia exigiendo la maqui
 
 Ano 24, mes 2. La llave 17 cura a diecinueve de cada veinte y mata a uno. Milian presenta tres caminos y se elige ofrecerla con consentimiento informado; el Gobierno asume la responsabilidad. Suri pide perdon a Lian, que la acompana sin perdonar. Shimaitin calla ante de donde vino la fiebre.
 
+## Cap. Cxxxi — Continuidad
+
+Ano 24, mes 2. Shimaitin confiesa que la fiebre fue consecuencia del ritmo de crecimiento de Korus; calculo el riesgo hace tres anos y callo para no frenar a Milian. Milian impone tres condiciones y le quita el titulo de mentor hasta que las cumpla.
+
+## Cap. Cxxxii — Continuidad
+
+Ano 24, mes 4. Una delegacion del pantano pide frenar y revisar cada invento. Zarek explica como la mezcla de especies hace saltar gérmenes. Milian asume su parte; Suri llevara el tema al Consejo sin prometer resultado.
+
+## Cap. Cxxxiii — Continuidad
+
+Ano 24, mes 5. El Consejo debate frenar o seguir. Milian pide un registro de riesgos para cada invento con via rapida y responsables con nombre. Se aprueba Ritmo con Registro. Lian lo llama un comienzo honesto. Milian firma la primera hoja con su culpa.
+
+## Cap. Cxxxiv — Continuidad
+
+Ano 24, mes 7. Muere el Rey de Hierro y el regente envia inspectores a ver la maquina. Milian los recibe y dice la verdad: ocho qubits no abren ni un candado. Marfil vuelve pidiendo suero; Suri exige transparencia a cambio.
+
+## Cap. Cxxxv — Continuidad
+
+Ano 24, mes 9. Lian pregunta como se copia una mente; Shimaitin explica la no clonacion cuantica y aclara que no sabe si tiene algo que ver con lo que se perdio. Milian confiesa a Lian que hay noches en que no sabe quien es. Lian le responde con la imagen del rio de Oma.
+
+## Cap. Cxxxvi — Continuidad
+
+Ano 24, mes 11. Corrección de errores: tres diamantes guardan la misma informacion y votan por mayoria, con un cuarto auxiliar; el qubit logico pasa de 12 a 40 segundos. Milian usa la imagen de las semillas de su padre. Lian lo compara con la gente del pantano.
+
+## Cap. Cxxxvii — Continuidad
+
+Ano 25, mes 2. Los diamantes baratos de Marfil vienen de minas con trabajo forzado, ninos incluidos. Milian, Suri y Lian lo ven y deciden comprar solo con certificado de origen aunque retrase la maquina un ano. Milian firma el registro.
+
+## Cap. Cxxxviii — Continuidad
+
+Ano 25, mes 6. Shimaitin detecta una sonda oscura de los Auditores que escucha calor, ruido y luz desde la orbita. Cumple la condicion de avisar apenas lo sabe y pide silencio total durante semanas. Milian, Suri y Zarek lo aceptan.
+
+## Cap. Cxxxix — Continuidad
+
+Ano 25, mes 6. Korus apaga luces, hornos y motores durante treinta dias para ocultarse de la sonda. Costos: pan crudo, herreros sin trabajo, un nino operado con lampara de aceite. Suri y Lian cooperan; el pantano envia alimentos. Al dia treinta la sonda se aleja y deja una senal.
+
+## Cap. Cxl — Continuidad
+
+Ano 25, mes 7. La sonda deja una senal: Quien vive. Callar o responder son ambas arriesgadas; Shimaitin se niega a decidir por ellos. Votan y Milian escribe: Aqui vive gente. Estamos aprendiendo. No les deseamos mal. Nadie contesta, pero la sonda pasa mas despacio.
+
 ## Línea de tiempo (planeta Kepler-452b)
 
 Mes 0 = caída de Miguel en el valle del Serpens (Cap. 55). Plazo dado por Baltalaw: 4 años (48 meses). Los meses van tal como los fija cada capítulo.

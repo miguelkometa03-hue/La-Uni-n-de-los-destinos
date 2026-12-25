@@ -154,7 +154,17 @@ herramientas/       Scripts auxiliares (voces)
 | 128 | Ocho Qubits | ✅ | ⏳ | pendiente |
 | 129 | El Último Barco | ✅ | ⏳ | pendiente |
 | 130 | La Cura que Mata a Uno de Cada Veinte | ✅ | ⏳ | pendiente |
-| 131 a 200 | Por escribir | | | |
+| 131 | Lo que Shimaitín Calló | ✅ | ⏳ | pendiente |
+| 132 | El Peso de la Lentitud | ✅ | ⏳ | pendiente |
+| 133 | Votar la Velocidad | ✅ | ⏳ | pendiente |
+| 134 | La Inspección | ✅ | ⏳ | pendiente |
+| 135 | Lo que no se Puede Copiar | ✅ | ⏳ | pendiente |
+| 136 | Tres para Cuidar a Uno | ✅ | ⏳ | pendiente |
+| 137 | El Diamante Sucio | ✅ | ⏳ | pendiente |
+| 138 | La Sombra en el Cielo | ✅ | ⏳ | pendiente |
+| 139 | Silencio de Radio | ✅ | ⏳ | pendiente |
+| 140 | La Pregunta del Visitante | ✅ | ⏳ | pendiente |
+| 141 a 200 | Por escribir | | | |
 
 ✅ listo · ⏳ pendiente.
 
