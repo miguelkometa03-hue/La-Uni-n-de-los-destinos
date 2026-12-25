@@ -1,24 +1,24 @@
 # Capítulo 193: La Cumbre de los Tres Soles y la Pregunta Ausente
 
-Descripción de escenas, plano por plano. 128 planos · duración estimada 11 min 41 s (la real depende de las voces).
+Descripción de escenas, plano por plano. 119 planos · duración estimada 10 min 55 s (la real depende de las voces).
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
-| 01 | NARRADOR | `p193_0` | PLANO MEDIO — p193·0, 35 mm | 9 | Ubicación: El Gran Ágora de Cristal, Ciudadela de Penumbra / Sala de Recepción Diplomática. Estado: Fundación de la Unión de Sistemas Libres (USL). |
-| 02 | NARRADOR | `p193_0` | PLANO MEDIO — p193·0, 35 mm | 6 | Tecnología Clave: Células Hidrovoltaicas Herméticas y Tecnología de Efecto de Resonancia Molecular (MRET). |
-| 03 | NARRADOR | `p193_0` | PLANO MEDIO — p193·0, 35 mm | 13 | Miguel se ajustó el cuello de su traje. No era un traje espacial, ni una bata de laboratorio. Era un traje formal de tejido de carbono mate, corte clásico, diseñado para proyectar autoridad civil, no científica. |
-| 04 | NARRADOR | `p193_0` | PLANO MEDIO — p193·0, 35 mm | 6 | Miró por el ventanal de su oficina en la torre más alta de la Ciudadela. |
-| 05 | NARRADOR | `p193_0` | PLANO MEDIO — p193·0, 35 mm | 4 | Abajo, la ciudad brillaba con una luz nueva. |
-| 06 | NARRADOR | `p193_0` | PLANO MEDIO — p193·0, 35 mm | 7 | Ya no era solo la bioluminiscencia azul de los Kymati. Había luces naranjas, verdes y violetas. |
-| 07 | NARRADOR | `p193_0` | PLANO MEDIO — p193·0, 35 mm | 7 | Miles de naves de refugiados, comerciantes y delegados orbitaban el planeta o descansaban en los puertos espaciales flotantes. |
-| 08 | NARRADOR | `p193_0` | PLANO MEDIO — p193·0, 35 mm | 8 | El problema energético de tal aglomeración había sido resuelto esa misma semana con la implementación masiva de las Células Hidrovoltaicas Herméticas. |
+| 01 | NARRADOR | `p193_0` | PLANO MEDIO — La Cumbre de los Tres Soles y la Pregunta Ausente, 35 mm | 9 | Ubicación: El Gran Ágora de Cristal, Ciudadela de Penumbra / Sala de Recepción Diplomática. Estado: Fundación de la Unión de Sistemas Libres (USL). |
+| 02 | NARRADOR | `p193_0` | PLANO MEDIO — La Cumbre de los Tres Soles y la Pregunta Ausente, 35 mm | 6 | Tecnología Clave: Células Hidrovoltaicas Herméticas y Tecnología de Efecto de Resonancia Molecular (MRET). |
+| 03 | NARRADOR | `p193_0` | PLANO MEDIO — La Cumbre de los Tres Soles y la Pregunta Ausente, 35 mm | 13 | Miguel se ajustó el cuello de su traje. No era un traje espacial, ni una bata de laboratorio. Era un traje formal de tejido de carbono mate, corte clásico, diseñado para proyectar autoridad civil, no científica. |
+| 04 | NARRADOR | `p193_0` | PLANO MEDIO — La Cumbre de los Tres Soles y la Pregunta Ausente, 35 mm | 6 | Miró por el ventanal de su oficina en la torre más alta de la Ciudadela. |
+| 05 | NARRADOR | `p193_0` | PLANO MEDIO — La Cumbre de los Tres Soles y la Pregunta Ausente, 35 mm | 4 | Abajo, la ciudad brillaba con una luz nueva. |
+| 06 | NARRADOR | `p193_0` | PLANO MEDIO — La Cumbre de los Tres Soles y la Pregunta Ausente, 35 mm | 7 | Ya no era solo la bioluminiscencia azul de los Kymati. Había luces naranjas, verdes y violetas. |
+| 07 | NARRADOR | `p193_0` | PLANO MEDIO — La Cumbre de los Tres Soles y la Pregunta Ausente, 35 mm | 7 | Miles de naves de refugiados, comerciantes y delegados orbitaban el planeta o descansaban en los puertos espaciales flotantes. |
+| 08 | NARRADOR | `p193_0` | PLANO MEDIO — La Cumbre de los Tres Soles y la Pregunta Ausente, 35 mm | 8 | El problema energético de tal aglomeración había sido resuelto esa misma semana con la implementación masiva de las Células Hidrovoltaicas Herméticas. |
 | 09 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Eficiencia de la Red Energética: 99.8% |
 | 10 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 8 | Las células están extrayendo electricidad de la humedad respirada por los visitantes y del gradiente salino de los residuos líquidos. |
 | 11 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 6 | Literalmente, la presencia de los alienígenas está alimentando las luces que los iluminan. |
-| 12 | NARRADOR | `p193_0` | PLANO MEDIO — p193·0, 35 mm | 8 | Arturo, sentado en un sofá de cuero sintético, miraba a su hijo con una mezcla de orgullo y preocupación. |
+| 12 | NARRADOR | `p193_0` | PLANO MEDIO — La Cumbre de los Tres Soles y la Pregunta Ausente, 35 mm | 8 | Arturo, sentado en un sofá de cuero sintético, miraba a su hijo con una mezcla de orgullo y preocupación. |
 | 13 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 6 | Te ves como un presidente, Miguel. De esos que salen en los billetes. |
 | 14 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 8 | Pero tienes esa cara... la cara que ponías cuando tenías que ir a cobrarle arriendo a un vecino que no tenía plata. |
-| 15 | NARRADOR | `p193_0` | PLANO MEDIO — p193·0, 35 mm | 3 | Miguel se giró. |
+| 15 | NARRADOR | `p193_0` | PLANO MEDIO — La Cumbre de los Tres Soles y la Pregunta Ausente, 35 mm | 3 | Miguel se giró. |
 | 16 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | Hoy no voy a cobrar, papá. Hoy voy a comprar lealtades. |
 | 17 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Hoy vienen los emisarios de Kepler. |
 | 18 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Mis nietos. |
@@ -113,22 +113,13 @@ Descripción de escenas, plano por plano. 128 planos · duración estimada 11 mi
 | 107 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Y trae armaduras extra. Arturo dice que quiere ir. |
 | 108 | NARRADOR | `p193_5` | PLANO MEDIO — El Observador Oculto, 35 mm | 3 | Análisis Hard Sci-Fi y Trama: |
 | 109 | NARRADOR | `p193_5` | PLANO MEDIO — El Observador Oculto, 35 mm | 11 | 1. Células Hidrovoltaicas Herméticas: Se introduce como la solución energética realista para una estación espacial superpoblada (aprovechando la humedad de la respiración y transpiración de miles de seres). 2. |
-| 110 | NARRADOR | `p193_5` | PLANO MEDIO — El Observador Oculto, 35 mm | 12 | MRET: Se fundamenta la "inmortalidad" no en magia, sino en la estructuración molecular del agua celular, alineando la narrativa con la biofísica teórica. 3. Política Galáctica: Se consolida el poder de Miguel. |
-| 111 | NARRADOR | `p193_5` | PLANO MEDIO — El Observador Oculto, 35 mm | 14 | Ya no es un científico solitario; es el eje de una alianza. 4. El Dolor de Elena: La ausencia de Elena refuerza el costo personal de las decisiones de Miguel. Él tiene poder, pero está solo románticamente. 5. |
-| 112 | NARRADOR | `p193_5` | PLANO MEDIO — El Observador Oculto, 35 mm | 8 | La Semilla de la Duda (Simulación): El pequeño "glitch" en Shimaitín prepara el terreno para el conflicto metafísico futuro contra Baltalaw. |
-| 113 | NARRADOR | `p193_5` | PLANO MEDIO — El Observador Oculto, 35 mm | 3 | Siguiente Paso: |
-| 114 | NARRADOR | `p193_5` | PLANO MEDIO — El Observador Oculto, 35 mm | 3 | Viaje a Draco. |
-| 115 | NARRADOR | `p193_5` | PLANO MEDIO — El Observador Oculto, 35 mm | 5 | Miguel, Kael y Arturo viajan al sistema de los Draken. |
-| 116 | NARRADOR | `p193_5` | PLANO MEDIO — El Observador Oculto, 35 mm | 6 | Allí encontrarán una sociedad que mezcla el honor samurái con la tecnología industrial temprana. |
-| 117 | NARRADOR | `p193_5` | PLANO MEDIO — El Observador Oculto, 35 mm | 6 | Miguel debe ofrecerles el "Salto Espacial" (Motores Kármán) sin romper su estructura social. |
-| 118 | NARRADOR | `p193_5` | PLANO MEDIO — El Observador Oculto, 35 mm | 9 | Arturo se entenderá bien con los Draken (que valoran la tierra y la fuerza), mientras que Kael tendrá una rivalidad amistosa con los guerreros reptiles. |
-| 119 | NARRADOR | `plegaria` | PLANO MEDIO — plegaria, 35 mm | 8 | Esa noche Esperanza rezó una oración corta, de las que se dicen sin pedir nada. Arturo la acompañó con la cabeza gacha. |
-| 120 | ESPERANZA | `cara_lina` | PRIMER PLANO — Lina, 85 mm | 3 | Que vuelva. |
-| 121 | ARTURO | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 3 | Que vuelva con hambre. |
-| 122 | NARRADOR | `jardin` | PLANO MEDIO — jardin, 35 mm | 8 | Antes del amanecer, Miguel bajó al Jardín de Cristal. Se arrodilló junto al tanque donde dormía el cuerpo de catorce años. |
-| 123 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Voy a usarte una hora. Y después, descansarás. |
-| 124 | NARRADOR | `silencio` | PLANO MEDIO — silencio, 35 mm | 6 | El tanque no respondió. Lían, que lo había seguido, se quedó atrás, sin interrumpir. |
-| 125 | LIAN | `cara_lian` | PRIMER PLANO — Lian, 85 mm | 3 | Papá, ¿estás seguro? |
-| 126 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | No. Pero estoy decidido, que es otra cosa. |
-| 127 | NARRADOR | `ultima` | PLANO MEDIO — ultima, 35 mm | 7 | Esperanza dejó sobre el tanque una pequeña flor del Jardín. Nadie dijo quién la había traído. |
-| 128 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |
+| 110 | NARRADOR | `p193_5x1` | PLANO MEDIO — El Observador Oculto, 35 mm | 12 | MRET: Se fundamenta la "inmortalidad" no en magia, sino en la estructuración molecular del agua celular, alineando la narrativa con la biofísica teórica. 3. Política Galáctica: Se consolida el poder de Miguel. |
+| 111 | NARRADOR | `p193_5x1` | PLANO MEDIO — El Observador Oculto, 35 mm | 14 | Ya no es un científico solitario; es el eje de una alianza. 4. El Dolor de Elena: La ausencia de Elena refuerza el costo personal de las decisiones de Miguel. Él tiene poder, pero está solo románticamente. 5. |
+| 112 | NARRADOR | `p193_5x1` | PLANO MEDIO — El Observador Oculto, 35 mm | 8 | La Semilla de la Duda (Simulación): El pequeño "glitch" en Shimaitín prepara el terreno para el conflicto metafísico futuro contra Baltalaw. |
+| 113 | NARRADOR | `p193_5x1` | PLANO MEDIO — El Observador Oculto, 35 mm | 3 | Siguiente Paso: |
+| 114 | NARRADOR | `p193_5x1` | PLANO MEDIO — El Observador Oculto, 35 mm | 3 | Viaje a Draco. |
+| 115 | NARRADOR | `p193_5x1` | PLANO MEDIO — El Observador Oculto, 35 mm | 5 | Miguel, Kael y Arturo viajan al sistema de los Draken. |
+| 116 | NARRADOR | `p193_5x1` | PLANO MEDIO — El Observador Oculto, 35 mm | 6 | Allí encontrarán una sociedad que mezcla el honor samurái con la tecnología industrial temprana. |
+| 117 | NARRADOR | `p193_5x1` | PLANO MEDIO — El Observador Oculto, 35 mm | 6 | Miguel debe ofrecerles el "Salto Espacial" (Motores Kármán) sin romper su estructura social. |
+| 118 | NARRADOR | `p193_5x1` | PLANO MEDIO — El Observador Oculto, 35 mm | 9 | Arturo se entenderá bien con los Draken (que valoran la tierra y la fuerza), mientras que Kael tendrá una rivalidad amistosa con los guerreros reptiles. |
+| 119 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |

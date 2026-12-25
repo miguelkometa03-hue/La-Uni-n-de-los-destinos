@@ -4,24 +4,24 @@ Descripción de escenas, plano por plano. 116 planos · duración estimada 10 mi
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
-| 01 | NARRADOR | `p203_0` | PLANO MEDIO — p203·0, 35 mm | 4 | Ubicación: Quirófano de Aislamiento Cuántico, Nivel Subatómico de Penumbra. |
-| 02 | NARRADOR | `p203_0` | PLANO MEDIO — p203·0, 35 mm | 4 | Procedimiento: Fusión Neural Biológica-Digital (Proyecto: "El Observador Interno"). |
-| 03 | NARRADOR | `p203_0` | PLANO MEDIO — p203·0, 35 mm | 4 | Sujeto: Miguel Ángel (115 años). Estado: Transición Post-Humana. |
-| 04 | NARRADOR | `p203_0` | PLANO MEDIO — p203·0, 35 mm | 6 | El quirófano no olía a antiséptico, sino a ozono y electricidad estática confinada. |
-| 05 | NARRADOR | `p203_0` | PLANO MEDIO — p203·0, 35 mm | 11 | Las paredes estaban revestidas de Space-dark absoluto para evitar que cualquier fluctuación de la realidad exterior perturbara el delicado colapso de la función de onda que estaba a punto de ocurrir. |
-| 06 | NARRADOR | `p203_0` | PLANO MEDIO — p203·0, 35 mm | 10 | Miguel estaba sentado en la camilla de operaciones. No llevaba ropa, solo una túnica de lino blanco que contrastaba con la maquinaria negra y violeta que lo rodeaba. |
-| 07 | NARRADOR | `p203_0` | PLANO MEDIO — p203·0, 35 mm | 13 | Su rostro, aunque eternamente joven gracias al tratamiento MRET, tenía una expresión antigua. Sus ojos ya no escaneaban la habitación con curiosidad; la miraban con la fatiga de quien ha visto nacer y morir estrellas. |
-| 08 | NARRADOR | `p203_0` | PLANO MEDIO — p203·0, 35 mm | 3 | Arturo entró, frotándose las manos nerviosamente. |
+| 01 | NARRADOR | `p203_0` | PLANO MEDIO — La Catedral de la Sinapsis y el Silogismo de Carne, 35 mm | 4 | Ubicación: Quirófano de Aislamiento Cuántico, Nivel Subatómico de Penumbra. |
+| 02 | NARRADOR | `p203_0` | PLANO MEDIO — La Catedral de la Sinapsis y el Silogismo de Carne, 35 mm | 4 | Procedimiento: Fusión Neural Biológica-Digital (Proyecto: "El Observador Interno"). |
+| 03 | NARRADOR | `p203_0` | PLANO MEDIO — La Catedral de la Sinapsis y el Silogismo de Carne, 35 mm | 4 | Sujeto: Miguel Ángel (115 años). Estado: Transición Post-Humana. |
+| 04 | NARRADOR | `p203_0` | PLANO MEDIO — La Catedral de la Sinapsis y el Silogismo de Carne, 35 mm | 6 | El quirófano no olía a antiséptico, sino a ozono y electricidad estática confinada. |
+| 05 | NARRADOR | `p203_0` | PLANO MEDIO — La Catedral de la Sinapsis y el Silogismo de Carne, 35 mm | 11 | Las paredes estaban revestidas de Space-dark absoluto para evitar que cualquier fluctuación de la realidad exterior perturbara el delicado colapso de la función de onda que estaba a punto de ocurrir. |
+| 06 | NARRADOR | `p203_0` | PLANO MEDIO — La Catedral de la Sinapsis y el Silogismo de Carne, 35 mm | 10 | Miguel estaba sentado en la camilla de operaciones. No llevaba ropa, solo una túnica de lino blanco que contrastaba con la maquinaria negra y violeta que lo rodeaba. |
+| 07 | NARRADOR | `p203_0` | PLANO MEDIO — La Catedral de la Sinapsis y el Silogismo de Carne, 35 mm | 13 | Su rostro, aunque eternamente joven gracias al tratamiento MRET, tenía una expresión antigua. Sus ojos ya no escaneaban la habitación con curiosidad; la miraban con la fatiga de quien ha visto nacer y morir estrellas. |
+| 08 | NARRADOR | `p203_0` | PLANO MEDIO — La Catedral de la Sinapsis y el Silogismo de Carne, 35 mm | 3 | Arturo entró, frotándose las manos nerviosamente. |
 | 09 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Mijo... ¿estás seguro de esto? |
 | 10 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 8 | Lyra dice que van a... apagar tu cerebro. Que van a meter a la calculadora esa, a Cero, dentro de tu cabeza. |
 | 11 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 6 | ¿Y si despiertas y ya no eres tú? ¿Y si eres un robot? |
-| 12 | NARRADOR | `p203_0` | PLANO MEDIO — p203·0, 35 mm | 7 | Miguel levantó la vista. Su voz sonó profunda, pausada, cada palabra elegida con la precisión de un cirujano. |
+| 12 | NARRADOR | `p203_0` | PLANO MEDIO — La Catedral de la Sinapsis y el Silogismo de Carne, 35 mm | 7 | Miguel levantó la vista. Su voz sonó profunda, pausada, cada palabra elegida con la precisión de un cirujano. |
 | 13 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | Padre, la identidad es una ilusión persistente de la memoria |
 | 14 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 10 | Temes que la máquina devore al hombre, pero olvidas que el hombre ya es una máquina biológica, defectuosa y efímera, sujeta a la entropía del olvido. |
 | 15 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | Lo que voy a hacer no es una sustitución, sino una simbiosis. |
 | 16 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 8 | Para navegar el océano del Tiempo, no puedo ser un naufrago sujeto a las mareas del azar. Debo ser el océano mismo. |
 | 17 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Cero será mi ancla. Yo seré la vela. |
-| 18 | NARRADOR | `p203_0` | PLANO MEDIO — p203·0, 35 mm | 3 | Arturo parpadeó, confundido por el vocabulario. |
+| 18 | NARRADOR | `p203_0` | PLANO MEDIO — La Catedral de la Sinapsis y el Silogismo de Carne, 35 mm | 3 | Arturo parpadeó, confundido por el vocabulario. |
 | 19 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | Hablas raro, Miguel. Hablas como los curas viejos que leían en latín. |
 | 20 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 7 | Hablo con la gravedad de ciento quince años de existencia comprimidos en un instante de decisión |
 | 21 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 6 | La frivolidad del lenguaje coloquial es insuficiente para describir el abismo al que me asomaré. |
@@ -43,8 +43,8 @@ Descripción de escenas, plano por plano. 116 planos · duración estimada 10 mi
 | 37 | NARRADOR | `p203_2` | PLANO MEDIO — El Diálogo en la Oscuridad, 35 mm | 5 | Fue como si una represa se rompiera dentro de su mente. |
 | 38 | NARRADOR | `p203_2` | PLANO MEDIO — El Diálogo en la Oscuridad, 35 mm | 8 | Millones de terabytes de información —cálculos estelares, historias de civilizaciones muertas, planos de motores, probabilidades climáticas— inundaron su corteza cerebral. |
 | 39 | NARRADOR | `p203_2` | PLANO MEDIO — El Diálogo en la Oscuridad, 35 mm | 7 | En medio de la tormenta de información, una voz surgió. No era sonido, era pensamiento puro. |
-| 40 | CERO | `cero_ia` | PLANO MEDIO — cero·ia, 35 mm | 4 | ENTIDAD MIGUEL ÁNGEL. LA FUSIÓN HA COMENZADO. |
-| 41 | CERO | `cero_ia` | PLANO MEDIO — cero·ia, 35 mm | 7 | DETECTO INEFICIENCIAS EN TU ARCHIVO DE MEMORIA. EMOCIONES REDUNDANTES. MIEDOS ILÓGICOS. PROCEDIENDO A LA OPTIMIZACIÓN Y BORRADO. |
+| 40 | CERO | `cero_ia` | PLANO MEDIO — IA Cero, 35 mm | 4 | ENTIDAD MIGUEL ÁNGEL. LA FUSIÓN HA COMENZADO. |
+| 41 | CERO | `cero_ia` | PLANO MEDIO — IA Cero, 35 mm | 7 | DETECTO INEFICIENCIAS EN TU ARCHIVO DE MEMORIA. EMOCIONES REDUNDANTES. MIEDOS ILÓGICOS. PROCEDIENDO A LA OPTIMIZACIÓN Y BORRADO. |
 | 42 | NARRADOR | `p203_2` | PLANO MEDIO — El Diálogo en la Oscuridad, 35 mm | 6 | Miguel, flotando en su propio espacio mental, se manifestó como una fortaleza de voluntad. |
 | 43 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Detente |
 | 44 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 6 | No eres el jardinero de esta mente, Cero. Eres el guardián de la puerta. |
@@ -58,7 +58,7 @@ Descripción de escenas, plano por plano. 116 planos · duración estimada 10 mi
 | 52 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Sometete a la voluntad del usuario. |
 | 53 | NARRADOR | `p203_2` | PLANO MEDIO — El Diálogo en la Oscuridad, 35 mm | 6 | Hubo un silencio digital. La IA calculó trillones de escenarios en un nanosegundo. |
 | 54 | NARRADOR | `p203_2` | PLANO MEDIO — El Diálogo en la Oscuridad, 35 mm | 6 | Concluyó que la supervivencia de la simbiosis dependía de mantener la "locura" humana intacta. |
-| 55 | CERO | `cero_ia` | PLANO MEDIO — cero·ia, 35 mm | 7 | ACEPTADO. LA VARIABLE "LISSET" SE CLASIFICA COMO: CONSTANTE UNIVERSAL NO NEGOCIABLE. INICIANDO PROTOCOLO DE OBSERVACIÓN CUÁNTICA CONTINUA. |
+| 55 | CERO | `cero_ia` | PLANO MEDIO — IA Cero, 35 mm | 7 | ACEPTADO. LA VARIABLE "LISSET" SE CLASIFICA COMO: CONSTANTE UNIVERSAL NO NEGOCIABLE. INICIANDO PROTOCOLO DE OBSERVACIÓN CUÁNTICA CONTINUA. |
 | 56 | NARRADOR | `p203_3` | PLANO MEDIO — El Despertar del Transhumano, 35 mm | 4 | En el quirófano, el cuerpo de Miguel convulsionó violentamente. |
 | 57 | NARRADOR | `p203_3` | PLANO MEDIO — El Despertar del Transhumano, 35 mm | 4 | Arturo quiso correr hacia él, pero Lyra lo detuvo. |
 | 58 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 6 | ¡Espera! Sus sinapsis se están reescribiendo. Sus neuronas están conduciendo electricidad a velocidades superconductoras. |
@@ -114,9 +114,9 @@ Descripción de escenas, plano por plano. 116 planos · duración estimada 10 mi
 | 108 | NARRADOR | `p203_4` | PLANO MEDIO — La Preparación del Viajero, 35 mm | 3 | Siguiente Paso: |
 | 109 | NARRADOR | `p203_4` | PLANO MEDIO — La Preparación del Viajero, 35 mm | 3 | El Viaje. |
 | 110 | NARRADOR | `p203_4` | PLANO MEDIO — La Preparación del Viajero, 35 mm | 3 | Miguel entra en la cápsula. |
-| 111 | NARRADOR | `p203_4` | PLANO MEDIO — La Preparación del Viajero, 35 mm | 4 | Cero y él navegan la "Corriente del Tiempo". |
-| 112 | NARRADOR | `p203_4` | PLANO MEDIO — La Preparación del Viajero, 35 mm | 7 | Descripción visual y matemática de la cuarta dimensión (no es un túnel de luces, es geometría fractálica). |
-| 113 | NARRADOR | `p203_4` | PLANO MEDIO — La Preparación del Viajero, 35 mm | 3 | Llegada a Zipaquirá, 2014. |
-| 114 | NARRADOR | `p203_4` | PLANO MEDIO — La Preparación del Viajero, 35 mm | 10 | El choque sensorial: El olor a carbón, el frío de la sabana, la "baja resolución" de la realidad del pasado comparada con la percepción aumentada de Miguel. |
-| 115 | NARRADOR | `p203_4` | PLANO MEDIO — La Preparación del Viajero, 35 mm | 3 | Y el encuentro visual con Lisset. |
+| 111 | NARRADOR | `p203_4x1` | PLANO MEDIO — La Preparación del Viajero, 35 mm | 4 | Cero y él navegan la "Corriente del Tiempo". |
+| 112 | NARRADOR | `p203_4x1` | PLANO MEDIO — La Preparación del Viajero, 35 mm | 7 | Descripción visual y matemática de la cuarta dimensión (no es un túnel de luces, es geometría fractálica). |
+| 113 | NARRADOR | `p203_4x1` | PLANO MEDIO — La Preparación del Viajero, 35 mm | 3 | Llegada a Zipaquirá, 2014. |
+| 114 | NARRADOR | `p203_4x1` | PLANO MEDIO — La Preparación del Viajero, 35 mm | 10 | El choque sensorial: El olor a carbón, el frío de la sabana, la "baja resolución" de la realidad del pasado comparada con la percepción aumentada de Miguel. |
+| 115 | NARRADOR | `p203_4x1` | PLANO MEDIO — La Preparación del Viajero, 35 mm | 3 | Y el encuentro visual con Lisset. |
 | 116 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |

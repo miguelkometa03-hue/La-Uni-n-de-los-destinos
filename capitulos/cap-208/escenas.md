@@ -4,30 +4,30 @@ Descripción de escenas, plano por plano. 121 planos · duración estimada 10 mi
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
-| 01 | NARRADOR | `p208_0` | PLANO MEDIO — p208·0, 35 mm | 8 | Ubicación: Páramo de Guerrero, Cundinamarca, Colombia. Tiempo Local: 14 de Octubre de 2014. 2:00 PM. Condiciones: Tormenta Eléctrica Severa. |
-| 02 | NARRADOR | `p208_0` | PLANO MEDIO — p208·0, 35 mm | 5 | El universo no se rompió con un estallido, sino con un suspiro. |
-| 03 | NARRADOR | `p208_0` | PLANO MEDIO — p208·0, 35 mm | 7 | En medio de la niebla densa del Páramo de Guerrero, entre los frailejones silenciosos, el aire se curvó. |
-| 04 | NARRADOR | `p208_0` | PLANO MEDIO — p208·0, 35 mm | 8 | La cápsula de Unbihexio apareció, humeando por el calor residual de la fricción cronológica, y aterrizó suavemente sobre el musgo húmedo. |
-| 05 | NARRADOR | `p208_0` | PLANO MEDIO — p208·0, 35 mm | 3 | La escotilla se abrió. |
-| 06 | NARRADOR | `p208_0` | PLANO MEDIO — p208·0, 35 mm | 7 | Miguel Ángel (el cuerpo de 14 años, la mente de 115) salió y cayó de rodillas. |
-| 07 | NARRADOR | `p208_0` | PLANO MEDIO — p208·0, 35 mm | 3 | Vomitó bilis. |
-| 08 | NARRADOR | `p208_0` | PLANO MEDIO — p208·0, 35 mm | 10 | Su oído interno, acostumbrado a la gravedad artificial de las estaciones espaciales, giraba violentamente. Su cerebro cuántico intentaba sincronizarse con la rotación de la Tierra primitiva. |
-| 09 | NARRADOR | `p208_0` | PLANO MEDIO — p208·0, 35 mm | 3 | Pero entonces, lo sintió. |
-| 10 | NARRADOR | `p208_0` | PLANO MEDIO — p208·0, 35 mm | 3 | El olor. |
-| 11 | NARRADOR | `p208_0` | PLANO MEDIO — p208·0, 35 mm | 5 | No olía a ozono reciclado. No olía a metal estéril. |
-| 12 | NARRADOR | `p208_0` | PLANO MEDIO — p208·0, 35 mm | 7 | Olía a tierra negra. A hierba mojada. A estiércol de vaca lejano. A humo de leña. |
-| 13 | NARRADOR | `p208_0` | PLANO MEDIO — p208·0, 35 mm | 3 | Petricor. |
-| 14 | NARRADOR | `p208_0` | PLANO MEDIO — p208·0, 35 mm | 6 | Miguel llenó sus pulmones adolescentes con ese aire frío y delgado de la montaña. |
+| 01 | NARRADOR | `p208_0` | PLANO MEDIO — El Olor de la Tierra Mojada y la Sudadera Oscura, 35 mm | 8 | Ubicación: Páramo de Guerrero, Cundinamarca, Colombia. Tiempo Local: 14 de Octubre de 2014. 2:00 PM. Condiciones: Tormenta Eléctrica Severa. |
+| 02 | NARRADOR | `p208_0` | PLANO MEDIO — El Olor de la Tierra Mojada y la Sudadera Oscura, 35 mm | 5 | El universo no se rompió con un estallido, sino con un suspiro. |
+| 03 | NARRADOR | `p208_0` | PLANO MEDIO — El Olor de la Tierra Mojada y la Sudadera Oscura, 35 mm | 7 | En medio de la niebla densa del Páramo de Guerrero, entre los frailejones silenciosos, el aire se curvó. |
+| 04 | NARRADOR | `p208_0` | PLANO MEDIO — El Olor de la Tierra Mojada y la Sudadera Oscura, 35 mm | 8 | La cápsula de Unbihexio apareció, humeando por el calor residual de la fricción cronológica, y aterrizó suavemente sobre el musgo húmedo. |
+| 05 | NARRADOR | `p208_0` | PLANO MEDIO — El Olor de la Tierra Mojada y la Sudadera Oscura, 35 mm | 3 | La escotilla se abrió. |
+| 06 | NARRADOR | `p208_0` | PLANO MEDIO — El Olor de la Tierra Mojada y la Sudadera Oscura, 35 mm | 7 | Miguel Ángel (el cuerpo de 14 años, la mente de 115) salió y cayó de rodillas. |
+| 07 | NARRADOR | `p208_0` | PLANO MEDIO — El Olor de la Tierra Mojada y la Sudadera Oscura, 35 mm | 3 | Vomitó bilis. |
+| 08 | NARRADOR | `p208_0` | PLANO MEDIO — El Olor de la Tierra Mojada y la Sudadera Oscura, 35 mm | 10 | Su oído interno, acostumbrado a la gravedad artificial de las estaciones espaciales, giraba violentamente. Su cerebro cuántico intentaba sincronizarse con la rotación de la Tierra primitiva. |
+| 09 | NARRADOR | `p208_0` | PLANO MEDIO — El Olor de la Tierra Mojada y la Sudadera Oscura, 35 mm | 3 | Pero entonces, lo sintió. |
+| 10 | NARRADOR | `p208_0` | PLANO MEDIO — El Olor de la Tierra Mojada y la Sudadera Oscura, 35 mm | 3 | El olor. |
+| 11 | NARRADOR | `p208_0` | PLANO MEDIO — El Olor de la Tierra Mojada y la Sudadera Oscura, 35 mm | 5 | No olía a ozono reciclado. No olía a metal estéril. |
+| 12 | NARRADOR | `p208_0` | PLANO MEDIO — El Olor de la Tierra Mojada y la Sudadera Oscura, 35 mm | 7 | Olía a tierra negra. A hierba mojada. A estiércol de vaca lejano. A humo de leña. |
+| 13 | NARRADOR | `p208_0` | PLANO MEDIO — El Olor de la Tierra Mojada y la Sudadera Oscura, 35 mm | 3 | Petricor. |
+| 14 | NARRADOR | `p208_0` | PLANO MEDIO — El Olor de la Tierra Mojada y la Sudadera Oscura, 35 mm | 6 | Miguel llenó sus pulmones adolescentes con ese aire frío y delgado de la montaña. |
 | 15 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Oxígeno al 21% |
 | 16 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Nitrógeno. Argón. Y... polen. |
-| 17 | NARRADOR | `p208_0` | PLANO MEDIO — p208·0, 35 mm | 5 | Las lágrimas se mezclaron con la lluvia que empezaba a caer. |
+| 17 | NARRADOR | `p208_0` | PLANO MEDIO — El Olor de la Tierra Mojada y la Sudadera Oscura, 35 mm | 5 | Las lágrimas se mezclaron con la lluvia que empezaba a caer. |
 | 18 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Estoy en casa. |
 | 19 | NARRADOR | `p208_1` | PLANO MEDIO — El Fantasma en la Montaña, 35 mm | 5 | Miguel se levantó. Su ropa estaba seca, pero no por mucho tiempo. |
 | 20 | NARRADOR | `p208_1` | PLANO MEDIO — El Fantasma en la Montaña, 35 mm | 7 | Llevaba una sudadera oscura, barata, de tela sintética. La misma ropa que recordaba haber usado ese día. |
 | 21 | NARRADOR | `p208_1` | PLANO MEDIO — El Fantasma en la Montaña, 35 mm | 7 | Activó el camuflaje de la cápsula. El metal violeta se volvió invisible, mimetizándose con la roca. |
 | 22 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Cero |
 | 23 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Estado. |
-| 24 | CERO | `cero_ia` | PLANO MEDIO — cero·ia, 35 mm | 8 | UBICACIÓN CONFIRMADA. ZIPAQUIRÁ A 5 KILÓMETROS AL SUR. ENERGÍA RESTANTE PARA RETORNO: 100%. ADVERTENCIA: NIVELES DE CORTISOL EN SANGRE ELEVADOS. |
+| 24 | CERO | `cero_ia` | PLANO MEDIO — IA Cero, 35 mm | 8 | UBICACIÓN CONFIRMADA. ZIPAQUIRÁ A 5 KILÓMETROS AL SUR. ENERGÍA RESTANTE PARA RETORNO: 100%. ADVERTENCIA: NIVELES DE CORTISOL EN SANGRE ELEVADOS. |
 | 25 | NARRADOR | `p208_1` | PLANO MEDIO — El Fantasma en la Montaña, 35 mm | 5 | Miguel ignoró la advertencia y comenzó a bajar la montaña. |
 | 26 | NARRADOR | `p208_1` | PLANO MEDIO — El Fantasma en la Montaña, 35 mm | 9 | Cada paso era un descubrimiento. Sentir el barro ceder bajo sus tenis desgastados. Sentir el frío (el famoso "chiflamicas" de la sabana) calándole los huesos. |
 | 27 | NARRADOR | `p208_1` | PLANO MEDIO — El Fantasma en la Montaña, 35 mm | 8 | En el futuro, él controlaba la temperatura con un pensamiento. Aquí, estaba a merced de los elementos. Era maravillosamente miserable. |
@@ -56,16 +56,16 @@ Descripción de escenas, plano por plano. 121 planos · duración estimada 10 mi
 | 50 | NARRADOR | `p208_3` | PLANO MEDIO — La Cafetería del Destino, 35 mm | 5 | Miguel (el viajero) sintió un impulso brutal de cruzar la calle. |
 | 51 | NARRADOR | `p208_3` | PLANO MEDIO — La Cafetería del Destino, 35 mm | 7 | De entrar, golpear la mesa y gritar: "¡No vayas! ¡Quédate! ¡Vete a casa y abraza a mamá!" |
 | 52 | NARRADOR | `p208_3` | PLANO MEDIO — La Cafetería del Destino, 35 mm | 3 | Pero se contuvo. |
-| 53 | NARRADOR | `p208_3` | PLANO MEDIO — La Cafetería del Destino, 35 mm | 8 | Apretó los puños dentro de los bolsillos de la sudadera hasta que sus uñas se clavaron en las palmas. |
-| 54 | CERO | `p208_3` | PLANO MEDIO — La Cafetería del Destino, 35 mm | 3 | Si lo detengo |
-| 55 | CERO | `p208_3` | PLANO MEDIO — La Cafetería del Destino, 35 mm | 7 | Arturo muere de cáncer en diez años. Esperanza muere de pena. Kepler es invadido. Penumbra nunca existe. |
+| 53 | NARRADOR | `p208_3x1` | PLANO MEDIO — La Cafetería del Destino, 35 mm | 8 | Apretó los puños dentro de los bolsillos de la sudadera hasta que sus uñas se clavaron en las palmas. |
+| 54 | CERO | `p208_3x1` | PLANO MEDIO — La Cafetería del Destino, 35 mm | 3 | Si lo detengo |
+| 55 | CERO | `p208_3x1` | PLANO MEDIO — La Cafetería del Destino, 35 mm | 7 | Arturo muere de cáncer en diez años. Esperanza muere de pena. Kepler es invadido. Penumbra nunca existe. |
 | 56 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 8 | Ese niño tiene que subir a la nave. Tiene que sufrir. Tiene que perderlo todo para que yo pueda salvarlos a todos. |
-| 57 | NARRADOR | `p208_3` | PLANO MEDIO — La Cafetería del Destino, 35 mm | 6 | Vio cómo el Miguel Original asentía. Vio cómo Shimaitín pagaba la cuenta y se levantaban. |
-| 58 | NARRADOR | `p208_3` | PLANO MEDIO — La Cafetería del Destino, 35 mm | 3 | Salieron a la lluvia. |
-| 59 | NARRADOR | `p208_3` | PLANO MEDIO — La Cafetería del Destino, 35 mm | 6 | El niño miró atrás una vez, hacia el pueblo, como despidiéndose sin saberlo. |
-| 60 | NARRADOR | `p208_3` | PLANO MEDIO — La Cafetería del Destino, 35 mm | 6 | Y luego siguieron caminando hacia las afueras, hacia donde la nave Prometeo estaba oculta. |
-| 61 | CERO | `p208_3` | PLANO MEDIO — La Cafetería del Destino, 35 mm | 3 | Adiós, Miguelito |
-| 62 | CERO | `p208_3` | PLANO MEDIO — La Cafetería del Destino, 35 mm | 3 | Perdóname por condenarte a la grandeza. |
+| 57 | NARRADOR | `p208_3x1` | PLANO MEDIO — La Cafetería del Destino, 35 mm | 6 | Vio cómo el Miguel Original asentía. Vio cómo Shimaitín pagaba la cuenta y se levantaban. |
+| 58 | NARRADOR | `p208_3x1` | PLANO MEDIO — La Cafetería del Destino, 35 mm | 3 | Salieron a la lluvia. |
+| 59 | NARRADOR | `p208_3x1` | PLANO MEDIO — La Cafetería del Destino, 35 mm | 6 | El niño miró atrás una vez, hacia el pueblo, como despidiéndose sin saberlo. |
+| 60 | NARRADOR | `p208_3x1` | PLANO MEDIO — La Cafetería del Destino, 35 mm | 6 | Y luego siguieron caminando hacia las afueras, hacia donde la nave Prometeo estaba oculta. |
+| 61 | CERO | `p208_3x1` | PLANO MEDIO — La Cafetería del Destino, 35 mm | 3 | Adiós, Miguelito |
+| 62 | CERO | `p208_3x1` | PLANO MEDIO — La Cafetería del Destino, 35 mm | 3 | Perdóname por condenarte a la grandeza. |
 | 63 | NARRADOR | `p208_4` | PLANO MEDIO — El Encuentro Fallido (Lisset), 35 mm | 6 | El viajero se quedó ahí hasta que sus versiones pasadas desaparecieron en la tormenta. |
 | 64 | NARRADOR | `p208_4` | PLANO MEDIO — El Encuentro Fallido (Lisset), 35 mm | 3 | Ahora estaba solo en 2014. |
 | 65 | NARRADOR | `p208_4` | PLANO MEDIO — El Encuentro Fallido (Lisset), 35 mm | 4 | Miró su reloj digital (un Casio que trajo, sincronizado). |
@@ -83,18 +83,18 @@ Descripción de escenas, plano por plano. 121 planos · duración estimada 10 mi
 | 77 | NARRADOR | `p208_4` | PLANO MEDIO — El Encuentro Fallido (Lisset), 35 mm | 3 | Estaba mirando la lluvia, preocupada. |
 | 78 | NARRADOR | `p208_4` | PLANO MEDIO — El Encuentro Fallido (Lisset), 35 mm | 5 | Sostenía un teléfono celular viejo (un Nokia o un Blackberry barato). |
 | 79 | NARRADOR | `p208_4` | PLANO MEDIO — El Encuentro Fallido (Lisset), 35 mm | 4 | Marcó un número. Se lo llevó al oído. |
-| 80 | NARRADOR | `p208_4` | PLANO MEDIO — El Encuentro Fallido (Lisset), 35 mm | 6 | En el bolsillo de Miguel (del Viajero), no sonó nada, porque él no tenía teléfono. |
-| 81 | NARRADOR | `p208_4` | PLANO MEDIO — El Encuentro Fallido (Lisset), 35 mm | 5 | Pero sabía a quién llamaba. Estaba llamando a su casa. |
-| 82 | NARRADOR | `p208_4` | PLANO MEDIO — El Encuentro Fallido (Lisset), 35 mm | 6 | Estaba llamando para preguntar por qué Miguel no había ido al colegio esa tarde. |
+| 80 | NARRADOR | `p208_4x1` | PLANO MEDIO — El Encuentro Fallido (Lisset), 35 mm | 6 | En el bolsillo de Miguel (del Viajero), no sonó nada, porque él no tenía teléfono. |
+| 81 | NARRADOR | `p208_4x1` | PLANO MEDIO — El Encuentro Fallido (Lisset), 35 mm | 5 | Pero sabía a quién llamaba. Estaba llamando a su casa. |
+| 82 | NARRADOR | `p208_4x1` | PLANO MEDIO — El Encuentro Fallido (Lisset), 35 mm | 6 | Estaba llamando para preguntar por qué Miguel no había ido al colegio esa tarde. |
 | 83 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | No voy a contestar, Lisset |
 | 84 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Ya me fui. Ya estoy con el alienígena. |
-| 85 | NARRADOR | `p208_4` | PLANO MEDIO — El Encuentro Fallido (Lisset), 35 mm | 3 | Lisset colgó, frustrada. |
-| 86 | NARRADOR | `p208_4` | PLANO MEDIO — El Encuentro Fallido (Lisset), 35 mm | 4 | Miró hacia la calle vacía y lluviosa. |
-| 87 | NARRADOR | `p208_4` | PLANO MEDIO — El Encuentro Fallido (Lisset), 35 mm | 6 | Por un segundo, sus ojos pasaron por el poste donde Miguel estaba escondido. |
-| 88 | NARRADOR | `p208_4` | PLANO MEDIO — El Encuentro Fallido (Lisset), 35 mm | 6 | El viajero contuvo la respiración. Su corazón, un órgano biológico estúpido y maravilloso, galopó. |
-| 89 | NARRADOR | `p208_4` | PLANO MEDIO — El Encuentro Fallido (Lisset), 35 mm | 3 | Mírame. Por favor, mírame. |
-| 90 | NARRADOR | `p208_4` | PLANO MEDIO — El Encuentro Fallido (Lisset), 35 mm | 5 | Pero la lluvia era densa y la capucha lo tapaba. |
-| 91 | NARRADOR | `p208_4` | PLANO MEDIO — El Encuentro Fallido (Lisset), 35 mm | 7 | Lisset suspiró, echando vaho por la boca, y volvió a entrar a la casa. Cerró la puerta. |
+| 85 | NARRADOR | `p208_4x1` | PLANO MEDIO — El Encuentro Fallido (Lisset), 35 mm | 3 | Lisset colgó, frustrada. |
+| 86 | NARRADOR | `p208_4x1` | PLANO MEDIO — El Encuentro Fallido (Lisset), 35 mm | 4 | Miró hacia la calle vacía y lluviosa. |
+| 87 | NARRADOR | `p208_4x1` | PLANO MEDIO — El Encuentro Fallido (Lisset), 35 mm | 6 | Por un segundo, sus ojos pasaron por el poste donde Miguel estaba escondido. |
+| 88 | NARRADOR | `p208_4x1` | PLANO MEDIO — El Encuentro Fallido (Lisset), 35 mm | 6 | El viajero contuvo la respiración. Su corazón, un órgano biológico estúpido y maravilloso, galopó. |
+| 89 | NARRADOR | `p208_4x1` | PLANO MEDIO — El Encuentro Fallido (Lisset), 35 mm | 3 | Mírame. Por favor, mírame. |
+| 90 | NARRADOR | `p208_4x1` | PLANO MEDIO — El Encuentro Fallido (Lisset), 35 mm | 5 | Pero la lluvia era densa y la capucha lo tapaba. |
+| 91 | NARRADOR | `p208_4x1` | PLANO MEDIO — El Encuentro Fallido (Lisset), 35 mm | 7 | Lisset suspiró, echando vaho por la boca, y volvió a entrar a la casa. Cerró la puerta. |
 | 92 | NARRADOR | `p208_5` | PLANO MEDIO — El Refugio Temporal, 35 mm | 4 | Miguel se quedó solo en la calle oscura. |
 | 93 | NARRADOR | `p208_5` | PLANO MEDIO — El Refugio Temporal, 35 mm | 5 | Estaba empapado. Tenía frío. Tenía hambre (su cuerpo adolescente reclamaba glucosa). |
 | 94 | NARRADOR | `p208_5` | PLANO MEDIO — El Refugio Temporal, 35 mm | 9 | No podía ir a su casa (la finca), porque sus padres estarían a punto de descubrir que él había desaparecido y entrarían en pánico. |
@@ -102,7 +102,7 @@ Descripción de escenas, plano por plano. 121 planos · duración estimada 10 mi
 | 96 | CERO | `p208_5` | PLANO MEDIO — El Refugio Temporal, 35 mm | 3 | Cero |
 | 97 | CERO | `p208_5` | PLANO MEDIO — El Refugio Temporal, 35 mm | 3 | Necesito refugio. |
 | 98 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | Calcula un lugar seco y seguro donde nadie vaya con esta tormenta. |
-| 99 | CERO | `cero_ia` | PLANO MEDIO — cero·ia, 35 mm | 8 | LA CATEDRAL DE SAL ESTÁ CERRADA POR MANTENIMIENTO ELÉCTRICO DEBIDO A LA TORMENTA. LOS TÚNELES SECUNDARIOS SON SEGUROS. TEMPERATURA CONSTANTE: 14°C. |
+| 99 | CERO | `cero_ia` | PLANO MEDIO — IA Cero, 35 mm | 8 | LA CATEDRAL DE SAL ESTÁ CERRADA POR MANTENIMIENTO ELÉCTRICO DEBIDO A LA TORMENTA. LOS TÚNELES SECUNDARIOS SON SEGUROS. TEMPERATURA CONSTANTE: 14°C. |
 | 100 | NARRADOR | `p208_5` | PLANO MEDIO — El Refugio Temporal, 35 mm | 3 | Miguel sonrió, castañeteando los dientes. |
 | 101 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | La mina. Por supuesto. |
 | 102 | NARRADOR | `p208_5` | PLANO MEDIO — El Refugio Temporal, 35 mm | 8 | Caminó hacia la montaña. Se coló por una entrada de ventilación vieja que conocía de sus exploraciones de niño. |
@@ -116,12 +116,12 @@ Descripción de escenas, plano por plano. 121 planos · duración estimada 10 mi
 | 110 | CERO | `p208_5` | PLANO MEDIO — El Refugio Temporal, 35 mm | 3 | Y mañana iré al colegio. |
 | 111 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | Mañana será el día que nunca viví. El día del helado. |
 | 112 | CERO | `p208_5` | PLANO MEDIO — El Refugio Temporal, 35 mm | 3 | Mañana me despediré. |
-| 113 | NARRADOR | `p208_5` | PLANO MEDIO — El Refugio Temporal, 35 mm | 4 | Se recostó contra la roca de sal. |
-| 114 | NARRADOR | `p208_5` | PLANO MEDIO — El Refugio Temporal, 35 mm | 6 | Era el ser más poderoso del universo, capaz de crear estrellas y burlar la muerte. |
-| 115 | NARRADOR | `p208_5` | PLANO MEDIO — El Refugio Temporal, 35 mm | 10 | Pero esa noche, durmiendo en el suelo de una mina, sintiéndose humano, frío y triste, Miguel Ángel fue, por primera vez en un siglo, completamente feliz. |
-| 116 | NARRADOR | `p208_5` | PLANO MEDIO — El Refugio Temporal, 35 mm | 3 | Análisis Emotivo y Narrativo: |
-| 117 | NARRADOR | `p208_5` | PLANO MEDIO — El Refugio Temporal, 35 mm | 11 | 1. Atmósfera: La lluvia y el frío actúan como un personaje más, contrastando con la esterilidad del espacio. El "chiflamicas" y el olor a tierra anclan la historia en Colombia. 2. |
-| 118 | NARRADOR | `p208_5` | PLANO MEDIO — El Refugio Temporal, 35 mm | 15 | La Paradoja Emocional: Ver a su "Yo" original irse con Shimaitín es el momento clave. Miguel valida su propio sufrimiento. Sabe que no puede intervenir, lo cual demuestra su madurez (y la influencia lógica de Cero). 3. Lisset: La escena es sutil. |
-| 119 | NARRADOR | `p208_5` | PLANO MEDIO — El Refugio Temporal, 35 mm | 14 | No hay diálogo, solo observación. Verla llamándolo (y él no pudiendo contestar) subraya la tragedia de la desconexión. 4. Humildad: El final, durmiendo en la mina como un vagabundo a pesar de ser un "dios", cierra el círculo. |
-| 120 | NARRADOR | `p208_5` | PLANO MEDIO — El Refugio Temporal, 35 mm | 5 | Ha vuelto al origen, literalmente a la sal de la tierra. |
+| 113 | NARRADOR | `p208_5x1` | PLANO MEDIO — El Refugio Temporal, 35 mm | 4 | Se recostó contra la roca de sal. |
+| 114 | NARRADOR | `p208_5x1` | PLANO MEDIO — El Refugio Temporal, 35 mm | 6 | Era el ser más poderoso del universo, capaz de crear estrellas y burlar la muerte. |
+| 115 | NARRADOR | `p208_5x1` | PLANO MEDIO — El Refugio Temporal, 35 mm | 10 | Pero esa noche, durmiendo en el suelo de una mina, sintiéndose humano, frío y triste, Miguel Ángel fue, por primera vez en un siglo, completamente feliz. |
+| 116 | NARRADOR | `p208_5x1` | PLANO MEDIO — El Refugio Temporal, 35 mm | 3 | Análisis Emotivo y Narrativo: |
+| 117 | NARRADOR | `p208_5x1` | PLANO MEDIO — El Refugio Temporal, 35 mm | 11 | 1. Atmósfera: La lluvia y el frío actúan como un personaje más, contrastando con la esterilidad del espacio. El "chiflamicas" y el olor a tierra anclan la historia en Colombia. 2. |
+| 118 | NARRADOR | `p208_5x1` | PLANO MEDIO — El Refugio Temporal, 35 mm | 15 | La Paradoja Emocional: Ver a su "Yo" original irse con Shimaitín es el momento clave. Miguel valida su propio sufrimiento. Sabe que no puede intervenir, lo cual demuestra su madurez (y la influencia lógica de Cero). 3. Lisset: La escena es sutil. |
+| 119 | NARRADOR | `p208_5x1` | PLANO MEDIO — El Refugio Temporal, 35 mm | 14 | No hay diálogo, solo observación. Verla llamándolo (y él no pudiendo contestar) subraya la tragedia de la desconexión. 4. Humildad: El final, durmiendo en la mina como un vagabundo a pesar de ser un "dios", cierra el círculo. |
+| 120 | NARRADOR | `p208_5x1` | PLANO MEDIO — El Refugio Temporal, 35 mm | 5 | Ha vuelto al origen, literalmente a la sal de la tierra. |
 | 121 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |

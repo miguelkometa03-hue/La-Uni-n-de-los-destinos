@@ -4,16 +4,16 @@ Descripción de escenas, plano por plano. 125 planos · duración estimada 9 min
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
-| 01 | NARRADOR | `p220_0` | PLANO MEDIO — p220·0, 35 mm | 8 | Ubicación: El "Afuera" (Espacio Nulo Hexa-Dimensional). Fase: Tránsito hacia la Corte de Baltalaw. Personajes: Miguel Ángel, Lisset N., Shimaitín (Forma Original). |
-| 02 | NARRADOR | `p220_0` | PLANO MEDIO — p220·0, 35 mm | 5 | No hubo túnel de luces. No hubo agujero de gusano. |
-| 03 | NARRADOR | `p220_0` | PLANO MEDIO — p220·0, 35 mm | 4 | Shimaitín simplemente abrió una puerta que no estaba allí. |
-| 04 | NARRADOR | `p220_0` | PLANO MEDIO — p220·0, 35 mm | 6 | Al cruzar el umbral, Miguel y Lisset sintieron que sus cuerpos físicos se disolvían. |
-| 05 | NARRADOR | `p220_0` | PLANO MEDIO — p220·0, 35 mm | 11 | La Computación Húmeda y el entrenamiento de sueños se activaron al instante. Sus mentes, entrenadas para imponer orden al caos, construyeron una "balsa" de realidad para no volverse locos. |
-| 06 | NARRADOR | `p220_0` | PLANO MEDIO — p220·0, 35 mm | 5 | Visualizaron una plataforma de cristal flotando en un blanco infinito. |
-| 07 | NARRADOR | `p220_0` | PLANO MEDIO — p220·0, 35 mm | 8 | No había estrellas. No había negro. Solo una luz blanca, estéril, que no venía de ningún lado y estaba en todas partes. |
-| 08 | NARRADOR | `p220_0` | PLANO MEDIO — p220·0, 35 mm | 8 | Frente a ellos, la geometría era imposible. Cubos que eran esferas, líneas paralelas que se cruzaban. Era una Civilización Tipo 5. |
-| 09 | SHIMAITÍN | `p220_0` | PLANO MEDIO — p220·0, 35 mm | 3 | No miren a las esquinas |
-| 10 | SHIMAITÍN | `p220_0` | PLANO MEDIO — p220·0, 35 mm | 8 | Sus cerebros tridimensionales no pueden procesar la sexta dimensión. Si intentan entender la arquitectura, sufrirán un derrame cerebral. Miren al frente. |
+| 01 | NARRADOR | `p220_0` | PLANO MEDIO — El Becario de Dios y la Placa de Petri, 35 mm | 8 | Ubicación: El "Afuera" (Espacio Nulo Hexa-Dimensional). Fase: Tránsito hacia la Corte de Baltalaw. Personajes: Miguel Ángel, Lisset N., Shimaitín (Forma Original). |
+| 02 | NARRADOR | `p220_0` | PLANO MEDIO — El Becario de Dios y la Placa de Petri, 35 mm | 5 | No hubo túnel de luces. No hubo agujero de gusano. |
+| 03 | NARRADOR | `p220_0` | PLANO MEDIO — El Becario de Dios y la Placa de Petri, 35 mm | 4 | Shimaitín simplemente abrió una puerta que no estaba allí. |
+| 04 | NARRADOR | `p220_0` | PLANO MEDIO — El Becario de Dios y la Placa de Petri, 35 mm | 6 | Al cruzar el umbral, Miguel y Lisset sintieron que sus cuerpos físicos se disolvían. |
+| 05 | NARRADOR | `p220_0` | PLANO MEDIO — El Becario de Dios y la Placa de Petri, 35 mm | 11 | La Computación Húmeda y el entrenamiento de sueños se activaron al instante. Sus mentes, entrenadas para imponer orden al caos, construyeron una "balsa" de realidad para no volverse locos. |
+| 06 | NARRADOR | `p220_0` | PLANO MEDIO — El Becario de Dios y la Placa de Petri, 35 mm | 5 | Visualizaron una plataforma de cristal flotando en un blanco infinito. |
+| 07 | NARRADOR | `p220_0` | PLANO MEDIO — El Becario de Dios y la Placa de Petri, 35 mm | 8 | No había estrellas. No había negro. Solo una luz blanca, estéril, que no venía de ningún lado y estaba en todas partes. |
+| 08 | NARRADOR | `p220_0` | PLANO MEDIO — El Becario de Dios y la Placa de Petri, 35 mm | 8 | Frente a ellos, la geometría era imposible. Cubos que eran esferas, líneas paralelas que se cruzaban. Era una Civilización Tipo 5. |
+| 09 | SHIMAITÍN | `p220_0` | PLANO MEDIO — El Becario de Dios y la Placa de Petri, 35 mm | 3 | No miren a las esquinas |
+| 10 | SHIMAITÍN | `p220_0` | PLANO MEDIO — El Becario de Dios y la Placa de Petri, 35 mm | 8 | Sus cerebros tridimensionales no pueden procesar la sexta dimensión. Si intentan entender la arquitectura, sufrirán un derrame cerebral. Miren al frente. |
 | 11 | NARRADOR | `p220_1` | PLANO MEDIO — La Pregunta del Elegido, 35 mm | 6 | Caminaban hacia una estructura colosal en la distancia que parecía un palacio hecho de matemáticas. |
 | 12 | NARRADOR | `p220_1` | PLANO MEDIO — La Pregunta del Elegido, 35 mm | 5 | Miguel rompió el silencio. La acústica era perfecta, sin eco. |
 | 13 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Shimaitín |
@@ -58,11 +58,11 @@ Descripción de escenas, plano por plano. 125 planos · duración estimada 9 min
 | 52 | NARRADOR | `p220_2` | PLANO MEDIO — FLASHBACK: El Laboratorio de los Elementos, 35 mm | 4 | Era como un niño jugando con Legos subatómicos. |
 | 53 | NARRADOR | `p220_2` | PLANO MEDIO — FLASHBACK: El Laboratorio de los Elementos, 35 mm | 4 | Shimaitín tomaba un protón, le pegaba un electrón. |
 | 54 | SHIMAITÍN | `p220_2` | PLANO MEDIO — FLASHBACK: El Laboratorio de los Elementos, 35 mm | 3 | Hidrógeno |
-| 55 | NARRADOR | `p220_2` | PLANO MEDIO — FLASHBACK: El Laboratorio de los Elementos, 35 mm | 7 | Luego tomó dos protones, dos neutrones. Usó una "Pistola de Gluones" (Fuerza Nuclear Fuerte) para pegarlos. |
+| 55 | NARRADOR | `p220_2x1` | PLANO MEDIO — FLASHBACK: El Laboratorio de los Elementos, 35 mm | 7 | Luego tomó dos protones, dos neutrones. Usó una "Pistola de Gluones" (Fuerza Nuclear Fuerte) para pegarlos. |
 | 56 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Helio. Gas noble. Aburrido. |
-| 57 | NARRADOR | `p220_2` | PLANO MEDIO — FLASHBACK: El Laboratorio de los Elementos, 35 mm | 3 | Siguió trabajando. Litio. Berilio. Carbono. |
-| 58 | NARRADOR | `p220_2` | PLANO MEDIO — FLASHBACK: El Laboratorio de los Elementos, 35 mm | 4 | Lo hacía manualmente. Imprimiendo átomo por átomo. |
-| 59 | SHIMAITÍN | `p220_2` | PLANO MEDIO — FLASHBACK: El Laboratorio de los Elementos, 35 mm | 8 | Estaba buscando materiales exóticos. Elementos transuránicos estables. Buscaba el Unbihexio, el Unbiseptio... materiales que pudieran resistir la entropía de mi mundo. |
+| 57 | NARRADOR | `p220_2x1` | PLANO MEDIO — FLASHBACK: El Laboratorio de los Elementos, 35 mm | 3 | Siguió trabajando. Litio. Berilio. Carbono. |
+| 58 | NARRADOR | `p220_2x1` | PLANO MEDIO — FLASHBACK: El Laboratorio de los Elementos, 35 mm | 4 | Lo hacía manualmente. Imprimiendo átomo por átomo. |
+| 59 | SHIMAITÍN | `p220_2x1` | PLANO MEDIO — FLASHBACK: El Laboratorio de los Elementos, 35 mm | 8 | Estaba buscando materiales exóticos. Elementos transuránicos estables. Buscaba el Unbihexio, el Unbiseptio... materiales que pudieran resistir la entropía de mi mundo. |
 | 60 | NARRADOR | `p220_3` | PLANO MEDIO — El Accidente (El Big Bang), 35 mm | 3 | Pero el trabajo manual era lento. |
 | 61 | NARRADOR | `p220_3` | PLANO MEDIO — El Accidente (El Big Bang), 35 mm | 8 | El Shimaitín del pasado suspiró. Miró su reloj. Se acercaba la hora del descanso y no había cumplido la cuota de producción. |
 | 62 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Necesitaba acelerar el proceso |
@@ -98,13 +98,13 @@ Descripción de escenas, plano por plano. 125 planos · duración estimada 9 min
 | 92 | NARRADOR | `p220_4` | PLANO MEDIO — La Hora del Café (La Evolución), 35 mm | 7 | Cuando Shimaitín regresó de su café y miró por el microscopio, no vio solo elementos químicos. |
 | 93 | NARRADOR | `p220_4` | PLANO MEDIO — La Hora del Café (La Evolución), 35 mm | 3 | Vio Civilizaciones. |
 | 94 | NARRADOR | `p220_4` | PLANO MEDIO — La Hora del Café (La Evolución), 35 mm | 5 | Vio a seres diminutos que amaban, odiaban y construían naves espaciales. |
-| 95 | NARRADOR | `p220_4` | PLANO MEDIO — La Hora del Café (La Evolución), 35 mm | 5 | Vio que, por puro accidente, su experimento de química había desarrollado Conciencia. |
-| 96 | SHIMAITÍN | `p220_4` | PLANO MEDIO — La Hora del Café (La Evolución), 35 mm | 3 | Podría haber limpiado la placa |
-| 97 | SHIMAITÍN | `p220_4` | PLANO MEDIO — La Hora del Café (La Evolución), 35 mm | 5 | Podría haber esterilizado la muestra con alcohol cuántico para recuperar mis elementos. |
+| 95 | NARRADOR | `p220_4x1` | PLANO MEDIO — La Hora del Café (La Evolución), 35 mm | 5 | Vio que, por puro accidente, su experimento de química había desarrollado Conciencia. |
+| 96 | SHIMAITÍN | `p220_4x1` | PLANO MEDIO — La Hora del Café (La Evolución), 35 mm | 3 | Podría haber limpiado la placa |
+| 97 | SHIMAITÍN | `p220_4x1` | PLANO MEDIO — La Hora del Café (La Evolución), 35 mm | 5 | Podría haber esterilizado la muestra con alcohol cuántico para recuperar mis elementos. |
 | 98 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Pero los vi. |
-| 99 | SHIMAITÍN | `p220_4` | PLANO MEDIO — La Hora del Café (La Evolución), 35 mm | 3 | Vi cómo luchaban contra el frío. |
+| 99 | SHIMAITÍN | `p220_4x1` | PLANO MEDIO — La Hora del Café (La Evolución), 35 mm | 3 | Vi cómo luchaban contra el frío. |
 | 100 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Y me enamoré de mi error. |
-| 101 | SHIMAITÍN | `p220_4` | PLANO MEDIO — La Hora del Café (La Evolución), 35 mm | 11 | Por eso bajé. Por eso tomé la forma de un pulpo en Tesoro. Para guiarlos. Para que cuando mis Jefes (los Auditores) miraran el microscopio, no vieran moho... vieran Arte. |
+| 101 | SHIMAITÍN | `p220_4x1` | PLANO MEDIO — La Hora del Café (La Evolución), 35 mm | 11 | Por eso bajé. Por eso tomé la forma de un pulpo en Tesoro. Para guiarlos. Para que cuando mis Jefes (los Auditores) miraran el microscopio, no vieran moho... vieran Arte. |
 | 102 | NARRADOR | `p220_5` | PLANO MEDIO — La Llegada a la Sala de Juntas, 35 mm | 3 | El recuerdo se desvaneció. |
 | 103 | NARRADOR | `p220_5` | PLANO MEDIO — La Llegada a la Sala de Juntas, 35 mm | 3 | Volvieron al blanco infinito. |
 | 104 | NARRADOR | `p220_5` | PLANO MEDIO — La Llegada a la Sala de Juntas, 35 mm | 6 | Estaban frente a una puerta de proporciones bíblicas. No tenía manija. Se abría con teoremas. |
@@ -127,5 +127,5 @@ Descripción de escenas, plano por plano. 125 planos · duración estimada 9 min
 | 121 | NARRADOR | `p220_5` | PLANO MEDIO — La Llegada a la Sala de Juntas, 35 mm | 3 | Ajustó su corbata imaginaria. |
 | 122 | SHIMAITÍN | `p220_5` | PLANO MEDIO — La Llegada a la Sala de Juntas, 35 mm | 3 | Cero. Isótopo. Amplitud. Activen los protocolos. |
 | 123 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | Vamos a darle una lección a los dueños del laboratorio. |
-| 124 | NARRADOR | `p220_5` | PLANO MEDIO — La Llegada a la Sala de Juntas, 35 mm | 8 | Miguel Ángel, el niño de Zipaquirá, dio un paso al frente para debatir contra los arquitectos de la realidad. |
+| 124 | NARRADOR | `p220_5x1` | PLANO MEDIO — La Llegada a la Sala de Juntas, 35 mm | 8 | Miguel Ángel, el niño de Zipaquirá, dio un paso al frente para debatir contra los arquitectos de la realidad. |
 | 125 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |

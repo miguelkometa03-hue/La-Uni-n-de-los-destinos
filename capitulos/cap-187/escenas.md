@@ -1,11 +1,11 @@
 # Capítulo 187: Tomates de Plástico y la Abuela Dictadora
 
-Descripción de escenas, plano por plano. 129 planos · duración estimada 11 min 44 s (la real depende de las voces).
+Descripción de escenas, plano por plano. 124 planos · duración estimada 11 min 17 s (la real depende de las voces).
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
-| 01 | NARRADOR | `p187_0` | PLANO MEDIO — p187·0, 35 mm | 8 | Ubicación: Palacio Real de Nueva Esperanza (Kepler-452b) / Jardín Botánico Simulado (Penumbra). Estado: Crisis de Realidad Inminente y Vacunación Masiva. |
-| 02 | NARRADOR | `p187_0` | PLANO MEDIO — p187·0, 35 mm | 12 | Mientras en Penumbra Miguel luchaba por mantener una mentira, a 1.400 años luz de distancia, su hija adoptiva Suri luchaba por imponer una verdad que nadie quería aceptar: Vivir para siempre da pereza. |
+| 01 | NARRADOR | `p187_0` | PLANO MEDIO — Tomates de Plástico y la Abuela Dictadora, 35 mm | 8 | Ubicación: Palacio Real de Nueva Esperanza (Kepler-452b) / Jardín Botánico Simulado (Penumbra). Estado: Crisis de Realidad Inminente y Vacunación Masiva. |
+| 02 | NARRADOR | `p187_0` | PLANO MEDIO — Tomates de Plástico y la Abuela Dictadora, 35 mm | 12 | Mientras en Penumbra Miguel luchaba por mantener una mentira, a 1.400 años luz de distancia, su hija adoptiva Suri luchaba por imponer una verdad que nadie quería aceptar: Vivir para siempre da pereza. |
 | 03 | NARRADOR | `p187_1` | PLANO MEDIO — La Fila de la Eternidad (Kepler-452b), 35 mm | 8 | En el gran salón del trono, que ahora parecía más una clínica de la Seguridad Social, había una fila larga de ancianos. |
 | 04 | NARRADOR | `p187_1` | PLANO MEDIO — La Fila de la Eternidad (Kepler-452b), 35 mm | 8 | Eran los científicos más brillantes, los senadores más sabios y, lo más incómodo, los propios nietos y bisnietos de Suri. |
 | 05 | NARRADOR | `p187_1` | PLANO MEDIO — La Fila de la Eternidad (Kepler-452b), 35 mm | 10 | Suri, con apariencia de 30 años, estaba sentada en un escritorio sellando documentos con furia. A su lado, un droide médico sostenía la Jeringa de Lázaro. |
@@ -116,20 +116,15 @@ Descripción de escenas, plano por plano. 129 planos · duración estimada 11 mi
 | 110 | NARRADOR | `p187_5` | PLANO MEDIO — La Fuga del "Jardín", 35 mm | 8 | Arturo, el hombre de campo, hizo lo único que sabía hacer ante una tormenta: Agachar la cabeza y esperar. |
 | 111 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 3 | Mañana... |
 | 112 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 8 | Mañana voy a sacarle la verdad a ese tal Doctor Milian, así tenga que amarrarlo como a un ternero. |
-| 113 | NARRADOR | `p187_5` | PLANO MEDIO — La Fuga del "Jardín", 35 mm | 3 | Análisis del Humor y Trama: |
-| 114 | NARRADOR | `p187_5` | PLANO MEDIO — La Fuga del "Jardín", 35 mm | 11 | 1. Suri la Burocrata: Ver la inmortalidad como un trámite administrativo molesto ("Abuela, quiero jubilarme") es una inversión cómica excelente del tropo de la "búsqueda de la vida eterna". 2. |
-| 115 | NARRADOR | `p187_5` | PLANO MEDIO — La Fuga del "Jardín", 35 mm | 9 | El Tomate Rebotador: Es un gag visual clásico ("Slapstick") que sirve para evidenciar la artificialidad del entorno sin necesidad de explicaciones técnicas. 3. |
-| 116 | NARRADOR | `p187_5` | PLANO MEDIO — La Fuga del "Jardín", 35 mm | 13 | La Negación de Esperanza: Se establece que Esperanza es la pieza más resistente del rompecabezas. Su capacidad para normalizar lo absurdo ("Antimateria para quitar manchas") es tierna y a la vez un obstáculo para la revelación. 4. |
-| 117 | NARRADOR | `p187_5` | PLANO MEDIO — La Fuga del "Jardín", 35 mm | 12 | El Cliffhanger de Arturo: Él ya vio la verdad. El "Show de Truman" ha terminado para él. El próximo encuentro con Miguel no será una charla educada; será una confrontación de padre a hombre. |
-| 118 | NARRADOR | `p187_5` | PLANO MEDIO — La Fuga del "Jardín", 35 mm | 3 | Siguiente Paso: |
-| 119 | NARRADOR | `p187_5` | PLANO MEDIO — La Fuga del "Jardín", 35 mm | 3 | Arturo acorrala a Miguel. |
-| 120 | NARRADOR | `p187_5` | PLANO MEDIO — La Fuga del "Jardín", 35 mm | 4 | No hay salida. Miguel tiene que confesar. |
-| 121 | NARRADOR | `p187_5` | PLANO MEDIO — La Fuga del "Jardín", 35 mm | 5 | Pero antes de que pueda hacerlo... El "Jardín" es atacado. |
-| 122 | NARRADOR | `p187_5` | PLANO MEDIO — La Fuga del "Jardín", 35 mm | 15 | No por enemigos, sino por un accidente. Uno de los experimentos de Jorge y Emilio en la universidad sale mal (¿quizás trajeron algo en el bolsillo que no debían?) o una vibración sísmica de la construcción de "Argos" agrieta la cúpula. |
-| 123 | NARRADOR | `p187_5` | PLANO MEDIO — La Fuga del "Jardín", 35 mm | 8 | La realidad irrumpe violentamente y la familia ve a los Kymati cara a cara. Es hora de dejar de fingir. |
-| 124 | NARRADOR | `noche2` | PLANO MEDIO — noche2, 35 mm | 8 | La noche anterior al ensayo, Emilio no pudo dormir. Fue a la sala del gato y se sentó junto a la jaula. |
-| 125 | EMILIO | `cara_tulo` | PRIMER PLANO — Tulo, 85 mm | 4 | Félix, si me oyes, no tengas miedo. |
-| 126 | NARRADOR | `felix2` | PLANO MEDIO — felix2, 35 mm | 8 | El gato negro lo miró con sus ojos verdes y se acomodó sobre sus propias patas, con la dignidad de un mayordomo. |
-| 127 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Si sale bien, le pondremos una medalla. |
-| 128 | EMILIO | `cara_tulo` | PRIMER PLANO — Tulo, 85 mm | 3 | Mejor un cuenco de leche. |
-| 129 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |
+| 113 | NARRADOR | `p187_5x1` | PLANO MEDIO — La Fuga del "Jardín", 35 mm | 3 | Análisis del Humor y Trama: |
+| 114 | NARRADOR | `p187_5x1` | PLANO MEDIO — La Fuga del "Jardín", 35 mm | 11 | 1. Suri la Burocrata: Ver la inmortalidad como un trámite administrativo molesto ("Abuela, quiero jubilarme") es una inversión cómica excelente del tropo de la "búsqueda de la vida eterna". 2. |
+| 115 | NARRADOR | `p187_5x1` | PLANO MEDIO — La Fuga del "Jardín", 35 mm | 9 | El Tomate Rebotador: Es un gag visual clásico ("Slapstick") que sirve para evidenciar la artificialidad del entorno sin necesidad de explicaciones técnicas. 3. |
+| 116 | NARRADOR | `p187_5x1` | PLANO MEDIO — La Fuga del "Jardín", 35 mm | 13 | La Negación de Esperanza: Se establece que Esperanza es la pieza más resistente del rompecabezas. Su capacidad para normalizar lo absurdo ("Antimateria para quitar manchas") es tierna y a la vez un obstáculo para la revelación. 4. |
+| 117 | NARRADOR | `p187_5x1` | PLANO MEDIO — La Fuga del "Jardín", 35 mm | 12 | El Cliffhanger de Arturo: Él ya vio la verdad. El "Show de Truman" ha terminado para él. El próximo encuentro con Miguel no será una charla educada; será una confrontación de padre a hombre. |
+| 118 | NARRADOR | `p187_5x1` | PLANO MEDIO — La Fuga del "Jardín", 35 mm | 3 | Siguiente Paso: |
+| 119 | NARRADOR | `p187_5x1` | PLANO MEDIO — La Fuga del "Jardín", 35 mm | 3 | Arturo acorrala a Miguel. |
+| 120 | NARRADOR | `p187_5x1` | PLANO MEDIO — La Fuga del "Jardín", 35 mm | 4 | No hay salida. Miguel tiene que confesar. |
+| 121 | NARRADOR | `p187_5x1` | PLANO MEDIO — La Fuga del "Jardín", 35 mm | 5 | Pero antes de que pueda hacerlo... El "Jardín" es atacado. |
+| 122 | NARRADOR | `p187_5x1` | PLANO MEDIO — La Fuga del "Jardín", 35 mm | 15 | No por enemigos, sino por un accidente. Uno de los experimentos de Jorge y Emilio en la universidad sale mal (¿quizás trajeron algo en el bolsillo que no debían?) o una vibración sísmica de la construcción de "Argos" agrieta la cúpula. |
+| 123 | NARRADOR | `p187_5x1` | PLANO MEDIO — La Fuga del "Jardín", 35 mm | 8 | La realidad irrumpe violentamente y la familia ve a los Kymati cara a cara. Es hora de dejar de fingir. |
+| 124 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |

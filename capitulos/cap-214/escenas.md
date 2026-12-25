@@ -4,17 +4,17 @@ Descripción de escenas, plano por plano. 62 planos · duración estimada 7 min 
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
-| 01 | NARRADOR | `p214_0` | PLANO MEDIO — p214·0, 35 mm | 11 | Ubicación: Callejón trasero, Barrio La Soledad, Bogotá (2024) / Astillero Orbital de Trappist-1 (Flashback). Temas Educativos: Metamateriales (Índice de Refracción Negativo), Principio de Pascal (Amortiguación Inercial), Propulsión por Vela de Luz. |
-| 02 | NARRADOR | `p214_0` | PLANO MEDIO — p214·0, 35 mm | 7 | Lisset se dejó caer contra la pared de ladrillo húmedo, oculta tras unos contenedores de basura. |
-| 03 | NARRADOR | `p214_0` | PLANO MEDIO — p214·0, 35 mm | 11 | Le dolía el brazo dislocado. Le dolía la cabeza. Pero su mente, esa mente brillante que Miguel tanto admiraba, no podía dejar de analizar lo que acababa de ver. |
-| 04 | NARRADOR | `p214_0` | PLANO MEDIO — p214·0, 35 mm | 5 | Ese rayo violeta. Esa "nada" en el cielo que deformaba las nubes. |
+| 01 | NARRADOR | `p214_0` | PLANO MEDIO — Anatomía de un Milagro (Lección de Física en un Callejón), 35 mm | 11 | Ubicación: Callejón trasero, Barrio La Soledad, Bogotá (2024) / Astillero Orbital de Trappist-1 (Flashback). Temas Educativos: Metamateriales (Índice de Refracción Negativo), Principio de Pascal (Amortiguación Inercial), Propulsión por Vela de Luz. |
+| 02 | NARRADOR | `p214_0` | PLANO MEDIO — Anatomía de un Milagro (Lección de Física en un Callejón), 35 mm | 7 | Lisset se dejó caer contra la pared de ladrillo húmedo, oculta tras unos contenedores de basura. |
+| 03 | NARRADOR | `p214_0` | PLANO MEDIO — Anatomía de un Milagro (Lección de Física en un Callejón), 35 mm | 11 | Le dolía el brazo dislocado. Le dolía la cabeza. Pero su mente, esa mente brillante que Miguel tanto admiraba, no podía dejar de analizar lo que acababa de ver. |
+| 04 | NARRADOR | `p214_0` | PLANO MEDIO — Anatomía de un Milagro (Lección de Física en un Callejón), 35 mm | 5 | Ese rayo violeta. Esa "nada" en el cielo que deformaba las nubes. |
 | 05 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | No es posible |
 | 06 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 7 | Una nave así... debería pesar toneladas. Debería hacer ruido. Debería romper las ventanas con la onda sónica. |
-| 07 | NARRADOR | `p214_0` | PLANO MEDIO — p214·0, 35 mm | 6 | La voz de Miguel resonó suavemente en su oído interno, transmitida por el enlace cuántico. |
-| 08 | NARRADOR | `p214_0` | PLANO MEDIO — p214·0, 35 mm | 9 | "No rompe ventanas, Lisset, porque no empuja el aire; se desliza a través de él. Y no la ves, porque la luz la ignora." |
-| 09 | NARRADOR | `p214_0` | PLANO MEDIO — p214·0, 35 mm | 6 | Lisset cerró los ojos, y por un momento, la realidad de Bogotá se desvaneció. |
-| 10 | NARRADOR | `p214_0` | PLANO MEDIO — p214·0, 35 mm | 10 | Miguel, desde su cabina, compartió con ella no solo palabras, sino Recuerdos. Le mostró los planos. Le mostró cómo construyó el carruaje que vino a buscarla. |
-| 11 | NARRADOR | `p214_0` | PLANO MEDIO — p214·0, 35 mm | 4 | FLASHBACK: 3 Años Antes (Astillero Orbital de Penumbra) |
+| 07 | NARRADOR | `p214_0` | PLANO MEDIO — Anatomía de un Milagro (Lección de Física en un Callejón), 35 mm | 6 | La voz de Miguel resonó suavemente en su oído interno, transmitida por el enlace cuántico. |
+| 08 | NARRADOR | `p214_0` | PLANO MEDIO — Anatomía de un Milagro (Lección de Física en un Callejón), 35 mm | 9 | "No rompe ventanas, Lisset, porque no empuja el aire; se desliza a través de él. Y no la ves, porque la luz la ignora." |
+| 09 | NARRADOR | `p214_0` | PLANO MEDIO — Anatomía de un Milagro (Lección de Física en un Callejón), 35 mm | 6 | Lisset cerró los ojos, y por un momento, la realidad de Bogotá se desvaneció. |
+| 10 | NARRADOR | `p214_0` | PLANO MEDIO — Anatomía de un Milagro (Lección de Física en un Callejón), 35 mm | 10 | Miguel, desde su cabina, compartió con ella no solo palabras, sino Recuerdos. Le mostró los planos. Le mostró cómo construyó el carruaje que vino a buscarla. |
+| 11 | NARRADOR | `p214_0` | PLANO MEDIO — Anatomía de un Milagro (Lección de Física en un Callejón), 35 mm | 4 | FLASHBACK: 3 Años Antes (Astillero Orbital de Penumbra) |
 | 12 | NARRADOR | `p214_1` | PLANO MEDIO — El Casco: Zafiro y Metamateriales (La Capa de Invisibilidad Real), 35 mm | 5 | En la memoria compartida, Lisset vio el Laboratorio de Cristalografía. |
 | 13 | NARRADOR | `p214_1` | PLANO MEDIO — El Casco: Zafiro y Metamateriales (La Capa de Invisibilidad Real), 35 mm | 6 | No había soldadores ni chispas. Había láseres cultivando una estructura átomo por átomo. |
 | 14 | NARRADOR | `p214_1` | PLANO MEDIO — El Casco: Zafiro y Metamateriales (La Capa de Invisibilidad Real), 35 mm | 4 | La Cronos-II no estaba hecha de metal convencional. |
@@ -55,14 +55,14 @@ Descripción de escenas, plano por plano. 62 planos · duración estimada 7 min 
 | 49 | NARRADOR | `p214_3` | PLANO MEDIO — El Motor: Vela de Luz (La Energía Externa), 35 mm | 3 | Lisset abrió los ojos. |
 | 50 | NARRADOR | `p214_3` | PLANO MEDIO — El Motor: Vela de Luz (La Energía Externa), 35 mm | 4 | Ya no tenía miedo de la nave. La entendía. |
 | 51 | NARRADOR | `p214_3` | PLANO MEDIO — El Motor: Vela de Luz (La Energía Externa), 35 mm | 8 | Sabía que no era un monstruo alienígena, sino una máquina construida con las leyes de Newton, Pascal y Maxwell llevadas al límite. |
-| 52 | NARRADOR | `p214_3` | PLANO MEDIO — El Motor: Vela de Luz (La Energía Externa), 35 mm | 13 | "Ahora muévete," urgió Miguel, su voz volviendo a ser táctica. "Los Hombres de Gris se están reagrupando. Tienes que llegar al punto de extracción. Necesito meterte en el líquido antes de que cierren el cielo." |
-| 53 | NARRADOR | `p214_3` | PLANO MEDIO — El Motor: Vela de Luz (La Energía Externa), 35 mm | 4 | Lisset se levantó, sujetando su brazo herido. |
-| 54 | NARRADOR | `p214_3` | PLANO MEDIO — El Motor: Vela de Luz (La Energía Externa), 35 mm | 7 | Miró hacia arriba, donde la lluvia caía. Sabía que ahí arriba, invisible, flotaba la Aguja de Zafiro. |
+| 52 | NARRADOR | `p214_3x1` | PLANO MEDIO — El Motor: Vela de Luz (La Energía Externa), 35 mm | 13 | "Ahora muévete," urgió Miguel, su voz volviendo a ser táctica. "Los Hombres de Gris se están reagrupando. Tienes que llegar al punto de extracción. Necesito meterte en el líquido antes de que cierren el cielo." |
+| 53 | NARRADOR | `p214_3x1` | PLANO MEDIO — El Motor: Vela de Luz (La Energía Externa), 35 mm | 4 | Lisset se levantó, sujetando su brazo herido. |
+| 54 | NARRADOR | `p214_3x1` | PLANO MEDIO — El Motor: Vela de Luz (La Energía Externa), 35 mm | 7 | Miró hacia arriba, donde la lluvia caía. Sabía que ahí arriba, invisible, flotaba la Aguja de Zafiro. |
 | 55 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Líquido respirable... |
 | 56 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Espero que sepa a vainilla. |
-| 57 | NARRADOR | `p214_3` | PLANO MEDIO — El Motor: Vela de Luz (La Energía Externa), 35 mm | 3 | Análisis Educativo del Capítulo: |
-| 58 | NARRADOR | `p214_3` | PLANO MEDIO — El Motor: Vela de Luz (La Energía Externa), 35 mm | 13 | 1. Metamateriales: Se explica la invisibilidad no como magia ("capa de invisibilidad"), sino como manipulación de la trayectoria de la luz mediante nanoestructuras (índice de refracción negativo). Esto es ciencia real en desarrollo hoy en día. 2. |
-| 59 | NARRADOR | `p214_3` | PLANO MEDIO — El Motor: Vela de Luz (La Energía Externa), 35 mm | 7 | Ventilación Líquida: El uso de perfluorocarbonos es real (se usa en medicina experimental para neonatos o pulmones dañados). |
-| 60 | NARRADOR | `p214_3` | PLANO MEDIO — El Motor: Vela de Luz (La Energía Externa), 35 mm | 12 | La aplicación para amortiguación inercial (Principio de Pascal) es un tropo clásico del Hard Sci-Fi (como en The Abyss o Evangelion) y es la única solución física teórica para soportar altas Gs. 3. |
-| 61 | NARRADOR | `p214_3` | PLANO MEDIO — El Motor: Vela de Luz (La Energía Externa), 35 mm | 12 | Propulsión Externa (Beam-Powered Propulsion): Eliminar el motor y el combustible reduce la masa drásticamente, resolviendo el problema energético planteado en capítulos anteriores. La nave es ligera porque la "fuerza" se queda en el futuro. |
+| 57 | NARRADOR | `p214_3x1` | PLANO MEDIO — El Motor: Vela de Luz (La Energía Externa), 35 mm | 3 | Análisis Educativo del Capítulo: |
+| 58 | NARRADOR | `p214_3x1` | PLANO MEDIO — El Motor: Vela de Luz (La Energía Externa), 35 mm | 13 | 1. Metamateriales: Se explica la invisibilidad no como magia ("capa de invisibilidad"), sino como manipulación de la trayectoria de la luz mediante nanoestructuras (índice de refracción negativo). Esto es ciencia real en desarrollo hoy en día. 2. |
+| 59 | NARRADOR | `p214_3x1` | PLANO MEDIO — El Motor: Vela de Luz (La Energía Externa), 35 mm | 7 | Ventilación Líquida: El uso de perfluorocarbonos es real (se usa en medicina experimental para neonatos o pulmones dañados). |
+| 60 | NARRADOR | `p214_3x1` | PLANO MEDIO — El Motor: Vela de Luz (La Energía Externa), 35 mm | 12 | La aplicación para amortiguación inercial (Principio de Pascal) es un tropo clásico del Hard Sci-Fi (como en The Abyss o Evangelion) y es la única solución física teórica para soportar altas Gs. 3. |
+| 61 | NARRADOR | `p214_3x1` | PLANO MEDIO — El Motor: Vela de Luz (La Energía Externa), 35 mm | 12 | Propulsión Externa (Beam-Powered Propulsion): Eliminar el motor y el combustible reduce la masa drásticamente, resolviendo el problema energético planteado en capítulos anteriores. La nave es ligera porque la "fuerza" se queda en el futuro. |
 | 62 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |

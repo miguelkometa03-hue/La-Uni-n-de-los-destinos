@@ -4,16 +4,16 @@ Descripción de escenas, plano por plano. 85 planos · duración estimada 7 min 
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
-| 01 | NARRADOR | `p195_0` | PLANO MEDIO — p195·0, 35 mm | 8 | Ubicación: Hangar Privado "Prometeo", Nivel Cero de la Ciudadela. Evento: La Partida de Shimaitín. Nave: La Prometeo (Clase Explorador Experimental de Baltalaw). |
-| 02 | NARRADOR | `p195_0` | PLANO MEDIO — p195·0, 35 mm | 9 | La atmósfera en el Hangar Cero era pesada. No había multitudes, ni delegaciones diplomáticas. Solo el círculo íntimo: Miguel, Arturo, Esperanza, las Gemelas y Borek. |
-| 03 | NARRADOR | `p195_0` | PLANO MEDIO — p195·0, 35 mm | 3 | Frente a ellos descansaba la Prometeo. |
-| 04 | NARRADOR | `p195_0` | PLANO MEDIO — p195·0, 35 mm | 7 | No se parecía a las naves geométricas de Penumbra ni a las naves blancas de Kepler. |
-| 05 | NARRADOR | `p195_0` | PLANO MEDIO — p195·0, 35 mm | 13 | Era una nave extraña, asimétrica, de un metal plateado que parecía líquido detenido en el tiempo. Era la nave con la que Shimaitín había secuestrado a Miguel en 2014. La nave con la que huyeron de Draco. |
-| 06 | NARRADOR | `p195_0` | PLANO MEDIO — p195·0, 35 mm | 5 | La nave que había orbitado Kepler durante 50 años protegiéndolo. |
-| 07 | NARRADOR | `p195_0` | PLANO MEDIO — p195·0, 35 mm | 4 | Era una reliquia viva de su historia compartida. |
-| 08 | NARRADOR | `p195_0` | PLANO MEDIO — p195·0, 35 mm | 4 | Shimaitín estaba al pie de la rampa. |
-| 09 | NARRADOR | `p195_0` | PLANO MEDIO — p195·0, 35 mm | 13 | Sus diez tentáculos descansaban en el suelo, soportando su cuerpo cilíndrico sin la ayuda de sus habituales levitadores. Su piel, usualmente un festival de luces lógicas, hoy brillaba con un tono Ámbar Profundo y Constante. |
-| 10 | NARRADOR | `p195_0` | PLANO MEDIO — p195·0, 35 mm | 6 | En el lenguaje cromático de su especie, eso significaba: Culminación / Regreso al Origen. |
+| 01 | NARRADOR | `p195_0` | PLANO MEDIO — El Silencio del Maestro y el Regreso a Tesoro, 35 mm | 8 | Ubicación: Hangar Privado "Prometeo", Nivel Cero de la Ciudadela. Evento: La Partida de Shimaitín. Nave: La Prometeo (Clase Explorador Experimental de Baltalaw). |
+| 02 | NARRADOR | `p195_0` | PLANO MEDIO — El Silencio del Maestro y el Regreso a Tesoro, 35 mm | 9 | La atmósfera en el Hangar Cero era pesada. No había multitudes, ni delegaciones diplomáticas. Solo el círculo íntimo: Miguel, Arturo, Esperanza, las Gemelas y Borek. |
+| 03 | NARRADOR | `p195_0` | PLANO MEDIO — El Silencio del Maestro y el Regreso a Tesoro, 35 mm | 3 | Frente a ellos descansaba la Prometeo. |
+| 04 | NARRADOR | `p195_0` | PLANO MEDIO — El Silencio del Maestro y el Regreso a Tesoro, 35 mm | 7 | No se parecía a las naves geométricas de Penumbra ni a las naves blancas de Kepler. |
+| 05 | NARRADOR | `p195_0` | PLANO MEDIO — El Silencio del Maestro y el Regreso a Tesoro, 35 mm | 13 | Era una nave extraña, asimétrica, de un metal plateado que parecía líquido detenido en el tiempo. Era la nave con la que Shimaitín había secuestrado a Miguel en 2014. La nave con la que huyeron de Draco. |
+| 06 | NARRADOR | `p195_0` | PLANO MEDIO — El Silencio del Maestro y el Regreso a Tesoro, 35 mm | 5 | La nave que había orbitado Kepler durante 50 años protegiéndolo. |
+| 07 | NARRADOR | `p195_0` | PLANO MEDIO — El Silencio del Maestro y el Regreso a Tesoro, 35 mm | 4 | Era una reliquia viva de su historia compartida. |
+| 08 | NARRADOR | `p195_0` | PLANO MEDIO — El Silencio del Maestro y el Regreso a Tesoro, 35 mm | 4 | Shimaitín estaba al pie de la rampa. |
+| 09 | NARRADOR | `p195_0` | PLANO MEDIO — El Silencio del Maestro y el Regreso a Tesoro, 35 mm | 13 | Sus diez tentáculos descansaban en el suelo, soportando su cuerpo cilíndrico sin la ayuda de sus habituales levitadores. Su piel, usualmente un festival de luces lógicas, hoy brillaba con un tono Ámbar Profundo y Constante. |
+| 10 | NARRADOR | `p195_0` | PLANO MEDIO — El Silencio del Maestro y el Regreso a Tesoro, 35 mm | 6 | En el lenguaje cromático de su especie, eso significaba: Culminación / Regreso al Origen. |
 | 11 | NARRADOR | `p195_1` | PLANO MEDIO — La Decisión del Fundador, 35 mm | 7 | Miguel se acercó. Se sentía de nuevo como ese niño de 14 años asustado en Zipaquirá. |
 | 12 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | No tienes que irte, Sh'ma. |
 | 13 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 7 | La Unión apenas está gateando. Los Draken acaban de recibir sus motores. Los de Luyten siguen enfermos. |

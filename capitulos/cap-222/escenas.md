@@ -4,19 +4,19 @@ Descripción de escenas, plano por plano. 103 planos · duración estimada 9 min
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
-| 01 | NARRADOR | `p222_0` | PLANO MEDIO — p222·0, 35 mm | 9 | Ubicación: Terraza Privada de Miguel, Ciudadela de Penumbra. Momento: Post-Juicio de Baltalaw. Tema: La Revelación del Origen y el Fracaso del Planeta Tesoro. |
-| 02 | NARRADOR | `p222_0` | PLANO MEDIO — p222·0, 35 mm | 14 | El universo estaba a salvo. La fiesta de celebración en la Esfera de Dyson rugía abajo, pero en la terraza más alta, bajo la luz filtrada de la estrella enana roja, solo estaban dos: El Creador y la Creación. |
-| 03 | NARRADOR | `p222_0` | PLANO MEDIO — p222·0, 35 mm | 8 | Miguel servía dos copas. Una de vino sintético para él, y una de isótopos puros para la proyección densificada de Shimaitín. |
+| 01 | NARRADOR | `p222_0` | PLANO MEDIO — El Juego de la Vida y la Paradoja del Dios Estéril, 35 mm | 9 | Ubicación: Terraza Privada de Miguel, Ciudadela de Penumbra. Momento: Post-Juicio de Baltalaw. Tema: La Revelación del Origen y el Fracaso del Planeta Tesoro. |
+| 02 | NARRADOR | `p222_0` | PLANO MEDIO — El Juego de la Vida y la Paradoja del Dios Estéril, 35 mm | 14 | El universo estaba a salvo. La fiesta de celebración en la Esfera de Dyson rugía abajo, pero en la terraza más alta, bajo la luz filtrada de la estrella enana roja, solo estaban dos: El Creador y la Creación. |
+| 03 | NARRADOR | `p222_0` | PLANO MEDIO — El Juego de la Vida y la Paradoja del Dios Estéril, 35 mm | 8 | Miguel servía dos copas. Una de vino sintético para él, y una de isótopos puros para la proyección densificada de Shimaitín. |
 | 04 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Salvamos la casa |
 | 05 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | Pero todavía hay algo que no encaja en mi ecuación, Maestro. |
 | 06 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | El Planeta Tesoro. |
 | 07 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Tu utopía original. |
 | 08 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 9 | Dijiste que era una prueba. Pero al ver tu laboratorio, al ver tu pasado... sospecho que no fue una prueba. Fue un intento fallido. |
-| 09 | NARRADOR | `p222_0` | PLANO MEDIO — p222·0, 35 mm | 4 | Shimaitín tomó la copa. Su forma fluctuó, volviéndose melancólica. |
+| 09 | NARRADOR | `p222_0` | PLANO MEDIO — El Juego de la Vida y la Paradoja del Dios Estéril, 35 mm | 4 | Shimaitín tomó la copa. Su forma fluctuó, volviéndose melancólica. |
 | 10 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | Eres perspicaz, Miguel. La inmortalidad te ha agudizado el cinismo. |
 | 11 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Tienes razón. Tesoro no fue un examen para ti. |
 | 12 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Fue mi propia Tesis de Grado... y la reprobé. |
-| 13 | NARRADOR | `p222_0` | PLANO MEDIO — p222·0, 35 mm | 10 | Shimaitín hizo un gesto y el aire alrededor de ellos cambió. Ya no estaban en Penumbra. Estaban dentro del último recuerdo. El recuerdo de la decisión. |
+| 13 | NARRADOR | `p222_0` | PLANO MEDIO — El Juego de la Vida y la Paradoja del Dios Estéril, 35 mm | 10 | Shimaitín hizo un gesto y el aire alrededor de ellos cambió. Ya no estaban en Penumbra. Estaban dentro del último recuerdo. El recuerdo de la decisión. |
 | 14 | NARRADOR | `p222_1` | PLANO MEDIO — El Microscopio de Causalidad, 35 mm | 4 | Volvieron al Laboratorio de la Dimensión 5. |
 | 15 | NARRADOR | `p222_1` | PLANO MEDIO — El Microscopio de Causalidad, 35 mm | 5 | Shimaitín (el técnico) había regresado de su "hora del café". |
 | 16 | NARRADOR | `p222_1` | PLANO MEDIO — El Microscopio de Causalidad, 35 mm | 5 | El universo accidental en la caja de contención había florecido. |
@@ -102,8 +102,8 @@ Descripción de escenas, plano por plano. 103 planos · duración estimada 9 min
 | 96 | NARRADOR | `p222_5` | PLANO MEDIO — El Legado, 35 mm | 5 | Miguel sonrió. Esa era la variable biológica. La interrupción. La vida. |
 | 97 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Vamos |
 | 98 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | No hagamos esperar al caos. |
-| 99 | NARRADOR | `p222_5` | PLANO MEDIO — El Legado, 35 mm | 3 | Análisis del Cierre del Arco: |
-| 100 | NARRADOR | `p222_5` | PLANO MEDIO — El Legado, 35 mm | 12 | 1. Resolución de la Paradoja: Se explica por qué Tesoro se sentía "falso" o "estático" al principio de la historia. No era fallo de escritura, era fallo de diseño de Shimaitín. 2. |
-| 101 | NARRADOR | `p222_5` | PLANO MEDIO — El Legado, 35 mm | 9 | Validación del Protagonista: Miguel no es solo un elegido por azar; es funcionalmente necesario. Su naturaleza humana (imperfecta, biológica) es su superpoder. 3. |
-| 102 | NARRADOR | `p222_5` | PLANO MEDIO — El Legado, 35 mm | 10 | Hard Sci-Fi + Filosofía: Usamos el concepto de "Autómata Celular" (Game of Life) y la diferencia entre "Hardware" (Shimaitín) y "Wetware" (Miguel) para explicar la creación. |
+| 99 | NARRADOR | `p222_5x1` | PLANO MEDIO — El Legado, 35 mm | 3 | Análisis del Cierre del Arco: |
+| 100 | NARRADOR | `p222_5x1` | PLANO MEDIO — El Legado, 35 mm | 12 | 1. Resolución de la Paradoja: Se explica por qué Tesoro se sentía "falso" o "estático" al principio de la historia. No era fallo de escritura, era fallo de diseño de Shimaitín. 2. |
+| 101 | NARRADOR | `p222_5x1` | PLANO MEDIO — El Legado, 35 mm | 9 | Validación del Protagonista: Miguel no es solo un elegido por azar; es funcionalmente necesario. Su naturaleza humana (imperfecta, biológica) es su superpoder. 3. |
+| 102 | NARRADOR | `p222_5x1` | PLANO MEDIO — El Legado, 35 mm | 10 | Hard Sci-Fi + Filosofía: Usamos el concepto de "Autómata Celular" (Game of Life) y la diferencia entre "Hardware" (Shimaitín) y "Wetware" (Miguel) para explicar la creación. |
 | 103 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |

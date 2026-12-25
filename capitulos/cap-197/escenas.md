@@ -1,27 +1,27 @@
 # Capítulo 197: El Hexágono del Saber y la Mentira del Dios Futuro
 
-Descripción de escenas, plano por plano. 118 planos · duración estimada 10 min 32 s (la real depende de las voces).
+Descripción de escenas, plano por plano. 112 planos · duración estimada 10 min 5 s (la real depende de las voces).
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
-| 01 | NARRADOR | `p197_0` | PLANO MEDIO — p197·0, 35 mm | 6 | Ubicación: Campus Central de la Universidad del Pensamiento / Laboratorio de Astrofísica Temporal. |
-| 02 | NARRADOR | `p197_0` | PLANO MEDIO — p197·0, 35 mm | 5 | Especies Colaboradoras: Humanos, Kymati, Keplerianos, Draken, Wolf-Cyborgs, Eruditos de Ross. |
-| 03 | NARRADOR | `p197_0` | PLANO MEDIO — p197·0, 35 mm | 3 | Evento: Intercepción de un Artefacto Cronológico. |
-| 04 | NARRADOR | `p197_0` | PLANO MEDIO — p197·0, 35 mm | 9 | La Universidad del Pensamiento no era un edificio. Era una ciudadela de cristal que flotaba sobre los lagos de metano del hemisferio sur de Penumbra. |
-| 05 | NARRADOR | `p197_0` | PLANO MEDIO — p197·0, 35 mm | 6 | Allí, la segregación por especie había desaparecido. La necesidad obligaba a la mezcla. |
-| 06 | NARRADOR | `p197_0` | PLANO MEDIO — p197·0, 35 mm | 10 | En el Gran Auditorio Hexagonal, Miguel observaba una clase de "Ingeniería de Espacio Profundo". Era el orgullo de su obra. Seis especies trabajando en un solo motor: |
-| 07 | NARRADOR | `p197_0` | PLANO MEDIO — p197·0, 35 mm | 12 | 1. Los Kymati (La Mente): Calculaban las ecuaciones de flujo tensorial en tiempo real, vibrando los datos. 2. Los Wolf-1061 (Las Manos): Sus implantes cibernéticos soldaban y micro-ajustaban los componentes con precisión sub-atómica. 3. |
-| 08 | NARRADOR | `p197_0` | PLANO MEDIO — p197·0, 35 mm | 8 | Los Draken (La Fuerza): Movían las placas de blindaje de neutronio que ninguna grúa podía manipular con tanta rapidez. 4. |
-| 09 | NARRADOR | `p197_0` | PLANO MEDIO — p197·0, 35 mm | 9 | Los Keplerianos (La Seguridad): Con su resistencia a la radiación y gravedad, entraban al núcleo del reactor para inspecciones visuales que matarían a otros. 5. |
-| 10 | NARRADOR | `p197_0` | PLANO MEDIO — p197·0, 35 mm | 13 | Los Eruditos de Ross (La Memoria): Registraban cada paso, creando manuales universales para que el conocimiento no se perdiera. 6. Los Humanos (El Liderazgo): Jorge y Emilio coordinaban el caos, aportando la improvisación cuando la lógica fallaba. |
+| 01 | NARRADOR | `p197_0` | PLANO MEDIO — El Hexágono del Saber y la Mentira del Dios Futuro, 35 mm | 6 | Ubicación: Campus Central de la Universidad del Pensamiento / Laboratorio de Astrofísica Temporal. |
+| 02 | NARRADOR | `p197_0` | PLANO MEDIO — El Hexágono del Saber y la Mentira del Dios Futuro, 35 mm | 5 | Especies Colaboradoras: Humanos, Kymati, Keplerianos, Draken, Wolf-Cyborgs, Eruditos de Ross. |
+| 03 | NARRADOR | `p197_0` | PLANO MEDIO — El Hexágono del Saber y la Mentira del Dios Futuro, 35 mm | 3 | Evento: Intercepción de un Artefacto Cronológico. |
+| 04 | NARRADOR | `p197_0` | PLANO MEDIO — El Hexágono del Saber y la Mentira del Dios Futuro, 35 mm | 9 | La Universidad del Pensamiento no era un edificio. Era una ciudadela de cristal que flotaba sobre los lagos de metano del hemisferio sur de Penumbra. |
+| 05 | NARRADOR | `p197_0` | PLANO MEDIO — El Hexágono del Saber y la Mentira del Dios Futuro, 35 mm | 6 | Allí, la segregación por especie había desaparecido. La necesidad obligaba a la mezcla. |
+| 06 | NARRADOR | `p197_0` | PLANO MEDIO — El Hexágono del Saber y la Mentira del Dios Futuro, 35 mm | 10 | En el Gran Auditorio Hexagonal, Miguel observaba una clase de "Ingeniería de Espacio Profundo". Era el orgullo de su obra. Seis especies trabajando en un solo motor: |
+| 07 | NARRADOR | `p197_0` | PLANO MEDIO — El Hexágono del Saber y la Mentira del Dios Futuro, 35 mm | 12 | 1. Los Kymati (La Mente): Calculaban las ecuaciones de flujo tensorial en tiempo real, vibrando los datos. 2. Los Wolf-1061 (Las Manos): Sus implantes cibernéticos soldaban y micro-ajustaban los componentes con precisión sub-atómica. 3. |
+| 08 | NARRADOR | `p197_0` | PLANO MEDIO — El Hexágono del Saber y la Mentira del Dios Futuro, 35 mm | 8 | Los Draken (La Fuerza): Movían las placas de blindaje de neutronio que ninguna grúa podía manipular con tanta rapidez. 4. |
+| 09 | NARRADOR | `p197_0` | PLANO MEDIO — El Hexágono del Saber y la Mentira del Dios Futuro, 35 mm | 9 | Los Keplerianos (La Seguridad): Con su resistencia a la radiación y gravedad, entraban al núcleo del reactor para inspecciones visuales que matarían a otros. 5. |
+| 10 | NARRADOR | `p197_0` | PLANO MEDIO — El Hexágono del Saber y la Mentira del Dios Futuro, 35 mm | 13 | Los Eruditos de Ross (La Memoria): Registraban cada paso, creando manuales universales para que el conocimiento no se perdiera. 6. Los Humanos (El Liderazgo): Jorge y Emilio coordinaban el caos, aportando la improvisación cuando la lógica fallaba. |
 | 11 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 3 | Es hermoso, ¿verdad? |
 | 12 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 4 | Parecen hormigas de diferentes hormigueros construyendo juntas. |
 | 13 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 8 | Nunca pensé ver a un lagarto pasándole una llave inglesa a un robot, mientras una estrella de mar les grita las matemáticas. |
-| 14 | NARRADOR | `p197_0` | PLANO MEDIO — p197·0, 35 mm | 3 | Miguel sonrió. |
+| 14 | NARRADOR | `p197_0` | PLANO MEDIO — El Hexágono del Saber y la Mentira del Dios Futuro, 35 mm | 3 | Miguel sonrió. |
 | 15 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 3 | Es la Sinergia, papá. |
 | 16 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 5 | Solos, somos limitados. Juntos, somos una Civilización Tipo 2 en potencia. |
 | 17 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 4 | Estamos a punto de dar el salto. |
-| 18 | NARRADOR | `p197_0` | PLANO MEDIO — p197·0, 35 mm | 7 | Pero el salto que darían ese día no sería hacia adelante, sino hacia una trampa del tiempo. |
+| 18 | NARRADOR | `p197_0` | PLANO MEDIO — El Hexágono del Saber y la Mentira del Dios Futuro, 35 mm | 7 | Pero el salto que darían ese día no sería hacia adelante, sino hacia una trampa del tiempo. |
 | 19 | NARRADOR | `p197_1` | PLANO MEDIO — La Anomalía Temporal, 35 mm | 4 | Una alarma silenciosa vibró en el reloj de Miguel. |
 | 20 | NARRADOR | `p197_1` | PLANO MEDIO — La Anomalía Temporal, 35 mm | 7 | No era una alarma de invasión. Era una alerta del Ojo de Cronos (el prototipo de telescopio temporal). |
 | 21 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 4 | Evento Detectado: Ruptura de Causalidad en el Sector 9. |
@@ -57,8 +57,8 @@ Descripción de escenas, plano por plano. 118 planos · duración estimada 10 mi
 | 51 | NARRADOR | `p197_3` | PLANO MEDIO — La Proyección del Dios Fracasado, 35 mm | 5 | "Cada vez que intenté cambiar el ayer, destruí mil mañanas." |
 | 52 | NARRADOR | `p197_3` | PLANO MEDIO — La Proyección del Dios Fracasado, 35 mm | 5 | "Te envío este mensaje para advertirte: Detén el Proyecto Ojo de Cronos." |
 | 53 | NARRADOR | `p197_3` | PLANO MEDIO — La Proyección del Dios Fracasado, 35 mm | 7 | "No busques el pasado. No intentes revivir a los muertos de la Tierra. Solo traerás dolor." |
-| 54 | NARRADOR | `p197_3` | PLANO MEDIO — La Proyección del Dios Fracasado, 35 mm | 7 | "Confórmate con lo que tienes. Eres un dios, pero no eres el Creador. El Tiempo no nos pertenece." |
-| 55 | NARRADOR | `p197_3` | PLANO MEDIO — La Proyección del Dios Fracasado, 35 mm | 8 | La imagen del "Miguel Dios" se desvaneció con una lágrima de luz, dejando un silencio sepulcral en el laboratorio. |
+| 54 | NARRADOR | `p197_3x1` | PLANO MEDIO — La Proyección del Dios Fracasado, 35 mm | 7 | "Confórmate con lo que tienes. Eres un dios, pero no eres el Creador. El Tiempo no nos pertenece." |
+| 55 | NARRADOR | `p197_3x1` | PLANO MEDIO — La Proyección del Dios Fracasado, 35 mm | 8 | La imagen del "Miguel Dios" se desvaneció con una lágrima de luz, dejando un silencio sepulcral en el laboratorio. |
 | 56 | NARRADOR | `p197_4` | PLANO MEDIO — La Reacción de la Sala, 35 mm | 3 | Borek estaba temblando. |
 | 57 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | Jefe... si tú mismo lo dices desde el futuro... deberíamos escuchar. |
 | 58 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 5 | Somos Tipo 5 en el futuro y aun así fallamos. Es inútil. |
@@ -112,13 +112,7 @@ Descripción de escenas, plano por plano. 118 planos · duración estimada 10 mi
 | 106 | NARRADOR | `p197_5` | PLANO MEDIO — La Deducción del Genio (La Trampa), 35 mm | 4 | Miguel acelera el Proyecto Ojo de Cronos. |
 | 107 | NARRADOR | `p197_5` | PLANO MEDIO — La Deducción del Genio (La Trampa), 35 mm | 3 | Necesita más energía. |
 | 108 | NARRADOR | `p197_5` | PLANO MEDIO — La Deducción del Genio (La Trampa), 35 mm | 7 | Decide construir un Anillo de Partículas alrededor de la estrella Trappist-1 para usarla como una antena gigante. |
-| 109 | NARRADOR | `p197_5` | PLANO MEDIO — La Deducción del Genio (La Trampa), 35 mm | 4 | Esto requiere la colaboración total de las 6 razas. |
-| 110 | NARRADOR | `p197_5` | PLANO MEDIO — La Deducción del Genio (La Trampa), 35 mm | 12 | Pero al encender el Ojo por primera vez... no ve el pasado de la Tierra. Ve algo más perturbador: Se ve a sí mismo, en una habitación blanca, conectado a cables. Ve "el exterior". |
-| 111 | NARRADOR | `p197_5` | PLANO MEDIO — La Deducción del Genio (La Trampa), 35 mm | 5 | Y eso confirma su teoría: El Universo es un Laboratorio. |
-| 112 | NARRADOR | `noche3` | PLANO MEDIO — noche3, 35 mm | 10 | Esa noche, Miguel leyó en voz baja la lista de lo que habían pagado: espejos, años de trabajo, un perro, un gato, una hora de estrella. |
-| 113 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Y lo que ganamos, ¿qué es? |
-| 114 | LYRA | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 3 | Una pregunta mejor, abuelo. |
-| 115 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Anótala. |
-| 116 | LYRA | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 3 | Ya está anotada. |
-| 117 | NARRADOR | `silencio` | PLANO MEDIO — silencio, 35 mm | 5 | Se quedaron los dos mirando la estrella roja. No dijeron más. |
-| 118 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |
+| 109 | NARRADOR | `p197_5x1` | PLANO MEDIO — La Deducción del Genio (La Trampa), 35 mm | 4 | Esto requiere la colaboración total de las 6 razas. |
+| 110 | NARRADOR | `p197_5x1` | PLANO MEDIO — La Deducción del Genio (La Trampa), 35 mm | 12 | Pero al encender el Ojo por primera vez... no ve el pasado de la Tierra. Ve algo más perturbador: Se ve a sí mismo, en una habitación blanca, conectado a cables. Ve "el exterior". |
+| 111 | NARRADOR | `p197_5x1` | PLANO MEDIO — La Deducción del Genio (La Trampa), 35 mm | 5 | Y eso confirma su teoría: El Universo es un Laboratorio. |
+| 112 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |

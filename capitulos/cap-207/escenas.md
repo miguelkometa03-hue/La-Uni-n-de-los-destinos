@@ -4,18 +4,18 @@ Descripción de escenas, plano por plano. 115 planos · duración estimada 9 min
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
-| 01 | NARRADOR | `p207_0` | PLANO MEDIO — p207·0, 35 mm | 10 | Ubicación: Sala de Estrategia Profunda (Búnker de Cronos). Tema: Auditoría Energética y Resolución de Paradojas Físicas. Conflicto: La demanda de los científicos teóricos vs. La obsesión de Miguel. |
-| 02 | NARRADOR | `p207_0` | PLANO MEDIO — p207·0, 35 mm | 4 | El secreto del Unbihexio (Elemento 126) no duró mucho. |
-| 03 | NARRADOR | `p207_0` | PLANO MEDIO — p207·0, 35 mm | 12 | Aunque Miguel ocultó el proyecto del viaje en el tiempo, no pudo ocultar la existencia del nuevo material. Los sensores de la Universidad detectaron la anomalía gravitatoria cuando la sonda Ícaro trajo el neutronio. |
-| 04 | NARRADOR | `p207_0` | PLANO MEDIO — p207·0, 35 mm | 8 | Un comité de tres científicos teóricos (un Kymati, un Erudito de Ross y un Físico Humano) solicitó una audiencia de emergencia. |
-| 05 | NARRADOR | `p207_0` | PLANO MEDIO — p207·0, 35 mm | 9 | Miguel los recibió sentado en su silla de mando, con los ojos cerrados, mientras Cero procesaba billones de datos por segundo en su corteza cerebral. |
+| 01 | NARRADOR | `p207_0` | PLANO MEDIO — La Ecuación del Peso Muerto y la Tiranía de los Julios, 35 mm | 10 | Ubicación: Sala de Estrategia Profunda (Búnker de Cronos). Tema: Auditoría Energética y Resolución de Paradojas Físicas. Conflicto: La demanda de los científicos teóricos vs. La obsesión de Miguel. |
+| 02 | NARRADOR | `p207_0` | PLANO MEDIO — La Ecuación del Peso Muerto y la Tiranía de los Julios, 35 mm | 4 | El secreto del Unbihexio (Elemento 126) no duró mucho. |
+| 03 | NARRADOR | `p207_0` | PLANO MEDIO — La Ecuación del Peso Muerto y la Tiranía de los Julios, 35 mm | 12 | Aunque Miguel ocultó el proyecto del viaje en el tiempo, no pudo ocultar la existencia del nuevo material. Los sensores de la Universidad detectaron la anomalía gravitatoria cuando la sonda Ícaro trajo el neutronio. |
+| 04 | NARRADOR | `p207_0` | PLANO MEDIO — La Ecuación del Peso Muerto y la Tiranía de los Julios, 35 mm | 8 | Un comité de tres científicos teóricos (un Kymati, un Erudito de Ross y un Físico Humano) solicitó una audiencia de emergencia. |
+| 05 | NARRADOR | `p207_0` | PLANO MEDIO — La Ecuación del Peso Muerto y la Tiranía de los Julios, 35 mm | 9 | Miguel los recibió sentado en su silla de mando, con los ojos cerrados, mientras Cero procesaba billones de datos por segundo en su corteza cerebral. |
 | 06 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Excelencia |
 | 07 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Sabemos que tiene el Metal Lázaro. |
 | 08 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Sabemos que resiste el calor de la estrella. |
 | 09 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Proponemos el Proyecto: Corazón Blanco. |
 | 10 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 11 | Queremos usar el Elemento 126 para construir pozos de extracción en el núcleo de Trappist-1. Si aceleramos su consumo, podemos convertir nuestra enana roja en una Enana Blanca artificial. |
 | 11 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 6 | Obtendríamos Energía Infinita para toda la Unión. Terminaríamos con la escasez para siempre. |
-| 12 | NARRADOR | `p207_0` | PLANO MEDIO — p207·0, 35 mm | 5 | Miguel abrió los ojos. El brillo violeta hizo retroceder a los científicos. |
+| 12 | NARRADOR | `p207_0` | PLANO MEDIO — La Ecuación del Peso Muerto y la Tiranía de los Julios, 35 mm | 5 | Miguel abrió los ojos. El brillo violeta hizo retroceder a los científicos. |
 | 13 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | ¿Energía infinita? |
 | 14 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | No existe tal cosa. Solo existe la transformación eficiente. |
 | 15 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 9 | Y ustedes proponen matar nuestra estrella, acortar su vida de trillones de años a unos pocos siglos, ¿solo para tener luces más brillantes hoy? |
@@ -25,7 +25,7 @@ Descripción de escenas, plano por plano. 115 planos · duración estimada 9 min
 | 19 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | ¡Los cálculos indican...! |
 | 20 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Cero |
 | 21 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Muéstrales los números reales. |
-| 22 | NARRADOR | `p207_0` | PLANO MEDIO — p207·0, 35 mm | 6 | La IA proyectó un holograma de cifras rojas que flotaron en el aire. |
+| 22 | NARRADOR | `p207_0` | PLANO MEDIO — La Ecuación del Peso Muerto y la Tiranía de los Julios, 35 mm | 6 | La IA proyectó un holograma de cifras rojas que flotaron en el aire. |
 | 23 | NARRADOR | `p207_1` | PLANO MEDIO — La Auditoría Energética (Los Números del Tiempo), 35 mm | 7 | Cuando los científicos se fueron, indignados pero obedientes, Miguel se quedó solo con Jax, Lyra y Arturo. |
 | 24 | NARRADOR | `p207_1` | PLANO MEDIO — La Auditoría Energética (Los Números del Tiempo), 35 mm | 4 | Era hora de enfrentar la realidad matemática del viaje. |
 | 25 | NARRADOR | `p207_1` | PLANO MEDIO — La Auditoría Energética (Los Números del Tiempo), 35 mm | 4 | Miguel se levantó y caminó hacia la pizarra. |
@@ -96,9 +96,9 @@ Descripción de escenas, plano por plano. 115 planos · duración estimada 9 min
 | 90 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Inicia la migración. |
 | 91 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 6 | Deja las funciones motoras básicas en el cuerpo viejo para mantenerlo vivo en el hielo. |
 | 92 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | Mueve el "Yo" y la Base de Datos al cuerpo nuevo. |
-| 93 | CERO | `cero_ia` | PLANO MEDIO — cero·ia, 35 mm | 8 | ADVERTENCIA. EL CEREBRO DEL CLON ES BIOLÓGICO ESTÁNDAR. NO TIENE IMPLANTES. LA CAPACIDAD DE PROCESAMIENTO SE REDUCIRÁ EN UN 99%. |
-| 94 | CERO | `cero_ia` | PLANO MEDIO — cero·ia, 35 mm | 4 | SENTIRÁS DOLOR. SENTIRÁS HAMBRE. SENTIRÁS HORMONAS ADOLESCENTES. |
-| 95 | CERO | `cero_ia` | PLANO MEDIO — cero·ia, 35 mm | 6 | YO ME COMPRIMIRÉ EN EL SUBINCONSCIENTE PARA CABER, PERO NO PODRÉ AYUDARTE CON CÁLCULOS COMPLEJOS. |
+| 93 | CERO | `cero_ia` | PLANO MEDIO — IA Cero, 35 mm | 8 | ADVERTENCIA. EL CEREBRO DEL CLON ES BIOLÓGICO ESTÁNDAR. NO TIENE IMPLANTES. LA CAPACIDAD DE PROCESAMIENTO SE REDUCIRÁ EN UN 99%. |
+| 94 | CERO | `cero_ia` | PLANO MEDIO — IA Cero, 35 mm | 4 | SENTIRÁS DOLOR. SENTIRÁS HAMBRE. SENTIRÁS HORMONAS ADOLESCENTES. |
+| 95 | CERO | `cero_ia` | PLANO MEDIO — IA Cero, 35 mm | 6 | YO ME COMPRIMIRÉ EN EL SUBINCONSCIENTE PARA CABER, PERO NO PODRÉ AYUDARTE CON CÁLCULOS COMPLEJOS. |
 | 96 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Acepto la degradación |
 | 97 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Para ser humano, debo ser limitado. |
 | 98 | NARRADOR | `p207_4` | PLANO MEDIO — La Transferencia de Conciencia, 35 mm | 4 | Arturo tomó la mano del cuerpo adulto de Miguel. |
@@ -114,8 +114,8 @@ Descripción de escenas, plano por plano. 115 planos · duración estimada 9 min
 | 108 | NARRADOR | `p207_4` | PLANO MEDIO — La Transferencia de Conciencia, 35 mm | 6 | Intentó hablar. Su voz le salió aguda, se le rompió en un "gallo". |
 | 109 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Maldita sea |
 | 110 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | La pubertad. Había olvidado lo incómoda que es esta arquitectura. |
-| 111 | NARRADOR | `p207_4` | PLANO MEDIO — La Transferencia de Conciencia, 35 mm | 3 | Se sentó. Miró a Arturo. |
-| 112 | CERO | `p207_4` | PLANO MEDIO — La Transferencia de Conciencia, 35 mm | 3 | Padre. Estoy listo. |
+| 111 | NARRADOR | `p207_4x1` | PLANO MEDIO — La Transferencia de Conciencia, 35 mm | 3 | Se sentó. Miró a Arturo. |
+| 112 | CERO | `p207_4x1` | PLANO MEDIO — La Transferencia de Conciencia, 35 mm | 3 | Padre. Estoy listo. |
 | 113 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Meteme en la cápsula. |
-| 114 | CERO | `p207_4` | PLANO MEDIO — La Transferencia de Conciencia, 35 mm | 3 | Y enciende el Neutronio. |
+| 114 | CERO | `p207_4x1` | PLANO MEDIO — La Transferencia de Conciencia, 35 mm | 3 | Y enciende el Neutronio. |
 | 115 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |

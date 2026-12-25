@@ -1,26 +1,26 @@
 # Capítulo 192: Los Nietos de la Gravedad (Sangre Violeta)
 
-Descripción de escenas, plano por plano. 147 planos · duración estimada 12 min 11 s (la real depende de las voces).
+Descripción de escenas, plano por plano. 131 planos · duración estimada 10 min 36 s (la real depende de las voces).
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
-| 01 | NARRADOR | `p192_0` | PLANO MEDIO — p192·0, 35 mm | 8 | Ubicación: Puerto Espacial "Zenit", Órbita de Penumbra / Sala de Cuarentena. Evento: Llegada de la Flota Real de Kepler-452b. |
-| 02 | NARRADOR | `p192_0` | PLANO MEDIO — p192·0, 35 mm | 5 | Lección del Día: Biomecánica y Adaptación a la Gravedad (Ley Cuadrado-Cubo). |
-| 03 | NARRADOR | `p192_0` | PLANO MEDIO — p192·0, 35 mm | 7 | La lluvia de sulfato de cobre había salvado el día, pero la guerra biológica apenas comenzaba. |
-| 04 | NARRADOR | `p192_0` | PLANO MEDIO — p192·0, 35 mm | 6 | Arturo había encontrado manchas de moho negro en las hojas de sus tomates "eternos". |
-| 05 | NARRADOR | `p192_0` | PLANO MEDIO — p192·0, 35 mm | 5 | Jorge había encontrado corrosión bacteriana en el chasis de un dron. |
-| 06 | NARRADOR | `p192_0` | PLANO MEDIO — p192·0, 35 mm | 3 | La infección estaba latente. |
-| 07 | NARRADOR | `p192_0` | PLANO MEDIO — p192·0, 35 mm | 7 | En medio de esta paranoia microscópica, los sensores de largo alcance detectaron tres naves saliendo del hiperespacio. |
-| 08 | NARRADOR | `p192_0` | PLANO MEDIO — p192·0, 35 mm | 6 | No eran negras como las de Penumbra, ni orgánicas como las del Sínodo. |
-| 09 | NARRADOR | `p192_0` | PLANO MEDIO — p192·0, 35 mm | 5 | Eran blancas, de cerámica y aleaciones compuestas, con diseños elegantes y curvos. |
-| 10 | NARRADOR | `p192_0` | PLANO MEDIO — p192·0, 35 mm | 8 | En el casco llevaban un emblema: Un Átomo rodeado por Laureles. El escudo de armas de la Casa de Miguel en Kepler. |
-| 11 | SHIMAITÍN | `p192_0` | PLANO MEDIO — p192·0, 35 mm | 3 | Identificación confirmada |
-| 12 | SHIMAITÍN | `p192_0` | PLANO MEDIO — p192·0, 35 mm | 5 | Son los Hijos del Exilio. La Flota de Suri ha llegado. |
-| 13 | NARRADOR | `p192_0` | PLANO MEDIO — p192·0, 35 mm | 7 | Miguel se ajustó la túnica. Miró a sus padres y primos, que esperaban ansiosos en la esclusa. |
-| 14 | SHIMAITÍN | `p192_0` | PLANO MEDIO — p192·0, 35 mm | 3 | Escuchen bien. |
-| 15 | SHIMAITÍN | `p192_0` | PLANO MEDIO — p192·0, 35 mm | 3 | Van a conocer a mis... nietos. |
-| 16 | SHIMAITÍN | `p192_0` | PLANO MEDIO — p192·0, 35 mm | 3 | No biológicos. Pero nietos de corazón. |
-| 17 | SHIMAITÍN | `p192_0` | PLANO MEDIO — p192·0, 35 mm | 9 | No se asusten por su apariencia. En su mundo, la gravedad es el doble que en la Tierra. La evolución los ha hecho... compactos. |
+| 01 | NARRADOR | `p192_0` | PLANO MEDIO — Los Nietos de la Gravedad (Sangre Violeta), 35 mm | 8 | Ubicación: Puerto Espacial "Zenit", Órbita de Penumbra / Sala de Cuarentena. Evento: Llegada de la Flota Real de Kepler-452b. |
+| 02 | NARRADOR | `p192_0` | PLANO MEDIO — Los Nietos de la Gravedad (Sangre Violeta), 35 mm | 5 | Lección del Día: Biomecánica y Adaptación a la Gravedad (Ley Cuadrado-Cubo). |
+| 03 | NARRADOR | `p192_0` | PLANO MEDIO — Los Nietos de la Gravedad (Sangre Violeta), 35 mm | 7 | La lluvia de sulfato de cobre había salvado el día, pero la guerra biológica apenas comenzaba. |
+| 04 | NARRADOR | `p192_0` | PLANO MEDIO — Los Nietos de la Gravedad (Sangre Violeta), 35 mm | 6 | Arturo había encontrado manchas de moho negro en las hojas de sus tomates "eternos". |
+| 05 | NARRADOR | `p192_0` | PLANO MEDIO — Los Nietos de la Gravedad (Sangre Violeta), 35 mm | 5 | Jorge había encontrado corrosión bacteriana en el chasis de un dron. |
+| 06 | NARRADOR | `p192_0` | PLANO MEDIO — Los Nietos de la Gravedad (Sangre Violeta), 35 mm | 3 | La infección estaba latente. |
+| 07 | NARRADOR | `p192_0` | PLANO MEDIO — Los Nietos de la Gravedad (Sangre Violeta), 35 mm | 7 | En medio de esta paranoia microscópica, los sensores de largo alcance detectaron tres naves saliendo del hiperespacio. |
+| 08 | NARRADOR | `p192_0` | PLANO MEDIO — Los Nietos de la Gravedad (Sangre Violeta), 35 mm | 6 | No eran negras como las de Penumbra, ni orgánicas como las del Sínodo. |
+| 09 | NARRADOR | `p192_0` | PLANO MEDIO — Los Nietos de la Gravedad (Sangre Violeta), 35 mm | 5 | Eran blancas, de cerámica y aleaciones compuestas, con diseños elegantes y curvos. |
+| 10 | NARRADOR | `p192_0` | PLANO MEDIO — Los Nietos de la Gravedad (Sangre Violeta), 35 mm | 8 | En el casco llevaban un emblema: Un Átomo rodeado por Laureles. El escudo de armas de la Casa de Miguel en Kepler. |
+| 11 | SHIMAITÍN | `p192_0` | PLANO MEDIO — Los Nietos de la Gravedad (Sangre Violeta), 35 mm | 3 | Identificación confirmada |
+| 12 | SHIMAITÍN | `p192_0` | PLANO MEDIO — Los Nietos de la Gravedad (Sangre Violeta), 35 mm | 5 | Son los Hijos del Exilio. La Flota de Suri ha llegado. |
+| 13 | NARRADOR | `p192_0` | PLANO MEDIO — Los Nietos de la Gravedad (Sangre Violeta), 35 mm | 7 | Miguel se ajustó la túnica. Miró a sus padres y primos, que esperaban ansiosos en la esclusa. |
+| 14 | SHIMAITÍN | `p192_0` | PLANO MEDIO — Los Nietos de la Gravedad (Sangre Violeta), 35 mm | 3 | Escuchen bien. |
+| 15 | SHIMAITÍN | `p192_0` | PLANO MEDIO — Los Nietos de la Gravedad (Sangre Violeta), 35 mm | 3 | Van a conocer a mis... nietos. |
+| 16 | SHIMAITÍN | `p192_0` | PLANO MEDIO — Los Nietos de la Gravedad (Sangre Violeta), 35 mm | 3 | No biológicos. Pero nietos de corazón. |
+| 17 | SHIMAITÍN | `p192_0` | PLANO MEDIO — Los Nietos de la Gravedad (Sangre Violeta), 35 mm | 9 | No se asusten por su apariencia. En su mundo, la gravedad es el doble que en la Tierra. La evolución los ha hecho... compactos. |
 | 18 | NARRADOR | `p192_1` | PLANO MEDIO — El Desembarco de los Tanques Humanos, 35 mm | 4 | La nave insignia, El Legado de Lían, atracó. |
 | 19 | NARRADOR | `p192_1` | PLANO MEDIO — El Desembarco de los Tanques Humanos, 35 mm | 4 | La rampa bajó con un siseo de despresurización. |
 | 20 | NARRADOR | `p192_1` | PLANO MEDIO — El Desembarco de los Tanques Humanos, 35 mm | 7 | Arturo y Esperanza estiraron el cuello, esperando ver gente alta y esbelta, como los elfos de las películas. |
@@ -124,30 +124,14 @@ Descripción de escenas, plano por plano. 147 planos · duración estimada 12 mi
 | 118 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Adelante. |
 | 119 | LYRA | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 6 | Vamos a enseñarles a esos hongos que en esta casa no se desperdicia la comida. |
 | 120 | NARRADOR | `p192_5` | PLANO MEDIO — La Alianza de Sangre y Ciencia, 35 mm | 3 | Resumen Educativo: |
-| 121 | NARRADOR | `p192_5` | PLANO MEDIO — La Alianza de Sangre y Ciencia, 35 mm | 8 | 1. Gravedad y Biología: Se explica cómo una gravedad alta (2G) favorece cuerpos bajos, huesos densos y sistemas circulatorios potentes (Keplerianos). 2. |
-| 122 | NARRADOR | `p192_5` | PLANO MEDIO — La Alianza de Sangre y Ciencia, 35 mm | 13 | Ley Cuadrado-Cubo: Implícitamente se enseña que si aumentas el tamaño de un organismo, su volumen (y peso) crece más rápido que su superficie/fuerza estructural. Por eso en alta gravedad, ser grande es una desventaja estructural. 3. |
-| 123 | NARRADOR | `p192_5` | PLANO MEDIO — La Alianza de Sangre y Ciencia, 35 mm | 6 | Metabolismo: Se menciona la relación entre esfuerzo físico (vencer la gravedad) y la necesidad calórica. |
-| 124 | NARRADOR | `p192_5` | PLANO MEDIO — La Alianza de Sangre y Ciencia, 35 mm | 3 | Siguiente Paso: |
-| 125 | NARRADOR | `p192_5` | PLANO MEDIO — La Alianza de Sangre y Ciencia, 35 mm | 3 | La Batalla del Invernadero. |
-| 126 | NARRADOR | `p192_5` | PLANO MEDIO — La Alianza de Sangre y Ciencia, 35 mm | 4 | Combate cerrado dentro de los domos agrícolas. |
-| 127 | NARRADOR | `p192_5` | PLANO MEDIO — La Alianza de Sangre y Ciencia, 35 mm | 5 | Las plantas de tomate mutadas por el Sínodo atacan a Arturo. |
-| 128 | NARRADOR | `p192_5` | PLANO MEDIO — La Alianza de Sangre y Ciencia, 35 mm | 5 | Los Keplerianos usan su fuerza bruta para arrancar las "malas hierbas" gigantes. |
-| 129 | NARRADOR | `p192_5` | PLANO MEDIO — La Alianza de Sangre y Ciencia, 35 mm | 8 | Arturo dirige la fumigación química mientras Jorge y Emilio vuelan drones entre las ramas para disparar a los núcleos de esporas. |
-| 130 | NARRADOR | `p192_5` | PLANO MEDIO — La Alianza de Sangre y Ciencia, 35 mm | 4 | Es "Plants vs. Zombies", versión Sci-Fi Hard. |
-| 131 | NARRADOR | `brisa` | PLANO MEDIO — brisa, 35 mm | 9 | Una brisa fría subió por la azotea. Miguel se subió el cuello del abrigo y miró las lámparas de cristal encendidas en la plaza. |
-| 132 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Parecen estrellas pequeñas. |
-| 133 | LIAN | `cara_lian` | PRIMER PLANO — Lian, 85 mm | 3 | Son lámparas. Pero también. |
-| 134 | NARRADOR | `noche` | PLANO MEDIO — noche, 35 mm | 11 | Esa noche, Miguel recorrió la Escuela sin prisa. Pasó frente al aula, frente al taller de Cero, frente a la sala 104. En cada puerta se detuvo un momento. |
-| 135 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Si no vuelvo, todo esto sigue. |
-| 136 | LIAN | `cara_lian` | PRIMER PLANO — Lian, 85 mm | 3 | Si no vuelves, yo te busco. |
-| 137 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | No, Lían. Si no vuelvo, tú enseñas. |
-| 138 | LIAN | `cara_lian` | PRIMER PLANO — Lian, 85 mm | 3 | Las dos cosas se pueden hacer. |
-| 139 | NARRADOR | `taller` | PLANO MEDIO — taller, 35 mm | 10 | En el taller de Borek, la última barra de hierro del anillo reposaba sobre el yunque. Borek, con el martillo sobre el hombro, miró al maestro entrar. |
-| 140 | BOREK | `cara_tulo` | PRIMER PLANO — Tulo, 85 mm | 9 | Patrón, le voy a decir una cosa. Yo no entiendo nada de lo que van a hacer. Pero entiendo que usted vuelve para la cena. |
-| 141 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Eso sí. |
-| 142 | NARRADOR | `gemelas` | PLANO MEDIO — gemelas, 35 mm | 8 | Las Gemelas llegaron con una bandeja. Una dijo que era sopa; la otra, que era una excusa para verlo. |
-| 143 | LYRA | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 5 | Come, abuelo. Hay que subir a la cápsula con el estómago lleno. |
-| 144 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Come tú también. Estás flaca. |
-| 145 | LYRA | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 3 | Eso lo dice mi madre. |
-| 146 | NARRADOR | `ultima` | PLANO MEDIO — ultima, 35 mm | 15 | Cuando la luz roja del atardecer se apagó, Miguel se quedó un rato más en la azotea. Abajo, en el Jardín, el cuerpo de catorce años dormía en su tanque, con una lámpara de cristal sobre el pecho, como una vela. |
-| 147 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |
+| 121 | NARRADOR | `p192_5x1` | PLANO MEDIO — La Alianza de Sangre y Ciencia, 35 mm | 8 | 1. Gravedad y Biología: Se explica cómo una gravedad alta (2G) favorece cuerpos bajos, huesos densos y sistemas circulatorios potentes (Keplerianos). 2. |
+| 122 | NARRADOR | `p192_5x1` | PLANO MEDIO — La Alianza de Sangre y Ciencia, 35 mm | 13 | Ley Cuadrado-Cubo: Implícitamente se enseña que si aumentas el tamaño de un organismo, su volumen (y peso) crece más rápido que su superficie/fuerza estructural. Por eso en alta gravedad, ser grande es una desventaja estructural. 3. |
+| 123 | NARRADOR | `p192_5x1` | PLANO MEDIO — La Alianza de Sangre y Ciencia, 35 mm | 6 | Metabolismo: Se menciona la relación entre esfuerzo físico (vencer la gravedad) y la necesidad calórica. |
+| 124 | NARRADOR | `p192_5x1` | PLANO MEDIO — La Alianza de Sangre y Ciencia, 35 mm | 3 | Siguiente Paso: |
+| 125 | NARRADOR | `p192_5x1` | PLANO MEDIO — La Alianza de Sangre y Ciencia, 35 mm | 3 | La Batalla del Invernadero. |
+| 126 | NARRADOR | `p192_5x1` | PLANO MEDIO — La Alianza de Sangre y Ciencia, 35 mm | 4 | Combate cerrado dentro de los domos agrícolas. |
+| 127 | NARRADOR | `p192_5x1` | PLANO MEDIO — La Alianza de Sangre y Ciencia, 35 mm | 5 | Las plantas de tomate mutadas por el Sínodo atacan a Arturo. |
+| 128 | NARRADOR | `p192_5x1` | PLANO MEDIO — La Alianza de Sangre y Ciencia, 35 mm | 5 | Los Keplerianos usan su fuerza bruta para arrancar las "malas hierbas" gigantes. |
+| 129 | NARRADOR | `p192_5x1` | PLANO MEDIO — La Alianza de Sangre y Ciencia, 35 mm | 8 | Arturo dirige la fumigación química mientras Jorge y Emilio vuelan drones entre las ramas para disparar a los núcleos de esporas. |
+| 130 | NARRADOR | `p192_5x1` | PLANO MEDIO — La Alianza de Sangre y Ciencia, 35 mm | 4 | Es "Plants vs. Zombies", versión Sci-Fi Hard. |
+| 131 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |

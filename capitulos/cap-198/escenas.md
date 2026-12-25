@@ -1,16 +1,16 @@
 # Capítulo 198: El Anillo de Cronos y los Fotones Fantasmas
 
-Descripción de escenas, plano por plano. 157 planos · duración estimada 12 min 58 s (la real depende de las voces).
+Descripción de escenas, plano por plano. 141 planos · duración estimada 11 min 38 s (la real depende de las voces).
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
-| 01 | NARRADOR | `p198_0` | PLANO MEDIO — p198·0, 35 mm | 10 | Ubicación: Órbita Solar Baja de la Estrella TRAPPIST-1 (Penumbra). Proyecto: El Ojo de Cronos (Fase de Construcción Final). Tecnología: Lente Gravitacional Solar y Reconstrucción Cuántica de Imágenes. |
-| 02 | NARRADOR | `p198_0` | PLANO MEDIO — p198·0, 35 mm | 4 | Miguel había ignorado la advertencia de la esfera falsa. |
-| 03 | NARRADOR | `p198_0` | PLANO MEDIO — p198·0, 35 mm | 8 | Si alguien se tomaba la molestia de falsificar un mensaje del futuro para detenerlo, significaba que estaba en el camino correcto. |
-| 04 | NARRADOR | `p198_0` | PLANO MEDIO — p198·0, 35 mm | 4 | La orden fue dada: Construir el Ojo. |
-| 05 | NARRADOR | `p198_0` | PLANO MEDIO — p198·0, 35 mm | 10 | No era un telescopio de cristal. Era un Acelerador de Partículas y Antena Interferométrica de 50.000 kilómetros de diámetro, rodeando el ecuador de la estrella enana roja. |
-| 06 | NARRADOR | `p198_0` | PLANO MEDIO — p198·0, 35 mm | 9 | El objetivo: Usar la inmensa gravedad de la estrella para doblar la luz que venía desde la Tierra y amplificarla millones de veces. |
-| 07 | NARRADOR | `p198_0` | PLANO MEDIO — p198·0, 35 mm | 10 | Querían capturar los "Fotones Fantasmas": la luz tenue que salió de la Tierra hace 40 años (tiempo local) y que ahora pasaba cerca de su sistema. |
+| 01 | NARRADOR | `p198_0` | PLANO MEDIO — El Anillo de Cronos y los Fotones Fantasmas, 35 mm | 10 | Ubicación: Órbita Solar Baja de la Estrella TRAPPIST-1 (Penumbra). Proyecto: El Ojo de Cronos (Fase de Construcción Final). Tecnología: Lente Gravitacional Solar y Reconstrucción Cuántica de Imágenes. |
+| 02 | NARRADOR | `p198_0` | PLANO MEDIO — El Anillo de Cronos y los Fotones Fantasmas, 35 mm | 4 | Miguel había ignorado la advertencia de la esfera falsa. |
+| 03 | NARRADOR | `p198_0` | PLANO MEDIO — El Anillo de Cronos y los Fotones Fantasmas, 35 mm | 8 | Si alguien se tomaba la molestia de falsificar un mensaje del futuro para detenerlo, significaba que estaba en el camino correcto. |
+| 04 | NARRADOR | `p198_0` | PLANO MEDIO — El Anillo de Cronos y los Fotones Fantasmas, 35 mm | 4 | La orden fue dada: Construir el Ojo. |
+| 05 | NARRADOR | `p198_0` | PLANO MEDIO — El Anillo de Cronos y los Fotones Fantasmas, 35 mm | 10 | No era un telescopio de cristal. Era un Acelerador de Partículas y Antena Interferométrica de 50.000 kilómetros de diámetro, rodeando el ecuador de la estrella enana roja. |
+| 06 | NARRADOR | `p198_0` | PLANO MEDIO — El Anillo de Cronos y los Fotones Fantasmas, 35 mm | 9 | El objetivo: Usar la inmensa gravedad de la estrella para doblar la luz que venía desde la Tierra y amplificarla millones de veces. |
+| 07 | NARRADOR | `p198_0` | PLANO MEDIO — El Anillo de Cronos y los Fotones Fantasmas, 35 mm | 10 | Querían capturar los "Fotones Fantasmas": la luz tenue que salió de la Tierra hace 40 años (tiempo local) y que ahora pasaba cerca de su sistema. |
 | 08 | NARRADOR | `p198_1` | PLANO MEDIO — La Sinfonía Industrial de las Seis Razas, 35 mm | 5 | La construcción fue el espectáculo más grande que el sector había visto. |
 | 09 | NARRADOR | `p198_1` | PLANO MEDIO — La Sinfonía Industrial de las Seis Razas, 35 mm | 5 | Era la prueba de fuego de la Unión de Sistemas Libres. |
 | 10 | NARRADOR | `p198_1` | PLANO MEDIO — La Sinfonía Industrial de las Seis Razas, 35 mm | 8 | - Los Draken pilotaban sus naves Kármán, arrastrando inmensas placas de Space-dark para blindar la estructura del calor solar. |
@@ -76,10 +76,10 @@ Descripción de escenas, plano por plano. 157 planos · duración estimada 12 mi
 | 70 | NARRADOR | `p198_4` | PLANO MEDIO — El Fantasma de Zipaquirá, 35 mm | 3 | La escena avanzó. |
 | 71 | NARRADOR | `p198_4` | PLANO MEDIO — El Fantasma de Zipaquirá, 35 mm | 4 | Vieron el cielo oscurecerse en la imagen. |
 | 72 | NARRADOR | `p198_4` | PLANO MEDIO — El Fantasma de Zipaquirá, 35 mm | 6 | Vieron una luz extraña descender sobre el campo. La nave Prometeo de Shimaitín. |
-| 73 | NARRADOR | `p198_4` | PLANO MEDIO — El Fantasma de Zipaquirá, 35 mm | 7 | Vieron el momento exacto en que el niño subía a la nave y desaparecía hacia las estrellas. |
-| 74 | NARRADOR | `p198_4` | PLANO MEDIO — El Fantasma de Zipaquirá, 35 mm | 6 | Y vieron a los padres correr, gritar y caer de rodillas en el pasto vacío. |
-| 75 | NARRADOR | `p198_4` | PLANO MEDIO — El Fantasma de Zipaquirá, 35 mm | 5 | El silencio en la sala de control de Penumbra era absoluto. |
-| 76 | NARRADOR | `p198_4` | PLANO MEDIO — El Fantasma de Zipaquirá, 35 mm | 6 | Miguel estaba viendo su propio origen. Estaba viendo el dolor que causó su partida. |
+| 73 | NARRADOR | `p198_4x1` | PLANO MEDIO — El Fantasma de Zipaquirá, 35 mm | 7 | Vieron el momento exacto en que el niño subía a la nave y desaparecía hacia las estrellas. |
+| 74 | NARRADOR | `p198_4x1` | PLANO MEDIO — El Fantasma de Zipaquirá, 35 mm | 6 | Y vieron a los padres correr, gritar y caer de rodillas en el pasto vacío. |
+| 75 | NARRADOR | `p198_4x1` | PLANO MEDIO — El Fantasma de Zipaquirá, 35 mm | 5 | El silencio en la sala de control de Penumbra era absoluto. |
+| 76 | NARRADOR | `p198_4x1` | PLANO MEDIO — El Fantasma de Zipaquirá, 35 mm | 6 | Miguel estaba viendo su propio origen. Estaba viendo el dolor que causó su partida. |
 | 77 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 3 | Lo siento... |
 | 78 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 4 | Nunca vi lo que pasó después de irme. |
 | 79 | NARRADOR | `p198_5` | PLANO MEDIO — El Bloqueo de los Auditores, 35 mm | 3 | Miguel estaba hipnotizado. |
@@ -141,23 +141,7 @@ Descripción de escenas, plano por plano. 157 planos · duración estimada 12 mi
 | 135 | NARRADOR | `p198_6` | PLANO MEDIO — La Respuesta del Dueño de Casa, 35 mm | 4 | El disparo de advertencia funciona... a medias. |
 | 136 | NARRADOR | `p198_6` | PLANO MEDIO — La Respuesta del Dueño de Casa, 35 mm | 7 | La Aguja se retira, pero los Auditores marcan el Sistema Trappist como "Zona de Alta Entropía". |
 | 137 | NARRADOR | `p198_6` | PLANO MEDIO — La Respuesta del Dueño de Casa, 35 mm | 4 | Empiezan a enviar no naves, sino Desastres Naturales Inducidos. |
-| 138 | NARRADOR | `p198_6` | PLANO MEDIO — La Respuesta del Dueño de Casa, 35 mm | 4 | Lluvias de meteoritos dirigidas, tormentas solares anómalas. |
-| 139 | NARRADOR | `p198_6` | PLANO MEDIO — La Respuesta del Dueño de Casa, 35 mm | 5 | La guerra fría contra la física del universo ha comenzado. |
-| 140 | NARRADOR | `p198_6` | PLANO MEDIO — La Respuesta del Dueño de Casa, 35 mm | 6 | Y Miguel necesita más poder. Es hora de mirar hacia la Energía de Vacío. |
-| 141 | NARRADOR | `silencio2` | PLANO MEDIO — silencio2, 35 mm | 9 | Hubo un silencio largo en la plaza. Los Kimati habían guardado el instante en sus caparazones. Nadie quería ser el primero en moverse. |
-| 142 | NARRADOR | `sonda` | PLANO MEDIO — sonda, 35 mm | 10 | La sonda de los Auditores se elevó un metro, hizo un giro lento y volvió a su lugar. Luego proyectó una línea que Shimaitín leyó despacio. |
-| 143 | SHIMAITÍN | `shim_voz` | PRIMER PLANO — ondas verdes, 85 mm | 6 | «La orden de esterilización queda archivada. No se renueva. No se revoca. Se guarda». |
-| 144 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | ¿Qué significa «se guarda»? |
-| 145 | SHIMAITÍN | `shim_voz` | PRIMER PLANO — ondas verdes, 85 mm | 7 | Que si algún día la Tierra cruzara una de las cuatro líneas, el expediente se puede reabrir. |
-| 146 | LYRA | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 3 | Eso es justo. |
-| 147 | JAX | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 4 | Eso es lo que hace un buen archivo. |
-| 148 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Entonces nos toca cuidar las cuatro líneas. |
-| 149 | NARRADOR | `abrazo` | PLANO MEDIO — abrazo, 35 mm | 8 | Esperanza abrazó a su marido. Arturo, que no lloraba nunca, se quedó mirando el cielo con los ojos muy abiertos. |
-| 150 | ARTURO | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 3 | Mijo. Eso fue bueno. |
-| 151 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Sí, papá. |
-| 152 | NARRADOR | `fiesta` | PLANO MEDIO — fiesta, 35 mm | 7 | No hubo festejo. Hubo sopa, pan, y una lámpara de cristal más encendida en la plaza. |
-| 153 | BRENN | `cara_tulo` | PRIMER PLANO — Tulo, 85 mm | 3 | ¿Esto es una victoria? |
-| 154 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Es una cuenta que cerró. |
-| 155 | BRENN | `cara_tulo` | PRIMER PLANO — Tulo, 85 mm | 4 | ¿Y qué se hace con una cuenta cerrada? |
-| 156 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Se sigue trabajando. |
-| 157 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |
+| 138 | NARRADOR | `p198_6x1` | PLANO MEDIO — La Respuesta del Dueño de Casa, 35 mm | 4 | Lluvias de meteoritos dirigidas, tormentas solares anómalas. |
+| 139 | NARRADOR | `p198_6x1` | PLANO MEDIO — La Respuesta del Dueño de Casa, 35 mm | 5 | La guerra fría contra la física del universo ha comenzado. |
+| 140 | NARRADOR | `p198_6x1` | PLANO MEDIO — La Respuesta del Dueño de Casa, 35 mm | 6 | Y Miguel necesita más poder. Es hora de mirar hacia la Energía de Vacío. |
+| 141 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |

@@ -4,28 +4,28 @@ Descripción de escenas, plano por plano. 147 planos · duración estimada 12 mi
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
-| 01 | NARRADOR | `p186_0` | PLANO MEDIO — p186·0, 35 mm | 9 | Ubicación: Estación de Maglev "Frontera" / Campus Universitario de Penumbra. Personajes: Miguel (Dr. Milian), Jorge (16), Emilio (15). Objetivo: Inducción Académica y Choque Cultural Masivo. |
-| 02 | NARRADOR | `p186_0` | PLANO MEDIO — p186·0, 35 mm | 5 | La despedida en el "Hospital" fue digna de una telenovela. |
-| 03 | NARRADOR | `p186_0` | PLANO MEDIO — p186·0, 35 mm | 12 | Arturo le arregló el cuello de la camisa a Jorge por quinta vez. Esperanza les entregó a cada uno una bolsa de papel con sándwiches (hechos con pan sintético, pero con amor). |
+| 01 | NARRADOR | `p186_0` | PLANO MEDIO — Excursión a la Universidad de las Estrellas (Y prohibido decirle a mi tía), 35 mm | 9 | Ubicación: Estación de Maglev "Frontera" / Campus Universitario de Penumbra. Personajes: Miguel (Dr. Milian), Jorge (16), Emilio (15). Objetivo: Inducción Académica y Choque Cultural Masivo. |
+| 02 | NARRADOR | `p186_0` | PLANO MEDIO — Excursión a la Universidad de las Estrellas (Y prohibido decirle a mi tía), 35 mm | 5 | La despedida en el "Hospital" fue digna de una telenovela. |
+| 03 | NARRADOR | `p186_0` | PLANO MEDIO — Excursión a la Universidad de las Estrellas (Y prohibido decirle a mi tía), 35 mm | 12 | Arturo le arregló el cuello de la camisa a Jorge por quinta vez. Esperanza les entregó a cada uno una bolsa de papel con sándwiches (hechos con pan sintético, pero con amor). |
 | 04 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 3 | Pórtense bien |
 | 05 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 7 | Nada de hacer quedar mal al apellido. Si el Doctor Milian dice "salten", ustedes preguntan "¿qué tan alto?". |
 | 06 | ESPERANZA | `cara_oma` | PRIMER PLANO — Oma, 85 mm | 4 | Y ojo con las "chicas de ciudad" |
 | 07 | ESPERANZA | `cara_oma` | PRIMER PLANO — Oma, 85 mm | 3 | Son muy vivas. |
-| 08 | NARRADOR | `p186_0` | PLANO MEDIO — p186·0, 35 mm | 8 | Miguel, vestido con un traje de Space-dark que simulaba ser un elegante traje ejecutivo negro, miró su reloj invisible. |
+| 08 | NARRADOR | `p186_0` | PLANO MEDIO — Excursión a la Universidad de las Estrellas (Y prohibido decirle a mi tía), 35 mm | 8 | Miguel, vestido con un traje de Space-dark que simulaba ser un elegante traje ejecutivo negro, miró su reloj invisible. |
 | 09 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 4 | Se nos hace tarde para la inscripción. Vámonos, caballeros. |
-| 10 | NARRADOR | `p186_0` | PLANO MEDIO — p186·0, 35 mm | 4 | Salieron del módulo. Cruzaron el pasillo falso. |
-| 11 | NARRADOR | `p186_0` | PLANO MEDIO — p186·0, 35 mm | 7 | Miguel se detuvo frente a una puerta de metal pesado que decía: "SOLO PERSONAL AUTORIZADO - NIVEL 5". |
+| 10 | NARRADOR | `p186_0` | PLANO MEDIO — Excursión a la Universidad de las Estrellas (Y prohibido decirle a mi tía), 35 mm | 4 | Salieron del módulo. Cruzaron el pasillo falso. |
+| 11 | NARRADOR | `p186_0` | PLANO MEDIO — Excursión a la Universidad de las Estrellas (Y prohibido decirle a mi tía), 35 mm | 7 | Miguel se detuvo frente a una puerta de metal pesado que decía: "SOLO PERSONAL AUTORIZADO - NIVEL 5". |
 | 12 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Bien |
 | 13 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 7 | Regla número uno de la Universidad: Lo que pasa en el Campus, se queda en el Campus. |
 | 14 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 4 | Regla número dos: No griten. Asustan a los locales. |
 | 15 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 6 | Regla número tres: Si algo brilla, no lo toquen. Si algo vibra, salúdenlo. |
-| 16 | NARRADOR | `p186_0` | PLANO MEDIO — p186·0, 35 mm | 3 | Jorge y Emilio se miraron. |
+| 16 | NARRADOR | `p186_0` | PLANO MEDIO — Excursión a la Universidad de las Estrellas (Y prohibido decirle a mi tía), 35 mm | 3 | Jorge y Emilio se miraron. |
 | 17 | EMILIO | `cara_lian` | PRIMER PLANO — Lian, 85 mm | 3 | ¿Vibrar? |
 | 18 | EMILIO | `cara_lian` | PRIMER PLANO — Lian, 85 mm | 4 | Doctor, ¿esta universidad es de esas experimentales raras? |
-| 19 | NARRADOR | `p186_0` | PLANO MEDIO — p186·0, 35 mm | 3 | Miguel sonrió. |
+| 19 | NARRADOR | `p186_0` | PLANO MEDIO — Excursión a la Universidad de las Estrellas (Y prohibido decirle a mi tía), 35 mm | 3 | Miguel sonrió. |
 | 20 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Digamos que es... internacional. |
-| 21 | NARRADOR | `p186_0` | PLANO MEDIO — p186·0, 35 mm | 4 | Apretó un botón. La puerta se abrió. |
-| 22 | NARRADOR | `p186_0` | PLANO MEDIO — p186·0, 35 mm | 3 | Y el año 2014 desapareció. |
+| 21 | NARRADOR | `p186_0` | PLANO MEDIO — Excursión a la Universidad de las Estrellas (Y prohibido decirle a mi tía), 35 mm | 4 | Apretó un botón. La puerta se abrió. |
+| 22 | NARRADOR | `p186_0` | PLANO MEDIO — Excursión a la Universidad de las Estrellas (Y prohibido decirle a mi tía), 35 mm | 3 | Y el año 2014 desapareció. |
 | 23 | NARRADOR | `p186_1` | PLANO MEDIO — El Metro a la Fantasía, 35 mm | 9 | No había calle. Había un tubo de cristal transparente suspendido en el vacío de una caverna inmensa iluminada por neón violeta y dorado. |
 | 24 | NARRADOR | `p186_1` | PLANO MEDIO — El Metro a la Fantasía, 35 mm | 6 | Una cápsula flotante (el Maglev) se detuvo frente a ellos sin hacer ruido. |
 | 25 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Suban |
@@ -107,7 +107,7 @@ Descripción de escenas, plano por plano. 147 planos · duración estimada 12 mi
 | 101 | NARRADOR | `p186_4` | PLANO MEDIO — El Aula Magna (Física Extrema), 35 mm | 5 | El salón entero (los alienígenas) vibró en una frecuencia baja. |
 | 102 | EMILIO | `cara_lian` | PRIMER PLANO — Lian, 85 mm | 3 | Jajajaja |
 | 103 | EMILIO | `cara_lian` | PRIMER PLANO — Lian, 85 mm | 3 | El bípedo rompió la luminaria. |
-| 104 | NARRADOR | `p186_4` | PLANO MEDIO — El Aula Magna (Física Extrema), 35 mm | 6 | Miguel se llevó la mano a la cara, pero se reía por debajo. |
+| 104 | NARRADOR | `p186_4x1` | PLANO MEDIO — El Aula Magna (Física Extrema), 35 mm | 6 | Miguel se llevó la mano a la cara, pero se reía por debajo. |
 | 105 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 6 | Bien, Jorge. Le quitaste demasiada masa. Ahora le debes una lámpara a la Universidad. |
 | 106 | EMILIO | `cara_lian` | PRIMER PLANO — Lian, 85 mm | 4 | Emilio, tu turno. Intenta no destruir el edificio. |
 | 107 | NARRADOR | `p186_5` | PLANO MEDIO — El Pacto de Silencio, 35 mm | 4 | Al final del día, volvían en el Maglev. |
@@ -145,9 +145,9 @@ Descripción de escenas, plano por plano. 147 planos · duración estimada 12 mi
 | 139 | NARRADOR | `p186_5` | PLANO MEDIO — El Pacto de Silencio, 35 mm | 14 | El Vínculo: Miguel deja de ser una figura divina inalcanzable para Jorge y Emilio. Vuelve a ser "el primo cool". Esto es vital para que ellos se integren en la trama como personajes activos y no solo como víctimas rescatadas. |
 | 140 | NARRADOR | `p186_5` | PLANO MEDIO — El Pacto de Silencio, 35 mm | 3 | Siguiente Paso: |
 | 141 | NARRADOR | `p186_5` | PLANO MEDIO — El Pacto de Silencio, 35 mm | 3 | La rutina académica comienza. |
-| 142 | NARRADOR | `p186_5` | PLANO MEDIO — El Pacto de Silencio, 35 mm | 6 | Jorge resulta ser un genio teórico (como Miguel). Emilio resulta ser un genio práctico (piloto/mecánico). |
-| 143 | NARRADOR | `p186_5` | PLANO MEDIO — El Pacto de Silencio, 35 mm | 7 | Pero mientras ellos juegan a la universidad... Suri en Kepler empieza a ejecutar los planos de defensa. |
-| 144 | NARRADOR | `p186_5` | PLANO MEDIO — El Pacto de Silencio, 35 mm | 3 | Y Baltalaw sigue mirando. |
-| 145 | NARRADOR | `p186_5` | PLANO MEDIO — El Pacto de Silencio, 35 mm | 14 | Es posible que el próximo conflicto venga de una Falla en la Simulación. ¿Qué pasa si Arturo intenta plantar una semilla de la Tierra (que traía en el bolsillo) en el jardín sintético y la tierra reacciona mal? |
-| 146 | NARRADOR | `p186_5` | PLANO MEDIO — El Pacto de Silencio, 35 mm | 8 | O si Esperanza encuentra una "pared" invisible donde debería haber horizonte. Miguel tendrá que gestionar las primeras grietas en la mentira. |
+| 142 | NARRADOR | `p186_5x1` | PLANO MEDIO — El Pacto de Silencio, 35 mm | 6 | Jorge resulta ser un genio teórico (como Miguel). Emilio resulta ser un genio práctico (piloto/mecánico). |
+| 143 | NARRADOR | `p186_5x1` | PLANO MEDIO — El Pacto de Silencio, 35 mm | 7 | Pero mientras ellos juegan a la universidad... Suri en Kepler empieza a ejecutar los planos de defensa. |
+| 144 | NARRADOR | `p186_5x1` | PLANO MEDIO — El Pacto de Silencio, 35 mm | 3 | Y Baltalaw sigue mirando. |
+| 145 | NARRADOR | `p186_5x1` | PLANO MEDIO — El Pacto de Silencio, 35 mm | 14 | Es posible que el próximo conflicto venga de una Falla en la Simulación. ¿Qué pasa si Arturo intenta plantar una semilla de la Tierra (que traía en el bolsillo) en el jardín sintético y la tierra reacciona mal? |
+| 146 | NARRADOR | `p186_5x1` | PLANO MEDIO — El Pacto de Silencio, 35 mm | 8 | O si Esperanza encuentra una "pared" invisible donde debería haber horizonte. Miguel tendrá que gestionar las primeras grietas en la mentira. |
 | 147 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |

@@ -4,16 +4,16 @@ Descripción de escenas, plano por plano. 114 planos · duración estimada 9 min
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
-| 01 | NARRADOR | `p181_0` | PLANO MEDIO — p181·0, 35 mm | 5 | Ubicación: Sala de Resonancia Biológica "Prometeo". Estado: Crisis Psicológica Post-Transmigración. |
-| 02 | NARRADOR | `p181_0` | PLANO MEDIO — p181·0, 35 mm | 3 | El laboratorio era un manicomio silencioso. |
-| 03 | NARRADOR | `p181_0` | PLANO MEDIO — p181·0, 35 mm | 13 | Los cuatro "Renacidos" no dejaban de gritar, pero sus cuerdas vocales nuevas, aún no acostumbradas al aire, producían sonidos desgarradores y roncos. Se debatían contra las correas de sujeción, con los ojos llenos de una locura primitiva. |
+| 01 | NARRADOR | `p181_0` | PLANO MEDIO — El Terapeuta Cuántico, 35 mm | 5 | Ubicación: Sala de Resonancia Biológica "Prometeo". Estado: Crisis Psicológica Post-Transmigración. |
+| 02 | NARRADOR | `p181_0` | PLANO MEDIO — El Terapeuta Cuántico, 35 mm | 3 | El laboratorio era un manicomio silencioso. |
+| 03 | NARRADOR | `p181_0` | PLANO MEDIO — El Terapeuta Cuántico, 35 mm | 13 | Los cuatro "Renacidos" no dejaban de gritar, pero sus cuerdas vocales nuevas, aún no acostumbradas al aire, producían sonidos desgarradores y roncos. Se debatían contra las correas de sujeción, con los ojos llenos de una locura primitiva. |
 | 04 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | ¡Sedación! |
-| 05 | NARRADOR | `p181_0` | PLANO MEDIO — p181·0, 35 mm | 6 | Tomó un inyector neumático cargado con un cóctel de neuro-inhibidores Kymati y sedantes humanos. |
-| 06 | NARRADOR | `p181_0` | PLANO MEDIO — p181·0, 35 mm | 4 | Se movió con precisión militar entre las camillas. |
-| 07 | NARRADOR | `p181_0` | PLANO MEDIO — p181·0, 35 mm | 3 | Chis... Chis... Chis... |
-| 08 | NARRADOR | `p181_0` | PLANO MEDIO — p181·0, 35 mm | 5 | Inyectó la dosis directamente en las carótidas de los cuatro sujetos. |
-| 09 | NARRADOR | `p181_0` | PLANO MEDIO — p181·0, 35 mm | 10 | Uno por uno, los cuerpos dejaron de arquearse. Los gritos se ahogaron en gemidos y, finalmente, en una respiración pesada y arrítmica. Cayeron en un sueño químico profundo. |
-| 10 | NARRADOR | `p181_0` | PLANO MEDIO — p181·0, 35 mm | 6 | Alfa corrió a los monitores. Sus manos temblaban mientras revisaba las lecturas holográficas. |
+| 05 | NARRADOR | `p181_0` | PLANO MEDIO — El Terapeuta Cuántico, 35 mm | 6 | Tomó un inyector neumático cargado con un cóctel de neuro-inhibidores Kymati y sedantes humanos. |
+| 06 | NARRADOR | `p181_0` | PLANO MEDIO — El Terapeuta Cuántico, 35 mm | 4 | Se movió con precisión militar entre las camillas. |
+| 07 | NARRADOR | `p181_0` | PLANO MEDIO — El Terapeuta Cuántico, 35 mm | 3 | Chis... Chis... Chis... |
+| 08 | NARRADOR | `p181_0` | PLANO MEDIO — El Terapeuta Cuántico, 35 mm | 5 | Inyectó la dosis directamente en las carótidas de los cuatro sujetos. |
+| 09 | NARRADOR | `p181_0` | PLANO MEDIO — El Terapeuta Cuántico, 35 mm | 10 | Uno por uno, los cuerpos dejaron de arquearse. Los gritos se ahogaron en gemidos y, finalmente, en una respiración pesada y arrítmica. Cayeron en un sueño químico profundo. |
+| 10 | NARRADOR | `p181_0` | PLANO MEDIO — El Terapeuta Cuántico, 35 mm | 6 | Alfa corrió a los monitores. Sus manos temblaban mientras revisaba las lecturas holográficas. |
 | 11 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Signos vitales estabilizándose |
 | 12 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Corazones a 90 latidos por minuto. Presión arterial bajando. |
 | 13 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Físicamente están a salvo. El cuerpo aguanta. |
@@ -59,15 +59,15 @@ Descripción de escenas, plano por plano. 114 planos · duración estimada 9 min
 | 53 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 8 | Te golpeaste la cabeza. Por eso todo se ve raro. Es solo un sueño, papá. Una pesadilla por el golpe. |
 | 54 | NARRADOR | `p181_2` | PLANO MEDIO — El Descenso al Caos (La Mente del Padre), 35 mm | 5 | Miguel usó su voluntad (potenciada por la CTE) para modificar el entorno. |
 | 55 | NARRADOR | `p181_2` | PLANO MEDIO — El Descenso al Caos (La Mente del Padre), 35 mm | 4 | Borró el cielo rojo. Puso un sol cálido. |
-| 56 | NARRADOR | `p181_2` | PLANO MEDIO — El Descenso al Caos (La Mente del Padre), 35 mm | 4 | Borró la serpiente de alambre y puso hierba verde. |
+| 56 | NARRADOR | `p181_2x1` | PLANO MEDIO — El Descenso al Caos (La Mente del Padre), 35 mm | 4 | Borró la serpiente de alambre y puso hierba verde. |
 | 57 | BOREK | `cara_tulo` | PRIMER PLANO — Tulo, 85 mm | 3 | Mírame, papá. Estoy aquí. Estamos bien. |
 | 58 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Tienes que calmarte. Tienes que respirar. |
-| 59 | NARRADOR | `p181_2` | PLANO MEDIO — El Descenso al Caos (La Mente del Padre), 35 mm | 5 | El hombre se aferró a Miguel como un náufrago a una tabla. |
+| 59 | NARRADOR | `p181_2x1` | PLANO MEDIO — El Descenso al Caos (La Mente del Padre), 35 mm | 5 | El hombre se aferró a Miguel como un náufrago a una tabla. |
 | 60 | BOREK | `cara_tulo` | PRIMER PLANO — Tulo, 85 mm | 4 | Miguelito... tuve tanto miedo... pensé que los dejaba solos... |
 | 61 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Nunca nos dejarás |
 | 62 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | Ahora descansa. Cuando despiertes, estaremos en un lugar seguro. Un hospital. |
 | 63 | BOREK | `cara_tulo` | PRIMER PLANO — Tulo, 85 mm | 3 | Duerme, papá. Yo cuido el sueño. |
-| 64 | NARRADOR | `p181_2` | PLANO MEDIO — El Descenso al Caos (La Mente del Padre), 35 mm | 9 | El padre cerró los ojos en la simulación. Su respiración se calmó. El entorno caótico se disolvió en una luz blanca y pacífica. |
+| 64 | NARRADOR | `p181_2x1` | PLANO MEDIO — El Descenso al Caos (La Mente del Padre), 35 mm | 9 | El padre cerró los ojos en la simulación. Su respiración se calmó. El entorno caótico se disolvió en una luz blanca y pacífica. |
 | 65 | NARRADOR | `p181_3` | PLANO MEDIO — La Madre y los Primos (El Tejedor de Sueños), 35 mm | 4 | Miguel salió y saltó a la siguiente mente. |
 | 66 | NARRADOR | `p181_3` | PLANO MEDIO — La Madre y los Primos (El Tejedor de Sueños), 35 mm | 9 | Sujeto 2 (Madre): Su mente era un laberinto de ansiedad. Buscaba a su hijo. Gritaba su nombre en una casa vacía que se incendiaba. |
 | 67 | NARRADOR | `p181_3` | PLANO MEDIO — La Madre y los Primos (El Tejedor de Sueños), 35 mm | 4 | Miguel (Avatar Niño) apareció en la puerta. |

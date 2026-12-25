@@ -1,17 +1,17 @@
 # Capítulo 200: La Fragua Estelar y el Elemento 126
 
-Descripción de escenas, plano por plano. 150 planos · duración estimada 12 min 13 s (la real depende de las voces).
+Descripción de escenas, plano por plano. 138 planos · duración estimada 11 min 12 s (la real depende de las voces).
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
-| 01 | NARRADOR | `p200_0` | PLANO MEDIO — p200·0, 35 mm | 10 | Ubicación: "La Corona", Estación de Forja Solar (A 1 millón de km de la superficie de la estrella TRAPPIST-1). Proyecto: Síntesis de Materia Superpesada (Isla de Estabilidad). |
-| 02 | NARRADOR | `p200_0` | PLANO MEDIO — p200·0, 35 mm | 4 | Objetivo Real: Crear el blindaje para la Cápsula Cronos. |
-| 03 | NARRADOR | `p200_0` | PLANO MEDIO — p200·0, 35 mm | 4 | Objetivo Público: Blindaje para naves de guerra indestructibles. |
-| 04 | NARRADOR | `p200_0` | PLANO MEDIO — p200·0, 35 mm | 8 | La Civilización Tipo II se define por su capacidad para aprovechar la totalidad de la energía de su estrella. |
-| 05 | NARRADOR | `p200_0` | PLANO MEDIO — p200·0, 35 mm | 10 | Miguel había dado el primer paso con el Ojo de Cronos, pero ahora iba a dar el segundo: Usar la estrella no como bombilla, sino como Horno. |
-| 06 | NARRADOR | `p200_0` | PLANO MEDIO — p200·0, 35 mm | 14 | La Estación "La Corona" era una estructura imposible. Un anillo de Space-dark puro que flotaba peligrosamente cerca de la fotosfera de la enana roja. El calor afuera era de miles de grados, pero dentro, el frío era absoluto. |
-| 07 | NARRADOR | `p200_0` | PLANO MEDIO — p200·0, 35 mm | 6 | Miguel reunió a su equipo de élite en la sala de observación blindada. |
-| 08 | NARRADOR | `p200_0` | PLANO MEDIO — p200·0, 35 mm | 13 | - Jax (Wolf-1061): Jefe de Metalurgia Cibernética. - Cero (Kymati): Calculista de Física Cuántica. - Kael (Kepleriano): Seguridad y Logística. - Arturo: Supervisor de Sentido Común (y el único que miraba a Miguel con sospecha). |
+| 01 | NARRADOR | `p200_0` | PLANO MEDIO — La Fragua Estelar y el Elemento 126, 35 mm | 10 | Ubicación: "La Corona", Estación de Forja Solar (A 1 millón de km de la superficie de la estrella TRAPPIST-1). Proyecto: Síntesis de Materia Superpesada (Isla de Estabilidad). |
+| 02 | NARRADOR | `p200_0` | PLANO MEDIO — La Fragua Estelar y el Elemento 126, 35 mm | 4 | Objetivo Real: Crear el blindaje para la Cápsula Cronos. |
+| 03 | NARRADOR | `p200_0` | PLANO MEDIO — La Fragua Estelar y el Elemento 126, 35 mm | 4 | Objetivo Público: Blindaje para naves de guerra indestructibles. |
+| 04 | NARRADOR | `p200_0` | PLANO MEDIO — La Fragua Estelar y el Elemento 126, 35 mm | 8 | La Civilización Tipo II se define por su capacidad para aprovechar la totalidad de la energía de su estrella. |
+| 05 | NARRADOR | `p200_0` | PLANO MEDIO — La Fragua Estelar y el Elemento 126, 35 mm | 10 | Miguel había dado el primer paso con el Ojo de Cronos, pero ahora iba a dar el segundo: Usar la estrella no como bombilla, sino como Horno. |
+| 06 | NARRADOR | `p200_0` | PLANO MEDIO — La Fragua Estelar y el Elemento 126, 35 mm | 14 | La Estación "La Corona" era una estructura imposible. Un anillo de Space-dark puro que flotaba peligrosamente cerca de la fotosfera de la enana roja. El calor afuera era de miles de grados, pero dentro, el frío era absoluto. |
+| 07 | NARRADOR | `p200_0` | PLANO MEDIO — La Fragua Estelar y el Elemento 126, 35 mm | 6 | Miguel reunió a su equipo de élite en la sala de observación blindada. |
+| 08 | NARRADOR | `p200_0` | PLANO MEDIO — La Fragua Estelar y el Elemento 126, 35 mm | 13 | - Jax (Wolf-1061): Jefe de Metalurgia Cibernética. - Cero (Kymati): Calculista de Física Cuántica. - Kael (Kepleriano): Seguridad y Logística. - Arturo: Supervisor de Sentido Común (y el único que miraba a Miguel con sospecha). |
 | 09 | NARRADOR | `p200_1` | PLANO MEDIO — La Lección de la Tabla Periódica (Más allá del Uranio), 35 mm | 5 | Miguel activó la pantalla holográfica. Mostró la Tabla Periódica clásica. |
 | 10 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Caballeros |
 | 11 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 8 | Todo lo que conocemos, desde el acero de los Draken hasta los huesos de Kael, está hecho de elementos "ligeros". |
@@ -133,24 +133,12 @@ Descripción de escenas, plano por plano. 150 planos · duración estimada 12 mi
 | 127 | NARRADOR | `p200_5` | PLANO MEDIO — La Confrontación del Padre, 35 mm | 3 | Análisis Hard Sci-Fi y Trama: |
 | 128 | NARRADOR | `p200_5` | PLANO MEDIO — La Confrontación del Padre, 35 mm | 11 | 1. Isla de Estabilidad (Unbihexio): Se utiliza un concepto real de la física nuclear teórica (elementos superpesados estables) como base para el material necesario para viajar en el tiempo. 2. |
 | 129 | NARRADOR | `p200_5` | PLANO MEDIO — La Confrontación del Padre, 35 mm | 10 | Manufactura Estelar: La idea de usar la estrella como fragua y el Space-dark para manipular plasma eleva el nivel tecnológico de la civilización de manera creíble. 3. |
-| 130 | NARRADOR | `p200_5` | PLANO MEDIO — La Confrontación del Padre, 35 mm | 12 | Anomalías Acausales: Los fallos en la realidad (objetos cayendo hacia arriba, efectos precediendo a las causas) son la forma correcta de representar la tensión en el tejido del espacio-tiempo antes de una ruptura. |
-| 131 | NARRADOR | `p200_5` | PLANO MEDIO — La Confrontación del Padre, 35 mm | 3 | Siguiente Paso: |
-| 132 | NARRADOR | `p200_5` | PLANO MEDIO — La Confrontación del Padre, 35 mm | 3 | Tenemos el Material. Tenemos la Energía. |
-| 133 | NARRADOR | `p200_5` | PLANO MEDIO — La Confrontación del Padre, 35 mm | 3 | Ahora necesitamos el Mapa. |
-| 134 | NARRADOR | `p200_5` | PLANO MEDIO — La Confrontación del Padre, 35 mm | 7 | Miguel necesita calibrar el Ojo de Cronos para encontrar el "Punto de Entrada" exacto en 2014. |
-| 135 | NARRADOR | `p200_5` | PLANO MEDIO — La Confrontación del Padre, 35 mm | 5 | Pero la Entropía va a dejar de enviar advertencias sutiles. |
-| 136 | NARRADOR | `p200_5` | PLANO MEDIO — La Confrontación del Padre, 35 mm | 5 | El próximo ataque no será una llave que flota. Será Biológico. |
-| 137 | NARRADOR | `p200_5` | PLANO MEDIO — La Confrontación del Padre, 35 mm | 12 | Un virus informático o una plaga de "datos corruptos" infectará a la población de la Unión, haciendo que la gente olvide quién es. El olvido como arma contra el que quiere recordar demasiado. |
-| 138 | NARRADOR | `conversa` | PLANO MEDIO — conversa, 35 mm | 11 | Lisset y Miguel hablaron hasta que oscureció. Ella le contó de los treinta años de aulas, de los niños que se fueron a la ciudad, de los que volvieron. |
-| 139 | LISSET | `cara_lina` | PRIMER PLANO — Lina, 85 mm | 4 | A veces me preguntaba si te habías olvidado. |
-| 140 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Nunca. |
-| 141 | LISSET | `cara_lina` | PRIMER PLANO — Lina, 85 mm | 5 | Yo sabía que no. Pero preguntarlo me ayudaba a esperar. |
-| 142 | NARRADOR | `taza` | PLANO MEDIO — taza, 35 mm | 11 | Ella le sirvió una taza de aguapanela y se sentó frente a él, con las manos en el regazo. No hubo abrazos ni palabras grandes. Hubo una forma de quedarse. |
-| 143 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Te traje algo. |
-| 144 | NARRADOR | `cuaderno` | PLANO MEDIO — cuaderno, 35 mm | 7 | Miguel sacó de su bolsa un cuaderno nuevo, de tapa azul. Lo puso sobre la mesa. |
-| 145 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Para que sigas escribiendo. |
-| 146 | LISSET | `cara_lina` | PRIMER PLANO — Lina, 85 mm | 3 | ¿Y tú qué vas a hacer? |
-| 147 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Voy a enseñar. Aquí, si me dejas. |
-| 148 | LISSET | `cara_lina` | PRIMER PLANO — Lina, 85 mm | 4 | Hay un aula libre. Hace falta un maestro. |
-| 149 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Entonces ya tengo trabajo. |
-| 150 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |
+| 130 | NARRADOR | `p200_5x1` | PLANO MEDIO — La Confrontación del Padre, 35 mm | 12 | Anomalías Acausales: Los fallos en la realidad (objetos cayendo hacia arriba, efectos precediendo a las causas) son la forma correcta de representar la tensión en el tejido del espacio-tiempo antes de una ruptura. |
+| 131 | NARRADOR | `p200_5x1` | PLANO MEDIO — La Confrontación del Padre, 35 mm | 3 | Siguiente Paso: |
+| 132 | NARRADOR | `p200_5x1` | PLANO MEDIO — La Confrontación del Padre, 35 mm | 3 | Tenemos el Material. Tenemos la Energía. |
+| 133 | NARRADOR | `p200_5x1` | PLANO MEDIO — La Confrontación del Padre, 35 mm | 3 | Ahora necesitamos el Mapa. |
+| 134 | NARRADOR | `p200_5x1` | PLANO MEDIO — La Confrontación del Padre, 35 mm | 7 | Miguel necesita calibrar el Ojo de Cronos para encontrar el "Punto de Entrada" exacto en 2014. |
+| 135 | NARRADOR | `p200_5x1` | PLANO MEDIO — La Confrontación del Padre, 35 mm | 5 | Pero la Entropía va a dejar de enviar advertencias sutiles. |
+| 136 | NARRADOR | `p200_5x1` | PLANO MEDIO — La Confrontación del Padre, 35 mm | 5 | El próximo ataque no será una llave que flota. Será Biológico. |
+| 137 | NARRADOR | `p200_5x1` | PLANO MEDIO — La Confrontación del Padre, 35 mm | 12 | Un virus informático o una plaga de "datos corruptos" infectará a la población de la Unión, haciendo que la gente olvide quién es. El olvido como arma contra el que quiere recordar demasiado. |
+| 138 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |

@@ -4,13 +4,13 @@ Descripción de escenas, plano por plano. 125 planos · duración estimada 10 mi
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
-| 01 | NARRADOR | `p210_0` | PLANO MEDIO — p210·0, 35 mm | 10 | Ubicación: El Gran Ágora de Penumbra / Cámara del Senado Galáctico. Estado: Moción de Censura contra el Embajador Miguel Ángel. Acusación: Malversación de Recursos Estelares de Nivel 1. |
-| 02 | NARRADOR | `p210_0` | PLANO MEDIO — p210·0, 35 mm | 5 | Amenaza Externa: Borrado de Datos a Gran Escala (Protocolo de Baltalaw). |
-| 03 | NARRADOR | `p210_0` | PLANO MEDIO — p210·0, 35 mm | 9 | El ambiente en el Ágora ya no era de celebración. Las banderas de las seis civilizaciones colgaban inmóviles, como si la atmósfera misma estuviera pesada. |
-| 04 | NARRADOR | `p210_0` | PLANO MEDIO — p210·0, 35 mm | 4 | En el centro del anfiteatro, Miguel estaba de pie. |
-| 05 | NARRADOR | `p210_0` | PLANO MEDIO — p210·0, 35 mm | 10 | No llevaba su túnica de científico, ni su traje de explorador. Llevaba un traje formal negro, minimalista, tejido con fibras de Space-dark. Su postura era rígida, inhumana. |
-| 06 | NARRADOR | `p210_0` | PLANO MEDIO — p210·0, 35 mm | 8 | El implante de Cero en su cerebro procesaba cada murmullo, cada cambio en el ritmo cardíaco de los senadores. |
-| 07 | NARRADOR | `p210_0` | PLANO MEDIO — p210·0, 35 mm | 11 | Frente a él, en el estrado principal, estaba Xylar, el Príncipe Mercader de Luyten. Su piel grisácea brillaba bajo las luces, y sus cuatro ojos miraban a Miguel con hostilidad comercial. |
+| 01 | NARRADOR | `p210_0` | PLANO MEDIO — El Juicio del Despilfarrador y la Censura Cósmica, 35 mm | 10 | Ubicación: El Gran Ágora de Penumbra / Cámara del Senado Galáctico. Estado: Moción de Censura contra el Embajador Miguel Ángel. Acusación: Malversación de Recursos Estelares de Nivel 1. |
+| 02 | NARRADOR | `p210_0` | PLANO MEDIO — El Juicio del Despilfarrador y la Censura Cósmica, 35 mm | 5 | Amenaza Externa: Borrado de Datos a Gran Escala (Protocolo de Baltalaw). |
+| 03 | NARRADOR | `p210_0` | PLANO MEDIO — El Juicio del Despilfarrador y la Censura Cósmica, 35 mm | 9 | El ambiente en el Ágora ya no era de celebración. Las banderas de las seis civilizaciones colgaban inmóviles, como si la atmósfera misma estuviera pesada. |
+| 04 | NARRADOR | `p210_0` | PLANO MEDIO — El Juicio del Despilfarrador y la Censura Cósmica, 35 mm | 4 | En el centro del anfiteatro, Miguel estaba de pie. |
+| 05 | NARRADOR | `p210_0` | PLANO MEDIO — El Juicio del Despilfarrador y la Censura Cósmica, 35 mm | 10 | No llevaba su túnica de científico, ni su traje de explorador. Llevaba un traje formal negro, minimalista, tejido con fibras de Space-dark. Su postura era rígida, inhumana. |
+| 06 | NARRADOR | `p210_0` | PLANO MEDIO — El Juicio del Despilfarrador y la Censura Cósmica, 35 mm | 8 | El implante de Cero en su cerebro procesaba cada murmullo, cada cambio en el ritmo cardíaco de los senadores. |
+| 07 | NARRADOR | `p210_0` | PLANO MEDIO — El Juicio del Despilfarrador y la Censura Cósmica, 35 mm | 11 | Frente a él, en el estrado principal, estaba Xylar, el Príncipe Mercader de Luyten. Su piel grisácea brillaba bajo las luces, y sus cuatro ojos miraban a Miguel con hostilidad comercial. |
 | 08 | XYLAR | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 3 | Embajador Miguel |
 | 09 | XYLAR | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 5 | La Unión se fundó sobre el principio del intercambio justo. |
 | 10 | XYLAR | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 3 | Tecnología por Seguridad. Medicina por Recursos. |
@@ -18,7 +18,7 @@ Descripción de escenas, plano por plano. 125 planos · duración estimada 10 mi
 | 12 | XYLAR | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 6 | Los cultivos en los domos agrícolas se congelaron. Las rutas comerciales se oscurecieron. |
 | 13 | XYLAR | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 7 | Y nuestros espías informan que usted regresó de una misión no autorizada con una batería de Neutronio vacía. |
 | 14 | XYLAR | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 5 | Una batería que valía más que el PIB de tres planetas juntos. |
-| 15 | NARRADOR | `p210_0` | PLANO MEDIO — p210·0, 35 mm | 6 | El Representante de Wolf 1061 (un ciborg industrial) golpeó la mesa con su brazo mecánico. |
+| 15 | NARRADOR | `p210_0` | PLANO MEDIO — El Juicio del Despilfarrador y la Censura Cósmica, 35 mm | 6 | El Representante de Wolf 1061 (un ciborg industrial) golpeó la mesa con su brazo mecánico. |
 | 16 | XYLAR | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 7 | Esa energía podría haber alimentado nuestras fundiciones por un siglo. Usted la quemó en minutos. ¿Para qué? |
 | 17 | XYLAR | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 5 | ¿Dónde está el beneficio? ¿Dónde está el retorno de inversión? |
 | 18 | NARRADOR | `p210_1` | PLANO MEDIO — La Defensa del Transhumano, 35 mm | 3 | Miguel no se inmutó. |
@@ -57,8 +57,8 @@ Descripción de escenas, plano por plano. 125 planos · duración estimada 10 mi
 | 51 | NARRADOR | `p210_2` | PLANO MEDIO — La Sombra en el Mapa (La Acción de Baltalaw), 35 mm | 4 | No había escombros. No había polvo de una explosión. |
 | 52 | NARRADOR | `p210_2` | PLANO MEDIO — La Sombra en el Mapa (La Acción de Baltalaw), 35 mm | 7 | Simplemente, el espacio estaba vacío. Como si alguien hubiera usado la herramienta de "Borrador" en un dibujo. |
 | 53 | NARRADOR | `p210_2` | PLANO MEDIO — La Sombra en el Mapa (La Acción de Baltalaw), 35 mm | 4 | Miguel sintió que Cero se agitaba en su mente. |
-| 54 | CERO | `cero_ia` | PLANO MEDIO — cero·ia, 35 mm | 10 | ANÁLISIS DE DATOS: VIOLACIÓN DE LA LEY DE CONSERVACIÓN DE LA MASA. LA MATERIA NO SE TRANSFORMÓ EN ENERGÍA. LA MATERIA FUE ELIMINADA DEL CÓDIGO FUENTE. |
-| 55 | CERO | `cero_ia` | PLANO MEDIO — cero·ia, 35 mm | 3 | ORIGEN: PROTOCOLO DE SANEAMIENTO DE BALTALAW. |
+| 54 | CERO | `cero_ia` | PLANO MEDIO — IA Cero, 35 mm | 10 | ANÁLISIS DE DATOS: VIOLACIÓN DE LA LEY DE CONSERVACIÓN DE LA MASA. LA MATERIA NO SE TRANSFORMÓ EN ENERGÍA. LA MATERIA FUE ELIMINADA DEL CÓDIGO FUENTE. |
+| 55 | CERO | `cero_ia` | PLANO MEDIO — IA Cero, 35 mm | 3 | ORIGEN: PROTOCOLO DE SANEAMIENTO DE BALTALAW. |
 | 56 | NARRADOR | `p210_2` | PLANO MEDIO — La Sombra en el Mapa (La Acción de Baltalaw), 35 mm | 3 | Miguel entendió al instante. |
 | 57 | NARRADOR | `p210_2` | PLANO MEDIO — La Sombra en el Mapa (La Acción de Baltalaw), 35 mm | 3 | No estaban atacando. Estaban editando. |
 | 58 | NARRADOR | `p210_2` | PLANO MEDIO — La Sombra en el Mapa (La Acción de Baltalaw), 35 mm | 10 | Al cambiar la línea de tiempo de Lisset (creando una científica famosa donde debía haber una ama de casa), Miguel había generado un "Error de Datos". |

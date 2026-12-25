@@ -4,27 +4,27 @@ Descripción de escenas, plano por plano. 130 planos · duración estimada 10 mi
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
-| 01 | NARRADOR | `p202_0` | PLANO MEDIO — p202·0, 35 mm | 10 | Ubicación: Búnker de Cronos (Bajo el Escudo de Space-dark). Experimento: Salto Temporal Biológico de Corto Alcance (STB-1). Sujeto de Prueba: Canino Sintético "Orión". Resultado: Fallo Crítico de Decoherencia. |
-| 02 | NARRADOR | `p202_0` | PLANO MEDIO — p202·0, 35 mm | 11 | Bajo la cúpula de oscuridad eterna que protegía a Penumbra de los Auditores, el tiempo parecía haberse detenido. Pero en el laboratorio de Miguel, corría más rápido que nunca. |
-| 03 | NARRADOR | `p202_0` | PLANO MEDIO — p202·0, 35 mm | 4 | Jorge estaba parado frente a la cápsula abierta. |
+| 01 | NARRADOR | `p202_0` | PLANO MEDIO — El Martirio de Orión y la Paradoja de la Carne, 35 mm | 10 | Ubicación: Búnker de Cronos (Bajo el Escudo de Space-dark). Experimento: Salto Temporal Biológico de Corto Alcance (STB-1). Sujeto de Prueba: Canino Sintético "Orión". Resultado: Fallo Crítico de Decoherencia. |
+| 02 | NARRADOR | `p202_0` | PLANO MEDIO — El Martirio de Orión y la Paradoja de la Carne, 35 mm | 11 | Bajo la cúpula de oscuridad eterna que protegía a Penumbra de los Auditores, el tiempo parecía haberse detenido. Pero en el laboratorio de Miguel, corría más rápido que nunca. |
+| 03 | NARRADOR | `p202_0` | PLANO MEDIO — El Martirio de Orión y la Paradoja de la Carne, 35 mm | 4 | Jorge estaba parado frente a la cápsula abierta. |
 | 04 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 6 | Tío, hablo en serio. Tengo los reflejos. Tengo el implante neural Wolf. Déjame ir. |
 | 05 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 7 | Es solo un minuto hacia atrás. Entro, saludo a mi yo de hace un minuto, y volvemos. |
-| 06 | NARRADOR | `p202_0` | PLANO MEDIO — p202·0, 35 mm | 6 | Miguel ni siquiera lo miró. Estaba ajustando los inyectores de plasma de la cápsula. |
+| 06 | NARRADOR | `p202_0` | PLANO MEDIO — El Martirio de Orión y la Paradoja de la Carne, 35 mm | 6 | Miguel ni siquiera lo miró. Estaba ajustando los inyectores de plasma de la cápsula. |
 | 07 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | No. |
 | 08 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 6 | La radiación cronométrica te freiría las sinapsis antes de que pudieras decir "Game Over". |
 | 09 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | No voy a arriesgar a mi sangre hasta estar seguro. |
-| 10 | NARRADOR | `p202_0` | PLANO MEDIO — p202·0, 35 mm | 4 | Miguel hizo una señal a un droide médico. |
-| 11 | NARRADOR | `p202_0` | PLANO MEDIO — p202·0, 35 mm | 5 | El robot trajo una jaula transportadora. Dentro había un perro. |
-| 12 | NARRADOR | `p202_0` | PLANO MEDIO — p202·0, 35 mm | 11 | No era un perro cualquiera. Era un Pastor Alemán sintetizado en los laboratorios biológicos de Penumbra, basado en el código genético de las mascotas de la policía de Kepler. |
-| 13 | NARRADOR | `p202_0` | PLANO MEDIO — p202·0, 35 mm | 3 | Se llamaba Orión. |
-| 14 | NARRADOR | `p202_0` | PLANO MEDIO — p202·0, 35 mm | 6 | Era inteligente, leal y miraba a Miguel con ojos oscuros y confiados, moviendo la cola. |
-| 15 | NARRADOR | `p202_0` | PLANO MEDIO — p202·0, 35 mm | 5 | Arturo, que había bajado a traer comida, se detuvo en la puerta. |
+| 10 | NARRADOR | `p202_0` | PLANO MEDIO — El Martirio de Orión y la Paradoja de la Carne, 35 mm | 4 | Miguel hizo una señal a un droide médico. |
+| 11 | NARRADOR | `p202_0` | PLANO MEDIO — El Martirio de Orión y la Paradoja de la Carne, 35 mm | 5 | El robot trajo una jaula transportadora. Dentro había un perro. |
+| 12 | NARRADOR | `p202_0` | PLANO MEDIO — El Martirio de Orión y la Paradoja de la Carne, 35 mm | 11 | No era un perro cualquiera. Era un Pastor Alemán sintetizado en los laboratorios biológicos de Penumbra, basado en el código genético de las mascotas de la policía de Kepler. |
+| 13 | NARRADOR | `p202_0` | PLANO MEDIO — El Martirio de Orión y la Paradoja de la Carne, 35 mm | 3 | Se llamaba Orión. |
+| 14 | NARRADOR | `p202_0` | PLANO MEDIO — El Martirio de Orión y la Paradoja de la Carne, 35 mm | 6 | Era inteligente, leal y miraba a Miguel con ojos oscuros y confiados, moviendo la cola. |
+| 15 | NARRADOR | `p202_0` | PLANO MEDIO — El Martirio de Orión y la Paradoja de la Carne, 35 mm | 5 | Arturo, que había bajado a traer comida, se detuvo en la puerta. |
 | 16 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Miguel... ¿qué vas a hacer con el perro? |
-| 17 | NARRADOR | `p202_0` | PLANO MEDIO — p202·0, 35 mm | 7 | Miguel acarició la cabeza de Orión. El perro le lamió la mano (hecha de metal y carne inmortal). |
+| 17 | NARRADOR | `p202_0` | PLANO MEDIO — El Martirio de Orión y la Paradoja de la Carne, 35 mm | 7 | Miguel acarició la cabeza de Orión. El perro le lamió la mano (hecha de metal y carne inmortal). |
 | 18 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Va a ser famoso, papá. |
 | 19 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 6 | Va a ser el primer ser vivo en romper la flecha del tiempo. |
 | 20 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Como Laika. Pero esta vez, lo traeremos de vuelta. |
-| 21 | NARRADOR | `p202_0` | PLANO MEDIO — p202·0, 35 mm | 9 | Arturo sintió un nudo en el estómago. Recordaba la historia de Laika. La perra soviética que murió de calor y pánico en órbita. |
+| 21 | NARRADOR | `p202_0` | PLANO MEDIO — El Martirio de Orión y la Paradoja de la Carne, 35 mm | 9 | Arturo sintió un nudo en el estómago. Recordaba la historia de Laika. La perra soviética que murió de calor y pánico en órbita. |
 | 22 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | A Laika no la trajeron de vuelta, Miguel. |
 | 23 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 6 | Ten cuidado. Los animales no entienden de "gloria científica". Solo entienden de miedo. |
 | 24 | NARRADOR | `p202_1` | PLANO MEDIO — La Jaula de Unbihexio, 35 mm | 3 | Metieron a Orión en la cápsula. |
@@ -59,8 +59,8 @@ Descripción de escenas, plano por plano. 130 planos · duración estimada 10 mi
 | 53 | CERO | `p202_2` | PLANO MEDIO — El Aullido en el Vacío, 35 mm | 3 | Detectando señal de retorno |
 | 54 | CERO | `p202_2` | PLANO MEDIO — El Aullido en el Vacío, 35 mm | 5 | La cápsula está rebotando hacia el presente. Viene con alta entropía. |
 | 55 | NARRADOR | `p202_2` | PLANO MEDIO — El Aullido en el Vacío, 35 mm | 3 | ¡CRACK! |
-| 56 | NARRADOR | `p202_2` | PLANO MEDIO — El Aullido en el Vacío, 35 mm | 7 | El aire en el centro de la sala se rasgó con el sonido de un trueno. |
-| 57 | NARRADOR | `p202_2` | PLANO MEDIO — El Aullido en el Vacío, 35 mm | 8 | La cápsula de metal violeta cayó pesadamente sobre la plataforma, humeando. Estaba cubierta de escarcha, a pesar de la temperatura ambiente. |
+| 56 | NARRADOR | `p202_2x1` | PLANO MEDIO — El Aullido en el Vacío, 35 mm | 7 | El aire en el centro de la sala se rasgó con el sonido de un trueno. |
+| 57 | NARRADOR | `p202_2x1` | PLANO MEDIO — El Aullido en el Vacío, 35 mm | 8 | La cápsula de metal violeta cayó pesadamente sobre la plataforma, humeando. Estaba cubierta de escarcha, a pesar de la temperatura ambiente. |
 | 58 | NARRADOR | `p202_3` | PLANO MEDIO — El Estado de Schrödinger, 35 mm | 6 | Miguel corrió hacia la escotilla. El metal estaba helado al tacto, casi al cero absoluto. |
 | 59 | JORGE | `cara_zarek` | PRIMER PLANO — Zarek, 85 mm | 3 | ¡Orión! |
 | 60 | NARRADOR | `p202_3` | PLANO MEDIO — El Estado de Schrödinger, 35 mm | 4 | Giró la rueda de apertura. Estaba atascada. |

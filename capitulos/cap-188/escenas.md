@@ -1,20 +1,20 @@
 # Capítulo 188: Grietas en el Cielo y un Ciborg Pegado
 
-Descripción de escenas, plano por plano. 130 planos · duración estimada 11 min 9 s (la real depende de las voces).
+Descripción de escenas, plano por plano. 123 planos · duración estimada 10 min 31 s (la real depende de las voces).
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
-| 01 | NARRADOR | `p188_0` | PLANO MEDIO — p188·0, 35 mm | 8 | Ubicación: Órbita Baja de Penumbra (Sitio de Construcción Mega-Cronos) / Hospital Simulado. Estado: Accidente Industrial Menor y Catástrofe de Relaciones Públicas. |
-| 02 | NARRADOR | `p188_0` | PLANO MEDIO — p188·0, 35 mm | 7 | El universo es un lugar solemne, pero la ingeniería a veces es un chiste mal contado. |
-| 03 | NARRADOR | `p188_0` | PLANO MEDIO — p188·0, 35 mm | 5 | Arriba, en la negrura del espacio, Borek estaba teniendo un mal día. |
-| 04 | NARRADOR | `p188_0` | PLANO MEDIO — p188·0, 35 mm | 11 | El ingeniero jefe supervisaba la instalación del Lente Gravitacional 4, un anillo de neutronio de cinco kilómetros de diámetro. Era una pieza clave para el nuevo sistema de defensa. |
+| 01 | NARRADOR | `p188_0` | PLANO MEDIO — Grietas en el Cielo y un Ciborg Pegado, 35 mm | 8 | Ubicación: Órbita Baja de Penumbra (Sitio de Construcción Mega-Cronos) / Hospital Simulado. Estado: Accidente Industrial Menor y Catástrofe de Relaciones Públicas. |
+| 02 | NARRADOR | `p188_0` | PLANO MEDIO — Grietas en el Cielo y un Ciborg Pegado, 35 mm | 7 | El universo es un lugar solemne, pero la ingeniería a veces es un chiste mal contado. |
+| 03 | NARRADOR | `p188_0` | PLANO MEDIO — Grietas en el Cielo y un Ciborg Pegado, 35 mm | 5 | Arriba, en la negrura del espacio, Borek estaba teniendo un mal día. |
+| 04 | NARRADOR | `p188_0` | PLANO MEDIO — Grietas en el Cielo y un Ciborg Pegado, 35 mm | 11 | El ingeniero jefe supervisaba la instalación del Lente Gravitacional 4, un anillo de neutronio de cinco kilómetros de diámetro. Era una pieza clave para el nuevo sistema de defensa. |
 | 05 | BOREK | `cara_tulo` | PRIMER PLANO — Tulo, 85 mm | 3 | Alineación al 99.8% |
 | 06 | BOREK | `cara_tulo` | PRIMER PLANO — Tulo, 85 mm | 3 | Solo necesito ajustar este perno magnético. |
-| 07 | NARRADOR | `p188_0` | PLANO MEDIO — p188·0, 35 mm | 9 | Borek, olvidando que sus nuevas manos protésicas (diseñadas por Miguel) tenían una aleación ferromagnética de alto rendimiento, se acercó demasiado al generador de campo. |
-| 08 | NARRADOR | `p188_0` | PLANO MEDIO — p188·0, 35 mm | 3 | ¡CLANG! |
-| 09 | NARRADOR | `p188_0` | PLANO MEDIO — p188·0, 35 mm | 4 | No fue un accidente mortal. Fue un accidente ridículo. |
-| 10 | NARRADOR | `p188_0` | PLANO MEDIO — p188·0, 35 mm | 5 | Borek quedó pegado de cara contra el casco de la estación espacial. |
-| 11 | NARRADOR | `p188_0` | PLANO MEDIO — p188·0, 35 mm | 7 | Sus brazos y pecho metálicos se adhirieron al electroimán industrial con la fuerza de diez toneladas. |
+| 07 | NARRADOR | `p188_0` | PLANO MEDIO — Grietas en el Cielo y un Ciborg Pegado, 35 mm | 9 | Borek, olvidando que sus nuevas manos protésicas (diseñadas por Miguel) tenían una aleación ferromagnética de alto rendimiento, se acercó demasiado al generador de campo. |
+| 08 | NARRADOR | `p188_0` | PLANO MEDIO — Grietas en el Cielo y un Ciborg Pegado, 35 mm | 3 | ¡CLANG! |
+| 09 | NARRADOR | `p188_0` | PLANO MEDIO — Grietas en el Cielo y un Ciborg Pegado, 35 mm | 4 | No fue un accidente mortal. Fue un accidente ridículo. |
+| 10 | NARRADOR | `p188_0` | PLANO MEDIO — Grietas en el Cielo y un Ciborg Pegado, 35 mm | 5 | Borek quedó pegado de cara contra el casco de la estación espacial. |
+| 11 | NARRADOR | `p188_0` | PLANO MEDIO — Grietas en el Cielo y un Ciborg Pegado, 35 mm | 7 | Sus brazos y pecho metálicos se adhirieron al electroimán industrial con la fuerza de diez toneladas. |
 | 12 | BOREK | `cara_tulo` | PRIMER PLANO — Tulo, 85 mm | 3 | ¿Jefe? |
 | 13 | BOREK | `cara_tulo` | PRIMER PLANO — Tulo, 85 mm | 3 | Tenemos un problema técnico. |
 | 14 | BOREK | `cara_tulo` | PRIMER PLANO — Tulo, 85 mm | 3 | Define problema |
@@ -126,11 +126,4 @@ Descripción de escenas, plano por plano. 130 planos · duración estimada 11 mi
 | 120 | NARRADOR | `p188_6` | PLANO MEDIO — El Colapso Final de la Mentira (Casi), 35 mm | 3 | Miró a sus padres. |
 | 121 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Siéntense |
 | 122 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | La historia es larga. Y Arturo... vas a necesitar un trago fuerte. |
-| 123 | NARRADOR | `debate2` | PLANO MEDIO — debate2, 35 mm | 6 | Jax pidió la palabra. Habló despacio, con el brazo apoyado en la mesa. |
-| 124 | JAX | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 8 | En el Hierro aprendí una regla: cuando una cuenta no te gusta, la revisas dos veces. Si sigue sin gustarte, la aceptas. |
-| 125 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | ¿Y si no se puede aceptar? |
-| 126 | JAX | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 3 | Entonces cambias el plan. |
-| 127 | NARRADOR | `plan` | PLANO MEDIO — plan, 35 mm | 10 | Esa noche, el equipo cambió el plan: el siguiente salto, si lo había, no sería de materia, sino de una persona sola y de menos de una hora. |
-| 128 | LYRA | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 3 | Eso baja la cuenta mil veces. |
-| 129 | SHIMAITÍN | `shim_voz` | PRIMER PLANO — ondas verdes, 85 mm | 5 | Sigue siendo ficción rotulada. Pero es una ficción más honesta. |
-| 130 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |
+| 123 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |

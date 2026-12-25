@@ -4,18 +4,18 @@ Descripción de escenas, plano por plano. 86 planos · duración estimada 7 min 
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
-| 01 | NARRADOR | `p223_0` | PLANO MEDIO — p223·0, 35 mm | 9 | Ubicación: El Borde del Tiempo (Eones después del Siglo XXI). Coordenadas: Parque Principal de Zipaquirá (Réplica Cuántica en el Centro del Multiverso). Estado: Neguentropía Absoluta. |
-| 02 | NARRADOR | `p223_0` | PLANO MEDIO — p223·0, 35 mm | 13 | El tiempo, dicen los físicos teóricos, es una flecha que solo apunta hacia el deterioro. Que todo castillo de arena debe caer, que toda estrella debe apagarse y que el olvido es la única constante matemática. |
-| 03 | NARRADOR | `p223_0` | PLANO MEDIO — p223·0, 35 mm | 3 | Se equivocaban. |
-| 04 | NARRADOR | `p223_0` | PLANO MEDIO — p223·0, 35 mm | 15 | Han pasado eones. Tantos, que las civilizaciones que vieron nacer a Miguel Ángel y Lisset son ahora polvo de estrellas reciclado en nebulosas de colores que no tienen nombre. La Tierra original ya no existe, consumida por su sol hace milenios. |
-| 05 | NARRADOR | `p223_0` | PLANO MEDIO — p223·0, 35 mm | 8 | Pero aquí, en el centro de la Gran Esfera de Penumbra, el tiempo no es una flecha. Es un lienzo. |
-| 06 | NARRADOR | `p223_0` | PLANO MEDIO — p223·0, 35 mm | 9 | En un banco de madera, bajo la luz de un sol eterno diseñado por ingeniería inversa, están sentados un hombre y una mujer. |
-| 07 | NARRADOR | `p223_0` | PLANO MEDIO — p223·0, 35 mm | 8 | No han envejecido. No porque la magia exista, sino porque descifraron el código de error en la biología y lo corrigieron. |
-| 08 | NARRADOR | `p223_0` | PLANO MEDIO — p223·0, 35 mm | 10 | Miguel lleva una sudadera oscura, simple, tejida con hilos de realidad. Lisset lleva un vestido rojo, el color de la pasión que sobrevivió a la lógica. |
-| 09 | NARRADOR | `p223_0` | PLANO MEDIO — p223·0, 35 mm | 6 | Frente a ellos, no hay una catedral de sal. Hay una Ventana al Vacío. |
-| 10 | NARRADOR | `p223_0` | PLANO MEDIO — p223·0, 35 mm | 10 | A través de ella, observan cómo, en la oscuridad del universo exterior, las últimas estrellas naturales se apagan una a una. La Era Degenerada del Cosmos ha llegado. |
-| 11 | NARRADOR | `p223_0` | PLANO MEDIO — p223·0, 35 mm | 3 | Todo está muriendo afuera. |
-| 12 | NARRADOR | `p223_0` | PLANO MEDIO — p223·0, 35 mm | 4 | Pero adentro... adentro la fiesta apenas comienza. |
+| 01 | NARRADOR | `p223_0` | PLANO MEDIO — Epílogo: La Última Ecuación y el Primer Día del Infinito, 35 mm | 9 | Ubicación: El Borde del Tiempo (Eones después del Siglo XXI). Coordenadas: Parque Principal de Zipaquirá (Réplica Cuántica en el Centro del Multiverso). Estado: Neguentropía Absoluta. |
+| 02 | NARRADOR | `p223_0` | PLANO MEDIO — Epílogo: La Última Ecuación y el Primer Día del Infinito, 35 mm | 13 | El tiempo, dicen los físicos teóricos, es una flecha que solo apunta hacia el deterioro. Que todo castillo de arena debe caer, que toda estrella debe apagarse y que el olvido es la única constante matemática. |
+| 03 | NARRADOR | `p223_0` | PLANO MEDIO — Epílogo: La Última Ecuación y el Primer Día del Infinito, 35 mm | 3 | Se equivocaban. |
+| 04 | NARRADOR | `p223_0` | PLANO MEDIO — Epílogo: La Última Ecuación y el Primer Día del Infinito, 35 mm | 15 | Han pasado eones. Tantos, que las civilizaciones que vieron nacer a Miguel Ángel y Lisset son ahora polvo de estrellas reciclado en nebulosas de colores que no tienen nombre. La Tierra original ya no existe, consumida por su sol hace milenios. |
+| 05 | NARRADOR | `p223_0` | PLANO MEDIO — Epílogo: La Última Ecuación y el Primer Día del Infinito, 35 mm | 8 | Pero aquí, en el centro de la Gran Esfera de Penumbra, el tiempo no es una flecha. Es un lienzo. |
+| 06 | NARRADOR | `p223_0` | PLANO MEDIO — Epílogo: La Última Ecuación y el Primer Día del Infinito, 35 mm | 9 | En un banco de madera, bajo la luz de un sol eterno diseñado por ingeniería inversa, están sentados un hombre y una mujer. |
+| 07 | NARRADOR | `p223_0` | PLANO MEDIO — Epílogo: La Última Ecuación y el Primer Día del Infinito, 35 mm | 8 | No han envejecido. No porque la magia exista, sino porque descifraron el código de error en la biología y lo corrigieron. |
+| 08 | NARRADOR | `p223_0` | PLANO MEDIO — Epílogo: La Última Ecuación y el Primer Día del Infinito, 35 mm | 10 | Miguel lleva una sudadera oscura, simple, tejida con hilos de realidad. Lisset lleva un vestido rojo, el color de la pasión que sobrevivió a la lógica. |
+| 09 | NARRADOR | `p223_0` | PLANO MEDIO — Epílogo: La Última Ecuación y el Primer Día del Infinito, 35 mm | 6 | Frente a ellos, no hay una catedral de sal. Hay una Ventana al Vacío. |
+| 10 | NARRADOR | `p223_0` | PLANO MEDIO — Epílogo: La Última Ecuación y el Primer Día del Infinito, 35 mm | 10 | A través de ella, observan cómo, en la oscuridad del universo exterior, las últimas estrellas naturales se apagan una a una. La Era Degenerada del Cosmos ha llegado. |
+| 11 | NARRADOR | `p223_0` | PLANO MEDIO — Epílogo: La Última Ecuación y el Primer Día del Infinito, 35 mm | 3 | Todo está muriendo afuera. |
+| 12 | NARRADOR | `p223_0` | PLANO MEDIO — Epílogo: La Última Ecuación y el Primer Día del Infinito, 35 mm | 4 | Pero adentro... adentro la fiesta apenas comienza. |
 | 13 | LISSET | `cara_lina` | PRIMER PLANO — Lina, 85 mm | 3 | ¿Recuerdas el frío? |
 | 14 | NARRADOR | `p223_1` | PLANO MEDIO — El Triunfo sobre el Destino, 35 mm | 6 | Miguel sonrió. Sus ojos, que contenían la historia de seis especies galácticas, brillaron. |
 | 15 | LISSET | `cara_lina` | PRIMER PLANO — Lina, 85 mm | 8 | El frío del Páramo de Guerrero. El frío de la soledad en mi habitación en 2014. Sí. Lo recuerdo. |

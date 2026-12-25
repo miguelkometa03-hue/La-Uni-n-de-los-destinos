@@ -1,31 +1,31 @@
 # Capítulo 190: Raíces de Carne en Suelo de Cristal
 
-Descripción de escenas, plano por plano. 133 planos · duración estimada 11 min 35 s (la real depende de las voces).
+Descripción de escenas, plano por plano. 125 planos · duración estimada 10 min 46 s (la real depende de las voces).
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
-| 01 | NARRADOR | `p190_0` | PLANO MEDIO — p190·0, 35 mm | 8 | Ubicación: Sector Residencial Alpha (Apartamentos Reales) / Domos Agrícolas / Universidad del Pensamiento. Estado: Integración Civil y Alerta Biológica. |
-| 02 | NARRADOR | `p190_0` | PLANO MEDIO — p190·0, 35 mm | 5 | La mentira se había acabado, y con ella, la tensión. |
-| 03 | NARRADOR | `p190_0` | PLANO MEDIO — p190·0, 35 mm | 11 | Ahora, lo que quedaba era la extraña realidad de desayunar arepas sintéticas mientras se miraba una estrella enana roja por la ventana de un rascacielos de tres kilómetros de altura. |
-| 04 | NARRADOR | `p190_0` | PLANO MEDIO — p190·0, 35 mm | 8 | En el comedor del apartamento que Miguel les había asignado (un penthouse con vista a los astilleros orbitales), Esperanza servía café. |
-| 05 | NARRADOR | `p190_0` | PLANO MEDIO — p190·0, 35 mm | 4 | El café era negro, espeso y humeante. |
+| 01 | NARRADOR | `p190_0` | PLANO MEDIO — Raíces de Carne en Suelo de Cristal, 35 mm | 8 | Ubicación: Sector Residencial Alpha (Apartamentos Reales) / Domos Agrícolas / Universidad del Pensamiento. Estado: Integración Civil y Alerta Biológica. |
+| 02 | NARRADOR | `p190_0` | PLANO MEDIO — Raíces de Carne en Suelo de Cristal, 35 mm | 5 | La mentira se había acabado, y con ella, la tensión. |
+| 03 | NARRADOR | `p190_0` | PLANO MEDIO — Raíces de Carne en Suelo de Cristal, 35 mm | 11 | Ahora, lo que quedaba era la extraña realidad de desayunar arepas sintéticas mientras se miraba una estrella enana roja por la ventana de un rascacielos de tres kilómetros de altura. |
+| 04 | NARRADOR | `p190_0` | PLANO MEDIO — Raíces de Carne en Suelo de Cristal, 35 mm | 8 | En el comedor del apartamento que Miguel les había asignado (un penthouse con vista a los astilleros orbitales), Esperanza servía café. |
+| 05 | NARRADOR | `p190_0` | PLANO MEDIO — Raíces de Carne en Suelo de Cristal, 35 mm | 4 | El café era negro, espeso y humeante. |
 | 06 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Bueno |
 | 07 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 9 | No sabe igual que el de la finca, pero despierta. Tómese eso, mijo, que tiene cara de no haber dormido en cien años. |
-| 08 | NARRADOR | `p190_0` | PLANO MEDIO — p190·0, 35 mm | 8 | Miguel sonrió. A pesar de ser el gobernante del sistema solar, ante esa taza de café volvía a ser un niño. |
+| 08 | NARRADOR | `p190_0` | PLANO MEDIO — Raíces de Carne en Suelo de Cristal, 35 mm | 8 | Miguel sonrió. A pesar de ser el gobernante del sistema solar, ante esa taza de café volvía a ser un niño. |
 | 09 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Gracias, mamá. |
 | 10 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 6 | Tengo que ir al Centro de Mando. Hemos detectado... movimientos en el sector exterior. |
-| 11 | NARRADOR | `p190_0` | PLANO MEDIO — p190·0, 35 mm | 8 | Arturo bajó el periódico digital (una lámina de luz que traducía las noticias de la red Kymati al español). |
+| 11 | NARRADOR | `p190_0` | PLANO MEDIO — Raíces de Carne en Suelo de Cristal, 35 mm | 8 | Arturo bajó el periódico digital (una lámina de luz que traducía las noticias de la red Kymati al español). |
 | 12 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | ¿Esos "visitantes" de carne de los que hablaron las noticias? |
 | 13 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Miguel, no me mientas. ¿Son peligrosos? |
-| 14 | NARRADOR | `p190_0` | PLANO MEDIO — p190·0, 35 mm | 3 | Miguel bebió un sorbo. |
+| 14 | NARRADOR | `p190_0` | PLANO MEDIO — Raíces de Carne en Suelo de Cristal, 35 mm | 3 | Miguel bebió un sorbo. |
 | 15 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | Todo en el universo es peligroso, papá. Pero nosotros somos peores. |
 | 16 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 7 | Ustedes concéntrense en vivir. Yo me encargo de que nada entre al patio de la casa. |
-| 17 | NARRADOR | `p190_0` | PLANO MEDIO — p190·0, 35 mm | 7 | Jorge y Emilio entraron corriendo a la cocina, con sus mochilas de Space-dark levitando a sus espaldas. |
+| 17 | NARRADOR | `p190_0` | PLANO MEDIO — Raíces de Carne en Suelo de Cristal, 35 mm | 7 | Jorge y Emilio entraron corriendo a la cocina, con sus mochilas de Space-dark levitando a sus espaldas. |
 | 18 | EMILIO | `cara_lian` | PRIMER PLANO — Lian, 85 mm | 3 | ¡Tío, vamos tarde! |
 | 19 | EMILIO | `cara_lian` | PRIMER PLANO — Lian, 85 mm | 5 | ¡Hoy tengo clase de "Pilotaje de Drones en Gravedad Cero"! |
 | 20 | JORGE | `cara_zarek` | PRIMER PLANO — Zarek, 85 mm | 4 | ¡Y yo tengo "Historia de las Civilizaciones Galácticas"! |
 | 21 | JORGE | `cara_zarek` | PRIMER PLANO — Zarek, 85 mm | 6 | Tío Miguel, ¿es verdad que hubo una guerra donde se tiraron agujeros negros? |
-| 22 | NARRADOR | `p190_0` | PLANO MEDIO — p190·0, 35 mm | 6 | Miguel los miró. Ya no había miedo en sus ojos. Había hambre de futuro. |
+| 22 | NARRADOR | `p190_0` | PLANO MEDIO — Raíces de Carne en Suelo de Cristal, 35 mm | 6 | Miguel los miró. Ya no había miedo en sus ojos. Había hambre de futuro. |
 | 23 | EMILIO | `cara_lian` | PRIMER PLANO — Lian, 85 mm | 6 | Sí. Y si no se apuran, van a llegar tarde a aprender cómo no repetirla. |
 | 24 | JORGE | `cara_zarek` | PRIMER PLANO — Zarek, 85 mm | 3 | Largo de aquí. |
 | 25 | NARRADOR | `p190_1` | PLANO MEDIO — El Jardinero de la Entropía (Arturo), 35 mm | 4 | Arturo llegó a los Domos Agrícolas del Nivel 4. |
@@ -124,16 +124,8 @@ Descripción de escenas, plano por plano. 133 planos · duración estimada 11 mi
 | 118 | NARRADOR | `p190_4` | PLANO MEDIO — La Sombra en el Laboratorio, 35 mm | 3 | Siguiente Paso: |
 | 119 | NARRADOR | `p190_4` | PLANO MEDIO — La Sombra en el Laboratorio, 35 mm | 3 | La Batalla de las Esporas. |
 | 120 | NARRADOR | `p190_4` | PLANO MEDIO — La Sombra en el Laboratorio, 35 mm | 4 | El Sínodo no dispara. Suelta una nube. |
-| 121 | NARRADOR | `p190_4` | PLANO MEDIO — La Sombra en el Laboratorio, 35 mm | 7 | Penumbra es "invadida" por organismos microscópicos que intentan comerse el Space-dark y asimilar a la población. |
-| 122 | NARRADOR | `p190_4` | PLANO MEDIO — La Sombra en el Laboratorio, 35 mm | 3 | Los escudos físicos fallan. |
-| 123 | NARRADOR | `p190_4` | PLANO MEDIO — La Sombra en el Laboratorio, 35 mm | 5 | Arturo tendrá que usar sus "químicos agrícolas" a gran escala. |
-| 124 | NARRADOR | `p190_4` | PLANO MEDIO — La Sombra en el Laboratorio, 35 mm | 8 | Y Miguel tendrá que enfrentarse psíquicamente a la "Mente Colmena" del Sínodo para proteger la mente de sus padres. |
-| 125 | NARRADOR | `espera2` | PLANO MEDIO — espera2, 35 mm | 9 | Mientras esperaban a la sonda, Isótopo explicó cómo funcionaba la cuchara, con un dibujo en el suelo del puente. Brenn lo tradujo palabra por palabra. |
-| 126 | BRENN | `cara_tulo` | PRIMER PLANO — Tulo, 85 mm | 7 | Dice que es como atrapar una mosca con un cuenco, pero a un millón de kilómetros por hora. |
-| 127 | JORGE | `cara_tulo` | PRIMER PLANO — Tulo, 85 mm | 3 | ¿Y si no la atrapa? |
-| 128 | BRENN | `cara_tulo` | PRIMER PLANO — Tulo, 85 mm | 3 | Entonces repetimos. |
-| 129 | NARRADOR | `calma` | PLANO MEDIO — calma, 35 mm | 9 | La espera duró horas. En el puente, los murmullos se fueron apagando. Lyra revisaba cada diez minutos el reloj del ancla, que no se atrasaba. |
-| 130 | SHIMAITÍN | `shim_voz` | PRIMER PLANO — ondas verdes, 85 mm | 10 | Dato real: la gravedad cerca de una estrella de neutrones es miles de millones de veces la de la Tierra. Por eso la sonda es blindada. |
-| 131 | JAX | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 4 | Y por eso yo me quedo en el puente. |
-| 132 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Y por eso nosotros te lo agradecemos. |
-| 133 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |
+| 121 | NARRADOR | `p190_4x1` | PLANO MEDIO — La Sombra en el Laboratorio, 35 mm | 7 | Penumbra es "invadida" por organismos microscópicos que intentan comerse el Space-dark y asimilar a la población. |
+| 122 | NARRADOR | `p190_4x1` | PLANO MEDIO — La Sombra en el Laboratorio, 35 mm | 3 | Los escudos físicos fallan. |
+| 123 | NARRADOR | `p190_4x1` | PLANO MEDIO — La Sombra en el Laboratorio, 35 mm | 5 | Arturo tendrá que usar sus "químicos agrícolas" a gran escala. |
+| 124 | NARRADOR | `p190_4x1` | PLANO MEDIO — La Sombra en el Laboratorio, 35 mm | 8 | Y Miguel tendrá que enfrentarse psíquicamente a la "Mente Colmena" del Sínodo para proteger la mente de sus padres. |
+| 125 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |

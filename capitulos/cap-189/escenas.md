@@ -1,31 +1,31 @@
 # Capítulo 189: El Patrón de las Estrellas
 
-Descripción de escenas, plano por plano. 132 planos · duración estimada 10 min 42 s (la real depende de las voces).
+Descripción de escenas, plano por plano. 125 planos · duración estimada 10 min 3 s (la real depende de las voces).
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
-| 01 | NARRADOR | `p189_0` | PLANO MEDIO — p189·0, 35 mm | 7 | Ubicación: Habitación 104 del Hospital Simulado (Con una pared derrumbada). Estado: El fin de la mentira. |
-| 02 | NARRADOR | `p189_0` | PLANO MEDIO — p189·0, 35 mm | 10 | Miguel se pasó la mano por la cara, borrando la expresión ensayada del "Doctor Milian". Se quitó la bata blanca y la tiró sobre la cama. |
-| 03 | NARRADOR | `p189_0` | PLANO MEDIO — p189·0, 35 mm | 9 | Debajo llevaba su ropa de faena real: una túnica de polímero negro, práctica y resistente, más propia de un monje guerrero que de un médico. |
-| 04 | NARRADOR | `p189_0` | PLANO MEDIO — p189·0, 35 mm | 4 | Arturo mantenía la guardia alta, protegiendo a Esperanza. |
+| 01 | NARRADOR | `p189_0` | PLANO MEDIO — El Patrón de las Estrellas, 35 mm | 7 | Ubicación: Habitación 104 del Hospital Simulado (Con una pared derrumbada). Estado: El fin de la mentira. |
+| 02 | NARRADOR | `p189_0` | PLANO MEDIO — El Patrón de las Estrellas, 35 mm | 10 | Miguel se pasó la mano por la cara, borrando la expresión ensayada del "Doctor Milian". Se quitó la bata blanca y la tiró sobre la cama. |
+| 03 | NARRADOR | `p189_0` | PLANO MEDIO — El Patrón de las Estrellas, 35 mm | 9 | Debajo llevaba su ropa de faena real: una túnica de polímero negro, práctica y resistente, más propia de un monje guerrero que de un médico. |
+| 04 | NARRADOR | `p189_0` | PLANO MEDIO — El Patrón de las Estrellas, 35 mm | 4 | Arturo mantenía la guardia alta, protegiendo a Esperanza. |
 | 05 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Hable claro |
 | 06 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 8 | ¿Quién es usted? ¿Por qué ese hombre de la radio le dijo "Jefe"? ¿Y por qué conoce el nombre de mi esposa? |
-| 07 | NARRADOR | `p189_0` | PLANO MEDIO — p189·0, 35 mm | 7 | Miguel suspiró. Caminó hacia la mesita de noche y tomó un vaso de agua. Le temblaba la mano. |
+| 07 | NARRADOR | `p189_0` | PLANO MEDIO — El Patrón de las Estrellas, 35 mm | 7 | Miguel suspiró. Caminó hacia la mesita de noche y tomó un vaso de agua. Le temblaba la mano. |
 | 08 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Porque ella es mi madre, papá. |
-| 09 | NARRADOR | `p189_0` | PLANO MEDIO — p189·0, 35 mm | 4 | Esperanza soltó una risa nerviosa, al borde del llanto. |
+| 09 | NARRADOR | `p189_0` | PLANO MEDIO — El Patrón de las Estrellas, 35 mm | 4 | Esperanza soltó una risa nerviosa, al borde del llanto. |
 | 10 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 10 | Ay, Doctor, deje la broma. Mi Miguelito tiene catorce años. Usted es un señor... usted tiene canas en la barba. Usted podría ser el papá de mi Miguelito. |
 | 11 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | El tiempo no pasa igual en todas partes, mamá |
-| 12 | NARRADOR | `p189_0` | PLANO MEDIO — p189·0, 35 mm | 7 | Se acercó a ella. Sabía que las palabras no bastarían. Necesitaba un recuerdo que nadie más pudiera tener. |
+| 12 | NARRADOR | `p189_0` | PLANO MEDIO — El Patrón de las Estrellas, 35 mm | 7 | Se acercó a ella. Sabía que las palabras no bastarían. Necesitaba un recuerdo que nadie más pudiera tener. |
 | 13 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | ¿Te acuerdas del día que me fui? |
 | 14 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 6 | No el día del accidente. El día que... supuestamente me dieron la beca. |
 | 15 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 9 | Estábamos en la cocina. Tú estabas haciendo arepas. Se te quemó una y me la diste a mí diciendo que "el carbón limpia los dientes". |
 | 16 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 11 | Y me diste una camándula de madera que era de mi abuela. Me dijiste: "No te olvides de rezar, porque en la ciudad la gente se olvida de Dios". |
-| 17 | NARRADOR | `p189_0` | PLANO MEDIO — p189·0, 35 mm | 5 | Esperanza se quedó helada. Sus ojos recorrieron la cara de Miguel. Buscando. |
-| 18 | NARRADOR | `p189_0` | PLANO MEDIO — p189·0, 35 mm | 5 | Ya no miraba la barba o las arrugas. Miraba los ojos. |
-| 19 | NARRADOR | `p189_0` | PLANO MEDIO — p189·0, 35 mm | 3 | Esos ojos oscuros, inteligentes y tristes. |
+| 17 | NARRADOR | `p189_0` | PLANO MEDIO — El Patrón de las Estrellas, 35 mm | 5 | Esperanza se quedó helada. Sus ojos recorrieron la cara de Miguel. Buscando. |
+| 18 | NARRADOR | `p189_0` | PLANO MEDIO — El Patrón de las Estrellas, 35 mm | 5 | Ya no miraba la barba o las arrugas. Miraba los ojos. |
+| 19 | NARRADOR | `p189_0` | PLANO MEDIO — El Patrón de las Estrellas, 35 mm | 3 | Esos ojos oscuros, inteligentes y tristes. |
 | 20 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | ¿Miguel? |
 | 21 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Tienes... tienes la mirada de mi papá. |
-| 22 | NARRADOR | `p189_0` | PLANO MEDIO — p189·0, 35 mm | 6 | Miguel cerró los ojos y apoyó la mejilla en la mano de ella. |
+| 22 | NARRADOR | `p189_0` | PLANO MEDIO — El Patrón de las Estrellas, 35 mm | 6 | Miguel cerró los ojos y apoyó la mejilla en la mano de ella. |
 | 23 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Pasaron ciento diez años, mamá. |
 | 24 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | Para mí, pasaron cien años de trabajo. Para ustedes, fue un parpadeo. |
 | 25 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 7 | Pero soy yo. El niño de la finca. Solo que... crecí. Crecí mucho y muy lejos. |
@@ -77,11 +77,11 @@ Descripción de escenas, plano por plano. 132 planos · duración estimada 10 mi
 | 71 | NARRADOR | `p189_2` | PLANO MEDIO — La Entrada del "Patrón", 35 mm | 3 | Shimaitín parpadeó en dorado (Afirmación). |
 | 72 | SHIMAITÍN | `p189_2` | PLANO MEDIO — La Entrada del "Patrón", 35 mm | 8 | Yo lo saqué de la Tierra, sí. Vi en su hijo una mente capaz de entender el universo. No me equivoqué. |
 | 73 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 7 | Hoy, su hijo es más sabio que yo. Pero en aquel entonces... sí, fui su patrocinador. |
-| 74 | NARRADOR | `p189_2` | PLANO MEDIO — La Entrada del "Patrón", 35 mm | 8 | Arturo se enderezó. Se alisó la camisa. Si ese "bicho" era el jefe de su hijo, había que ser educado. |
-| 75 | SHIMAITÍN | `p189_2` | PLANO MEDIO — La Entrada del "Patrón", 35 mm | 4 | Mucho gusto, Don Shimaitín. Arturo Ángel, para servirle. |
+| 74 | NARRADOR | `p189_2x1` | PLANO MEDIO — La Entrada del "Patrón", 35 mm | 8 | Arturo se enderezó. Se alisó la camisa. Si ese "bicho" era el jefe de su hijo, había que ser educado. |
+| 75 | SHIMAITÍN | `p189_2x1` | PLANO MEDIO — La Entrada del "Patrón", 35 mm | 4 | Mucho gusto, Don Shimaitín. Arturo Ángel, para servirle. |
 | 76 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 6 | Gracias por... bueno... por darle trabajo al muchacho. Aunque se lo llevó muy lejos. |
-| 77 | NARRADOR | `p189_2` | PLANO MEDIO — La Entrada del "Patrón", 35 mm | 3 | Emilio le susurró a Jorge: |
-| 78 | SHIMAITÍN | `p189_2` | PLANO MEDIO — La Entrada del "Patrón", 35 mm | 6 | El tío Arturo le acaba de decir "Don" a un calamar espacial. Esto es increíble. |
+| 77 | NARRADOR | `p189_2x1` | PLANO MEDIO — La Entrada del "Patrón", 35 mm | 3 | Emilio le susurró a Jorge: |
+| 78 | SHIMAITÍN | `p189_2x1` | PLANO MEDIO — La Entrada del "Patrón", 35 mm | 6 | El tío Arturo le acaba de decir "Don" a un calamar espacial. Esto es increíble. |
 | 79 | NARRADOR | `p189_3` | PLANO MEDIO — La Pregunta por la Tierra, 35 mm | 8 | Esperanza salió de detrás de Miguel. Miró a Shimaitín con desconfianza, pero si su hijo confiaba en él, ella haría el esfuerzo. |
 | 80 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 3 | Señor... Don Pulpo... |
 | 81 | SHIMAITÍN | `p189_3` | PLANO MEDIO — La Pregunta por la Tierra, 35 mm | 6 | Si pasaron cien años... ¿qué pasó con la finca? ¿Qué pasó con Zipaquirá? |
@@ -128,11 +128,4 @@ Descripción de escenas, plano por plano. 132 planos · duración estimada 10 mi
 | 122 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Vamos |
 | 123 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Les voy a mostrar su verdadera casa. |
 | 124 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 5 | Y Emilio... deja de tocar los tentáculos de Shimaitín, por favor. |
-| 125 | NARRADOR | `cena` | PLANO MEDIO — cena, 35 mm | 12 | La víspera de acercarse al pulsar, cenaron todos juntos en el puente. Jax sirvió una sopa que había guardado desde Kepler. Brenn recitó la regla de las cuatro líneas, como quien reza. |
-| 126 | JORGE | `cara_tulo` | PRIMER PLANO — Tulo, 85 mm | 3 | Tío, ¿tú tienes miedo? |
-| 127 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Siempre. Es lo que me mantiene cuidadoso. |
-| 128 | JORGE | `cara_tulo` | PRIMER PLANO — Tulo, 85 mm | 3 | Yo también. |
-| 129 | NARRADOR | `noche` | PLANO MEDIO — noche, 35 mm | 9 | Esa noche, nadie durmió demasiado. Cero se quedó mirando la estrella por la ventana, sin parpadear, como si quisiera aprender de memoria su geometría. |
-| 130 | CERO | `cara_lian` | PRIMER PLANO — Lian, 85 mm | 5 | Cero dice: «Es lo más pequeño que he visto con tanta masa». |
-| 131 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Anótelo. |
-| 132 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |
+| 125 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |

@@ -4,18 +4,18 @@ Descripción de escenas, plano por plano. 104 planos · duración estimada 8 min
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
-| 01 | NARRADOR | `p205_0` | PLANO MEDIO — p205·0, 35 mm | 12 | Ubicación: Espacio Profundo, Sector Fronterizo (Fuera de los mapas de la Unión). Objetivo: Extracción de Materia Degenerada (Neutronio). Herramienta: Sonda Minera No Tripulada "Ícaro" (Revestida de Unbihexio-126). Estado: Silencio de Radio Absoluto. |
-| 02 | NARRADOR | `p205_0` | PLANO MEDIO — p205·0, 35 mm | 11 | La nave Peregrino flotaba en la oscuridad, con todos los sistemas de ocultación Space-dark activados. Para el resto de la galaxia, Miguel Ángel estaba en una reunión diplomática en Penumbra. |
-| 03 | NARRADOR | `p205_0` | PLANO MEDIO — p205·0, 35 mm | 7 | En realidad, estaba a trescientos años luz de casa, mirando a un monstruo a los ojos. |
-| 04 | NARRADOR | `p205_0` | PLANO MEDIO — p205·0, 35 mm | 3 | Frente a ellos giraba PSR-Omega. |
-| 05 | NARRADOR | `p205_0` | PLANO MEDIO — p205·0, 35 mm | 5 | No era una estrella normal. Era una Estrella de Neutrones. |
-| 06 | NARRADOR | `p205_0` | PLANO MEDIO — p205·0, 35 mm | 10 | El cadáver de un sol gigante que había colapsado sobre sí mismo. Tenía solo 20 kilómetros de diámetro, pero pesaba más que el Sol de la Tierra. |
-| 07 | NARRADOR | `p205_0` | PLANO MEDIO — p205·0, 35 mm | 8 | Giraba 700 veces por segundo, emitiendo un aullido de rayos X que freiría cualquier nave convencional a millones de kilómetros. |
-| 08 | NARRADOR | `p205_0` | PLANO MEDIO — p205·0, 35 mm | 6 | En el puente del Peregrino, solo estaban los iniciados: Miguel, Jorge, Lyra y Jax. |
-| 09 | NARRADOR | `p205_0` | PLANO MEDIO — p205·0, 35 mm | 3 | Arturo miraba desde atrás, pálido. |
+| 01 | NARRADOR | `p205_0` | PLANO MEDIO — La Cuchara de Dios y el Robo del Fuego Negro, 35 mm | 12 | Ubicación: Espacio Profundo, Sector Fronterizo (Fuera de los mapas de la Unión). Objetivo: Extracción de Materia Degenerada (Neutronio). Herramienta: Sonda Minera No Tripulada "Ícaro" (Revestida de Unbihexio-126). Estado: Silencio de Radio Absoluto. |
+| 02 | NARRADOR | `p205_0` | PLANO MEDIO — La Cuchara de Dios y el Robo del Fuego Negro, 35 mm | 11 | La nave Peregrino flotaba en la oscuridad, con todos los sistemas de ocultación Space-dark activados. Para el resto de la galaxia, Miguel Ángel estaba en una reunión diplomática en Penumbra. |
+| 03 | NARRADOR | `p205_0` | PLANO MEDIO — La Cuchara de Dios y el Robo del Fuego Negro, 35 mm | 7 | En realidad, estaba a trescientos años luz de casa, mirando a un monstruo a los ojos. |
+| 04 | NARRADOR | `p205_0` | PLANO MEDIO — La Cuchara de Dios y el Robo del Fuego Negro, 35 mm | 3 | Frente a ellos giraba PSR-Omega. |
+| 05 | NARRADOR | `p205_0` | PLANO MEDIO — La Cuchara de Dios y el Robo del Fuego Negro, 35 mm | 5 | No era una estrella normal. Era una Estrella de Neutrones. |
+| 06 | NARRADOR | `p205_0` | PLANO MEDIO — La Cuchara de Dios y el Robo del Fuego Negro, 35 mm | 10 | El cadáver de un sol gigante que había colapsado sobre sí mismo. Tenía solo 20 kilómetros de diámetro, pero pesaba más que el Sol de la Tierra. |
+| 07 | NARRADOR | `p205_0` | PLANO MEDIO — La Cuchara de Dios y el Robo del Fuego Negro, 35 mm | 8 | Giraba 700 veces por segundo, emitiendo un aullido de rayos X que freiría cualquier nave convencional a millones de kilómetros. |
+| 08 | NARRADOR | `p205_0` | PLANO MEDIO — La Cuchara de Dios y el Robo del Fuego Negro, 35 mm | 6 | En el puente del Peregrino, solo estaban los iniciados: Miguel, Jorge, Lyra y Jax. |
+| 09 | NARRADOR | `p205_0` | PLANO MEDIO — La Cuchara de Dios y el Robo del Fuego Negro, 35 mm | 3 | Arturo miraba desde atrás, pálido. |
 | 10 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 3 | Es una tumba |
 | 11 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 3 | Una tumba que gira. |
-| 12 | NARRADOR | `p205_0` | PLANO MEDIO — p205·0, 35 mm | 5 | Miguel, con sus ojos brillando en el violeta de Cero, corrigió: |
+| 12 | NARRADOR | `p205_0` | PLANO MEDIO — La Cuchara de Dios y el Robo del Fuego Negro, 35 mm | 5 | Miguel, con sus ojos brillando en el violeta de Cero, corrigió: |
 | 13 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 4 | No es una tumba, padre. Es una batería. |
 | 14 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 11 | La materia allí abajo está tan comprimida que los electrones y protones se han fusionado en neutrones. Un solo centímetro cúbico de esa estrella pesa mil millones de toneladas. |
 | 15 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 3 | Es Materia Degenerada. |
@@ -102,9 +102,9 @@ Descripción de escenas, plano por plano. 104 planos · duración estimada 8 min
 | 96 | NARRADOR | `p205_5` | PLANO MEDIO — La Batería del Tiempo, 35 mm | 3 | Siguiente Paso: |
 | 97 | NARRADOR | `p205_5` | PLANO MEDIO — La Batería del Tiempo, 35 mm | 4 | El regreso a Penumbra y la Inmersión. |
 | 98 | NARRADOR | `p205_5` | PLANO MEDIO — La Batería del Tiempo, 35 mm | 5 | Miguel conecta la "Batería de Neutronio" a la Cápsula Cronos. |
-| 99 | NARRADOR | `p205_5` | PLANO MEDIO — La Batería del Tiempo, 35 mm | 6 | Transfiere su conciencia al cuerpo del adolescente clonado (que está dentro de la cápsula). |
-| 100 | NARRADOR | `p205_5` | PLANO MEDIO — La Batería del Tiempo, 35 mm | 3 | El salto ocurre. |
-| 101 | NARRADOR | `p205_5` | PLANO MEDIO — La Batería del Tiempo, 35 mm | 3 | Llegada a 2014. |
-| 102 | NARRADOR | `p205_5` | PLANO MEDIO — La Batería del Tiempo, 35 mm | 12 | Pero el viaje no es instantáneo. Es un túnel de horror cognitivo donde Miguel debe luchar para que su mente de 115 años quepa en el cerebro de 14 años sin quemarlo. |
-| 103 | NARRADOR | `p205_5` | PLANO MEDIO — La Batería del Tiempo, 35 mm | 7 | Y al abrir los ojos... el aire huele a eucalipto y a gasolina barata. Está en la Tierra. |
+| 99 | NARRADOR | `p205_5x1` | PLANO MEDIO — La Batería del Tiempo, 35 mm | 6 | Transfiere su conciencia al cuerpo del adolescente clonado (que está dentro de la cápsula). |
+| 100 | NARRADOR | `p205_5x1` | PLANO MEDIO — La Batería del Tiempo, 35 mm | 3 | El salto ocurre. |
+| 101 | NARRADOR | `p205_5x1` | PLANO MEDIO — La Batería del Tiempo, 35 mm | 3 | Llegada a 2014. |
+| 102 | NARRADOR | `p205_5x1` | PLANO MEDIO — La Batería del Tiempo, 35 mm | 12 | Pero el viaje no es instantáneo. Es un túnel de horror cognitivo donde Miguel debe luchar para que su mente de 115 años quepa en el cerebro de 14 años sin quemarlo. |
+| 103 | NARRADOR | `p205_5x1` | PLANO MEDIO — La Batería del Tiempo, 35 mm | 7 | Y al abrir los ojos... el aire huele a eucalipto y a gasolina barata. Está en la Tierra. |
 | 104 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |

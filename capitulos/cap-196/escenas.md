@@ -1,17 +1,17 @@
 # Capítulo 196: Choque de Culturas en el Bar 'Gravedad Cero'
 
-Descripción de escenas, plano por plano. 115 planos · duración estimada 9 min 53 s (la real depende de las voces).
+Descripción de escenas, plano por plano. 104 planos · duración estimada 9 min 5 s (la real depende de las voces).
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
-| 01 | NARRADOR | `p196_0` | PLANO MEDIO — p196·0, 35 mm | 9 | Ubicación: Estación Orbital "Esculapio", Sector de Ocio y Tránsito. Conflicto: Integración de la Flota Draken vs. Mercenarios de Wolf 1061. Estado: Alerta de Disturbios Civiles. |
-| 02 | NARRADOR | `p196_0` | PLANO MEDIO — p196·0, 35 mm | 4 | Habían pasado tres días desde la partida de Shimaitín. |
-| 03 | NARRADOR | `p196_0` | PLANO MEDIO — p196·0, 35 mm | 8 | Miguel no había dormido mucho. Estaba supervisando la entrega de las primeras 50 Corbetas Clase-Kármán a los pilotos Draken. |
-| 04 | NARRADOR | `p196_0` | PLANO MEDIO — p196·0, 35 mm | 5 | Pero la logística no era el problema. El problema era la testosterona. |
-| 05 | NARRADOR | `p196_0` | PLANO MEDIO — p196·0, 35 mm | 5 | La Estación Esculapio se había convertido en un punto de fusión peligroso. |
-| 06 | NARRADOR | `p196_0` | PLANO MEDIO — p196·0, 35 mm | 8 | En el Módulo Cantina, diseñado para relajar a los viajeros, coincidieron dos grupos que eran como el agua y el aceite hirviendo: |
-| 07 | NARRADOR | `p196_0` | PLANO MEDIO — p196·0, 35 mm | 8 | 1. Los Draken: Recién llegados, orgullosos, gigantes de 2 metros con colas inquietas, celebrando que por fin tenían alas. 2. |
-| 08 | NARRADOR | `p196_0` | PLANO MEDIO — p196·0, 35 mm | 9 | Los Mineros de Wolf 1061: Veteranos del espacio, cibernéticos, rudos y con un sentido del humor muy ácido sobre los "lagartos de pueblo". |
+| 01 | NARRADOR | `p196_0` | PLANO MEDIO — Choque de Culturas en el Bar 'Gravedad Cero', 35 mm | 9 | Ubicación: Estación Orbital "Esculapio", Sector de Ocio y Tránsito. Conflicto: Integración de la Flota Draken vs. Mercenarios de Wolf 1061. Estado: Alerta de Disturbios Civiles. |
+| 02 | NARRADOR | `p196_0` | PLANO MEDIO — Choque de Culturas en el Bar 'Gravedad Cero', 35 mm | 4 | Habían pasado tres días desde la partida de Shimaitín. |
+| 03 | NARRADOR | `p196_0` | PLANO MEDIO — Choque de Culturas en el Bar 'Gravedad Cero', 35 mm | 8 | Miguel no había dormido mucho. Estaba supervisando la entrega de las primeras 50 Corbetas Clase-Kármán a los pilotos Draken. |
+| 04 | NARRADOR | `p196_0` | PLANO MEDIO — Choque de Culturas en el Bar 'Gravedad Cero', 35 mm | 5 | Pero la logística no era el problema. El problema era la testosterona. |
+| 05 | NARRADOR | `p196_0` | PLANO MEDIO — Choque de Culturas en el Bar 'Gravedad Cero', 35 mm | 5 | La Estación Esculapio se había convertido en un punto de fusión peligroso. |
+| 06 | NARRADOR | `p196_0` | PLANO MEDIO — Choque de Culturas en el Bar 'Gravedad Cero', 35 mm | 8 | En el Módulo Cantina, diseñado para relajar a los viajeros, coincidieron dos grupos que eran como el agua y el aceite hirviendo: |
+| 07 | NARRADOR | `p196_0` | PLANO MEDIO — Choque de Culturas en el Bar 'Gravedad Cero', 35 mm | 8 | 1. Los Draken: Recién llegados, orgullosos, gigantes de 2 metros con colas inquietas, celebrando que por fin tenían alas. 2. |
+| 08 | NARRADOR | `p196_0` | PLANO MEDIO — Choque de Culturas en el Bar 'Gravedad Cero', 35 mm | 9 | Los Mineros de Wolf 1061: Veteranos del espacio, cibernéticos, rudos y con un sentido del humor muy ácido sobre los "lagartos de pueblo". |
 | 09 | NARRADOR | `p196_1` | PLANO MEDIO — La Chispa del Conflicto, 35 mm | 8 | Tharok, el Vocero Draken, estaba intentando beber una cerveza sintética de una taza demasiado pequeña para su mano tridáctila. |
 | 10 | NARRADOR | `p196_1` | PLANO MEDIO — La Chispa del Conflicto, 35 mm | 9 | En la mesa de al lado, un capataz de Wolf llamado Jax (con un brazo mecánico de minería y un ojo biónico rojo) se reía. |
 | 11 | JAX | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 3 | Oye, Godzilla |
@@ -107,15 +107,4 @@ Descripción de escenas, plano por plano. 115 planos · duración estimada 9 min
 | 101 | NARRADOR | `p196_5` | PLANO MEDIO — La Lección de Arturo, 35 mm | 7 | Al traerla a Penumbra y decodificarla, Miguel descubre que contiene... Música de la Tierra de los años 80. |
 | 102 | NARRADOR | `p196_5` | PLANO MEDIO — La Lección de Arturo, 35 mm | 7 | Alguien más estuvo aquí antes. O alguien está enviando mensajes desde el "futuro" de la simulación. |
 | 103 | NARRADOR | `p196_5` | PLANO MEDIO — La Lección de Arturo, 35 mm | 5 | Esto da pie al inicio del proyecto Ojo de Cronos. |
-| 104 | NARRADOR | `cena2` | PLANO MEDIO — cena2, 35 mm | 9 | Esa noche, el equipo cenó junto. Hubo sopa, pan de cristal y un pastel torcido que había hecho Emilio con las instrucciones de Borek. |
-| 105 | EMILIO | `cara_tulo` | PRIMER PLANO — Tulo, 85 mm | 3 | Está feo. |
-| 106 | BOREK | `cara_tulo` | PRIMER PLANO — Tulo, 85 mm | 3 | Está hecho con ganas. |
-| 107 | NARRADOR | `brindis` | PLANO MEDIO — brindis, 35 mm | 9 | Arturo levantó una taza de café. Miró a su hijo y no dijo nada. Después, con la voz ronca, dijo una sola frase. |
-| 108 | ARTURO | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 3 | Gracias por volver. |
-| 109 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Siempre vuelvo. |
-| 110 | NARRADOR | `jorge` | PLANO MEDIO — jorge, 35 mm | 6 | Jorge se acercó con la cara seria. Quería preguntar algo, y le costaba. |
-| 111 | JORGE | `cara_tulo` | PRIMER PLANO — Tulo, 85 mm | 3 | Tío, ¿ella te reconoció? |
-| 112 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | No. Me tomó por un primo. |
-| 113 | JORGE | `cara_tulo` | PRIMER PLANO — Tulo, 85 mm | 3 | Entonces estuvo bien. |
-| 114 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Sí. Estuvo bien. |
-| 115 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |
+| 104 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |

@@ -1,23 +1,23 @@
 # Capítulo 184: La Paradoja del Padre y el Mensaje a las Estrellas
 
-Descripción de escenas, plano por plano. 82 planos · duración estimada 7 min 16 s (la real depende de las voces).
+Descripción de escenas, plano por plano. 78 planos · duración estimada 6 min 57 s (la real depende de las voces).
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
-| 01 | NARRADOR | `p184_0` | PLANO MEDIO — p184·0, 35 mm | 9 | Ubicación: Sala de Estar (Hospital Simulado) / Centro de Comunicaciones de Espacio Profundo. Personajes: Miguel (Dr. Milian), Jorge (16), Emilio (15), Arturo (38). |
-| 02 | NARRADOR | `p184_0` | PLANO MEDIO — p184·0, 35 mm | 3 | El "Hospital" se había quedado pequeño. |
-| 03 | NARRADOR | `p184_0` | PLANO MEDIO — p184·0, 35 mm | 14 | Jorge y Emilio ya no pasaban el día en cama. Habían desmontado el televisor holográfico de la sala de espera y lo habían vuelto a armar "para ver cómo funcionaba". Habían hackeado el sistema de comida para pedir postre doble. |
-| 04 | NARRADOR | `p184_0` | PLANO MEDIO — p184·0, 35 mm | 4 | No eran vándalos. Eran Ingenieros en potencia aburridos. |
-| 05 | NARRADOR | `p184_0` | PLANO MEDIO — p184·0, 35 mm | 6 | Miguel (bajo su disfraz de Dr. Milian) entró y vio el televisor desarmado. |
-| 06 | NARRADOR | `p184_0` | PLANO MEDIO — p184·0, 35 mm | 3 | Arturo se levantó, avergonzado. |
+| 01 | NARRADOR | `p184_0` | PLANO MEDIO — La Paradoja del Padre y el Mensaje a las Estrellas, 35 mm | 9 | Ubicación: Sala de Estar (Hospital Simulado) / Centro de Comunicaciones de Espacio Profundo. Personajes: Miguel (Dr. Milian), Jorge (16), Emilio (15), Arturo (38). |
+| 02 | NARRADOR | `p184_0` | PLANO MEDIO — La Paradoja del Padre y el Mensaje a las Estrellas, 35 mm | 3 | El "Hospital" se había quedado pequeño. |
+| 03 | NARRADOR | `p184_0` | PLANO MEDIO — La Paradoja del Padre y el Mensaje a las Estrellas, 35 mm | 14 | Jorge y Emilio ya no pasaban el día en cama. Habían desmontado el televisor holográfico de la sala de espera y lo habían vuelto a armar "para ver cómo funcionaba". Habían hackeado el sistema de comida para pedir postre doble. |
+| 04 | NARRADOR | `p184_0` | PLANO MEDIO — La Paradoja del Padre y el Mensaje a las Estrellas, 35 mm | 4 | No eran vándalos. Eran Ingenieros en potencia aburridos. |
+| 05 | NARRADOR | `p184_0` | PLANO MEDIO — La Paradoja del Padre y el Mensaje a las Estrellas, 35 mm | 6 | Miguel (bajo su disfraz de Dr. Milian) entró y vio el televisor desarmado. |
+| 06 | NARRADOR | `p184_0` | PLANO MEDIO — La Paradoja del Padre y el Mensaje a las Estrellas, 35 mm | 3 | Arturo se levantó, avergonzado. |
 | 07 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 10 | Doctor, perdone a los muchachos. Es que no tienen oficio aquí encerrados. Yo mismo me estoy subiendo por las paredes. Soy hombre de trabajo, no de estar sentado. |
-| 08 | NARRADOR | `p184_0` | PLANO MEDIO — p184·0, 35 mm | 4 | Miguel miró las piezas ordenadas en el suelo. |
+| 08 | NARRADOR | `p184_0` | PLANO MEDIO — La Paradoja del Padre y el Mensaje a las Estrellas, 35 mm | 4 | Miguel miró las piezas ordenadas en el suelo. |
 | 09 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | No se disculpe, Don Arturo. |
 | 10 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Jorge, Emilio... ¿entendieron el circuito? |
-| 11 | NARRADOR | `p184_0` | PLANO MEDIO — p184·0, 35 mm | 7 | Jorge, el mayor (16 años), asintió sin miedo. Tenía la mirada afilada de quien busca respuestas. |
+| 11 | NARRADOR | `p184_0` | PLANO MEDIO — La Paradoja del Padre y el Mensaje a las Estrellas, 35 mm | 7 | Jorge, el mayor (16 años), asintió sin miedo. Tenía la mirada afilada de quien busca respuestas. |
 | 12 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 8 | Es raro, Doctor. No tiene cables de cobre. Son láminas de luz sólida. Nunca había visto algo así en el colegio. |
 | 13 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | ¿Mi primo Miguelito inventó esto? |
-| 14 | NARRADOR | `p184_0` | PLANO MEDIO — p184·0, 35 mm | 3 | Miguel sonrió. |
+| 14 | NARRADOR | `p184_0` | PLANO MEDIO — La Paradoja del Padre y el Mensaje a las Estrellas, 35 mm | 3 | Miguel sonrió. |
 | 15 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Sí. Y mucho más. |
 | 16 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Veo que la inteligencia viene de familia. |
 | 17 | NARRADOR | `p184_1` | PLANO MEDIO — La Oferta Académica (La Universidad de Penumbra), 35 mm | 3 | Miguel se sentó frente a ellos. |
@@ -81,8 +81,4 @@ Descripción de escenas, plano por plano. 82 planos · duración estimada 7 min 
 | 75 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | Mañana voy a dar mi primera clase humana en cien años. |
 | 76 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | El tema será: "Introducción a la Manipulación de la Realidad mediante Fotónica". |
 | 77 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 8 | Y asegúrate de que los traductores de los estudiantes Kymati funcionen. Mis primos van a tener compañeros de clase con cinco patas. |
-| 78 | NARRADOR | `pausa2` | PLANO MEDIO — pausa2, 35 mm | 10 | Esperanza pidió que la dejaran sola un momento. Miguel salió de la sala y se sentó en el pasillo. Lyra se sentó a su lado, sin hablar. |
-| 79 | LYRA | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 3 | ¿Cómo es ella? |
-| 80 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Como una montaña que cocina. |
-| 81 | LYRA | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 3 | Me cae bien. |
-| 82 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |
+| 78 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |

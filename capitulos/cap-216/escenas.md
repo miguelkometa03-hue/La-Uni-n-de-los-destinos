@@ -4,26 +4,26 @@ Descripción de escenas, plano por plano. 126 planos · duración estimada 9 min
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
-| 01 | NARRADOR | `p216_0` | PLANO MEDIO — p216·0, 35 mm | 8 | Ubicación: Cráter Arenas, Nevado del Ruiz (5.321 msnm). Amenaza: Tormenta Triboeléctrica Localizada (Jaula de Faraday Volcánica). Solución: Canalización de Plasma Inducida. |
-| 02 | NARRADOR | `p216_0` | PLANO MEDIO — p216·0, 35 mm | 4 | La Cronos-II ascendió silenciosamente sobre los Andes. |
-| 03 | NARRADOR | `p216_0` | PLANO MEDIO — p216·0, 35 mm | 6 | Dentro del tanque de líquido, Miguel y Lisset compartían una visión espectral del mundo. |
-| 04 | NARRADOR | `p216_0` | PLANO MEDIO — p216·0, 35 mm | 8 | Abajo, los pueblos dormían. Arriba, las estrellas estaban borradas por la capa de "Ruido Entrópico" que Baltalaw había puesto en la atmósfera. |
+| 01 | NARRADOR | `p216_0` | PLANO MEDIO — La Jaula de Ceniza y el Pararrayos de Dios, 35 mm | 8 | Ubicación: Cráter Arenas, Nevado del Ruiz (5.321 msnm). Amenaza: Tormenta Triboeléctrica Localizada (Jaula de Faraday Volcánica). Solución: Canalización de Plasma Inducida. |
+| 02 | NARRADOR | `p216_0` | PLANO MEDIO — La Jaula de Ceniza y el Pararrayos de Dios, 35 mm | 4 | La Cronos-II ascendió silenciosamente sobre los Andes. |
+| 03 | NARRADOR | `p216_0` | PLANO MEDIO — La Jaula de Ceniza y el Pararrayos de Dios, 35 mm | 6 | Dentro del tanque de líquido, Miguel y Lisset compartían una visión espectral del mundo. |
+| 04 | NARRADOR | `p216_0` | PLANO MEDIO — La Jaula de Ceniza y el Pararrayos de Dios, 35 mm | 8 | Abajo, los pueblos dormían. Arriba, las estrellas estaban borradas por la capa de "Ruido Entrópico" que Baltalaw había puesto en la atmósfera. |
 | 05 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Ya casi llegamos |
 | 06 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 6 | A esta altura, la atmósfera es delgada. Deberíamos poder enviar un "ping" a la Esfera. |
-| 07 | NARRADOR | `p216_0` | PLANO MEDIO — p216·0, 35 mm | 4 | Llegaron a la cima del Nevado del Ruiz. |
-| 08 | NARRADOR | `p216_0` | PLANO MEDIO — p216·0, 35 mm | 6 | Pero lo que vieron los heló más que el líquido en el que flotaban. |
-| 09 | NARRADOR | `p216_0` | PLANO MEDIO — p216·0, 35 mm | 3 | El volcán no estaba dormido. |
-| 10 | NARRADOR | `p216_0` | PLANO MEDIO — p216·0, 35 mm | 3 | Pero tampoco estaba en erupción normal. |
-| 11 | NARRADOR | `p216_0` | PLANO MEDIO — p216·0, 35 mm | 9 | Del cráter salía una columna de ceniza negra, densa, que no subía al cielo. Se quedaba estática, formando una cúpula perfecta sobre la montaña. |
-| 12 | NARRADOR | `p216_0` | PLANO MEDIO — p216·0, 35 mm | 5 | Y dentro de la ceniza, no había fuego. Había Rayos Azules. |
-| 13 | NARRADOR | `p216_0` | PLANO MEDIO — p216·0, 35 mm | 5 | Millones de descargas eléctricas microscópicas saltaban de grano a grano de ceniza. |
+| 07 | NARRADOR | `p216_0` | PLANO MEDIO — La Jaula de Ceniza y el Pararrayos de Dios, 35 mm | 4 | Llegaron a la cima del Nevado del Ruiz. |
+| 08 | NARRADOR | `p216_0` | PLANO MEDIO — La Jaula de Ceniza y el Pararrayos de Dios, 35 mm | 6 | Pero lo que vieron los heló más que el líquido en el que flotaban. |
+| 09 | NARRADOR | `p216_0` | PLANO MEDIO — La Jaula de Ceniza y el Pararrayos de Dios, 35 mm | 3 | El volcán no estaba dormido. |
+| 10 | NARRADOR | `p216_0` | PLANO MEDIO — La Jaula de Ceniza y el Pararrayos de Dios, 35 mm | 3 | Pero tampoco estaba en erupción normal. |
+| 11 | NARRADOR | `p216_0` | PLANO MEDIO — La Jaula de Ceniza y el Pararrayos de Dios, 35 mm | 9 | Del cráter salía una columna de ceniza negra, densa, que no subía al cielo. Se quedaba estática, formando una cúpula perfecta sobre la montaña. |
+| 12 | NARRADOR | `p216_0` | PLANO MEDIO — La Jaula de Ceniza y el Pararrayos de Dios, 35 mm | 5 | Y dentro de la ceniza, no había fuego. Había Rayos Azules. |
+| 13 | NARRADOR | `p216_0` | PLANO MEDIO — La Jaula de Ceniza y el Pararrayos de Dios, 35 mm | 5 | Millones de descargas eléctricas microscópicas saltaban de grano a grano de ceniza. |
 | 14 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Cero. Análisis. |
-| 15 | CERO | `cero_ia` | PLANO MEDIO — cero·ia, 35 mm | 5 | ANOMALÍA DETECTADA. ESTO NO ES MAGMA. ES UNA TORMENTA DE TRIBOELECTRICIDAD DIRIGIDA. |
-| 16 | CERO | `cero_ia` | PLANO MEDIO — cero·ia, 35 mm | 5 | LA NUBE DE CENIZA ESTÁ CREANDO UN CAMPO ELECTROMAGNÉTICO DE 500 TESLAS. |
-| 17 | CERO | `cero_ia` | PLANO MEDIO — cero·ia, 35 mm | 6 | ES UNA JAULA DE FARADAY SÓLIDA. SI ENTRAMOS, SE CORTARÁ EL ENLACE CUÁNTICO. QUEDAREMOS CIEGOS. |
-| 18 | NARRADOR | `p216_0` | PLANO MEDIO — p216·0, 35 mm | 3 | Lisset miró la pantalla mental. |
-| 19 | CERO | `p216_0` | PLANO MEDIO — p216·0, 35 mm | 5 | Nos están esperando, Miguel. Sabían que vendríamos al punto más alto. |
-| 20 | CERO | `p216_0` | PLANO MEDIO — p216·0, 35 mm | 5 | Han convertido el volcán en un inhibidor de señal gigante. |
+| 15 | CERO | `cero_ia` | PLANO MEDIO — IA Cero, 35 mm | 5 | ANOMALÍA DETECTADA. ESTO NO ES MAGMA. ES UNA TORMENTA DE TRIBOELECTRICIDAD DIRIGIDA. |
+| 16 | CERO | `cero_ia` | PLANO MEDIO — IA Cero, 35 mm | 5 | LA NUBE DE CENIZA ESTÁ CREANDO UN CAMPO ELECTROMAGNÉTICO DE 500 TESLAS. |
+| 17 | CERO | `cero_ia` | PLANO MEDIO — IA Cero, 35 mm | 6 | ES UNA JAULA DE FARADAY SÓLIDA. SI ENTRAMOS, SE CORTARÁ EL ENLACE CUÁNTICO. QUEDAREMOS CIEGOS. |
+| 18 | NARRADOR | `p216_0` | PLANO MEDIO — La Jaula de Ceniza y el Pararrayos de Dios, 35 mm | 3 | Lisset miró la pantalla mental. |
+| 19 | CERO | `p216_0` | PLANO MEDIO — La Jaula de Ceniza y el Pararrayos de Dios, 35 mm | 5 | Nos están esperando, Miguel. Sabían que vendríamos al punto más alto. |
+| 20 | CERO | `p216_0` | PLANO MEDIO — La Jaula de Ceniza y el Pararrayos de Dios, 35 mm | 5 | Han convertido el volcán en un inhibidor de señal gigante. |
 | 21 | NARRADOR | `p216_1` | PLANO MEDIO — La Trampa de Polvo, 35 mm | 3 | Miguel detuvo la nave. |
 | 22 | CERO | `p216_1` | PLANO MEDIO — La Trampa de Polvo, 35 mm | 6 | No podemos atravesarlo. Y si nos quedamos aquí, los Agentes nos alcanzarán por tierra. |
 | 23 | CERO | `p216_1` | PLANO MEDIO — La Trampa de Polvo, 35 mm | 5 | Necesitamos contactar al futuro. Necesito que Suri dispare el rayo tractor AHORA. |
@@ -122,11 +122,11 @@ Descripción de escenas, plano por plano. 126 planos · duración estimada 9 min
 | 116 | NARRADOR | `p216_6` | PLANO MEDIO — El Despertar en el Futuro, 35 mm | 4 | Tosió un poco de líquido y sonrió débilmente. |
 | 117 | LISSET | `cara_lina` | PRIMER PLANO — Lina, 85 mm | 3 | Vaya viaje en bus... |
 | 118 | LISSET | `cara_lina` | PRIMER PLANO — Lina, 85 mm | 3 | ¿Ya llegamos? |
-| 119 | NARRADOR | `p216_6` | PLANO MEDIO — El Despertar en el Futuro, 35 mm | 3 | Miguel le tomó la mano. |
+| 119 | NARRADOR | `p216_6x1` | PLANO MEDIO — El Despertar en el Futuro, 35 mm | 3 | Miguel le tomó la mano. |
 | 120 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Sí, Lisset. Bienvenida al año 2145. |
 | 121 | LISSET | `cara_lina` | PRIMER PLANO — Lina, 85 mm | 3 | Bienvenida a la Civilización Tipo 2. |
-| 122 | NARRADOR | `p216_6` | PLANO MEDIO — El Despertar en el Futuro, 35 mm | 3 | Análisis de Coherencia: |
-| 123 | NARRADOR | `p216_6` | PLANO MEDIO — El Despertar en el Futuro, 35 mm | 13 | 1. El Escape: Usar el rayo/tormenta como conductor es físicamente plausible (el aire ionizado conduce mejor que el aire normal). Esto permite que la energía del futuro encuentre un camino a través del bloqueo. 2. |
-| 124 | NARRADOR | `p216_6` | PLANO MEDIO — El Despertar en el Futuro, 35 mm | 13 | El Costo: La nave queda inutilizada (casco quemado). Esto limita los viajes futuros inmediatos, manteniendo el equilibrio de poder. 3. La Llegada: Lisset ha llegado, pero es una humana de 2024 en un mundo transhumano. |
-| 125 | NARRADOR | `p216_6` | PLANO MEDIO — El Despertar en el Futuro, 35 mm | 8 | El choque cultural y biológico será el siguiente gran conflicto. Ella es brillante, pero su cuerpo es frágil comparado con ellos. |
+| 122 | NARRADOR | `p216_6x1` | PLANO MEDIO — El Despertar en el Futuro, 35 mm | 3 | Análisis de Coherencia: |
+| 123 | NARRADOR | `p216_6x1` | PLANO MEDIO — El Despertar en el Futuro, 35 mm | 13 | 1. El Escape: Usar el rayo/tormenta como conductor es físicamente plausible (el aire ionizado conduce mejor que el aire normal). Esto permite que la energía del futuro encuentre un camino a través del bloqueo. 2. |
+| 124 | NARRADOR | `p216_6x1` | PLANO MEDIO — El Despertar en el Futuro, 35 mm | 13 | El Costo: La nave queda inutilizada (casco quemado). Esto limita los viajes futuros inmediatos, manteniendo el equilibrio de poder. 3. La Llegada: Lisset ha llegado, pero es una humana de 2024 en un mundo transhumano. |
+| 125 | NARRADOR | `p216_6x1` | PLANO MEDIO — El Despertar en el Futuro, 35 mm | 8 | El choque cultural y biológico será el siguiente gran conflicto. Ella es brillante, pero su cuerpo es frágil comparado con ellos. |
 | 126 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |

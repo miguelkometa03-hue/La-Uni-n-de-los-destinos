@@ -4,27 +4,27 @@ Descripción de escenas, plano por plano. 142 planos · duración estimada 11 mi
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
-| 01 | NARRADOR | `p209_0` | PLANO MEDIO — p209·0, 35 mm | 8 | Ubicación: Zipaquirá, Cundinamarca (2014) / Estación Esculapio (Futuro). Estado: Aborto de Extracción de la Variable Lisset. Causa: Insuficiencia Energética para Doble Transporte. |
-| 02 | NARRADOR | `p209_0` | PLANO MEDIO — p209·0, 35 mm | 4 | Miguel caminó por la Calle 5ta sin mirar atrás. |
-| 03 | NARRADOR | `p209_0` | PLANO MEDIO — p209·0, 35 mm | 5 | Cada paso le pesaba como si la gravedad hubiera aumentado a 5G. |
-| 04 | NARRADOR | `p209_0` | PLANO MEDIO — p209·0, 35 mm | 6 | Sentía la mirada de Lisset clavada en su nuca. Sentía su confusión y su rabia. |
+| 01 | NARRADOR | `p209_0` | PLANO MEDIO — La Ecuación de la Soledad y el Retorno de la Masa Crítica, 35 mm | 8 | Ubicación: Zipaquirá, Cundinamarca (2014) / Estación Esculapio (Futuro). Estado: Aborto de Extracción de la Variable Lisset. Causa: Insuficiencia Energética para Doble Transporte. |
+| 02 | NARRADOR | `p209_0` | PLANO MEDIO — La Ecuación de la Soledad y el Retorno de la Masa Crítica, 35 mm | 4 | Miguel caminó por la Calle 5ta sin mirar atrás. |
+| 03 | NARRADOR | `p209_0` | PLANO MEDIO — La Ecuación de la Soledad y el Retorno de la Masa Crítica, 35 mm | 5 | Cada paso le pesaba como si la gravedad hubiera aumentado a 5G. |
+| 04 | NARRADOR | `p209_0` | PLANO MEDIO — La Ecuación de la Soledad y el Retorno de la Masa Crítica, 35 mm | 6 | Sentía la mirada de Lisset clavada en su nuca. Sentía su confusión y su rabia. |
 | 05 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Cero |
 | 06 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 6 | Dime los números. Dímelos otra vez. Convénceme de que no soy un cobarde. |
-| 07 | CERO | `cero_ia` | PLANO MEDIO — cero·ia, 35 mm | 5 | CÁLCULO DE MASA-ENERGÍA: LA RESERVA DE NEUTRONIO ESTÁ AL 51%. |
-| 08 | CERO | `cero_ia` | PLANO MEDIO — cero·ia, 35 mm | 4 | COSTO DE RETORNO PARA MASA ACTUAL (55 KG): 49%. |
-| 09 | CERO | `cero_ia` | PLANO MEDIO — cero·ia, 35 mm | 4 | COSTO DE RETORNO PARA MASA CONJUNTA (105 KG): 98%. |
-| 10 | CERO | `cero_ia` | PLANO MEDIO — cero·ia, 35 mm | 3 | MARGEN DE ERROR: 2%. |
-| 11 | CERO | `cero_ia` | PLANO MEDIO — cero·ia, 35 mm | 10 | CONCLUSIÓN: SI LA LLEVABAS, LA PROBABILIDAD DE QUE AMBOS SE DESINTEGRARAN EN EL VÓRTICE ERA DEL 94.6%. NO LA ESTÁS ABANDONANDO. LA ESTÁS SALVANDO DE LA ATOMIZACIÓN. |
-| 12 | NARRADOR | `p209_0` | PLANO MEDIO — p209·0, 35 mm | 5 | Miguel apretó los dientes hasta que le dolió la mandíbula adolescente. |
-| 13 | CERO | `p209_0` | PLANO MEDIO — p209·0, 35 mm | 8 | La estoy salvando para que viva una vida mortal y aburrida, mientras yo juego a ser dios en las estrellas. |
-| 14 | CERO | `p209_0` | PLANO MEDIO — p209·0, 35 mm | 5 | Es la decisión lógica. Pero se siente como una traición. |
-| 15 | NARRADOR | `p209_0` | PLANO MEDIO — p209·0, 35 mm | 8 | Llegó a la esquina. La lluvia había cesado, dejando ese olor a ladrillo mojado y eucalipto que tanto le dolía. |
-| 16 | NARRADOR | `p209_0` | PLANO MEDIO — p209·0, 35 mm | 4 | Metió las manos en los bolsillos de la sudadera. |
-| 17 | CERO | `p209_0` | PLANO MEDIO — p209·0, 35 mm | 3 | Espérame, Lisset |
-| 18 | CERO | `p209_0` | PLANO MEDIO — p209·0, 35 mm | 3 | No tengo la energía hoy. |
-| 19 | CERO | `p209_0` | PLANO MEDIO — p209·0, 35 mm | 4 | Pero voy a construir una batería más grande. |
-| 20 | CERO | `p209_0` | PLANO MEDIO — p209·0, 35 mm | 4 | Voy a envolver una estrella entera si hace falta. |
-| 21 | CERO | `p209_0` | PLANO MEDIO — p209·0, 35 mm | 5 | Y volveré. No en 100 años. Volveré el día después de hoy. |
+| 07 | CERO | `cero_ia` | PLANO MEDIO — IA Cero, 35 mm | 5 | CÁLCULO DE MASA-ENERGÍA: LA RESERVA DE NEUTRONIO ESTÁ AL 51%. |
+| 08 | CERO | `cero_ia` | PLANO MEDIO — IA Cero, 35 mm | 4 | COSTO DE RETORNO PARA MASA ACTUAL (55 KG): 49%. |
+| 09 | CERO | `cero_ia` | PLANO MEDIO — IA Cero, 35 mm | 4 | COSTO DE RETORNO PARA MASA CONJUNTA (105 KG): 98%. |
+| 10 | CERO | `cero_ia` | PLANO MEDIO — IA Cero, 35 mm | 3 | MARGEN DE ERROR: 2%. |
+| 11 | CERO | `cero_ia` | PLANO MEDIO — IA Cero, 35 mm | 10 | CONCLUSIÓN: SI LA LLEVABAS, LA PROBABILIDAD DE QUE AMBOS SE DESINTEGRARAN EN EL VÓRTICE ERA DEL 94.6%. NO LA ESTÁS ABANDONANDO. LA ESTÁS SALVANDO DE LA ATOMIZACIÓN. |
+| 12 | NARRADOR | `p209_0` | PLANO MEDIO — La Ecuación de la Soledad y el Retorno de la Masa Crítica, 35 mm | 5 | Miguel apretó los dientes hasta que le dolió la mandíbula adolescente. |
+| 13 | CERO | `p209_0` | PLANO MEDIO — La Ecuación de la Soledad y el Retorno de la Masa Crítica, 35 mm | 8 | La estoy salvando para que viva una vida mortal y aburrida, mientras yo juego a ser dios en las estrellas. |
+| 14 | CERO | `p209_0` | PLANO MEDIO — La Ecuación de la Soledad y el Retorno de la Masa Crítica, 35 mm | 5 | Es la decisión lógica. Pero se siente como una traición. |
+| 15 | NARRADOR | `p209_0` | PLANO MEDIO — La Ecuación de la Soledad y el Retorno de la Masa Crítica, 35 mm | 8 | Llegó a la esquina. La lluvia había cesado, dejando ese olor a ladrillo mojado y eucalipto que tanto le dolía. |
+| 16 | NARRADOR | `p209_0` | PLANO MEDIO — La Ecuación de la Soledad y el Retorno de la Masa Crítica, 35 mm | 4 | Metió las manos en los bolsillos de la sudadera. |
+| 17 | CERO | `p209_0` | PLANO MEDIO — La Ecuación de la Soledad y el Retorno de la Masa Crítica, 35 mm | 3 | Espérame, Lisset |
+| 18 | CERO | `p209_0` | PLANO MEDIO — La Ecuación de la Soledad y el Retorno de la Masa Crítica, 35 mm | 3 | No tengo la energía hoy. |
+| 19 | CERO | `p209_0` | PLANO MEDIO — La Ecuación de la Soledad y el Retorno de la Masa Crítica, 35 mm | 4 | Pero voy a construir una batería más grande. |
+| 20 | CERO | `p209_0` | PLANO MEDIO — La Ecuación de la Soledad y el Retorno de la Masa Crítica, 35 mm | 4 | Voy a envolver una estrella entera si hace falta. |
+| 21 | CERO | `p209_0` | PLANO MEDIO — La Ecuación de la Soledad y el Retorno de la Masa Crítica, 35 mm | 5 | Y volveré. No en 100 años. Volveré el día después de hoy. |
 | 22 | NARRADOR | `p209_1` | PLANO MEDIO — El Ascenso al Páramo (La Huida), 35 mm | 9 | Miguel corrió hacia la montaña. No podía perder tiempo. El "Efecto Mariposa" aumentaba con cada segundo que pasaba respirando el aire de 2014. |
 | 23 | NARRADOR | `p209_1` | PLANO MEDIO — El Ascenso al Páramo (La Huida), 35 mm | 6 | Llegó a la zona de los frailejones donde la cápsula invisible lo esperaba. |
 | 24 | NARRADOR | `p209_1` | PLANO MEDIO — El Ascenso al Páramo (La Huida), 35 mm | 4 | Se metió dentro. El interior de Unbihexio estaba helado. |
@@ -96,7 +96,7 @@ Descripción de escenas, plano por plano. 142 planos · duración estimada 11 mi
 | 90 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | ¡La física me ganó esta vez! |
 | 91 | JORGE | `cara_zarek` | PRIMER PLANO — Zarek, 85 mm | 3 | ¡Me faltaron Julios! ¡Me faltó potencia! |
 | 92 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Si la traía, la mataba. |
-| 93 | NARRADOR | `p209_4` | PLANO MEDIO — La Transferencia Dolorosa, 35 mm | 8 | Se pasó la mano por el pelo, frustrado. La lógica de Cero intentaba calmarlo, pero la emoción humana estaba desbordada. |
+| 93 | NARRADOR | `p209_4x1` | PLANO MEDIO — La Transferencia Dolorosa, 35 mm | 8 | Se pasó la mano por el pelo, frustrado. La lógica de Cero intentaba calmarlo, pero la emoción humana estaba desbordada. |
 | 94 | JORGE | `cara_zarek` | PRIMER PLANO — Zarek, 85 mm | 4 | La dejé ahí. En esa mesa de plástico. |
 | 95 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Pensando que soy un loco o un sueño. |
 | 96 | NARRADOR | `p209_5` | PLANO MEDIO — La Semilla del Caos (El Efecto Mariposa), 35 mm | 4 | Lyra estaba revisando los monitores de causalidad. |
@@ -141,8 +141,8 @@ Descripción de escenas, plano por plano. 142 planos · duración estimada 11 mi
 | 135 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | No fue un adiós, Lisset. Fue una pausa. |
 | 136 | LYRA | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 3 | Empieza el Proyecto: Éxodo. |
 | 137 | NARRADOR | `p209_5` | PLANO MEDIO — La Semilla del Caos (El Efecto Mariposa), 35 mm | 3 | Análisis Científico y Narrativo: |
-| 138 | NARRADOR | `p209_5` | PLANO MEDIO — La Semilla del Caos (El Efecto Mariposa), 35 mm | 13 | 1. Integridad Energética: Al retractarse, validamos la regla de que la energía no es gratis. El Unbihexio resiste, pero el combustible (Neutronio) se agota. Esto hace que el universo se sienta real y restrictivo. 2. |
-| 139 | NARRADOR | `p209_5` | PLANO MEDIO — La Semilla del Caos (El Efecto Mariposa), 35 mm | 10 | El Efecto Mariposa Sutil: En lugar de cambiar guerras o presidentes, el cambio es personal. Lisset cambia su destino por decisión propia basada en la información recibida. |
-| 140 | NARRADOR | `p209_5` | PLANO MEDIO — La Semilla del Caos (El Efecto Mariposa), 35 mm | 15 | Esto empodera al personaje femenino: no es una damisela en apuros, es una genio que solo necesitaba un empujón. 3. Nueva Motivación: El objetivo de Miguel escala. Ya no es "visitar". Ahora es "rescatar a la mujer que dedicó su vida a esperarlo". |
-| 141 | NARRADOR | `p209_5` | PLANO MEDIO — La Semilla del Caos (El Efecto Mariposa), 35 mm | 6 | La culpa y la admiración se mezclan para impulsar la trama hacia la Mega-Ingeniería. |
+| 138 | NARRADOR | `p209_5x1` | PLANO MEDIO — La Semilla del Caos (El Efecto Mariposa), 35 mm | 13 | 1. Integridad Energética: Al retractarse, validamos la regla de que la energía no es gratis. El Unbihexio resiste, pero el combustible (Neutronio) se agota. Esto hace que el universo se sienta real y restrictivo. 2. |
+| 139 | NARRADOR | `p209_5x1` | PLANO MEDIO — La Semilla del Caos (El Efecto Mariposa), 35 mm | 10 | El Efecto Mariposa Sutil: En lugar de cambiar guerras o presidentes, el cambio es personal. Lisset cambia su destino por decisión propia basada en la información recibida. |
+| 140 | NARRADOR | `p209_5x1` | PLANO MEDIO — La Semilla del Caos (El Efecto Mariposa), 35 mm | 15 | Esto empodera al personaje femenino: no es una damisela en apuros, es una genio que solo necesitaba un empujón. 3. Nueva Motivación: El objetivo de Miguel escala. Ya no es "visitar". Ahora es "rescatar a la mujer que dedicó su vida a esperarlo". |
+| 141 | NARRADOR | `p209_5x1` | PLANO MEDIO — La Semilla del Caos (El Efecto Mariposa), 35 mm | 6 | La culpa y la admiración se mezclan para impulsar la trama hacia la Mega-Ingeniería. |
 | 142 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |

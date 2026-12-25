@@ -4,15 +4,15 @@ Descripción de escenas, plano por plano. 106 planos · duración estimada 9 min
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
-| 01 | NARRADOR | `p183_0` | PLANO MEDIO — p183·0, 35 mm | 5 | Ubicación: Sala de Recuperación (Hospital Simulado) y Jardines Botánicos de Penumbra. |
-| 02 | NARRADOR | `p183_0` | PLANO MEDIO — p183·0, 35 mm | 4 | Personaje: Miguel (bajo la identidad del "Doctor Milian"). |
-| 03 | NARRADOR | `p183_0` | PLANO MEDIO — p183·0, 35 mm | 4 | Objetivo: Aclimatación Psicológica y Establecimiento de la Narrativa. |
-| 04 | NARRADOR | `p183_0` | PLANO MEDIO — p183·0, 35 mm | 13 | Miguel entró en la habitación con una tablet holográfica (disfrazada de carpeta médica de lujo). Su actitud había cambiado. Ya no era el médico de urgencias estresado; ahora proyectaba la calma de un ejecutivo de alto nivel. |
-| 05 | NARRADOR | `p183_0` | PLANO MEDIO — p183·0, 35 mm | 11 | Sus padres y primos estaban sentados en las camas, despiertos, limpios y vestidos con ropa cómoda de fibras naturales (sintetizadas por las Gemelas para parecer algodón de alta calidad). |
-| 06 | NARRADOR | `p183_0` | PLANO MEDIO — p183·0, 35 mm | 4 | Se miraban las manos. Se tocaban las piernas curadas. |
+| 01 | NARRADOR | `p183_0` | PLANO MEDIO — La Beca del Nuevo Mundo, 35 mm | 5 | Ubicación: Sala de Recuperación (Hospital Simulado) y Jardines Botánicos de Penumbra. |
+| 02 | NARRADOR | `p183_0` | PLANO MEDIO — La Beca del Nuevo Mundo, 35 mm | 4 | Personaje: Miguel (bajo la identidad del "Doctor Milian"). |
+| 03 | NARRADOR | `p183_0` | PLANO MEDIO — La Beca del Nuevo Mundo, 35 mm | 4 | Objetivo: Aclimatación Psicológica y Establecimiento de la Narrativa. |
+| 04 | NARRADOR | `p183_0` | PLANO MEDIO — La Beca del Nuevo Mundo, 35 mm | 13 | Miguel entró en la habitación con una tablet holográfica (disfrazada de carpeta médica de lujo). Su actitud había cambiado. Ya no era el médico de urgencias estresado; ahora proyectaba la calma de un ejecutivo de alto nivel. |
+| 05 | NARRADOR | `p183_0` | PLANO MEDIO — La Beca del Nuevo Mundo, 35 mm | 11 | Sus padres y primos estaban sentados en las camas, despiertos, limpios y vestidos con ropa cómoda de fibras naturales (sintetizadas por las Gemelas para parecer algodón de alta calidad). |
+| 06 | NARRADOR | `p183_0` | PLANO MEDIO — La Beca del Nuevo Mundo, 35 mm | 4 | Se miraban las manos. Se tocaban las piernas curadas. |
 | 07 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 3 | No duele |
 | 08 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 7 | Doctor, tenía los pulmones llenos de agua ayer. Y hoy respiro como cuando tenía veinte años. |
-| 09 | NARRADOR | `p183_0` | PLANO MEDIO — p183·0, 35 mm | 3 | Miguel sonrió, ajustándose las gafas. |
+| 09 | NARRADOR | `p183_0` | PLANO MEDIO — La Beca del Nuevo Mundo, 35 mm | 3 | Miguel sonrió, ajustándose las gafas. |
 | 10 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 6 | Buenos días. Me alegra ver que el tratamiento regenerativo ha sido un éxito total. |
 | 11 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 4 | Bienvenidos al primer día de sus nuevas vidas. |
 | 12 | NARRADOR | `p183_1` | PLANO MEDIO — El Argumento de la Distancia (La Beca), 35 mm | 3 | Esperanza se levantó. |
@@ -108,5 +108,5 @@ Descripción de escenas, plano por plano. 106 planos · duración estimada 9 min
 | 102 | NARRADOR | `p183_5` | PLANO MEDIO — La Aceptación de la Mentira, 35 mm | 5 | Miguel no puede mantener al "Niño Miguel" oculto para siempre. |
 | 103 | NARRADOR | `p183_5` | PLANO MEDIO — La Aceptación de la Mentira, 35 mm | 6 | En algún momento, tendrá que revelar que el tiempo ha pasado diferente para él. |
 | 104 | NARRADOR | `p183_5` | PLANO MEDIO — La Aceptación de la Mentira, 35 mm | 10 | Quizás el siguiente conflicto sea una Crisis Externa. Los restos de la plaga de nanobots en el espacio están mutando o Baltalaw envía una primera sonda de advertencia. |
-| 105 | NARRADOR | `p183_5` | PLANO MEDIO — La Aceptación de la Mentira, 35 mm | 11 | La familia verá algo en el cielo que no es "tecnología médica". Verán una guerra espacial. Y Miguel tendrá que protegerlos, revelando quizás un poco más de su poder real. |
+| 105 | NARRADOR | `p183_5x1` | PLANO MEDIO — La Aceptación de la Mentira, 35 mm | 11 | La familia verá algo en el cielo que no es "tecnología médica". Verán una guerra espacial. Y Miguel tendrá que protegerlos, revelando quizás un poco más de su poder real. |
 | 106 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |

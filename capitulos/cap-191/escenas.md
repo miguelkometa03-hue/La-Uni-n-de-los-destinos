@@ -4,17 +4,17 @@ Descripción de escenas, plano por plano. 88 planos · duración estimada 8 min 
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
-| 01 | NARRADOR | `p191_0` | PLANO MEDIO — p191·0, 35 mm | 8 | Ubicación: Sala de Mando de la Ciudadela / Laboratorio de Biogénesis. Amenaza: Incursión Biológica Nivel 5 (El Sínodo de Ósmosis). |
-| 02 | NARRADOR | `p191_0` | PLANO MEDIO — p191·0, 35 mm | 4 | Lección del Día: Micología, Enzimas y Química Inorgánica. |
-| 03 | NARRADOR | `p191_0` | PLANO MEDIO — p191·0, 35 mm | 8 | La "nave" del Sínodo no atacó. Simplemente se detuvo en la órbita alta, justo fuera del alcance de los láseres de neutronio. |
-| 04 | NARRADOR | `p191_0` | PLANO MEDIO — p191·0, 35 mm | 3 | Y entonces, esporuló. |
-| 05 | NARRADOR | `p191_0` | PLANO MEDIO — p191·0, 35 mm | 5 | No disparó misiles. Eyectó una nube inmensa de polvo color ocre. |
-| 06 | NARRADOR | `p191_0` | PLANO MEDIO — p191·0, 35 mm | 11 | En el vacío del espacio, la nube se expandió impulsada por la presión de radiación de la estrella, cubriendo el cielo de Penumbra como una tormenta de arena cósmica. |
+| 01 | NARRADOR | `p191_0` | PLANO MEDIO — La Guerra del Micelio y el Sulfato de Cobre, 35 mm | 8 | Ubicación: Sala de Mando de la Ciudadela / Laboratorio de Biogénesis. Amenaza: Incursión Biológica Nivel 5 (El Sínodo de Ósmosis). |
+| 02 | NARRADOR | `p191_0` | PLANO MEDIO — La Guerra del Micelio y el Sulfato de Cobre, 35 mm | 4 | Lección del Día: Micología, Enzimas y Química Inorgánica. |
+| 03 | NARRADOR | `p191_0` | PLANO MEDIO — La Guerra del Micelio y el Sulfato de Cobre, 35 mm | 8 | La "nave" del Sínodo no atacó. Simplemente se detuvo en la órbita alta, justo fuera del alcance de los láseres de neutronio. |
+| 04 | NARRADOR | `p191_0` | PLANO MEDIO — La Guerra del Micelio y el Sulfato de Cobre, 35 mm | 3 | Y entonces, esporuló. |
+| 05 | NARRADOR | `p191_0` | PLANO MEDIO — La Guerra del Micelio y el Sulfato de Cobre, 35 mm | 5 | No disparó misiles. Eyectó una nube inmensa de polvo color ocre. |
+| 06 | NARRADOR | `p191_0` | PLANO MEDIO — La Guerra del Micelio y el Sulfato de Cobre, 35 mm | 11 | En el vacío del espacio, la nube se expandió impulsada por la presión de radiación de la estrella, cubriendo el cielo de Penumbra como una tormenta de arena cósmica. |
 | 07 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Impacto en el Escudo Bio-Fásico en T-minus 2 minutos |
 | 08 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 6 | Análisis de la partícula: Diámetro: 5 micras. Composición: Orgánica. Cubierta de quitina reforzada con sílice. |
 | 09 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 11 | Borek: Los láseres son inútiles, Jefe. Es como intentar matar una nube de humo a balazos. El rayo atraviesa la nube, vaporiza unas pocas esporas, pero millones más siguen avanzando. |
-| 10 | NARRADOR | `p191_0` | PLANO MEDIO — p191·0, 35 mm | 5 | La nube tocó el escudo invisible que protegía el planeta. |
-| 11 | NARRADOR | `p191_0` | PLANO MEDIO — p191·0, 35 mm | 3 | Y empezó a comer. |
+| 10 | NARRADOR | `p191_0` | PLANO MEDIO — La Guerra del Micelio y el Sulfato de Cobre, 35 mm | 5 | La nube tocó el escudo invisible que protegía el planeta. |
+| 11 | NARRADOR | `p191_0` | PLANO MEDIO — La Guerra del Micelio y el Sulfato de Cobre, 35 mm | 3 | Y empezó a comer. |
 | 12 | NARRADOR | `p191_1` | PLANO MEDIO — La Lección de la Digestión Enzimática, 35 mm | 3 | Miguel observaba la pantalla horrorizado. |
 | 13 | NARRADOR | `p191_1` | PLANO MEDIO — La Lección de la Digestión Enzimática, 35 mm | 8 | El escudo de energía parpadeaba. Las esporas no rebotaban; se adherían al campo de fuerza y comenzaban a crecer raíces microscópicas. |
 | 14 | NARRADOR | `p191_1` | PLANO MEDIO — La Lección de la Digestión Enzimática, 35 mm | 5 | Arturo, que había sido convocado de urgencia, miró la pantalla ampliada. |
@@ -88,7 +88,7 @@ Descripción de escenas, plano por plano. 88 planos · duración estimada 8 min 
 | 82 | NARRADOR | `p191_5` | PLANO MEDIO — El Respeto por el Empirismo, 35 mm | 3 | Siguiente Paso: |
 | 83 | NARRADOR | `p191_5` | PLANO MEDIO — El Respeto por el Empirismo, 35 mm | 4 | El Sínodo se retira, pero ha dejado "Semillas Dormidas". |
 | 84 | NARRADOR | `p191_5` | PLANO MEDIO — El Respeto por el Empirismo, 35 mm | 5 | Esporas que lograron atravesar antes del rociado y cayeron en la superficie. |
-| 85 | NARRADOR | `p191_5` | PLANO MEDIO — El Respeto por el Empirismo, 35 mm | 4 | Arturo encontrará una mancha extraña en sus tomates reales. |
-| 86 | NARRADOR | `p191_5` | PLANO MEDIO — El Respeto por el Empirismo, 35 mm | 6 | Jorge y Emilio descubrirán que uno de sus drones tiene "moho" en los circuitos. |
-| 87 | NARRADOR | `p191_5` | PLANO MEDIO — El Respeto por el Empirismo, 35 mm | 6 | La invasión ha pasado de ser espacial a ser Epidemiológica. Comienza la cuarentena. |
+| 85 | NARRADOR | `p191_5x1` | PLANO MEDIO — El Respeto por el Empirismo, 35 mm | 4 | Arturo encontrará una mancha extraña en sus tomates reales. |
+| 86 | NARRADOR | `p191_5x1` | PLANO MEDIO — El Respeto por el Empirismo, 35 mm | 6 | Jorge y Emilio descubrirán que uno de sus drones tiene "moho" en los circuitos. |
+| 87 | NARRADOR | `p191_5x1` | PLANO MEDIO — El Respeto por el Empirismo, 35 mm | 6 | La invasión ha pasado de ser espacial a ser Epidemiológica. Comienza la cuarentena. |
 | 88 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |

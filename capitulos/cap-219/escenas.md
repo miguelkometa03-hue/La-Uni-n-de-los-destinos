@@ -4,22 +4,22 @@ Descripción de escenas, plano por plano. 92 planos · duración estimada 7 min 
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
-| 01 | NARRADOR | `p219_0` | PLANO MEDIO — p219·0, 35 mm | 9 | Ubicación: Capital de Kepler-452b / Enclave Científico Kymati. Nueva Tecnología: Computación Húmeda (Wetware) y Sintetizadores Oneíricos. Objetivo: Consolidación de la Tesis Emocional y Despedida Diplomática. |
-| 02 | NARRADOR | `p219_0` | PLANO MEDIO — p219·0, 35 mm | 8 | Antes de subir al estrado de los dioses, Miguel necesitaba visitar la tierra de los mortales una última vez. |
-| 03 | NARRADOR | `p219_0` | PLANO MEDIO — p219·0, 35 mm | 5 | El viaje a Kepler-452b fue instantáneo a través del Puente Einstein-Rosen. |
-| 04 | NARRADOR | `p219_0` | PLANO MEDIO — p219·0, 35 mm | 4 | Al cruzar el portal, la gravedad golpeó. 2G. |
-| 05 | NARRADOR | `p219_0` | PLANO MEDIO — p219·0, 35 mm | 6 | Lisset, incluso con sus mejoras biológicas, sintió cómo su peso se duplicaba. Respirar costaba trabajo. |
-| 06 | NARRADOR | `p219_0` | PLANO MEDIO — p219·0, 35 mm | 5 | Pero para los Keplerianos, este era el abrazo de la madre. |
-| 07 | NARRADOR | `p219_0` | PLANO MEDIO — p219·0, 35 mm | 6 | Caminaron por los jardines de piedra negra y musgo bioluminiscente hacia el Palacio de Gobierno. |
-| 08 | NARRADOR | `p219_0` | PLANO MEDIO — p219·0, 35 mm | 3 | Allí, esperándolos, estaba Elena. |
-| 09 | NARRADOR | `p219_0` | PLANO MEDIO — p219·0, 35 mm | 6 | La exesposa de Miguel y antigua líder política de la facción humana en Kepler. |
-| 10 | NARRADOR | `p219_0` | PLANO MEDIO — p219·0, 35 mm | 10 | El tiempo había pasado. Aunque el MRET la mantenía vital, Elena había optado por envejecer con dignidad. Tenía el cabello completamente blanco, trenzado con hilos de oro kepleriano. |
-| 11 | NARRADOR | `p219_0` | PLANO MEDIO — p219·0, 35 mm | 7 | Su rostro tenía las arrugas de quien ha sonreído y fruncido el ceño por un siglo. |
+| 01 | NARRADOR | `p219_0` | PLANO MEDIO — El Procesador de Lágrimas y la Última Visita a la Gravedad, 35 mm | 9 | Ubicación: Capital de Kepler-452b / Enclave Científico Kymati. Nueva Tecnología: Computación Húmeda (Wetware) y Sintetizadores Oneíricos. Objetivo: Consolidación de la Tesis Emocional y Despedida Diplomática. |
+| 02 | NARRADOR | `p219_0` | PLANO MEDIO — El Procesador de Lágrimas y la Última Visita a la Gravedad, 35 mm | 8 | Antes de subir al estrado de los dioses, Miguel necesitaba visitar la tierra de los mortales una última vez. |
+| 03 | NARRADOR | `p219_0` | PLANO MEDIO — El Procesador de Lágrimas y la Última Visita a la Gravedad, 35 mm | 5 | El viaje a Kepler-452b fue instantáneo a través del Puente Einstein-Rosen. |
+| 04 | NARRADOR | `p219_0` | PLANO MEDIO — El Procesador de Lágrimas y la Última Visita a la Gravedad, 35 mm | 4 | Al cruzar el portal, la gravedad golpeó. 2G. |
+| 05 | NARRADOR | `p219_0` | PLANO MEDIO — El Procesador de Lágrimas y la Última Visita a la Gravedad, 35 mm | 6 | Lisset, incluso con sus mejoras biológicas, sintió cómo su peso se duplicaba. Respirar costaba trabajo. |
+| 06 | NARRADOR | `p219_0` | PLANO MEDIO — El Procesador de Lágrimas y la Última Visita a la Gravedad, 35 mm | 5 | Pero para los Keplerianos, este era el abrazo de la madre. |
+| 07 | NARRADOR | `p219_0` | PLANO MEDIO — El Procesador de Lágrimas y la Última Visita a la Gravedad, 35 mm | 6 | Caminaron por los jardines de piedra negra y musgo bioluminiscente hacia el Palacio de Gobierno. |
+| 08 | NARRADOR | `p219_0` | PLANO MEDIO — El Procesador de Lágrimas y la Última Visita a la Gravedad, 35 mm | 3 | Allí, esperándolos, estaba Elena. |
+| 09 | NARRADOR | `p219_0` | PLANO MEDIO — El Procesador de Lágrimas y la Última Visita a la Gravedad, 35 mm | 6 | La exesposa de Miguel y antigua líder política de la facción humana en Kepler. |
+| 10 | NARRADOR | `p219_0` | PLANO MEDIO — El Procesador de Lágrimas y la Última Visita a la Gravedad, 35 mm | 10 | El tiempo había pasado. Aunque el MRET la mantenía vital, Elena había optado por envejecer con dignidad. Tenía el cabello completamente blanco, trenzado con hilos de oro kepleriano. |
+| 11 | NARRADOR | `p219_0` | PLANO MEDIO — El Procesador de Lágrimas y la Última Visita a la Gravedad, 35 mm | 7 | Su rostro tenía las arrugas de quien ha sonreído y fruncido el ceño por un siglo. |
 | 12 | ELENA | `cara_oma` | PRIMER PLANO — Oma, 85 mm | 3 | Miguel Ángel |
 | 13 | ELENA | `cara_oma` | PRIMER PLANO — Oma, 85 mm | 4 | Veo que por fin trajiste a la famosa "Variable". |
-| 14 | NARRADOR | `p219_0` | PLANO MEDIO — p219·0, 35 mm | 3 | Lisset se adelantó, resistiendo la gravedad. |
+| 14 | NARRADOR | `p219_0` | PLANO MEDIO — El Procesador de Lágrimas y la Última Visita a la Gravedad, 35 mm | 3 | Lisset se adelantó, resistiendo la gravedad. |
 | 15 | ELENA | `cara_oma` | PRIMER PLANO — Oma, 85 mm | 5 | Es un honor, Elena. Miguel habla de tu capacidad política con reverencia. |
-| 16 | NARRADOR | `p219_0` | PLANO MEDIO — p219·0, 35 mm | 3 | Elena sonrió con melancolía. |
+| 16 | NARRADOR | `p219_0` | PLANO MEDIO — El Procesador de Lágrimas y la Última Visita a la Gravedad, 35 mm | 3 | Elena sonrió con melancolía. |
 | 17 | ELENA | `cara_oma` | PRIMER PLANO — Oma, 85 mm | 10 | Él pone la ciencia, yo ponía el orden. Fuimos un buen equipo, Lisset. Cuídalo. Su mente tiende a flotar si no le pones piedras en los bolsillos. |
 | 18 | NARRADOR | `p219_1` | PLANO MEDIO — El Santuario de los Genios Kymati, 35 mm | 6 | Elena los guio hacia el sector más protegido del planeta: El Núcleo de Pensamiento. |
 | 19 | NARRADOR | `p219_1` | PLANO MEDIO — El Santuario de los Genios Kymati, 35 mm | 8 | Allí vivían los Kymati, esos seres de energía pura contenidos en trajes de contención, que se alimentaban de electricidad y radiación. |

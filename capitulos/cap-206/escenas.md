@@ -4,11 +4,11 @@ Descripción de escenas, plano por plano. 120 planos · duración estimada 9 min
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
-| 01 | NARRADOR | `p206_0` | PLANO MEDIO — p206·0, 35 mm | 12 | Ubicación: Zona Recreativa de la Estación Esculapio (convertida temporalmente en "La Fonda de Doña Esperanza"). Estado: Caos Cultural de Nivel 5. Objetivo: Integración Social Forzada (o "Aprender a relajarse antes del fin del mundo"). |
-| 02 | NARRADOR | `p206_0` | PLANO MEDIO — p206·0, 35 mm | 10 | Mientras Miguel estaba encerrado en el laboratorio oscuro fusionando su cerebro con una IA y robando estrellas, el resto de la Unión tenía un problema diferente: El Aburrimiento. |
-| 03 | NARRADOR | `p206_0` | PLANO MEDIO — p206·0, 35 mm | 8 | Y como dice el dicho: "Manos ociosas son el taller del diablo", o en este caso, el taller de Jorge y Emilio. |
-| 04 | NARRADOR | `p206_0` | PLANO MEDIO — p206·0, 35 mm | 6 | Los primos habían decidido que la Estación Esculapio era muy "estéril". Faltaba vida. Faltaba ruido. |
-| 05 | NARRADOR | `p206_0` | PLANO MEDIO — p206·0, 35 mm | 9 | Así que, con la complicidad de Esperanza (que pensaba que los alienígenas estaban "muy flacos y tristes"), organizaron el Primer Festival de Integración Inter-Especies. |
+| 01 | NARRADOR | `p206_0` | PLANO MEDIO — Crónicas del Desorden: Arepas, Aguardiente y la Cumbia del Ciborg, 35 mm | 12 | Ubicación: Zona Recreativa de la Estación Esculapio (convertida temporalmente en "La Fonda de Doña Esperanza"). Estado: Caos Cultural de Nivel 5. Objetivo: Integración Social Forzada (o "Aprender a relajarse antes del fin del mundo"). |
+| 02 | NARRADOR | `p206_0` | PLANO MEDIO — Crónicas del Desorden: Arepas, Aguardiente y la Cumbia del Ciborg, 35 mm | 10 | Mientras Miguel estaba encerrado en el laboratorio oscuro fusionando su cerebro con una IA y robando estrellas, el resto de la Unión tenía un problema diferente: El Aburrimiento. |
+| 03 | NARRADOR | `p206_0` | PLANO MEDIO — Crónicas del Desorden: Arepas, Aguardiente y la Cumbia del Ciborg, 35 mm | 8 | Y como dice el dicho: "Manos ociosas son el taller del diablo", o en este caso, el taller de Jorge y Emilio. |
+| 04 | NARRADOR | `p206_0` | PLANO MEDIO — Crónicas del Desorden: Arepas, Aguardiente y la Cumbia del Ciborg, 35 mm | 6 | Los primos habían decidido que la Estación Esculapio era muy "estéril". Faltaba vida. Faltaba ruido. |
+| 05 | NARRADOR | `p206_0` | PLANO MEDIO — Crónicas del Desorden: Arepas, Aguardiente y la Cumbia del Ciborg, 35 mm | 9 | Así que, con la complicidad de Esperanza (que pensaba que los alienígenas estaban "muy flacos y tristes"), organizaron el Primer Festival de Integración Inter-Especies. |
 | 06 | NARRADOR | `p206_1` | PLANO MEDIO — La Cocina del Infierno (Versión Esperanza), 35 mm | 7 | En la cocina industrial de la estación, Esperanza dirigía un ejército de robots culinarios y dos ayudantes Kymati. |
 | 07 | NARRADOR | `p206_1` | PLANO MEDIO — La Cocina del Infierno (Versión Esperanza), 35 mm | 7 | El problema es que los Kymati (seres pentápodos que comen electricidad) no entendían el concepto de "ingrediente". |
 | 08 | ESPERANZA | `cara_oma` | PRIMER PLANO — Oma, 85 mm | 3 | ¡No! |
@@ -90,8 +90,8 @@ Descripción de escenas, plano por plano. 120 planos · duración estimada 9 min
 | 84 | ESPERANZA | `cara_oma` | PRIMER PLANO — Oma, 85 mm | 3 | La dignidad es aburrida |
 | 85 | ESPERANZA | `cara_oma` | PRIMER PLANO — Oma, 85 mm | 3 | Demuestra tu resistencia en la pista. |
 | 86 | NARRADOR | `p206_4` | PLANO MEDIO — El Baile: Cumbia vs. Biomecánica, 35 mm | 9 | Kael se levantó, se quitó la armadura ceremonial superior (quedando en una camiseta ajustada que mostraba músculos densos como acero) y entró a la pista. |
-| 87 | NARRADOR | `p206_4` | PLANO MEDIO — El Baile: Cumbia vs. Biomecánica, 35 mm | 5 | No bailaba cumbia. Bailaba algo parecido a una marcha militar funky. |
-| 88 | NARRADOR | `p206_4` | PLANO MEDIO — El Baile: Cumbia vs. Biomecánica, 35 mm | 3 | Pero le puso ganas. |
+| 87 | NARRADOR | `p206_4x1` | PLANO MEDIO — El Baile: Cumbia vs. Biomecánica, 35 mm | 5 | No bailaba cumbia. Bailaba algo parecido a una marcha militar funky. |
+| 88 | NARRADOR | `p206_4x1` | PLANO MEDIO — El Baile: Cumbia vs. Biomecánica, 35 mm | 3 | Pero le puso ganas. |
 | 89 | NARRADOR | `p206_5` | PLANO MEDIO — La Mirada del Dios Triste, 35 mm | 5 | En un balcón superior, oculto en las sombras, Miguel observaba. |
 | 90 | NARRADOR | `p206_5` | PLANO MEDIO — La Mirada del Dios Triste, 35 mm | 8 | Su cuerpo de 115 años, recién operado, con la IA Cero zumbando en su cabeza, no sentía la música. |
 | 91 | NARRADOR | `p206_5` | PLANO MEDIO — La Mirada del Dios Triste, 35 mm | 7 | Analizaba los patrones de movimiento. Calculaba la ingesta calórica del sancocho. Predecía quién se emborracharía primero. |
@@ -117,10 +117,10 @@ Descripción de escenas, plano por plano. 120 planos · duración estimada 9 min
 | 111 | NARRADOR | `p206_5` | PLANO MEDIO — La Mirada del Dios Triste, 35 mm | 3 | Análisis del Capítulo: |
 | 112 | NARRADOR | `p206_5` | PLANO MEDIO — La Mirada del Dios Triste, 35 mm | 8 | Este capítulo cumple la función de descompresión. Humaniza a los alienígenas (Gorn pelando papas, el Erudito borracho) y refuerza los lazos familiares. |
 | 113 | NARRADOR | `p206_5` | PLANO MEDIO — La Mirada del Dios Triste, 35 mm | 12 | Sobre todo, establece el contraste: Mientras abajo hay luz, calor y ruido humano, arriba Miguel está cada vez más solo, frío y mecánico. Esto hace que su sacrificio futuro sea más potente. |
-| 114 | NARRADOR | `p206_5` | PLANO MEDIO — La Mirada del Dios Triste, 35 mm | 3 | Siguiente Paso: |
-| 115 | NARRADOR | `p206_5` | PLANO MEDIO — La Mirada del Dios Triste, 35 mm | 3 | Se acabó la fiesta. |
-| 116 | NARRADOR | `p206_5` | PLANO MEDIO — La Mirada del Dios Triste, 35 mm | 3 | La resaca será cósmica. |
-| 117 | NARRADOR | `p206_5` | PLANO MEDIO — La Mirada del Dios Triste, 35 mm | 4 | Miguel se pone el traje de carne adolescente. |
-| 118 | NARRADOR | `p206_5` | PLANO MEDIO — La Mirada del Dios Triste, 35 mm | 3 | La cápsula está cargada con neutronio. |
-| 119 | NARRADOR | `p206_5` | PLANO MEDIO — La Mirada del Dios Triste, 35 mm | 3 | Es hora de viajar a 2014. |
+| 114 | NARRADOR | `p206_5x1` | PLANO MEDIO — La Mirada del Dios Triste, 35 mm | 3 | Siguiente Paso: |
+| 115 | NARRADOR | `p206_5x1` | PLANO MEDIO — La Mirada del Dios Triste, 35 mm | 3 | Se acabó la fiesta. |
+| 116 | NARRADOR | `p206_5x1` | PLANO MEDIO — La Mirada del Dios Triste, 35 mm | 3 | La resaca será cósmica. |
+| 117 | NARRADOR | `p206_5x1` | PLANO MEDIO — La Mirada del Dios Triste, 35 mm | 4 | Miguel se pone el traje de carne adolescente. |
+| 118 | NARRADOR | `p206_5x1` | PLANO MEDIO — La Mirada del Dios Triste, 35 mm | 3 | La cápsula está cargada con neutronio. |
+| 119 | NARRADOR | `p206_5x1` | PLANO MEDIO — La Mirada del Dios Triste, 35 mm | 3 | Es hora de viajar a 2014. |
 | 120 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |

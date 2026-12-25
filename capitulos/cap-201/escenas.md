@@ -4,25 +4,25 @@ Descripción de escenas, plano por plano. 160 planos · duración estimada 11 mi
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
-| 01 | NARRADOR | `p201_0` | PLANO MEDIO — p201·0, 35 mm | 7 | Ubicación: Estación Orbital Esculapio / Torre de Control de la Universidad. Amenaza: Decoherencia Cognitiva Masiva (Ataque Memético). |
-| 02 | NARRADOR | `p201_0` | PLANO MEDIO — p201·0, 35 mm | 4 | Ciencia: Neurobiología Cuántica, Afasia Semántica, Aislamiento de Señal. |
-| 03 | NARRADOR | `p201_0` | PLANO MEDIO — p201·0, 35 mm | 8 | Miguel estaba en el taller de blindaje, acariciando la superficie fría de la Cápsula Cronos, ahora recubierta con el metal violeta Unbihexio. |
-| 04 | NARRADOR | `p201_0` | PLANO MEDIO — p201·0, 35 mm | 3 | Estaba trazando las coordenadas temporales. |
-| 05 | NARRADOR | `p201_0` | PLANO MEDIO — p201·0, 35 mm | 4 | X: Sector Orión. Y: Sistema Solar. Z: Tierra. |
-| 06 | NARRADOR | `p201_0` | PLANO MEDIO — p201·0, 35 mm | 3 | T: -3.498.200.000 segundos (aprox. 110 años). |
-| 07 | NARRADOR | `p201_0` | PLANO MEDIO — p201·0, 35 mm | 5 | De repente, la luz del taller parpadeó. No fue un fallo eléctrico. |
-| 08 | NARRADOR | `p201_0` | PLANO MEDIO — p201·0, 35 mm | 3 | Fue un Silencio. |
-| 09 | NARRADOR | `p201_0` | PLANO MEDIO — p201·0, 35 mm | 5 | El zumbido constante de las comunicaciones de la Unión cesó. |
-| 10 | NARRADOR | `p201_0` | PLANO MEDIO — p201·0, 35 mm | 5 | No había tráfico de radio. No había informes de los Kymati. |
-| 11 | NARRADOR | `p201_0` | PLANO MEDIO — p201·0, 35 mm | 3 | Miguel tocó su comunicador. |
+| 01 | NARRADOR | `p201_0` | PLANO MEDIO — La Plaga del Olvido y el Ruido Blanco Neural, 35 mm | 7 | Ubicación: Estación Orbital Esculapio / Torre de Control de la Universidad. Amenaza: Decoherencia Cognitiva Masiva (Ataque Memético). |
+| 02 | NARRADOR | `p201_0` | PLANO MEDIO — La Plaga del Olvido y el Ruido Blanco Neural, 35 mm | 4 | Ciencia: Neurobiología Cuántica, Afasia Semántica, Aislamiento de Señal. |
+| 03 | NARRADOR | `p201_0` | PLANO MEDIO — La Plaga del Olvido y el Ruido Blanco Neural, 35 mm | 8 | Miguel estaba en el taller de blindaje, acariciando la superficie fría de la Cápsula Cronos, ahora recubierta con el metal violeta Unbihexio. |
+| 04 | NARRADOR | `p201_0` | PLANO MEDIO — La Plaga del Olvido y el Ruido Blanco Neural, 35 mm | 3 | Estaba trazando las coordenadas temporales. |
+| 05 | NARRADOR | `p201_0` | PLANO MEDIO — La Plaga del Olvido y el Ruido Blanco Neural, 35 mm | 4 | X: Sector Orión. Y: Sistema Solar. Z: Tierra. |
+| 06 | NARRADOR | `p201_0` | PLANO MEDIO — La Plaga del Olvido y el Ruido Blanco Neural, 35 mm | 3 | T: -3.498.200.000 segundos (aprox. 110 años). |
+| 07 | NARRADOR | `p201_0` | PLANO MEDIO — La Plaga del Olvido y el Ruido Blanco Neural, 35 mm | 5 | De repente, la luz del taller parpadeó. No fue un fallo eléctrico. |
+| 08 | NARRADOR | `p201_0` | PLANO MEDIO — La Plaga del Olvido y el Ruido Blanco Neural, 35 mm | 3 | Fue un Silencio. |
+| 09 | NARRADOR | `p201_0` | PLANO MEDIO — La Plaga del Olvido y el Ruido Blanco Neural, 35 mm | 5 | El zumbido constante de las comunicaciones de la Unión cesó. |
+| 10 | NARRADOR | `p201_0` | PLANO MEDIO — La Plaga del Olvido y el Ruido Blanco Neural, 35 mm | 5 | No había tráfico de radio. No había informes de los Kymati. |
+| 11 | NARRADOR | `p201_0` | PLANO MEDIO — La Plaga del Olvido y el Ruido Blanco Neural, 35 mm | 3 | Miguel tocó su comunicador. |
 | 12 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | ¿Torre? Aquí Miguel. Informe de estado. |
-| 13 | NARRADOR | `p201_0` | PLANO MEDIO — p201·0, 35 mm | 3 | Solo hubo estática. |
-| 14 | NARRADOR | `p201_0` | PLANO MEDIO — p201·0, 35 mm | 6 | Luego, una voz. Era Jax, el líder de los ingenieros ciborg de Wolf. |
-| 15 | NARRADOR | `p201_0` | PLANO MEDIO — p201·0, 35 mm | 3 | Pero no sonaba como Jax. |
+| 13 | NARRADOR | `p201_0` | PLANO MEDIO — La Plaga del Olvido y el Ruido Blanco Neural, 35 mm | 3 | Solo hubo estática. |
+| 14 | NARRADOR | `p201_0` | PLANO MEDIO — La Plaga del Olvido y el Ruido Blanco Neural, 35 mm | 6 | Luego, una voz. Era Jax, el líder de los ingenieros ciborg de Wolf. |
+| 15 | NARRADOR | `p201_0` | PLANO MEDIO — La Plaga del Olvido y el Ruido Blanco Neural, 35 mm | 3 | Pero no sonaba como Jax. |
 | 16 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Jefe... las herramientas... las herramientas no tienen nombre. |
 | 17 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 6 | Miro la llave inglesa. Sé para qué sirve. Pero no sé cómo se llama. |
 | 18 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Y... ¿quién soy yo? |
-| 19 | NARRADOR | `p201_0` | PLANO MEDIO — p201·0, 35 mm | 4 | Miguel sintió un frío en la espalda. |
+| 19 | NARRADOR | `p201_0` | PLANO MEDIO — La Plaga del Olvido y el Ruido Blanco Neural, 35 mm | 4 | Miguel sintió un frío en la espalda. |
 | 20 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | Jax, reinicia tu procesador lingüístico. Tienes un fallo de software. |
 | 21 | JAX | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 3 | No es software |
 | 22 | JAX | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 4 | Es mi cerebro orgánico. Se está borrando. |
@@ -98,7 +98,7 @@ Descripción de escenas, plano por plano. 160 planos · duración estimada 11 mi
 | 92 | JAX | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 7 | Dígale a este señor que no llore. Yo estoy bien. Solo que... no sé dónde dejé mis llaves. |
 | 93 | NARRADOR | `p201_3` | PLANO MEDIO — El Olvido de la Madre, 35 mm | 3 | Ella no lo reconoció. |
 | 94 | NARRADOR | `p201_3` | PLANO MEDIO — El Olvido de la Madre, 35 mm | 12 | La mujer que le había dado la vida, la que le había dado la camándula, la que había aceptado vivir entre alienígenas por amor a él... ya no sabía quién era él. |
-| 95 | NARRADOR | `p201_3` | PLANO MEDIO — El Olvido de la Madre, 35 mm | 3 | Su "archivo" había sido corrompido. |
+| 95 | NARRADOR | `p201_3x1` | PLANO MEDIO — El Olvido de la Madre, 35 mm | 3 | Su "archivo" había sido corrompido. |
 | 96 | NARRADOR | `p201_4` | PLANO MEDIO — La Decisión del Egoísta (o del Salvador), 35 mm | 4 | Miguel cayó de rodillas junto a Arturo. |
 | 97 | NARRADOR | `p201_4` | PLANO MEDIO — La Decisión del Egoísta (o del Salvador), 35 mm | 6 | La rabia que sintió no se podía medir en julios ni en megatones. |
 | 98 | NARRADOR | `p201_4` | PLANO MEDIO — La Decisión del Egoísta (o del Salvador), 35 mm | 3 | Era una rabia fría, negra, absoluta. |
@@ -150,17 +150,17 @@ Descripción de escenas, plano por plano. 160 planos · duración estimada 11 mi
 | 144 | NARRADOR | `p201_5` | PLANO MEDIO — La Consecuencia del Silencio, 35 mm | 6 | Había borrado la poca paciencia y ética que le quedaban a Miguel Ángel. |
 | 145 | NARRADOR | `p201_5` | PLANO MEDIO — La Consecuencia del Silencio, 35 mm | 5 | El Embajador había muerto. El Conquistador del Tiempo había nacido. |
 | 146 | NARRADOR | `p201_5` | PLANO MEDIO — La Consecuencia del Silencio, 35 mm | 3 | Análisis Hard Sci-Fi y Trama: |
-| 147 | NARRADOR | `p201_5` | PLANO MEDIO — La Consecuencia del Silencio, 35 mm | 14 | 1. La Guerra Cognitiva: El concepto de un ataque a la "Decoherencia Cuántica Neural" es plausible dentro de teorías modernas de la conciencia (Orch-OR). Si la conciencia es un fenómeno cuántico, se puede interferir con una señal. 2. |
-| 148 | NARRADOR | `p201_5` | PLANO MEDIO — La Consecuencia del Silencio, 35 mm | 11 | El Space-dark como Jaula de Faraday: Usar la materia oscura manipulable para bloquear señales que viajan por el tejido del espacio-tiempo es una aplicación táctica coherente con la tecnología establecida. 3. |
-| 149 | NARRADOR | `p201_5` | PLANO MEDIO — La Consecuencia del Silencio, 35 mm | 14 | El Punto de Quiebre: Atacar a la madre es el catalizador perfecto. Miguel sacrifica el avance de su proyecto por amor, lo que refuerza su motivación: todo lo hace por amor, no por poder. Esto justifica su obsesión con Lisset. |
-| 150 | NARRADOR | `p201_5` | PLANO MEDIO — La Consecuencia del Silencio, 35 mm | 3 | Siguiente Paso: |
-| 151 | NARRADOR | `p201_5` | PLANO MEDIO — La Consecuencia del Silencio, 35 mm | 5 | Bajo el domo de oscuridad, Miguel trabaja como un poseído. |
-| 152 | NARRADOR | `p201_5` | PLANO MEDIO — La Consecuencia del Silencio, 35 mm | 5 | Crea el Casco de Cronos (protección mental) y termina la Cápsula. |
-| 153 | NARRADOR | `p201_5` | PLANO MEDIO — La Consecuencia del Silencio, 35 mm | 3 | Pero necesita una prueba. |
-| 154 | NARRADOR | `p201_5` | PLANO MEDIO — La Consecuencia del Silencio, 35 mm | 5 | No puede lanzar la cápsula con él dentro sin probarla. |
-| 155 | NARRADOR | `p201_5` | PLANO MEDIO — La Consecuencia del Silencio, 35 mm | 4 | Necesita un voluntario. O un sujeto de prueba. |
-| 156 | NARRADOR | `p201_5` | PLANO MEDIO — La Consecuencia del Silencio, 35 mm | 6 | ¿Un dron? No sirve, necesita conciencia biológica para probar la resistencia al borrado. |
-| 157 | NARRADOR | `p201_5` | PLANO MEDIO — La Consecuencia del Silencio, 35 mm | 3 | ¿Un Draken? Demasiado arriesgado políticamente. |
-| 158 | NARRADOR | `p201_5` | PLANO MEDIO — La Consecuencia del Silencio, 35 mm | 9 | Jorge (el primo gamer) se ofrece. "Tío, yo he jugado a esto mil veces. Déjame hacer el salto corto. Solo cinco minutos al pasado." |
-| 159 | NARRADOR | `p201_5` | PLANO MEDIO — La Consecuencia del Silencio, 35 mm | 4 | Miguel duda. ¿Arriesgará a su propia sangre? |
+| 147 | NARRADOR | `p201_5x1` | PLANO MEDIO — La Consecuencia del Silencio, 35 mm | 14 | 1. La Guerra Cognitiva: El concepto de un ataque a la "Decoherencia Cuántica Neural" es plausible dentro de teorías modernas de la conciencia (Orch-OR). Si la conciencia es un fenómeno cuántico, se puede interferir con una señal. 2. |
+| 148 | NARRADOR | `p201_5x1` | PLANO MEDIO — La Consecuencia del Silencio, 35 mm | 11 | El Space-dark como Jaula de Faraday: Usar la materia oscura manipulable para bloquear señales que viajan por el tejido del espacio-tiempo es una aplicación táctica coherente con la tecnología establecida. 3. |
+| 149 | NARRADOR | `p201_5x1` | PLANO MEDIO — La Consecuencia del Silencio, 35 mm | 14 | El Punto de Quiebre: Atacar a la madre es el catalizador perfecto. Miguel sacrifica el avance de su proyecto por amor, lo que refuerza su motivación: todo lo hace por amor, no por poder. Esto justifica su obsesión con Lisset. |
+| 150 | NARRADOR | `p201_5x1` | PLANO MEDIO — La Consecuencia del Silencio, 35 mm | 3 | Siguiente Paso: |
+| 151 | NARRADOR | `p201_5x1` | PLANO MEDIO — La Consecuencia del Silencio, 35 mm | 5 | Bajo el domo de oscuridad, Miguel trabaja como un poseído. |
+| 152 | NARRADOR | `p201_5x1` | PLANO MEDIO — La Consecuencia del Silencio, 35 mm | 5 | Crea el Casco de Cronos (protección mental) y termina la Cápsula. |
+| 153 | NARRADOR | `p201_5x1` | PLANO MEDIO — La Consecuencia del Silencio, 35 mm | 3 | Pero necesita una prueba. |
+| 154 | NARRADOR | `p201_5x1` | PLANO MEDIO — La Consecuencia del Silencio, 35 mm | 5 | No puede lanzar la cápsula con él dentro sin probarla. |
+| 155 | NARRADOR | `p201_5x1` | PLANO MEDIO — La Consecuencia del Silencio, 35 mm | 4 | Necesita un voluntario. O un sujeto de prueba. |
+| 156 | NARRADOR | `p201_5x1` | PLANO MEDIO — La Consecuencia del Silencio, 35 mm | 6 | ¿Un dron? No sirve, necesita conciencia biológica para probar la resistencia al borrado. |
+| 157 | NARRADOR | `p201_5x1` | PLANO MEDIO — La Consecuencia del Silencio, 35 mm | 3 | ¿Un Draken? Demasiado arriesgado políticamente. |
+| 158 | NARRADOR | `p201_5x1` | PLANO MEDIO — La Consecuencia del Silencio, 35 mm | 9 | Jorge (el primo gamer) se ofrece. "Tío, yo he jugado a esto mil veces. Déjame hacer el salto corto. Solo cinco minutos al pasado." |
+| 159 | NARRADOR | `p201_5x1` | PLANO MEDIO — La Consecuencia del Silencio, 35 mm | 4 | Miguel duda. ¿Arriesgará a su propia sangre? |
 | 160 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |

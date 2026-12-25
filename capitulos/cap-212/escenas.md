@@ -4,35 +4,35 @@ Descripción de escenas, plano por plano. 139 planos · duración estimada 12 mi
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
-| 01 | NARRADOR | `p212_0` | PLANO MEDIO — p212·0, 35 mm | 17 | No usó una radio convencional (ondas electromagnéticas), porque como bien intuyes, una señal de radio enviada en 2024 tardaría 40 años en llegar a Trappist-1 (llegaría en 2064, no al 2135 de Miguel) y además, no viajaría hacia adelante en el tiempo, solo viajaría por el espacio. |
-| 02 | NARRADOR | `p212_0` | PLANO MEDIO — p212·0, 35 mm | 4 | La Solución: Resonancia Cuántica No-Local (Efecto EPR). |
-| 03 | NARRADOR | `p212_0` | PLANO MEDIO — p212·0, 35 mm | 11 | 1. El Vínculo: Cuando Miguel (Avatar STB-2) y Lisset estuvieron en contacto dentro de la cápsula de Unbihexio durante el intento fallido de viaje, sus partículas subatómicas se entrelazaron cuánticamente. |
-| 04 | NARRADOR | `p212_0` | PLANO MEDIO — p212·0, 35 mm | 12 | Lisset quedó "contaminada" con radiación de cronones (partículas de tiempo). 2. La Ecuación: El "papelito" que Miguel le dio no era solo matemáticas; era la frecuencia de resonancia de su propia conciencia (Cero). 3. |
-| 05 | NARRADOR | `p212_0` | PLANO MEDIO — p212·0, 35 mm | 5 | El Dispositivo: Lisset no construyó una radio. Construyó un Interferómetro de Entrelazamiento. |
-| 06 | NARRADOR | `p212_0` | PLANO MEDIO — p212·0, 35 mm | 3 | <!-- end list --> |
-| 07 | NARRADOR | `p212_0` | PLANO MEDIO — p212·0, 35 mm | 9 | - Ella no "envió" una señal que viaja a la velocidad de la luz. - Ella excitó las partículas entrelazadas en su propio cerebro/equipo. |
-| 08 | NARRADOR | `p212_0` | PLANO MEDIO — p212·0, 35 mm | 17 | Debido al entrelazamiento cuántico, el cambio de estado ocurre instantáneamente en la partícula gemela (Miguel/Cero), sin importar la distancia ni el tiempo. - Es como tener dos diapasones idénticos: golpeas uno en 2024 y el otro vibra en 2135 porque están conectados por fuera del espacio-tiempo convencional. |
-| 09 | NARRADOR | `p212_0` | PLANO MEDIO — p212·0, 35 mm | 3 | <!-- end list --> |
-| 10 | NARRADOR | `p212_0` | PLANO MEDIO — p212·0, 35 mm | 11 | 1. La Paradoja: Ella no se comunica con el año 2135 arbitrariamente. Se comunica con Miguel, donde sea (y cuando sea) que él esté, porque están vinculados a nivel cuántico. |
-| 11 | NARRADOR | `p212_0` | PLANO MEDIO — p212·0, 35 mm | 8 | Aclarado esto, vamos con el capítulo. Baltalaw entra en acción. Y no usan naves espaciales; usan la realidad misma. |
-| 12 | NARRADOR | `p212_0` | PLANO MEDIO — p212·0, 35 mm | 10 | Ubicación: Barrio La Soledad, Bogotá D.C. (Línea Temporal Alterada). Fecha: 14 de Noviembre de 2024. Sujeto: Lisset N. (24 años). Amenaza: Protocolo de Saneamiento de Baltalaw (Nivel: Infiltración). |
-| 13 | NARRADOR | `p212_0` | PLANO MEDIO — p212·0, 35 mm | 3 | Bogotá llovía. No era una novedad. |
-| 14 | NARRADOR | `p212_0` | PLANO MEDIO — p212·0, 35 mm | 12 | Pero esta lluvia era distinta. Caía en silencio. Las gotas golpeaban el asfalto y no hacían ruido. Los carros pasaban por la Avenida NQS y sus motores parecían estar bajo el agua. |
-| 15 | NARRADOR | `p212_0` | PLANO MEDIO — p212·0, 35 mm | 6 | Lisset estaba en su apartamento, un tercer piso en un edificio de ladrillo viejo. |
-| 16 | NARRADOR | `p212_0` | PLANO MEDIO — p212·0, 35 mm | 6 | El lugar parecía menos una casa y más un taller de electrónica desquiciado. |
-| 17 | NARRADOR | `p212_0` | PLANO MEDIO — p212·0, 35 mm | 10 | Había pizarras llenas de ecuaciones escritas con marcador rojo. Había servidores robados de la universidad zumbando en la cocina (usando el sistema de refrigeración de la nevera abierta). |
-| 18 | NARRADOR | `p212_0` | PLANO MEDIO — p212·0, 35 mm | 4 | Y en el centro de la sala, el Artefacto. |
-| 19 | NARRADOR | `p212_0` | PLANO MEDIO — p212·0, 35 mm | 16 | Era una estructura fea: bobinas de cobre, piezas de microondas viejos y, en el centro, un pequeño fragmento de metal violeta que Lisset había raspado de la ropa de Miguel el día que se abrazaron en la cápsula. Una mota de polvo de Unbihexio. |
-| 20 | NARRADOR | `p212_0` | PLANO MEDIO — p212·0, 35 mm | 3 | Lisset ajustó la frecuencia. |
+| 01 | NARRADOR | `p212_0` | PLANO MEDIO — Los Hombres de Gris y el Silencio de Bogotá, 35 mm | 17 | No usó una radio convencional (ondas electromagnéticas), porque como bien intuyes, una señal de radio enviada en 2024 tardaría 40 años en llegar a Trappist-1 (llegaría en 2064, no al 2135 de Miguel) y además, no viajaría hacia adelante en el tiempo, solo viajaría por el espacio. |
+| 02 | NARRADOR | `p212_0` | PLANO MEDIO — Los Hombres de Gris y el Silencio de Bogotá, 35 mm | 4 | La Solución: Resonancia Cuántica No-Local (Efecto EPR). |
+| 03 | NARRADOR | `p212_0` | PLANO MEDIO — Los Hombres de Gris y el Silencio de Bogotá, 35 mm | 11 | 1. El Vínculo: Cuando Miguel (Avatar STB-2) y Lisset estuvieron en contacto dentro de la cápsula de Unbihexio durante el intento fallido de viaje, sus partículas subatómicas se entrelazaron cuánticamente. |
+| 04 | NARRADOR | `p212_0` | PLANO MEDIO — Los Hombres de Gris y el Silencio de Bogotá, 35 mm | 12 | Lisset quedó "contaminada" con radiación de cronones (partículas de tiempo). 2. La Ecuación: El "papelito" que Miguel le dio no era solo matemáticas; era la frecuencia de resonancia de su propia conciencia (Cero). 3. |
+| 05 | NARRADOR | `p212_0` | PLANO MEDIO — Los Hombres de Gris y el Silencio de Bogotá, 35 mm | 5 | El Dispositivo: Lisset no construyó una radio. Construyó un Interferómetro de Entrelazamiento. |
+| 06 | NARRADOR | `p212_0` | PLANO MEDIO — Los Hombres de Gris y el Silencio de Bogotá, 35 mm | 3 | <!-- end list --> |
+| 07 | NARRADOR | `p212_0` | PLANO MEDIO — Los Hombres de Gris y el Silencio de Bogotá, 35 mm | 9 | - Ella no "envió" una señal que viaja a la velocidad de la luz. - Ella excitó las partículas entrelazadas en su propio cerebro/equipo. |
+| 08 | NARRADOR | `p212_0` | PLANO MEDIO — Los Hombres de Gris y el Silencio de Bogotá, 35 mm | 17 | Debido al entrelazamiento cuántico, el cambio de estado ocurre instantáneamente en la partícula gemela (Miguel/Cero), sin importar la distancia ni el tiempo. - Es como tener dos diapasones idénticos: golpeas uno en 2024 y el otro vibra en 2135 porque están conectados por fuera del espacio-tiempo convencional. |
+| 09 | NARRADOR | `p212_0` | PLANO MEDIO — Los Hombres de Gris y el Silencio de Bogotá, 35 mm | 3 | <!-- end list --> |
+| 10 | NARRADOR | `p212_0` | PLANO MEDIO — Los Hombres de Gris y el Silencio de Bogotá, 35 mm | 11 | 1. La Paradoja: Ella no se comunica con el año 2135 arbitrariamente. Se comunica con Miguel, donde sea (y cuando sea) que él esté, porque están vinculados a nivel cuántico. |
+| 11 | NARRADOR | `p212_0` | PLANO MEDIO — Los Hombres de Gris y el Silencio de Bogotá, 35 mm | 8 | Aclarado esto, vamos con el capítulo. Baltalaw entra en acción. Y no usan naves espaciales; usan la realidad misma. |
+| 12 | NARRADOR | `p212_0` | PLANO MEDIO — Los Hombres de Gris y el Silencio de Bogotá, 35 mm | 10 | Ubicación: Barrio La Soledad, Bogotá D.C. (Línea Temporal Alterada). Fecha: 14 de Noviembre de 2024. Sujeto: Lisset N. (24 años). Amenaza: Protocolo de Saneamiento de Baltalaw (Nivel: Infiltración). |
+| 13 | NARRADOR | `p212_0` | PLANO MEDIO — Los Hombres de Gris y el Silencio de Bogotá, 35 mm | 3 | Bogotá llovía. No era una novedad. |
+| 14 | NARRADOR | `p212_0` | PLANO MEDIO — Los Hombres de Gris y el Silencio de Bogotá, 35 mm | 12 | Pero esta lluvia era distinta. Caía en silencio. Las gotas golpeaban el asfalto y no hacían ruido. Los carros pasaban por la Avenida NQS y sus motores parecían estar bajo el agua. |
+| 15 | NARRADOR | `p212_0` | PLANO MEDIO — Los Hombres de Gris y el Silencio de Bogotá, 35 mm | 6 | Lisset estaba en su apartamento, un tercer piso en un edificio de ladrillo viejo. |
+| 16 | NARRADOR | `p212_0` | PLANO MEDIO — Los Hombres de Gris y el Silencio de Bogotá, 35 mm | 6 | El lugar parecía menos una casa y más un taller de electrónica desquiciado. |
+| 17 | NARRADOR | `p212_0x1` | PLANO MEDIO — Los Hombres de Gris y el Silencio de Bogotá, 35 mm | 10 | Había pizarras llenas de ecuaciones escritas con marcador rojo. Había servidores robados de la universidad zumbando en la cocina (usando el sistema de refrigeración de la nevera abierta). |
+| 18 | NARRADOR | `p212_0x1` | PLANO MEDIO — Los Hombres de Gris y el Silencio de Bogotá, 35 mm | 4 | Y en el centro de la sala, el Artefacto. |
+| 19 | NARRADOR | `p212_0x1` | PLANO MEDIO — Los Hombres de Gris y el Silencio de Bogotá, 35 mm | 16 | Era una estructura fea: bobinas de cobre, piezas de microondas viejos y, en el centro, un pequeño fragmento de metal violeta que Lisset había raspado de la ropa de Miguel el día que se abrazaron en la cápsula. Una mota de polvo de Unbihexio. |
+| 20 | NARRADOR | `p212_0x1` | PLANO MEDIO — Los Hombres de Gris y el Silencio de Bogotá, 35 mm | 3 | Lisset ajustó la frecuencia. |
 | 21 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | El término de entropía es negativo |
 | 22 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Si invierto la polaridad del espín... clic. |
-| 23 | NARRADOR | `p212_0` | PLANO MEDIO — p212·0, 35 mm | 7 | El dispositivo emitió un pulso. No fue sonido. Fue una sensación de "vacío" en el estómago. |
-| 24 | NARRADOR | `p212_0` | PLANO MEDIO — p212·0, 35 mm | 6 | La señal había salido. El mensaje había sido enviado a través de la espuma cuántica. |
+| 23 | NARRADOR | `p212_0x1` | PLANO MEDIO — Los Hombres de Gris y el Silencio de Bogotá, 35 mm | 7 | El dispositivo emitió un pulso. No fue sonido. Fue una sensación de "vacío" en el estómago. |
+| 24 | NARRADOR | `p212_0x1` | PLANO MEDIO — Los Hombres de Gris y el Silencio de Bogotá, 35 mm | 6 | La señal había salido. El mensaje había sido enviado a través de la espuma cuántica. |
 | 25 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Espero que me hayas oído, idiota espacial |
-| 26 | NARRADOR | `p212_0` | PLANO MEDIO — p212·0, 35 mm | 3 | Entonces, la luz del apartamento parpadeó. |
-| 27 | NARRADOR | `p212_0` | PLANO MEDIO — p212·0, 35 mm | 3 | No se fue. Se puso Gris. |
-| 28 | NARRADOR | `p212_0` | PLANO MEDIO — p212·0, 35 mm | 8 | Los colores desaparecieron. El rojo de los cojines, el verde de las plantas... todo se volvió escala de grises. |
-| 29 | NARRADOR | `p212_0` | PLANO MEDIO — p212·0, 35 mm | 6 | Lisset se levantó de un salto. Su instinto, afilado por una década de paranoia, gritó. |
+| 26 | NARRADOR | `p212_0x1` | PLANO MEDIO — Los Hombres de Gris y el Silencio de Bogotá, 35 mm | 3 | Entonces, la luz del apartamento parpadeó. |
+| 27 | NARRADOR | `p212_0x1` | PLANO MEDIO — Los Hombres de Gris y el Silencio de Bogotá, 35 mm | 3 | No se fue. Se puso Gris. |
+| 28 | NARRADOR | `p212_0x1` | PLANO MEDIO — Los Hombres de Gris y el Silencio de Bogotá, 35 mm | 8 | Los colores desaparecieron. El rojo de los cojines, el verde de las plantas... todo se volvió escala de grises. |
+| 29 | NARRADOR | `p212_0x1` | PLANO MEDIO — Los Hombres de Gris y el Silencio de Bogotá, 35 mm | 6 | Lisset se levantó de un salto. Su instinto, afilado por una década de paranoia, gritó. |
 | 30 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Ya están aquí. |
 | 31 | NARRADOR | `p212_1` | PLANO MEDIO — La Anomalía en la Puerta, 35 mm | 3 | Alguien tocó a la puerta. |
 | 32 | NARRADOR | `p212_1` | PLANO MEDIO — La Anomalía en la Puerta, 35 mm | 3 | Tres golpes. Secos. Perfectamente espaciados. |
@@ -67,12 +67,12 @@ Descripción de escenas, plano por plano. 139 planos · duración estimada 12 mi
 | 61 | NARRADOR | `p212_2` | PLANO MEDIO — La Persecución Imposible, 35 mm | 3 | No persiguieron el bus. |
 | 62 | NARRADOR | `p212_2` | PLANO MEDIO — La Persecución Imposible, 35 mm | 5 | Uno de ellos levantó la mano y señaló el semáforo de adelante. |
 | 63 | NARRADOR | `p212_2` | PLANO MEDIO — La Persecución Imposible, 35 mm | 4 | El semáforo cambió a Verde para el bus. |
-| 64 | NARRADOR | `p212_2` | PLANO MEDIO — La Persecución Imposible, 35 mm | 7 | Pero también cambió a Verde para el camión de carga que venía por la intersección transversal. |
+| 64 | NARRADOR | `p212_2x1` | PLANO MEDIO — La Persecución Imposible, 35 mm | 7 | Pero también cambió a Verde para el camión de carga que venía por la intersección transversal. |
 | 65 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Probabilidad de Colisión: 100% |
-| 66 | NARRADOR | `p212_2` | PLANO MEDIO — La Persecución Imposible, 35 mm | 6 | Lisset, experta en física, vio venir el camión. Calculó la trayectoria en un milisegundo. |
+| 66 | NARRADOR | `p212_2x1` | PLANO MEDIO — La Persecución Imposible, 35 mm | 6 | Lisset, experta en física, vio venir el camión. Calculó la trayectoria en un milisegundo. |
 | 67 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | ¡Cuidado! |
-| 68 | NARRADOR | `p212_2` | PLANO MEDIO — La Persecución Imposible, 35 mm | 3 | ¡CRASH! |
-| 69 | NARRADOR | `p212_2` | PLANO MEDIO — La Persecución Imposible, 35 mm | 7 | El impacto fue brutal. El bus se volcó, arrastrándose por el asfalto entre chispas y gritos. |
+| 68 | NARRADOR | `p212_2x1` | PLANO MEDIO — La Persecución Imposible, 35 mm | 3 | ¡CRASH! |
+| 69 | NARRADOR | `p212_2x1` | PLANO MEDIO — La Persecución Imposible, 35 mm | 7 | El impacto fue brutal. El bus se volcó, arrastrándose por el asfalto entre chispas y gritos. |
 | 70 | NARRADOR | `p212_3` | PLANO MEDIO — La Corrección del Error, 35 mm | 3 | El silencio volvió tras el estruendo. |
 | 71 | NARRADOR | `p212_3` | PLANO MEDIO — La Corrección del Error, 35 mm | 5 | El bus estaba de lado, destrozado. Humo y vapor salían del motor. |
 | 72 | NARRADOR | `p212_3` | PLANO MEDIO — La Corrección del Error, 35 mm | 3 | Los pasajeros gemían, heridos. |
@@ -94,8 +94,8 @@ Descripción de escenas, plano por plano. 139 planos · duración estimada 12 mi
 | 88 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | NO TEMA |
 | 89 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | ES COMO DORMIR. USTED NUNCA DEBIÓ EXISTIR COMO CIENTÍFICA. ESTO ES MISERICORDIA. |
 | 90 | NARRADOR | `p212_3` | PLANO MEDIO — La Corrección del Error, 35 mm | 4 | El Agente acercó la aguja al cuello de Lisset. |
-| 91 | NARRADOR | `p212_3` | PLANO MEDIO — La Corrección del Error, 35 mm | 5 | Ella intentó moverse, pero estaba paralizada por el dolor y el miedo. |
-| 92 | NARRADOR | `p212_3` | PLANO MEDIO — La Corrección del Error, 35 mm | 3 | Miró al cielo gris de Bogotá. |
+| 91 | NARRADOR | `p212_3x1` | PLANO MEDIO — La Corrección del Error, 35 mm | 5 | Ella intentó moverse, pero estaba paralizada por el dolor y el miedo. |
+| 92 | NARRADOR | `p212_3x1` | PLANO MEDIO — La Corrección del Error, 35 mm | 3 | Miró al cielo gris de Bogotá. |
 | 93 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Miguel... |
 | 94 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Si me escuchaste... más te vale que vengas rápido. |
 | 95 | NARRADOR | `p212_4` | PLANO MEDIO — La Intervención (Deus Ex Machina Cuántico), 35 mm | 4 | La aguja estaba a milímetros de su piel. |
@@ -115,13 +115,13 @@ Descripción de escenas, plano por plano. 139 planos · duración estimada 12 mi
 | 109 | NARRADOR | `p212_4` | PLANO MEDIO — La Intervención (Deus Ex Machina Cuántico), 35 mm | 13 | Una voz resonó, no en el aire, sino directamente en la mente de todos los presentes (Lisset y los Agentes). Era la voz de Miguel, amplificada por la energía de una estrella Dyson al 60%. |
 | 110 | NARRADOR | `p212_4` | PLANO MEDIO — La Intervención (Deus Ex Machina Cuántico), 35 mm | 3 | "¡ALÉJENSE DE ELLA!" |
 | 111 | NARRADOR | `p212_4` | PLANO MEDIO — La Intervención (Deus Ex Machina Cuántico), 35 mm | 9 | Un rayo de luz violeta, fino como un cabello pero denso como una estrella, cayó desde las nubes, atravesando la atmósfera, atravesando el tiempo. |
-| 112 | NARRADOR | `p212_4` | PLANO MEDIO — La Intervención (Deus Ex Machina Cuántico), 35 mm | 4 | Golpeó el suelo entre Lisset y los Agentes. |
-| 113 | NARRADOR | `p212_4` | PLANO MEDIO — La Intervención (Deus Ex Machina Cuántico), 35 mm | 5 | El asfalto se fundió instantáneamente, creando una barrera de lava. |
-| 114 | NARRADOR | `p212_4` | PLANO MEDIO — La Intervención (Deus Ex Machina Cuántico), 35 mm | 7 | Los Hombres de Gris miraron al cielo. Sus rostros inexpresivos mostraron algo nuevo: Cálculo de Riesgo. |
+| 112 | NARRADOR | `p212_4x1` | PLANO MEDIO — La Intervención (Deus Ex Machina Cuántico), 35 mm | 4 | Golpeó el suelo entre Lisset y los Agentes. |
+| 113 | NARRADOR | `p212_4x1` | PLANO MEDIO — La Intervención (Deus Ex Machina Cuántico), 35 mm | 5 | El asfalto se fundió instantáneamente, creando una barrera de lava. |
+| 114 | NARRADOR | `p212_4x1` | PLANO MEDIO — La Intervención (Deus Ex Machina Cuántico), 35 mm | 7 | Los Hombres de Gris miraron al cielo. Sus rostros inexpresivos mostraron algo nuevo: Cálculo de Riesgo. |
 | 115 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | INTERFERENCIA DE NIVEL 5 |
 | 116 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | LA LÍNEA DE TIEMPO ESTÁ COMPROMETIDA. RETIRADA TÁCTICA. |
-| 117 | NARRADOR | `p212_4` | PLANO MEDIO — La Intervención (Deus Ex Machina Cuántico), 35 mm | 6 | Los Agentes dieron un paso atrás y se desvanecieron, convirtiéndose en lluvia y sombra. |
-| 118 | NARRADOR | `p212_4` | PLANO MEDIO — La Intervención (Deus Ex Machina Cuántico), 35 mm | 8 | Sabían que no podían luchar contra una proyección directa de una Esfera de Dyson en ese momento. Necesitaban refuerzos. |
+| 117 | NARRADOR | `p212_4x1` | PLANO MEDIO — La Intervención (Deus Ex Machina Cuántico), 35 mm | 6 | Los Agentes dieron un paso atrás y se desvanecieron, convirtiéndose en lluvia y sombra. |
+| 118 | NARRADOR | `p212_4x1` | PLANO MEDIO — La Intervención (Deus Ex Machina Cuántico), 35 mm | 8 | Sabían que no podían luchar contra una proyección directa de una Esfera de Dyson en ese momento. Necesitaban refuerzos. |
 | 119 | NARRADOR | `p212_5` | PLANO MEDIO — El Mensaje de Respuesta, 35 mm | 5 | Lisset, temblando, sacó el fragmento de metal brillante de su bolsillo. |
 | 120 | NARRADOR | `p212_5` | PLANO MEDIO — El Mensaje de Respuesta, 35 mm | 3 | El metal vibraba. |
 | 121 | NARRADOR | `p212_5` | PLANO MEDIO — El Mensaje de Respuesta, 35 mm | 5 | Se escuchó la voz de Miguel, esta vez suave, solo para ella. |
@@ -139,7 +139,7 @@ Descripción de escenas, plano por plano. 139 planos · duración estimada 12 mi
 | 133 | NARRADOR | `p212_5` | PLANO MEDIO — El Mensaje de Respuesta, 35 mm | 5 | Empezó a caminar, cojeando, perdiéndose en las calles de Bogotá. |
 | 134 | NARRADOR | `p212_5` | PLANO MEDIO — El Mensaje de Respuesta, 35 mm | 5 | La cacería había comenzado, pero ahora ella tenía un arma. |
 | 135 | NARRADOR | `p212_5` | PLANO MEDIO — El Mensaje de Respuesta, 35 mm | 3 | Análisis de la Amenaza (Baltalaw): |
-| 136 | NARRADOR | `p212_5` | PLANO MEDIO — El Mensaje de Respuesta, 35 mm | 13 | 1. Sigilo sobre Fuerza Bruta: Los Agentes no usan naves gigantes. Usan "coincidencias" (semáforos, fallos mecánicos) y armas sutiles (jeringas de entropía). Esto los hace más terroríficos y omnipresentes. Son burócratas de la muerte. 2. |
-| 137 | NARRADOR | `p212_5` | PLANO MEDIO — El Mensaje de Respuesta, 35 mm | 13 | La Naturaleza de los Agentes: No son humanos. Son proyecciones de la simulación. Por eso se ven borrosos y no sangran. 3. La Intervención Limitada: Miguel no pudo "aparecer" físicamente todavía (la flota está viajando). |
-| 138 | NARRADOR | `p212_5` | PLANO MEDIO — El Mensaje de Respuesta, 35 mm | 11 | Solo pudo enviar un pulso de energía a través del enlace cuántico que Lisset abrió. Fue un disparo de francotirador a través del tiempo para salvarla en el último segundo. |
+| 136 | NARRADOR | `p212_5x1` | PLANO MEDIO — El Mensaje de Respuesta, 35 mm | 13 | 1. Sigilo sobre Fuerza Bruta: Los Agentes no usan naves gigantes. Usan "coincidencias" (semáforos, fallos mecánicos) y armas sutiles (jeringas de entropía). Esto los hace más terroríficos y omnipresentes. Son burócratas de la muerte. 2. |
+| 137 | NARRADOR | `p212_5x1` | PLANO MEDIO — El Mensaje de Respuesta, 35 mm | 13 | La Naturaleza de los Agentes: No son humanos. Son proyecciones de la simulación. Por eso se ven borrosos y no sangran. 3. La Intervención Limitada: Miguel no pudo "aparecer" físicamente todavía (la flota está viajando). |
+| 138 | NARRADOR | `p212_5x1` | PLANO MEDIO — El Mensaje de Respuesta, 35 mm | 11 | Solo pudo enviar un pulso de energía a través del enlace cuántico que Lisset abrió. Fue un disparo de francotirador a través del tiempo para salvarla en el último segundo. |
 | 139 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |

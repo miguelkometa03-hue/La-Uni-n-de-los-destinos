@@ -4,21 +4,21 @@ Descripción de escenas, plano por plano. 110 planos · duración estimada 9 min
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
-| 01 | NARRADOR | `p204_0` | PLANO MEDIO — p204·0, 35 mm | 13 | Ubicación: Laboratorio de Biogénesis Rápida / Sala de Control del Ojo de Cronos. Objetivo: Creación del Avatar de Infiltración y Prueba de Estabilidad Temporal STB-2. Sujeto de Prueba: Felino Doméstico "Félix" (Copia Genética Terrestre). Estado Energético: Crítico. |
-| 02 | NARRADOR | `p204_0` | PLANO MEDIO — p204·0, 35 mm | 6 | Miguel, o la entidad que alguna vez fue Miguel, observaba el tanque de cultivo. |
-| 03 | NARRADOR | `p204_0` | PLANO MEDIO — p204·0, 35 mm | 4 | Dentro del líquido amniótico sintético flotaba un cuerpo. |
-| 04 | NARRADOR | `p204_0` | PLANO MEDIO — p204·0, 35 mm | 9 | Era pequeño, delgado, con el cabello negro y revuelto. Tenía las rodillas raspadas (una imperfección añadida a propósito) y una cicatriz pequeña en la barbilla. |
-| 05 | NARRADOR | `p204_0` | PLANO MEDIO — p204·0, 35 mm | 4 | Era Miguel Ángel a los 14 años. |
-| 06 | NARRADOR | `p204_0` | PLANO MEDIO — p204·0, 35 mm | 6 | Una réplica biológica perfecta, átomo por átomo, de aquel niño campesino de Zipaquirá en 2014. |
+| 01 | NARRADOR | `p204_0` | PLANO MEDIO — El Traje de Carne Adolescente y el Ocaso de la Estrella, 35 mm | 13 | Ubicación: Laboratorio de Biogénesis Rápida / Sala de Control del Ojo de Cronos. Objetivo: Creación del Avatar de Infiltración y Prueba de Estabilidad Temporal STB-2. Sujeto de Prueba: Felino Doméstico "Félix" (Copia Genética Terrestre). Estado Energético: Crítico. |
+| 02 | NARRADOR | `p204_0` | PLANO MEDIO — El Traje de Carne Adolescente y el Ocaso de la Estrella, 35 mm | 6 | Miguel, o la entidad que alguna vez fue Miguel, observaba el tanque de cultivo. |
+| 03 | NARRADOR | `p204_0` | PLANO MEDIO — El Traje de Carne Adolescente y el Ocaso de la Estrella, 35 mm | 4 | Dentro del líquido amniótico sintético flotaba un cuerpo. |
+| 04 | NARRADOR | `p204_0` | PLANO MEDIO — El Traje de Carne Adolescente y el Ocaso de la Estrella, 35 mm | 9 | Era pequeño, delgado, con el cabello negro y revuelto. Tenía las rodillas raspadas (una imperfección añadida a propósito) y una cicatriz pequeña en la barbilla. |
+| 05 | NARRADOR | `p204_0` | PLANO MEDIO — El Traje de Carne Adolescente y el Ocaso de la Estrella, 35 mm | 4 | Era Miguel Ángel a los 14 años. |
+| 06 | NARRADOR | `p204_0` | PLANO MEDIO — El Traje de Carne Adolescente y el Ocaso de la Estrella, 35 mm | 6 | Una réplica biológica perfecta, átomo por átomo, de aquel niño campesino de Zipaquirá en 2014. |
 | 07 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 3 | Es... perturbador |
 | 08 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 6 | Ver a mi hijo viejo mirando a mi hijo joven en un frasco. |
-| 09 | NARRADOR | `p204_0` | PLANO MEDIO — p204·0, 35 mm | 8 | Miguel giró su rostro inexpresivo hacia su padre. Sus ojos, con el destello violeta de Cero, analizaron la incomodidad de Arturo. |
+| 09 | NARRADOR | `p204_0` | PLANO MEDIO — El Traje de Carne Adolescente y el Ocaso de la Estrella, 35 mm | 8 | Miguel giró su rostro inexpresivo hacia su padre. Sus ojos, con el destello violeta de Cero, analizaron la incomodidad de Arturo. |
 | 10 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | La perturbación es una respuesta emocional ante la duplicidad de la existencia |
 | 11 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Pero es necesaria. |
 | 12 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 9 | Mi forma actual, este cuerpo mejorado de 115 años, emana radiación Cherenkov y posee una densidad muscular que alertaría a cualquier habitante del siglo XXI. |
 | 13 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 7 | Si me presento ante Lisset con mi rostro actual, vería a un dios o a un monstruo. Huiría. |
 | 14 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 6 | Para interactuar con la variable "Lisset", debo usar una máscara. Un Avatar Somático. |
-| 15 | NARRADOR | `p204_0` | PLANO MEDIO — p204·0, 35 mm | 3 | Miguel tocó el cristal del tanque. |
+| 15 | NARRADOR | `p204_0` | PLANO MEDIO — El Traje de Carne Adolescente y el Ocaso de la Estrella, 35 mm | 3 | Miguel tocó el cristal del tanque. |
 | 16 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | Este cuerpo no tiene conciencia. Es una cáscara vacía. Un receptor. |
 | 17 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 9 | Yo permaneceré aquí, en el futuro, conectado a la Máquina. Mi conciencia cuántica se proyectará a través del tiempo y "habitará" este cuerpo joven remotamente. |
 | 18 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Seré un titán mental vistiendo un traje de niño. |

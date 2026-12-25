@@ -4,21 +4,21 @@ Descripción de escenas, plano por plano. 125 planos · duración estimada 10 mi
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
-| 01 | NARRADOR | `p217_0` | PLANO MEDIO — p217·0, 35 mm | 12 | Ubicación: Ala Médica de Alta Prioridad "Hipócrates", Estación El Arquitecto. Paciente: Lisset N. (Especie: Humana No-Modificada / Edad Biológica: 24). Conflicto: Crisis Política Interna y Recepción de Protocolo Diplomático de Nivel 5. |
-| 02 | NARRADOR | `p217_0` | PLANO MEDIO — p217·0, 35 mm | 6 | El cuerpo de Lisset flotaba en el centro de un Tanque de Regeneración MRET. |
-| 03 | NARRADOR | `p217_0` | PLANO MEDIO — p217·0, 35 mm | 7 | No había agua, sino un gel translúcido iluminado por láseres verdes que escaneaban su estructura ósea. |
-| 04 | NARRADOR | `p217_0` | PLANO MEDIO — p217·0, 35 mm | 6 | Su brazo izquierdo, destrozado en el accidente de 2024, estaba siendo reconstruido en tiempo real. |
-| 05 | NARRADOR | `p217_0` | PLANO MEDIO — p217·0, 35 mm | 7 | Miguel observaba los monitores a través del cristal blindado. A su lado estaba Lyra, la Jefa Médica Kepleriana. |
+| 01 | NARRADOR | `p217_0` | PLANO MEDIO — La Medalla de la Entropía y el Costo de la Carne, 35 mm | 12 | Ubicación: Ala Médica de Alta Prioridad "Hipócrates", Estación El Arquitecto. Paciente: Lisset N. (Especie: Humana No-Modificada / Edad Biológica: 24). Conflicto: Crisis Política Interna y Recepción de Protocolo Diplomático de Nivel 5. |
+| 02 | NARRADOR | `p217_0` | PLANO MEDIO — La Medalla de la Entropía y el Costo de la Carne, 35 mm | 6 | El cuerpo de Lisset flotaba en el centro de un Tanque de Regeneración MRET. |
+| 03 | NARRADOR | `p217_0` | PLANO MEDIO — La Medalla de la Entropía y el Costo de la Carne, 35 mm | 7 | No había agua, sino un gel translúcido iluminado por láseres verdes que escaneaban su estructura ósea. |
+| 04 | NARRADOR | `p217_0` | PLANO MEDIO — La Medalla de la Entropía y el Costo de la Carne, 35 mm | 6 | Su brazo izquierdo, destrozado en el accidente de 2024, estaba siendo reconstruido en tiempo real. |
+| 05 | NARRADOR | `p217_0` | PLANO MEDIO — La Medalla de la Entropía y el Costo de la Carne, 35 mm | 7 | Miguel observaba los monitores a través del cristal blindado. A su lado estaba Lyra, la Jefa Médica Kepleriana. |
 | 06 | LYRA | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 3 | Su densidad ósea es patética |
 | 07 | LYRA | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 9 | Es calcio poroso típico de una dieta terrestre del siglo XXI. Sus telómeros están desgastados por el estrés oxidativo y la radiación del viaje. |
 | 08 | LYRA | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 7 | Miguel, si no intervengo genéticamente, morirá de cáncer en cinco años debido a la exposición al vórtice. |
 | 09 | LYRA | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 7 | Solicito permiso para iniciar el Protocolo de Ascensión. Reemplazar huesos con polímeros de carbono y optimizar su ADN. |
-| 10 | NARRADOR | `p217_0` | PLANO MEDIO — p217·0, 35 mm | 3 | Miguel negó con la cabeza. |
+| 10 | NARRADOR | `p217_0` | PLANO MEDIO — La Medalla de la Entropía y el Costo de la Carne, 35 mm | 3 | Miguel negó con la cabeza. |
 | 11 | LYRA | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 3 | No. |
 | 12 | LYRA | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 3 | No la toques sin su permiso. |
 | 13 | LYRA | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 6 | Repara el daño agudo. Cura el brazo, limpia la radiación. Pero no cambies quién es. |
 | 14 | LYRA | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 5 | Ella debe elegir dejar de ser humana. No voy a forzarla. |
-| 15 | NARRADOR | `p217_0` | PLANO MEDIO — p217·0, 35 mm | 6 | Lyra suspiró, frustrada por la ineficiencia sentimental, pero ajustó los parámetros del láser. |
+| 15 | NARRADOR | `p217_0` | PLANO MEDIO — La Medalla de la Entropía y el Costo de la Carne, 35 mm | 6 | Lyra suspiró, frustrada por la ineficiencia sentimental, pero ajustó los parámetros del láser. |
 | 16 | LYRA | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 6 | Osteosíntesis acelerada iniciada. Eliminación de radionúclidos en sangre. Estará despierta en una hora. |
 | 17 | NARRADOR | `p217_1` | PLANO MEDIO — La Factura del Senado (Xylar ataca), 35 mm | 4 | La puerta de la enfermería se abrió con violencia. |
 | 18 | NARRADOR | `p217_1` | PLANO MEDIO — La Factura del Senado (Xylar ataca), 35 mm | 9 | No era un médico. Era Xylar, el Príncipe Mercader de Luyten, seguido por Tharok (Draken) y Jax (Wolf). El "Gabinete de Crisis" de la Unión. |
@@ -58,13 +58,13 @@ Descripción de escenas, plano por plano. 125 planos · duración estimada 10 mi
 | 52 | NARRADOR | `p217_2` | PLANO MEDIO — El Regalo del Administrador, 35 mm | 9 | Interpretación: "Te otorgamos la Medalla de la Constante Cosmológica*. El permiso para manipular la realidad en tu sector local sin intervención directa de los Auditores."* |
 | 53 | NARRADOR | `p217_2` | PLANO MEDIO — El Regalo del Administrador, 35 mm | 3 | CONCEPTO 3: ADVERTENCIA. |
 | 54 | NARRADOR | `p217_2` | PLANO MEDIO — El Regalo del Administrador, 35 mm | 3 | (Una imagen de una estrella apagándose). |
-| 55 | NARRADOR | `p217_2` | PLANO MEDIO — El Regalo del Administrador, 35 mm | 13 | Interpretación: "No confundas paciencia con permiso. Eres un aliado ideológico contra el caos, pero eres ruidoso. Si vuelves a drenar una estrella para un asunto personal, te revocaremos la licencia de existencia. Optimiza tu consumo." |
-| 56 | NARRADOR | `p217_2` | PLANO MEDIO — El Regalo del Administrador, 35 mm | 6 | El objeto cayó sobre la mesa, inerte. Ahora era solo un pisapapeles de tecnología divina. |
-| 57 | NARRADOR | `p217_2` | PLANO MEDIO — El Regalo del Administrador, 35 mm | 4 | Miguel miró a Xylar y sonrió con frialdad. |
+| 55 | NARRADOR | `p217_2x1` | PLANO MEDIO — El Regalo del Administrador, 35 mm | 13 | Interpretación: "No confundas paciencia con permiso. Eres un aliado ideológico contra el caos, pero eres ruidoso. Si vuelves a drenar una estrella para un asunto personal, te revocaremos la licencia de existencia. Optimiza tu consumo." |
+| 56 | NARRADOR | `p217_2x1` | PLANO MEDIO — El Regalo del Administrador, 35 mm | 6 | El objeto cayó sobre la mesa, inerte. Ahora era solo un pisapapeles de tecnología divina. |
+| 57 | NARRADOR | `p217_2x1` | PLANO MEDIO — El Regalo del Administrador, 35 mm | 4 | Miguel miró a Xylar y sonrió con frialdad. |
 | 58 | LYRA | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 3 | ¿Decía usted, Senador? |
 | 59 | XYLAR | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 5 | Parece que los dueños del universo no están enojados. Están impresionados. |
 | 60 | LYRA | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 6 | Acabamos de recibir inmunidad diplomática galáctica. Gracias a que la traje a ella. |
-| 61 | NARRADOR | `p217_2` | PLANO MEDIO — El Regalo del Administrador, 35 mm | 4 | Xylar miró el objeto, derrotado por la burocracia cósmica. |
+| 61 | NARRADOR | `p217_2x1` | PLANO MEDIO — El Regalo del Administrador, 35 mm | 4 | Xylar miró el objeto, derrotado por la burocracia cósmica. |
 | 62 | XYLAR | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 3 | Bien. Se queda. |
 | 63 | LYRA | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 7 | Pero si vuelve a gastar un Julio de más... el Senado lo destituirá, Miguel. Medalla o no. |
 | 64 | NARRADOR | `p217_3` | PLANO MEDIO — El Despertar y el Choque Biológico, 35 mm | 3 | De vuelta en la enfermería. |

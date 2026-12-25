@@ -4,32 +4,32 @@ Descripción de escenas, plano por plano. 115 planos · duración estimada 10 mi
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
-| 01 | NARRADOR | `p199_0` | PLANO MEDIO — p199·0, 35 mm | 9 | Ubicación: Centro Médico "Aion", Estación Orbital Esculapio / Sala de Control del Ojo de Cronos. Estado: Implementación del Tratado de Rejuvenecimiento de la Unión. |
-| 02 | NARRADOR | `p199_0` | PLANO MEDIO — p199·0, 35 mm | 4 | Tecnología Clave: Terapia MRET de Telómeros, Computación Fotónica Retro-Causal. |
-| 03 | NARRADOR | `p199_0` | PLANO MEDIO — p199·0, 35 mm | 9 | La sala de operaciones del Centro Médico "Aion" era una catedral de la ciencia. No había bisturís, ni sangre. Solo había luz y vibración. |
-| 04 | NARRADOR | `p199_0` | PLANO MEDIO — p199·0, 35 mm | 8 | En la camilla central, suspendido en un campo de gravedad cero, yacía Tharok, el Vocero Supremo de los Draken. |
-| 05 | NARRADOR | `p199_0` | PLANO MEDIO — p199·0, 35 mm | 12 | El reptil medía dos metros diez, pero sus escamas estaban grises y quebradizas por la edad. Sus ojos tenían cataratas. Su respiración era sibilante. Según la biología de Draco, le quedaban semanas de vida. |
-| 06 | NARRADOR | `p199_0` | PLANO MEDIO — p199·0, 35 mm | 5 | Alrededor de él, el Hexágono del Saber trabajaba en una sinfonía perfecta: |
-| 07 | NARRADOR | `p199_0` | PLANO MEDIO — p199·0, 35 mm | 8 | 1. Lyra (Kepleriana): Supervisaba los signos vitales en la consola biológica, sus ojos violetas fijos en la tasa de descomposición celular. 2. |
-| 08 | NARRADOR | `p199_0` | PLANO MEDIO — p199·0, 35 mm | 8 | Un Kymati (Penumbra): Vibraba sobre el paciente, actuando como un escáner de resonancia magnética viviente, guiando a los demás. 3. |
-| 09 | NARRADOR | `p199_0` | PLANO MEDIO — p199·0, 35 mm | 9 | Un Ingeniero Wolf (Ciborg): Sus manos de precisión nanométrica ajustaban los emisores del campo MRET, asegurando que la frecuencia fuera exacta: 7.83 Hz modulados. 4. |
-| 10 | NARRADOR | `p199_0` | PLANO MEDIO — p199·0, 35 mm | 10 | Un Erudito de Ross: Leía en voz alta el genoma Draken antiguo, asegurando que la reconstrucción siguiera el "mapa original" de la especie y no creara mutaciones. 5. |
-| 11 | NARRADOR | `p199_0` | PLANO MEDIO — p199·0, 35 mm | 8 | Jorge (Humano): Monitorizaba el flujo de energía de las Células Hidrovoltaicas que alimentaban la máquina, asegurando que no hubiera picos de voltaje. |
-| 12 | NARRADOR | `p199_0` | PLANO MEDIO — p199·0, 35 mm | 6 | Miguel observaba desde el balcón de cristal blindado. A su lado estaba Arturo. |
+| 01 | NARRADOR | `p199_0` | PLANO MEDIO — El Protocolo Lázaro y el Martes Perdido, 35 mm | 9 | Ubicación: Centro Médico "Aion", Estación Orbital Esculapio / Sala de Control del Ojo de Cronos. Estado: Implementación del Tratado de Rejuvenecimiento de la Unión. |
+| 02 | NARRADOR | `p199_0` | PLANO MEDIO — El Protocolo Lázaro y el Martes Perdido, 35 mm | 4 | Tecnología Clave: Terapia MRET de Telómeros, Computación Fotónica Retro-Causal. |
+| 03 | NARRADOR | `p199_0` | PLANO MEDIO — El Protocolo Lázaro y el Martes Perdido, 35 mm | 9 | La sala de operaciones del Centro Médico "Aion" era una catedral de la ciencia. No había bisturís, ni sangre. Solo había luz y vibración. |
+| 04 | NARRADOR | `p199_0` | PLANO MEDIO — El Protocolo Lázaro y el Martes Perdido, 35 mm | 8 | En la camilla central, suspendido en un campo de gravedad cero, yacía Tharok, el Vocero Supremo de los Draken. |
+| 05 | NARRADOR | `p199_0` | PLANO MEDIO — El Protocolo Lázaro y el Martes Perdido, 35 mm | 12 | El reptil medía dos metros diez, pero sus escamas estaban grises y quebradizas por la edad. Sus ojos tenían cataratas. Su respiración era sibilante. Según la biología de Draco, le quedaban semanas de vida. |
+| 06 | NARRADOR | `p199_0` | PLANO MEDIO — El Protocolo Lázaro y el Martes Perdido, 35 mm | 5 | Alrededor de él, el Hexágono del Saber trabajaba en una sinfonía perfecta: |
+| 07 | NARRADOR | `p199_0` | PLANO MEDIO — El Protocolo Lázaro y el Martes Perdido, 35 mm | 8 | 1. Lyra (Kepleriana): Supervisaba los signos vitales en la consola biológica, sus ojos violetas fijos en la tasa de descomposición celular. 2. |
+| 08 | NARRADOR | `p199_0` | PLANO MEDIO — El Protocolo Lázaro y el Martes Perdido, 35 mm | 8 | Un Kymati (Penumbra): Vibraba sobre el paciente, actuando como un escáner de resonancia magnética viviente, guiando a los demás. 3. |
+| 09 | NARRADOR | `p199_0` | PLANO MEDIO — El Protocolo Lázaro y el Martes Perdido, 35 mm | 9 | Un Ingeniero Wolf (Ciborg): Sus manos de precisión nanométrica ajustaban los emisores del campo MRET, asegurando que la frecuencia fuera exacta: 7.83 Hz modulados. 4. |
+| 10 | NARRADOR | `p199_0` | PLANO MEDIO — El Protocolo Lázaro y el Martes Perdido, 35 mm | 10 | Un Erudito de Ross: Leía en voz alta el genoma Draken antiguo, asegurando que la reconstrucción siguiera el "mapa original" de la especie y no creara mutaciones. 5. |
+| 11 | NARRADOR | `p199_0` | PLANO MEDIO — El Protocolo Lázaro y el Martes Perdido, 35 mm | 8 | Jorge (Humano): Monitorizaba el flujo de energía de las Células Hidrovoltaicas que alimentaban la máquina, asegurando que no hubiera picos de voltaje. |
+| 12 | NARRADOR | `p199_0` | PLANO MEDIO — El Protocolo Lázaro y el Martes Perdido, 35 mm | 6 | Miguel observaba desde el balcón de cristal blindado. A su lado estaba Arturo. |
 | 13 | LYRA | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 3 | Iniciando Protocolo Lázaro |
 | 14 | LYRA | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 3 | Activando reestructuración del agua intracelular. |
-| 15 | NARRADOR | `p199_0` | PLANO MEDIO — p199·0, 35 mm | 3 | Un zumbido grave llenó la sala. |
-| 16 | NARRADOR | `p199_0` | PLANO MEDIO — p199·0, 35 mm | 4 | La luz azul envolvió al viejo guerrero Draken. |
-| 17 | NARRADOR | `p199_0` | PLANO MEDIO — p199·0, 35 mm | 3 | No fue magia. Fue física. |
-| 18 | NARRADOR | `p199_0` | PLANO MEDIO — p199·0, 35 mm | 8 | Los campos magnéticos sutiles alinearon los átomos de hidrógeno dentro de cada célula de Tharok. La "viscosidad" del citoplasma se optimizó. |
-| 19 | NARRADOR | `p199_0` | PLANO MEDIO — p199·0, 35 mm | 7 | Las enzimas telomerasa, dormidas por décadas, despertaron y empezaron a reparar los extremos de los cromosomas. |
-| 20 | NARRADOR | `p199_0` | PLANO MEDIO — p199·0, 35 mm | 12 | Ante sus ojos, el gris de las escamas se tornó en un verde esmeralda vibrante. Las cataratas se disolvieron. Los músculos atrofiados se hincharon de nuevo con la fuerza de la juventud. |
-| 21 | NARRADOR | `p199_0` | PLANO MEDIO — p199·0, 35 mm | 4 | En diez minutos, Tharok había rejuvenecido cuarenta años. |
-| 22 | NARRADOR | `p199_0` | PLANO MEDIO — p199·0, 35 mm | 10 | El Draken despertó. Se miró las manos tridáctilas. Apretó el puño y el sonido de sus tendones tensándose fue como el de una cuerda de violín nueva. |
-| 23 | NARRADOR | `p199_0` | PLANO MEDIO — p199·0, 35 mm | 5 | Rugió. Un rugido de potencia pura que hizo vibrar el cristal. |
+| 15 | NARRADOR | `p199_0` | PLANO MEDIO — El Protocolo Lázaro y el Martes Perdido, 35 mm | 3 | Un zumbido grave llenó la sala. |
+| 16 | NARRADOR | `p199_0` | PLANO MEDIO — El Protocolo Lázaro y el Martes Perdido, 35 mm | 4 | La luz azul envolvió al viejo guerrero Draken. |
+| 17 | NARRADOR | `p199_0` | PLANO MEDIO — El Protocolo Lázaro y el Martes Perdido, 35 mm | 3 | No fue magia. Fue física. |
+| 18 | NARRADOR | `p199_0` | PLANO MEDIO — El Protocolo Lázaro y el Martes Perdido, 35 mm | 8 | Los campos magnéticos sutiles alinearon los átomos de hidrógeno dentro de cada célula de Tharok. La "viscosidad" del citoplasma se optimizó. |
+| 19 | NARRADOR | `p199_0x1` | PLANO MEDIO — El Protocolo Lázaro y el Martes Perdido, 35 mm | 7 | Las enzimas telomerasa, dormidas por décadas, despertaron y empezaron a reparar los extremos de los cromosomas. |
+| 20 | NARRADOR | `p199_0x1` | PLANO MEDIO — El Protocolo Lázaro y el Martes Perdido, 35 mm | 12 | Ante sus ojos, el gris de las escamas se tornó en un verde esmeralda vibrante. Las cataratas se disolvieron. Los músculos atrofiados se hincharon de nuevo con la fuerza de la juventud. |
+| 21 | NARRADOR | `p199_0x1` | PLANO MEDIO — El Protocolo Lázaro y el Martes Perdido, 35 mm | 4 | En diez minutos, Tharok había rejuvenecido cuarenta años. |
+| 22 | NARRADOR | `p199_0x1` | PLANO MEDIO — El Protocolo Lázaro y el Martes Perdido, 35 mm | 10 | El Draken despertó. Se miró las manos tridáctilas. Apretó el puño y el sonido de sus tendones tensándose fue como el de una cuerda de violín nueva. |
+| 23 | NARRADOR | `p199_0x1` | PLANO MEDIO — El Protocolo Lázaro y el Martes Perdido, 35 mm | 5 | Rugió. Un rugido de potencia pura que hizo vibrar el cristal. |
 | 24 | THAROK | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 3 | Vida |
 | 25 | THAROK | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 3 | Siento el fuego otra vez. |
-| 26 | NARRADOR | `p199_0` | PLANO MEDIO — p199·0, 35 mm | 3 | Miguel activó el micrófono. |
+| 26 | NARRADOR | `p199_0x1` | PLANO MEDIO — El Protocolo Lázaro y el Martes Perdido, 35 mm | 3 | Miguel activó el micrófono. |
 | 27 | LYRA | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 3 | Úsalo bien, Vocero. |
 | 28 | THAROK | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 8 | La Unión te ha devuelto el tiempo. Ahora tú debes darle tiempo a la Unión. Tu guardia comienza hoy. |
 | 29 | NARRADOR | `p199_1` | PLANO MEDIO — La Soledad del Arquitecto, 35 mm | 3 | La celebración posterior fue inmensa. |
@@ -117,5 +117,5 @@ Descripción de escenas, plano por plano. 115 planos · duración estimada 10 mi
 | 111 | NARRADOR | `p199_4` | PLANO MEDIO — La Obsesión Técnica, 35 mm | 5 | Necesita que los Wolf-1061 construyan un Nucleo de Singularidad portátil. |
 | 112 | NARRADOR | `p199_4` | PLANO MEDIO — La Obsesión Técnica, 35 mm | 6 | Arturo empieza a notar que Miguel está distraído y que los suministros de energía "desaparecen". |
 | 113 | NARRADOR | `p199_4` | PLANO MEDIO — La Obsesión Técnica, 35 mm | 7 | Mientras tanto, una anomalía ocurre en Penumbra: Lluvia Inversa. Gotas de agua que suben del suelo al cielo. |
-| 114 | NARRADOR | `p199_4` | PLANO MEDIO — La Obsesión Técnica, 35 mm | 8 | Es la primera advertencia de los Auditores: "Estás jugando con la cinta de la película y el proyector se está calentando." |
+| 114 | NARRADOR | `p199_4x1` | PLANO MEDIO — La Obsesión Técnica, 35 mm | 8 | Es la primera advertencia de los Auditores: "Estás jugando con la cinta de la película y el proyector se está calentando." |
 | 115 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |

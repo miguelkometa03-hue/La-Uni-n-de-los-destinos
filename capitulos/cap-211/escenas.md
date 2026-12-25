@@ -4,22 +4,22 @@ Descripción de escenas, plano por plano. 133 planos · duración estimada 10 mi
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
-| 01 | NARRADOR | `p211_0` | PLANO MEDIO — p211·0, 35 mm | 10 | Ubicación: Sistema Trappist-1 (Penumbra). Tiempo: 10 Años después del "Salto Fallido". Proyecto: Esfera de Dyson (Fase 2: Enjambre de Espejos). Recurso Crítico: Masa Planetaria y Plasma Solar. |
-| 02 | NARRADOR | `p211_0` | PLANO MEDIO — p211·0, 35 mm | 3 | Habían pasado diez años terrestres. |
-| 03 | NARRADOR | `p211_0` | PLANO MEDIO — p211·0, 35 mm | 6 | Si un viajero hubiera llegado al sistema Trappist-1 hoy, no lo habría reconocido. |
-| 04 | NARRADOR | `p211_0` | PLANO MEDIO — p211·0, 35 mm | 6 | La estrella enana roja ya no era un punto libre en el espacio. |
-| 05 | NARRADOR | `p211_0` | PLANO MEDIO — p211·0, 35 mm | 13 | Estaba rodeada por una "Nube de Mosquitos" brillante. Billones de satélites, espejos hexagonales y estaciones de recolección orbitaban en formación precisa, creando un anillo denso que cubría el 40% de la luz de la estrella. |
-| 06 | NARRADOR | `p211_0` | PLANO MEDIO — p211·0, 35 mm | 8 | En la Estación de Mando "El Arquitecto", suspendida sobre el polo norte del sol, Miguel Ángel observaba la obra. |
-| 07 | NARRADOR | `p211_0` | PLANO MEDIO — p211·0, 35 mm | 6 | Su apariencia había cambiado poco físicamente (la inmortalidad biológica funcionaba), pero su aura era distinta. |
-| 08 | NARRADOR | `p211_0` | PLANO MEDIO — p211·0, 35 mm | 6 | Ya no caminaba. Levitaba unos centímetros sobre el suelo usando botas de gravedad inversa. |
-| 09 | NARRADOR | `p211_0` | PLANO MEDIO — p211·0, 35 mm | 6 | Estaba conectado permanentemente a la red de la Esfera. Sus ojos violetas rara vez parpadeaban. |
-| 10 | NARRADOR | `p211_0` | PLANO MEDIO — p211·0, 35 mm | 7 | A su lado, Jax (el líder de los ingenieros ciborg de Wolf 1061) presentaba el informe de "presupuesto". |
+| 01 | NARRADOR | `p211_0` | PLANO MEDIO — La Cantera Planetaria y la Minería de Sangre Estelar, 35 mm | 10 | Ubicación: Sistema Trappist-1 (Penumbra). Tiempo: 10 Años después del "Salto Fallido". Proyecto: Esfera de Dyson (Fase 2: Enjambre de Espejos). Recurso Crítico: Masa Planetaria y Plasma Solar. |
+| 02 | NARRADOR | `p211_0` | PLANO MEDIO — La Cantera Planetaria y la Minería de Sangre Estelar, 35 mm | 3 | Habían pasado diez años terrestres. |
+| 03 | NARRADOR | `p211_0` | PLANO MEDIO — La Cantera Planetaria y la Minería de Sangre Estelar, 35 mm | 6 | Si un viajero hubiera llegado al sistema Trappist-1 hoy, no lo habría reconocido. |
+| 04 | NARRADOR | `p211_0` | PLANO MEDIO — La Cantera Planetaria y la Minería de Sangre Estelar, 35 mm | 6 | La estrella enana roja ya no era un punto libre en el espacio. |
+| 05 | NARRADOR | `p211_0` | PLANO MEDIO — La Cantera Planetaria y la Minería de Sangre Estelar, 35 mm | 13 | Estaba rodeada por una "Nube de Mosquitos" brillante. Billones de satélites, espejos hexagonales y estaciones de recolección orbitaban en formación precisa, creando un anillo denso que cubría el 40% de la luz de la estrella. |
+| 06 | NARRADOR | `p211_0` | PLANO MEDIO — La Cantera Planetaria y la Minería de Sangre Estelar, 35 mm | 8 | En la Estación de Mando "El Arquitecto", suspendida sobre el polo norte del sol, Miguel Ángel observaba la obra. |
+| 07 | NARRADOR | `p211_0` | PLANO MEDIO — La Cantera Planetaria y la Minería de Sangre Estelar, 35 mm | 6 | Su apariencia había cambiado poco físicamente (la inmortalidad biológica funcionaba), pero su aura era distinta. |
+| 08 | NARRADOR | `p211_0` | PLANO MEDIO — La Cantera Planetaria y la Minería de Sangre Estelar, 35 mm | 6 | Ya no caminaba. Levitaba unos centímetros sobre el suelo usando botas de gravedad inversa. |
+| 09 | NARRADOR | `p211_0` | PLANO MEDIO — La Cantera Planetaria y la Minería de Sangre Estelar, 35 mm | 6 | Estaba conectado permanentemente a la red de la Esfera. Sus ojos violetas rara vez parpadeaban. |
+| 10 | NARRADOR | `p211_0` | PLANO MEDIO — La Cantera Planetaria y la Minería de Sangre Estelar, 35 mm | 7 | A su lado, Jax (el líder de los ingenieros ciborg de Wolf 1061) presentaba el informe de "presupuesto". |
 | 11 | JAX | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 3 | Informe de Demolición, Arquitecto |
 | 12 | JAX | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 4 | El planeta Trappist-1h ha sido procesado al 85%. |
-| 13 | NARRADOR | `p211_0` | PLANO MEDIO — p211·0, 35 mm | 3 | Miguel asintió, mirando la pantalla holográfica. |
-| 14 | NARRADOR | `p211_0` | PLANO MEDIO — p211·0, 35 mm | 9 | Donde antes había un planeta de hielo en el borde del sistema, ahora solo quedaba un núcleo rocoso rodeado de naves mineras gigantescas. |
-| 15 | NARRADOR | `p211_0` | PLANO MEDIO — p211·0, 35 mm | 3 | Habían desmantelado un mundo entero. |
-| 16 | NARRADOR | `p211_0` | PLANO MEDIO — p211·0, 35 mm | 6 | Lo habían roto en pedazos, fundido y convertido en paneles para la Esfera. |
+| 13 | NARRADOR | `p211_0` | PLANO MEDIO — La Cantera Planetaria y la Minería de Sangre Estelar, 35 mm | 3 | Miguel asintió, mirando la pantalla holográfica. |
+| 14 | NARRADOR | `p211_0` | PLANO MEDIO — La Cantera Planetaria y la Minería de Sangre Estelar, 35 mm | 9 | Donde antes había un planeta de hielo en el borde del sistema, ahora solo quedaba un núcleo rocoso rodeado de naves mineras gigantescas. |
+| 15 | NARRADOR | `p211_0` | PLANO MEDIO — La Cantera Planetaria y la Minería de Sangre Estelar, 35 mm | 3 | Habían desmantelado un mundo entero. |
+| 16 | NARRADOR | `p211_0` | PLANO MEDIO — La Cantera Planetaria y la Minería de Sangre Estelar, 35 mm | 6 | Lo habían roto en pedazos, fundido y convertido en paneles para la Esfera. |
 | 17 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Excelente |
 | 18 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Necesitamos más hierro. |
 | 19 | JAX | `cara_capataz` | PRIMER PLANO — Capataz, 85 mm | 5 | Autorizo el inicio de la Fase de Trituración de Trappist-1g. |
@@ -87,9 +87,9 @@ Descripción de escenas, plano por plano. 133 planos · duración estimada 10 mi
 | 81 | NARRADOR | `p211_4` | PLANO MEDIO — El Costo Humano (La Vejez de Lisset), 35 mm | 6 | Para ella... había sido una década de soledad y estudio, perseguida por sombras. |
 | 82 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Cero |
 | 83 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Estado de la Variable. |
-| 84 | CERO | `cero_ia` | PLANO MEDIO — cero·ia, 35 mm | 4 | OBJETIVO: LISSET N. UBICACIÓN: BOGOTÁ. ESTADO: ACTIVA. |
-| 85 | CERO | `cero_ia` | PLANO MEDIO — cero·ia, 35 mm | 7 | HA PUBLICADO SU TERCER PAPER SOBRE "RESONANCIA TEMPORAL". LA COMUNIDAD CIENTÍFICA LA RIDICULIZA, PERO ELLA PERSISTE. |
-| 86 | CERO | `cero_ia` | PLANO MEDIO — cero·ia, 35 mm | 6 | ALERTA: SEÑALES DE VIGILANCIA EN SU ENTORNO. AGENTES NO IDENTIFICADOS (PROBABLEMENTE AUDITORES LOCALES). |
+| 84 | CERO | `cero_ia` | PLANO MEDIO — IA Cero, 35 mm | 4 | OBJETIVO: LISSET N. UBICACIÓN: BOGOTÁ. ESTADO: ACTIVA. |
+| 85 | CERO | `cero_ia` | PLANO MEDIO — IA Cero, 35 mm | 7 | HA PUBLICADO SU TERCER PAPER SOBRE "RESONANCIA TEMPORAL". LA COMUNIDAD CIENTÍFICA LA RIDICULIZA, PERO ELLA PERSISTE. |
+| 86 | CERO | `cero_ia` | PLANO MEDIO — IA Cero, 35 mm | 6 | ALERTA: SEÑALES DE VIGILANCIA EN SU ENTORNO. AGENTES NO IDENTIFICADOS (PROBABLEMENTE AUDITORES LOCALES). |
 | 87 | NARRADOR | `p211_4` | PLANO MEDIO — El Costo Humano (La Vejez de Lisset), 35 mm | 6 | Miguel apretó el puño. El metal de la consola crujió bajo su fuerza. |
 | 88 | CERO | `p211_4` | PLANO MEDIO — El Costo Humano (La Vejez de Lisset), 35 mm | 3 | Diez años... |
 | 89 | CERO | `p211_4` | PLANO MEDIO — El Costo Humano (La Vejez de Lisset), 35 mm | 3 | La dejé sola diez años. |
@@ -134,6 +134,6 @@ Descripción de escenas, plano por plano. 133 planos · duración estimada 10 mi
 | 128 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Vamos a saltar con toda la flota. |
 | 129 | NARRADOR | `p211_5` | PLANO MEDIO — La Señal de Respuesta, 35 mm | 3 | Análisis de Mega-Ingeniería y Trama: |
 | 130 | NARRADOR | `p211_5` | PLANO MEDIO — La Señal de Respuesta, 35 mm | 14 | 1. Star Lifting: Se describe correctamente como el método definitivo para obtener recursos en una civilización avanzada. Minar la estrella es más lógico que minar planetas a largo plazo. 2. Economía Post-Escasez: Se aborda el tema del "dinero". |
-| 131 | NARRADOR | `p211_5` | PLANO MEDIO — La Señal de Respuesta, 35 mm | 11 | Cuando tienes energía nivel estelar, el costo material es irrelevante. El único límite es el tiempo y la mano de obra. 3. La Conexión de Lisset: Ella no es pasiva. |
-| 132 | NARRADOR | `p211_5` | PLANO MEDIO — La Señal de Respuesta, 35 mm | 10 | Al contactarlo y corregir su ecuación, demuestra que es esencial para el proyecto, no solo un trofeo romántico. Justifica que Miguel arriesgue todo por ella: necesita su cerebro. |
+| 131 | NARRADOR | `p211_5x1` | PLANO MEDIO — La Señal de Respuesta, 35 mm | 11 | Cuando tienes energía nivel estelar, el costo material es irrelevante. El único límite es el tiempo y la mano de obra. 3. La Conexión de Lisset: Ella no es pasiva. |
+| 132 | NARRADOR | `p211_5x1` | PLANO MEDIO — La Señal de Respuesta, 35 mm | 10 | Al contactarlo y corregir su ecuación, demuestra que es esencial para el proyecto, no solo un trofeo romántico. Justifica que Miguel arriesgue todo por ella: necesita su cerebro. |
 | 133 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |

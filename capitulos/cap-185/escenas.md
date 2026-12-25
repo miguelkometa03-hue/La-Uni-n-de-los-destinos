@@ -4,18 +4,18 @@ Descripción de escenas, plano por plano. 81 planos · duración estimada 8 min 
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
-| 01 | NARRADOR | `p185_0` | PLANO MEDIO — p185·0, 35 mm | 9 | Ubicación: Órbita Alta de Penumbra / Espacio Profundo / Superficie de Kepler-452b. Estado: Fase 1 del Proyecto Argos / Llegada de la Sonda Mensajera. |
-| 02 | NARRADOR | `p185_0` | PLANO MEDIO — p185·0, 35 mm | 6 | En el sistema TRAPPIST-1, el silencio había sido reemplazado por la industria de guerra. |
-| 03 | NARRADOR | `p185_0` | PLANO MEDIO — p185·0, 35 mm | 5 | El Proyecto Argos avanzaba a una velocidad que desafiaba la lógica industrial. |
-| 04 | NARRADOR | `p185_0` | PLANO MEDIO — p185·0, 35 mm | 10 | Gracias a la "Materia Programable" (Lázaro-126) y a los restos de las naves mineras alienígenas, los Kymati no construían ladrillo a ladrillo; imprimían estaciones espaciales enteras. |
-| 05 | NARRADOR | `p185_0` | PLANO MEDIO — p185·0, 35 mm | 7 | Borek supervisaba el despliegue del "Primer Párpado": una red de 500 satélites equipados con lentes gravitacionales de neutronio. |
+| 01 | NARRADOR | `p185_0` | PLANO MEDIO — El Abismo de los 1,400 Años Luz, 35 mm | 9 | Ubicación: Órbita Alta de Penumbra / Espacio Profundo / Superficie de Kepler-452b. Estado: Fase 1 del Proyecto Argos / Llegada de la Sonda Mensajera. |
+| 02 | NARRADOR | `p185_0` | PLANO MEDIO — El Abismo de los 1,400 Años Luz, 35 mm | 6 | En el sistema TRAPPIST-1, el silencio había sido reemplazado por la industria de guerra. |
+| 03 | NARRADOR | `p185_0` | PLANO MEDIO — El Abismo de los 1,400 Años Luz, 35 mm | 5 | El Proyecto Argos avanzaba a una velocidad que desafiaba la lógica industrial. |
+| 04 | NARRADOR | `p185_0` | PLANO MEDIO — El Abismo de los 1,400 Años Luz, 35 mm | 10 | Gracias a la "Materia Programable" (Lázaro-126) y a los restos de las naves mineras alienígenas, los Kymati no construían ladrillo a ladrillo; imprimían estaciones espaciales enteras. |
+| 05 | NARRADOR | `p185_0` | PLANO MEDIO — El Abismo de los 1,400 Años Luz, 35 mm | 7 | Borek supervisaba el despliegue del "Primer Párpado": una red de 500 satélites equipados con lentes gravitacionales de neutronio. |
 | 06 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Calibración al 98% |
 | 07 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 13 | Si una nave entra en el sistema sin código de amigo, estos lentes concentrarán la luz de la estrella en un punto del tamaño de una moneda sobre su casco. Temperatura resultante: 4 millones de grados Kelvin. |
-| 08 | NARRADOR | `p185_0` | PLANO MEDIO — p185·0, 35 mm | 3 | Miguel miró la pantalla táctica. |
+| 08 | NARRADOR | `p185_0` | PLANO MEDIO — El Abismo de los 1,400 Años Luz, 35 mm | 3 | Miguel miró la pantalla táctica. |
 | 09 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Es un buen comienzo. Pero es estático. |
 | 10 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Necesitamos movilidad. |
 | 11 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 11 | Quiero que las naves mineras Kymati sean reequipadas con Motores de Salto Corto. Si los Auditores vuelven, no podemos estar quietos. Tenemos que ser un enjambre, no una tortuga. |
-| 12 | NARRADOR | `p185_0` | PLANO MEDIO — p185·0, 35 mm | 10 | Mientras Penumbra se convertía en una fortaleza erizada de espinas cuánticas, una pequeña aguja de color negro absoluto cruzaba el vacío interestelar, alejándose de todo ese ruido. |
+| 12 | NARRADOR | `p185_0` | PLANO MEDIO — El Abismo de los 1,400 Años Luz, 35 mm | 10 | Mientras Penumbra se convertía en una fortaleza erizada de espinas cuánticas, una pequeña aguja de color negro absoluto cruzaba el vacío interestelar, alejándose de todo ese ruido. |
 | 13 | NARRADOR | `p185_1` | PLANO MEDIO — La Geografía del Vacío (El Viaje de la Sonda), 35 mm | 9 | La sonda "Hermes-1" no era más grande que un ataúd. Estaba hecha de Space-dark puro, invisible a los sensores ópticos y de radar. |
 | 14 | NARRADOR | `p185_1` | PLANO MEDIO — La Geografía del Vacío (El Viaje de la Sonda), 35 mm | 3 | Su misión era cruzar el abismo. |
 | 15 | NARRADOR | `p185_1` | PLANO MEDIO — La Geografía del Vacío (El Viaje de la Sonda), 35 mm | 5 | La distancia era inconcebible para una mente humana no aumentada. |
@@ -65,9 +65,9 @@ Descripción de escenas, plano por plano. 81 planos · duración estimada 8 min 
 | 59 | NARRADOR | `p185_4` | PLANO MEDIO — El Mensaje del Cielo, 35 mm | 4 | La sonda eyectó un módulo de datos físico. |
 | 60 | NARRADOR | `p185_4` | PLANO MEDIO — El Mensaje del Cielo, 35 mm | 3 | Suri lo tomó con manos temblorosas. |
 | 61 | NARRADOR | `p185_4` | PLANO MEDIO — El Mensaje del Cielo, 35 mm | 9 | Eran terabytes de información: Planos de escudos planetarios, diseños de armas de Space-dark (versión defensiva), y avances médicos para curar las nuevas plagas. |
-| 62 | NARRADOR | `p185_4` | PLANO MEDIO — El Mensaje del Cielo, 35 mm | 6 | Pero lo más importante para ella no eran las armas. Era la confirmación. |
-| 63 | NARRADOR | `p185_4` | PLANO MEDIO — El Mensaje del Cielo, 35 mm | 3 | No estaba sola. |
-| 64 | NARRADOR | `p185_4` | PLANO MEDIO — El Mensaje del Cielo, 35 mm | 4 | Su padre seguía ahí fuera, luchando guerras divinas. |
+| 62 | NARRADOR | `p185_4x1` | PLANO MEDIO — El Mensaje del Cielo, 35 mm | 6 | Pero lo más importante para ella no eran las armas. Era la confirmación. |
+| 63 | NARRADOR | `p185_4x1` | PLANO MEDIO — El Mensaje del Cielo, 35 mm | 3 | No estaba sola. |
+| 64 | NARRADOR | `p185_4x1` | PLANO MEDIO — El Mensaje del Cielo, 35 mm | 4 | Su padre seguía ahí fuera, luchando guerras divinas. |
 | 65 | NARRADOR | `p185_5` | PLANO MEDIO — La Respuesta de Kepler, 35 mm | 9 | Suri se secó las lágrimas. La Reina fría desapareció por un segundo, dejando ver a la niña que aprendió ciencia en el regazo de Miguel. |
 | 66 | NARRADOR | `p185_5` | PLANO MEDIO — La Respuesta de Kepler, 35 mm | 5 | Activó la interfaz de la sonda para grabar una respuesta. |
 | 67 | SURI | `cara_suri` | PRIMER PLANO — Suri, 85 mm | 3 | Padre. Soy Suri. |

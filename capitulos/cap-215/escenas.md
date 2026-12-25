@@ -4,21 +4,21 @@ Descripción de escenas, plano por plano. 112 planos · duración estimada 8 min
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
-| 01 | NARRADOR | `p215_0` | PLANO MEDIO — p215·0, 35 mm | 10 | Ubicación: Terraza del Edificio Colpatria, Bogotá (Punto más alto disponible). Tiempo: 14 de Noviembre de 2024. 8:00 PM. Estado de la Misión: Extracción Exitosa. Inicio de Retorno Fallido. |
-| 02 | NARRADOR | `p215_0` | PLANO MEDIO — p215·0, 35 mm | 7 | La lluvia en Bogotá había parado, pero el cielo seguía siendo una masa gris y opresiva. |
-| 03 | NARRADOR | `p215_0` | PLANO MEDIO — p215·0, 35 mm | 7 | En la azotea del rascacielos, lejos de las miradas de la calle, el aire se distorsionó. |
-| 04 | NARRADOR | `p215_0` | PLANO MEDIO — p215·0, 35 mm | 3 | La Cronos-II descendió. |
-| 05 | NARRADOR | `p215_0` | PLANO MEDIO — p215·0, 35 mm | 10 | Gracias a su camuflaje de refracción negativa, Lisset solo vio cómo las gotas de lluvia se desviaban en el aire, dibujando la silueta de una aguja invisible. |
-| 06 | NARRADOR | `p215_0` | PLANO MEDIO — p215·0, 35 mm | 4 | La escotilla se abrió con un siseo. |
-| 07 | NARRADOR | `p215_0` | PLANO MEDIO — p215·0, 35 mm | 6 | No salió vapor. Salió un olor extraño, químico, como a hospital nuevo y menta. |
+| 01 | NARRADOR | `p215_0` | PLANO MEDIO — El Abrazo Líquido y la Tormenta de Ruido Blanco, 35 mm | 10 | Ubicación: Terraza del Edificio Colpatria, Bogotá (Punto más alto disponible). Tiempo: 14 de Noviembre de 2024. 8:00 PM. Estado de la Misión: Extracción Exitosa. Inicio de Retorno Fallido. |
+| 02 | NARRADOR | `p215_0` | PLANO MEDIO — El Abrazo Líquido y la Tormenta de Ruido Blanco, 35 mm | 7 | La lluvia en Bogotá había parado, pero el cielo seguía siendo una masa gris y opresiva. |
+| 03 | NARRADOR | `p215_0` | PLANO MEDIO — El Abrazo Líquido y la Tormenta de Ruido Blanco, 35 mm | 7 | En la azotea del rascacielos, lejos de las miradas de la calle, el aire se distorsionó. |
+| 04 | NARRADOR | `p215_0` | PLANO MEDIO — El Abrazo Líquido y la Tormenta de Ruido Blanco, 35 mm | 3 | La Cronos-II descendió. |
+| 05 | NARRADOR | `p215_0` | PLANO MEDIO — El Abrazo Líquido y la Tormenta de Ruido Blanco, 35 mm | 10 | Gracias a su camuflaje de refracción negativa, Lisset solo vio cómo las gotas de lluvia se desviaban en el aire, dibujando la silueta de una aguja invisible. |
+| 06 | NARRADOR | `p215_0` | PLANO MEDIO — El Abrazo Líquido y la Tormenta de Ruido Blanco, 35 mm | 4 | La escotilla se abrió con un siseo. |
+| 07 | NARRADOR | `p215_0` | PLANO MEDIO — El Abrazo Líquido y la Tormenta de Ruido Blanco, 35 mm | 6 | No salió vapor. Salió un olor extraño, químico, como a hospital nuevo y menta. |
 | 08 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Entra |
-| 09 | NARRADOR | `p215_0` | PLANO MEDIO — p215·0, 35 mm | 7 | Lisset, con el brazo roto pegado al cuerpo y tiritando de frío y shock, se acercó al borde. |
-| 10 | NARRADOR | `p215_0` | PLANO MEDIO — p215·0, 35 mm | 3 | Miró hacia adentro. |
-| 11 | NARRADOR | `p215_0` | PLANO MEDIO — p215·0, 35 mm | 5 | Vio el líquido ámbar (LCL) llenando la cabina hasta el borde. |
-| 12 | NARRADOR | `p215_0` | PLANO MEDIO — p215·0, 35 mm | 3 | Vio a Miguel flotando dentro. |
-| 13 | NARRADOR | `p215_0` | PLANO MEDIO — p215·0, 35 mm | 3 | No era el adolescente que recordaba. |
-| 14 | NARRADOR | `p215_0` | PLANO MEDIO — p215·0, 35 mm | 11 | Era un hombre joven (aparentemente de 30 años, gracias a la biogénesis), desnudo, con cables de fibra óptica conectados a la base de su cráneo. Su cuerpo era perfecto, fibroso, diseñado. |
-| 15 | NARRADOR | `p215_0` | PLANO MEDIO — p215·0, 35 mm | 6 | Pero cuando abrió los ojos dentro del líquido, Lisset vio el abismo violeta. |
+| 09 | NARRADOR | `p215_0` | PLANO MEDIO — El Abrazo Líquido y la Tormenta de Ruido Blanco, 35 mm | 7 | Lisset, con el brazo roto pegado al cuerpo y tiritando de frío y shock, se acercó al borde. |
+| 10 | NARRADOR | `p215_0` | PLANO MEDIO — El Abrazo Líquido y la Tormenta de Ruido Blanco, 35 mm | 3 | Miró hacia adentro. |
+| 11 | NARRADOR | `p215_0` | PLANO MEDIO — El Abrazo Líquido y la Tormenta de Ruido Blanco, 35 mm | 5 | Vio el líquido ámbar (LCL) llenando la cabina hasta el borde. |
+| 12 | NARRADOR | `p215_0` | PLANO MEDIO — El Abrazo Líquido y la Tormenta de Ruido Blanco, 35 mm | 3 | Vio a Miguel flotando dentro. |
+| 13 | NARRADOR | `p215_0` | PLANO MEDIO — El Abrazo Líquido y la Tormenta de Ruido Blanco, 35 mm | 3 | No era el adolescente que recordaba. |
+| 14 | NARRADOR | `p215_0` | PLANO MEDIO — El Abrazo Líquido y la Tormenta de Ruido Blanco, 35 mm | 11 | Era un hombre joven (aparentemente de 30 años, gracias a la biogénesis), desnudo, con cables de fibra óptica conectados a la base de su cráneo. Su cuerpo era perfecto, fibroso, diseñado. |
+| 15 | NARRADOR | `p215_0` | PLANO MEDIO — El Abrazo Líquido y la Tormenta de Ruido Blanco, 35 mm | 6 | Pero cuando abrió los ojos dentro del líquido, Lisset vio el abismo violeta. |
 | 16 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Tienes que sumergirte |
 | 17 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 6 | El líquido oxigenará tu sangre y protegerá tus huesos rotos durante la aceleración. |
 | 18 | NARRADOR | `p215_1` | PLANO MEDIO — El Pánico del Ahogado, 35 mm | 3 | Lisset dudó. |
@@ -40,14 +40,14 @@ Descripción de escenas, plano por plano. 112 planos · duración estimada 8 min
 | 34 | NARRADOR | `p215_1` | PLANO MEDIO — El Pánico del Ahogado, 35 mm | 7 | Sintió un frío helado invadir su garganta, sus bronquios. Tosió violentamente, pero no salió aire, solo burbujas. |
 | 35 | NARRADOR | `p215_1` | PLANO MEDIO — El Pánico del Ahogado, 35 mm | 3 | Y entonces... el frío pasó. |
 | 36 | NARRADOR | `p215_1` | PLANO MEDIO — El Pánico del Ahogado, 35 mm | 4 | Sintió el oxígeno llegar a su cerebro. |
-| 37 | NARRADOR | `p215_1` | PLANO MEDIO — El Pánico del Ahogado, 35 mm | 8 | No respiraba aire, pero estaba viva. Flotaba. El dolor de su brazo desapareció, amortiguado por la presión hidrostática uniforme. |
+| 37 | NARRADOR | `p215_1x1` | PLANO MEDIO — El Pánico del Ahogado, 35 mm | 8 | No respiraba aire, pero estaba viva. Flotaba. El dolor de su brazo desapareció, amortiguado por la presión hidrostática uniforme. |
 | 38 | NARRADOR | `p215_2` | PLANO MEDIO — El Intento de Salto, 35 mm | 4 | Miguel volvió a su posición de piloto. |
 | 39 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Cero. Sella la cabina. |
 | 40 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Sincronización con la Esfera de Dyson. |
 | 41 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Solicito Inyección de Energía para Salto Temporal. |
 | 42 | NARRADOR | `p215_2` | PLANO MEDIO — El Intento de Salto, 35 mm | 8 | El casco de Zafiro se selló. Lisset vio, desde dentro, las luces de Bogotá distorsionadas por el líquido y el cristal. |
-| 43 | CERO | `cero_ia` | PLANO MEDIO — cero·ia, 35 mm | 6 | ENLACE ESTABLECIDO CON EL FUTURO. LA ESFERA ESTÁ LISTA. HAZ DE FOTONES EN CAMINO. |
-| 44 | CERO | `cero_ia` | PLANO MEDIO — cero·ia, 35 mm | 4 | TIEMPO PARA IMPACTO DEL RAYO IMPULSOR: 3 SEGUNDOS. |
+| 43 | CERO | `cero_ia` | PLANO MEDIO — IA Cero, 35 mm | 6 | ENLACE ESTABLECIDO CON EL FUTURO. LA ESFERA ESTÁ LISTA. HAZ DE FOTONES EN CAMINO. |
+| 44 | CERO | `cero_ia` | PLANO MEDIO — IA Cero, 35 mm | 4 | TIEMPO PARA IMPACTO DEL RAYO IMPULSOR: 3 SEGUNDOS. |
 | 45 | NARRADOR | `p215_2` | PLANO MEDIO — El Intento de Salto, 35 mm | 4 | Miguel extendió la mano hacia Lisset en el líquido. |
 | 46 | CERO | `p215_2` | PLANO MEDIO — El Intento de Salto, 35 mm | 3 | Sostente. Nos vamos a casa. |
 | 47 | NARRADOR | `p215_3` | PLANO MEDIO — La Interferencia (El Apagón), 35 mm | 3 | 3... 2... |

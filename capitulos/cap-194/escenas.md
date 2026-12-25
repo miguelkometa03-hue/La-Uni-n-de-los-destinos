@@ -1,22 +1,22 @@
 # Capítulo 194: El Parlamento de Escamas y la Singularidad de Kármán
 
-Descripción de escenas, plano por plano. 142 planos · duración estimada 11 min 31 s (la real depende de las voces).
+Descripción de escenas, plano por plano. 136 planos · duración estimada 10 min 58 s (la real depende de las voces).
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
-| 01 | NARRADOR | `p194_0` | PLANO MEDIO — p194·0, 35 mm | 6 | Ubicación: Ciudad Capital Tarak-Nul, Planeta Draco. Estado: Misión Diplomática y "Uplift" Tecnológico (Elevación Tecnológica). |
-| 02 | NARRADOR | `p194_0` | PLANO MEDIO — p194·0, 35 mm | 6 | Tecnología Clave: Motor de Lente de Kármán (Kármán Lens Drive) y Biomecánica Dígitigrada. |
-| 03 | NARRADOR | `p194_0` | PLANO MEDIO — p194·0, 35 mm | 8 | El viaje desde Penumbra tomó apenas unas horas gracias al Space-dark, pero al salir de la velocidad luz, el contraste fue brutal. |
-| 04 | NARRADOR | `p194_0` | PLANO MEDIO — p194·0, 35 mm | 7 | Dejaron atrás la elegancia de cristal y neón de Penumbra para entrar en la órbita de Draco. |
-| 05 | NARRADOR | `p194_0` | PLANO MEDIO — p194·0, 35 mm | 6 | Abajo, el planeta era verde y marrón. Un mundo de pantanos continentales y cordilleras afiladas. |
-| 06 | NARRADOR | `p194_0` | PLANO MEDIO — p194·0, 35 mm | 6 | Desde la órbita, los sensores de la nave diplomática detectaron las firmas energéticas: |
+| 01 | NARRADOR | `p194_0` | PLANO MEDIO — El Parlamento de Escamas y la Singularidad de Kármán, 35 mm | 6 | Ubicación: Ciudad Capital Tarak-Nul, Planeta Draco. Estado: Misión Diplomática y "Uplift" Tecnológico (Elevación Tecnológica). |
+| 02 | NARRADOR | `p194_0` | PLANO MEDIO — El Parlamento de Escamas y la Singularidad de Kármán, 35 mm | 6 | Tecnología Clave: Motor de Lente de Kármán (Kármán Lens Drive) y Biomecánica Dígitigrada. |
+| 03 | NARRADOR | `p194_0` | PLANO MEDIO — El Parlamento de Escamas y la Singularidad de Kármán, 35 mm | 8 | El viaje desde Penumbra tomó apenas unas horas gracias al Space-dark, pero al salir de la velocidad luz, el contraste fue brutal. |
+| 04 | NARRADOR | `p194_0` | PLANO MEDIO — El Parlamento de Escamas y la Singularidad de Kármán, 35 mm | 7 | Dejaron atrás la elegancia de cristal y neón de Penumbra para entrar en la órbita de Draco. |
+| 05 | NARRADOR | `p194_0` | PLANO MEDIO — El Parlamento de Escamas y la Singularidad de Kármán, 35 mm | 6 | Abajo, el planeta era verde y marrón. Un mundo de pantanos continentales y cordilleras afiladas. |
+| 06 | NARRADOR | `p194_0` | PLANO MEDIO — El Parlamento de Escamas y la Singularidad de Kármán, 35 mm | 6 | Desde la órbita, los sensores de la nave diplomática detectaron las firmas energéticas: |
 | 07 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Nivel Tecnológico: Era Eléctrica Temprana |
 | 08 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 7 | Veo redes de cobre no blindado. Generación hidroeléctrica básica (Represas tipo Shimaitín). Comunicaciones por radio de onda corta. |
 | 09 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | No hay satélites. No hay energía nuclear. |
-| 10 | NARRADOR | `p194_0` | PLANO MEDIO — p194·0, 35 mm | 3 | Miguel miró por la ventana. |
+| 10 | NARRADOR | `p194_0` | PLANO MEDIO — El Parlamento de Escamas y la Singularidad de Kármán, 35 mm | 3 | Miguel miró por la ventana. |
 | 11 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Es justo como los dejamos. |
 | 12 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 6 | Tienen electricidad, tienen bombillas, tienen motores eléctricos. Pero siguen atrapados en el suelo. |
-| 13 | NARRADOR | `p194_0` | PLANO MEDIO — p194·0, 35 mm | 4 | Kael, el comandante Kepleriano, ajustó su armadura blanca. |
+| 13 | NARRADOR | `p194_0` | PLANO MEDIO — El Parlamento de Escamas y la Singularidad de Kármán, 35 mm | 4 | Kael, el comandante Kepleriano, ajustó su armadura blanca. |
 | 14 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | ¿Estos son los guerreros que quieres para la Guardia de la Unión? |
 | 15 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Sus ciudades parecen hornos de ladrillo. |
 | 16 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | No juzgues el libro por la tapa, nieto |
@@ -86,7 +86,7 @@ Descripción de escenas, plano por plano. 142 planos · duración estimada 11 mi
 | 80 | KAEL | `cara_kael` | PRIMER PLANO — Kael, 85 mm | 4 | Con nuestras naves, ustedes serán así de fuertes. |
 | 81 | NARRADOR | `p194_3` | PLANO MEDIO — El Duelo de Gravedad (Kepler vs. Draco), 35 mm | 5 | Tharok se levantó, sobándose las escamas. Miró a Kael con nuevo respeto. |
 | 82 | NARRADOR | `p194_3` | PLANO MEDIO — El Duelo de Gravedad (Kepler vs. Draco), 35 mm | 5 | Golpeó el suelo con su cola una vez. BOOM. (Aprobación). |
-| 83 | NARRADOR | `p194_3` | PLANO MEDIO — El Duelo de Gravedad (Kepler vs. Draco), 35 mm | 4 | Toda la sala lo siguió. BOOM. BOOM. BOOM. |
+| 83 | NARRADOR | `p194_3x1` | PLANO MEDIO — El Duelo de Gravedad (Kepler vs. Draco), 35 mm | 4 | Toda la sala lo siguió. BOOM. BOOM. BOOM. |
 | 84 | NARRADOR | `p194_4` | PLANO MEDIO — La Tecnología: El Motor Kármán, 35 mm | 5 | Con la atención ganada, Miguel desplegó el holograma del "Regalo". |
 | 85 | NARRADOR | `p194_4` | PLANO MEDIO — La Tecnología: El Motor Kármán, 35 mm | 5 | No eran naves de Space-dark (demasiado complejas para ellos aún). |
 | 86 | NARRADOR | `p194_4` | PLANO MEDIO — La Tecnología: El Motor Kármán, 35 mm | 3 | Era algo intermedio. Robusto. Mecánico. |
@@ -131,18 +131,12 @@ Descripción de escenas, plano por plano. 142 planos · duración estimada 11 mi
 | 125 | NARRADOR | `p194_5` | PLANO MEDIO — La Conexión del Granjero (Arturo y los "Pollos"), 35 mm | 10 | 1. Draken (Primitivismo Industrial): Se aleja del tropo del "salvaje noble" o "samurái". Son una sociedad de clase obrera/industrial temprana. Su democracia es ruidosa y física. 2. |
 | 126 | NARRADOR | `p194_5` | PLANO MEDIO — La Conexión del Granjero (Arturo y los "Pollos"), 35 mm | 9 | Biomecánica: Se explota la diferencia entre los Keplerianos (Bajos/Densos/2G) y los Draken (Altos/Elásticos/1G). El enfrentamiento físico demuestra la Ley Cuadrado-Cubo aplicada a la biología. 3. |
 | 127 | NARRADOR | `p194_5` | PLANO MEDIO — La Conexión del Granjero (Arturo y los "Pollos"), 35 mm | 13 | Motor Kármán: Una solución Hard Sci-Fi alternativa al Warp. "Caer hacia una singularidad" es un concepto teórico válido de propulsión gravitacional. Se adapta a la psicología Draken porque requiere "ajuste manual" y fuerza, no solo programación. |
-| 128 | NARRADOR | `p194_5` | PLANO MEDIO — La Conexión del Granjero (Arturo y los "Pollos"), 35 mm | 3 | Siguiente Paso: |
-| 129 | NARRADOR | `p194_5` | PLANO MEDIO — La Conexión del Granjero (Arturo y los "Pollos"), 35 mm | 5 | La flota Draken comienza a construirse en los astilleros de Penumbra. |
-| 130 | NARRADOR | `p194_5` | PLANO MEDIO — La Conexión del Granjero (Arturo y los "Pollos"), 35 mm | 3 | Pero hay un problema. |
-| 131 | NARRADOR | `p194_5` | PLANO MEDIO — La Conexión del Granjero (Arturo y los "Pollos"), 35 mm | 4 | Shimaitín (el avatar en Penumbra) empieza a actuar extraño. |
-| 132 | NARRADOR | `p194_5` | PLANO MEDIO — La Conexión del Granjero (Arturo y los "Pollos"), 35 mm | 7 | Durante una cena de celebración, Shimaitín se queda "congelado" por 10 segundos. Nadie lo nota excepto Miguel. |
-| 133 | NARRADOR | `p194_5` | PLANO MEDIO — La Conexión del Granjero (Arturo y los "Pollos"), 35 mm | 8 | Cuando "vuelve", Shimaitín dice algo que no tiene sentido: "El usuario ha incrementado la velocidad de simulación en el Sector Draco." |
-| 134 | NARRADOR | `p194_5` | PLANO MEDIO — La Conexión del Granjero (Arturo y los "Pollos"), 35 mm | 5 | Miguel se da cuenta de que la realidad tiene Lag. |
-| 135 | NARRADOR | `p194_5` | PLANO MEDIO — La Conexión del Granjero (Arturo y los "Pollos"), 35 mm | 3 | La sospecha del hámster comienza. |
-| 136 | NARRADOR | `vuelve` | PLANO MEDIO — vuelve, 35 mm | 10 | En la bodega, antes de que se cerrara la cápsula, Lían se inclinó sobre el cuerpo de catorce años y le acomodó un mechón de cabello. |
-| 137 | LIAN | `cara_lian` | PRIMER PLANO — Lian, 85 mm | 3 | Cuídate, hermano mayor. |
-| 138 | NARRADOR | `cristal` | PLANO MEDIO — cristal, 35 mm | 7 | El cristal de Cero marcó una cifra pálida: tres por ciento de error. Nadie la comentó. |
-| 139 | SHIMAITÍN | `shim_voz` | PRIMER PLANO — ondas verdes, 85 mm | 4 | Estoy con usted desde ahora hasta el último segundo. |
-| 140 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Lo sé, don Shimaitín. |
-| 141 | NARRADOR | `cierre0` | PLANO MEDIO — cierre0, 35 mm | 6 | La escotilla se cerró con un clic suave. Dentro, la luz azul se apagó. |
-| 142 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |
+| 128 | NARRADOR | `p194_5x1` | PLANO MEDIO — La Conexión del Granjero (Arturo y los "Pollos"), 35 mm | 3 | Siguiente Paso: |
+| 129 | NARRADOR | `p194_5x1` | PLANO MEDIO — La Conexión del Granjero (Arturo y los "Pollos"), 35 mm | 5 | La flota Draken comienza a construirse en los astilleros de Penumbra. |
+| 130 | NARRADOR | `p194_5x1` | PLANO MEDIO — La Conexión del Granjero (Arturo y los "Pollos"), 35 mm | 3 | Pero hay un problema. |
+| 131 | NARRADOR | `p194_5x1` | PLANO MEDIO — La Conexión del Granjero (Arturo y los "Pollos"), 35 mm | 4 | Shimaitín (el avatar en Penumbra) empieza a actuar extraño. |
+| 132 | NARRADOR | `p194_5x1` | PLANO MEDIO — La Conexión del Granjero (Arturo y los "Pollos"), 35 mm | 7 | Durante una cena de celebración, Shimaitín se queda "congelado" por 10 segundos. Nadie lo nota excepto Miguel. |
+| 133 | NARRADOR | `p194_5x1` | PLANO MEDIO — La Conexión del Granjero (Arturo y los "Pollos"), 35 mm | 8 | Cuando "vuelve", Shimaitín dice algo que no tiene sentido: "El usuario ha incrementado la velocidad de simulación en el Sector Draco." |
+| 134 | NARRADOR | `p194_5x1` | PLANO MEDIO — La Conexión del Granjero (Arturo y los "Pollos"), 35 mm | 5 | Miguel se da cuenta de que la realidad tiene Lag. |
+| 135 | NARRADOR | `p194_5x1` | PLANO MEDIO — La Conexión del Granjero (Arturo y los "Pollos"), 35 mm | 3 | La sospecha del hámster comienza. |
+| 136 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |

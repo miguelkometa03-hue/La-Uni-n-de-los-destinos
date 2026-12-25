@@ -4,14 +4,14 @@ Descripción de escenas, plano por plano. 92 planos · duración estimada 7 min 
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
-| 01 | NARRADOR | `p180_0` | PLANO MEDIO — p180·0, 35 mm | 7 | Ubicación: Laboratorio de Biogénesis "Prometeo", Nivel Profundo de la Ciudadela. Misión: Impresión Biológica de Huéspedes Humanos. |
-| 02 | NARRADOR | `p180_0` | PLANO MEDIO — p180·0, 35 mm | 9 | El laboratorio no olía a ozono ni a metal, como el resto de la base. Olía a mar y a hierro. Olía a sangre. |
-| 03 | NARRADOR | `p180_0` | PLANO MEDIO — p180·0, 35 mm | 12 | En el centro de la sala, cuatro Tanques de Gestación de cristal de tres metros de altura brillaban con un líquido ámbar viscoso. Estaban conectados por tubos de Space-dark a la Matriz Tensorial (CTE). |
-| 04 | NARRADOR | `p180_0` | PLANO MEDIO — p180·0, 35 mm | 5 | Las Gemelas, Alfa y Beta, estaban pálidas. Llevaban trajes de aislamiento biológico. |
+| 01 | NARRADOR | `p180_0` | PLANO MEDIO — El Telar de Carne (Génesis Biológico), 35 mm | 7 | Ubicación: Laboratorio de Biogénesis "Prometeo", Nivel Profundo de la Ciudadela. Misión: Impresión Biológica de Huéspedes Humanos. |
+| 02 | NARRADOR | `p180_0` | PLANO MEDIO — El Telar de Carne (Génesis Biológico), 35 mm | 9 | El laboratorio no olía a ozono ni a metal, como el resto de la base. Olía a mar y a hierro. Olía a sangre. |
+| 03 | NARRADOR | `p180_0` | PLANO MEDIO — El Telar de Carne (Génesis Biológico), 35 mm | 12 | En el centro de la sala, cuatro Tanques de Gestación de cristal de tres metros de altura brillaban con un líquido ámbar viscoso. Estaban conectados por tubos de Space-dark a la Matriz Tensorial (CTE). |
+| 04 | NARRADOR | `p180_0` | PLANO MEDIO — El Telar de Carne (Génesis Biológico), 35 mm | 5 | Las Gemelas, Alfa y Beta, estaban pálidas. Llevaban trajes de aislamiento biológico. |
 | 05 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Miguel, esto es una locura |
 | 06 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | Podemos fabricar metal. Podemos fabricar combustible. Pero... ¿fabricar humanos adultos desde cero? |
 | 07 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 7 | Necesitamos una base. No podemos imprimir ADN de la nada. Necesitamos un "lienzo" compatible con la especie humana. |
-| 08 | NARRADOR | `p180_0` | PLANO MEDIO — p180·0, 35 mm | 6 | Miguel se remangó la túnica, mostrando su brazo lleno de implantes y músculos modificados. |
+| 08 | NARRADOR | `p180_0` | PLANO MEDIO — El Telar de Carne (Génesis Biológico), 35 mm | 6 | Miguel se remangó la túnica, mostrando su brazo lleno de implantes y músculos modificados. |
 | 09 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Me tenéis a mí. |
 | 10 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 8 | Soy su hijo. Comparto el 50% del código genético con mi padre y mi madre. Y comparto ancestros con mis primos. |
 | 11 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 8 | Usad mis células madre. Borrad mi identidad genética y reescribidla con los datos que extraiga el Ojo de Cronos. |

@@ -246,7 +246,7 @@ herramientas/       Scripts auxiliares (voces)
 | 220 | El Becario de Dios y la Placa de Petri | ✅ | ⏳ | pendiente |
 | 221 | El Alegato de la Carne y el Derecho de Usucapión Cósmica | ✅ | ⏳ | pendiente |
 | 222 | El Juego de la Vida y la Paradoja del Dios Estéril | ✅ | ⏳ | pendiente |
-| 223 | Epílogo: La Última Ecuación y el Primer Día del Infinito (FIN) | ✅ | ⏳ | pendiente |
+| 223 | Epílogo: La Última Ecuación y el Primer Día del Infinito | ✅ | ⏳ | pendiente |
 
 ✅ listo · ⏳ pendiente.
 

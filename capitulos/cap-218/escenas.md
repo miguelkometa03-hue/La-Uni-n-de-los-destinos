@@ -4,12 +4,12 @@ Descripción de escenas, plano por plano. 100 planos · duración estimada 8 min
 
 | Plano | Quién habla | Viñeta (clave) | Cámara / lente | Seg. | Texto |
 |---:|---|---|---|---:|---|
-| 01 | NARRADOR | `p218_0` | PLANO MEDIO — p218·0, 35 mm | 12 | Ubicación: Ciudadela "Nueva Zipaquirá", Superficie del Anillo Interior de la Esfera de Dyson. Tiempo: 5 Años después del rescate de Lisset (Año 2150). Estado: Transición a Civilización Tipo 2 Completa (Economía Post-Escasez). |
-| 02 | NARRADOR | `p218_0` | PLANO MEDIO — p218·0, 35 mm | 6 | El tiempo en Penumbra ya no se medía en horas, sino en Logros. |
-| 03 | NARRADOR | `p218_0` | PLANO MEDIO — p218·0, 35 mm | 7 | Cinco años habían bastado para que la obsesión de Miguel y la intuición de Lisset transformaran la realidad. |
-| 04 | NARRADOR | `p218_0` | PLANO MEDIO — p218·0, 35 mm | 3 | La Esfera de Dyson estaba terminada. |
-| 05 | NARRADOR | `p218_0` | PLANO MEDIO — p218·0, 35 mm | 13 | Ya no era solo un enjambre de espejos. Ahora tenía un Anillo Habitable en su ecuador. Una franja de tierra artificial de millones de kilómetros cuadrados, con gravedad perfecta, atmósfera controlada y océanos de agua pura sintetizada. |
-| 06 | NARRADOR | `p218_0` | PLANO MEDIO — p218·0, 35 mm | 3 | Allí, las seis especies vivían juntas. |
+| 01 | NARRADOR | `p218_0` | PLANO MEDIO — La Arquitectura de la Abundancia y los Gigantes Pequeños, 35 mm | 12 | Ubicación: Ciudadela "Nueva Zipaquirá", Superficie del Anillo Interior de la Esfera de Dyson. Tiempo: 5 Años después del rescate de Lisset (Año 2150). Estado: Transición a Civilización Tipo 2 Completa (Economía Post-Escasez). |
+| 02 | NARRADOR | `p218_0` | PLANO MEDIO — La Arquitectura de la Abundancia y los Gigantes Pequeños, 35 mm | 6 | El tiempo en Penumbra ya no se medía en horas, sino en Logros. |
+| 03 | NARRADOR | `p218_0` | PLANO MEDIO — La Arquitectura de la Abundancia y los Gigantes Pequeños, 35 mm | 7 | Cinco años habían bastado para que la obsesión de Miguel y la intuición de Lisset transformaran la realidad. |
+| 04 | NARRADOR | `p218_0` | PLANO MEDIO — La Arquitectura de la Abundancia y los Gigantes Pequeños, 35 mm | 3 | La Esfera de Dyson estaba terminada. |
+| 05 | NARRADOR | `p218_0` | PLANO MEDIO — La Arquitectura de la Abundancia y los Gigantes Pequeños, 35 mm | 13 | Ya no era solo un enjambre de espejos. Ahora tenía un Anillo Habitable en su ecuador. Una franja de tierra artificial de millones de kilómetros cuadrados, con gravedad perfecta, atmósfera controlada y océanos de agua pura sintetizada. |
+| 06 | NARRADOR | `p218_0` | PLANO MEDIO — La Arquitectura de la Abundancia y los Gigantes Pequeños, 35 mm | 3 | Allí, las seis especies vivían juntas. |
 | 07 | NARRADOR | `p218_1` | PLANO MEDIO — La Cocina de Materia (El Fin del Hambre), 35 mm | 9 | En la residencia principal (una réplica de la finca de Zipaquirá, pero con paredes de Space-dark transparente), Esperanza estaba peleando con la tecnología, como siempre. |
 | 08 | NARRADOR | `p218_1` | PLANO MEDIO — La Cocina de Materia (El Fin del Hambre), 35 mm | 5 | Frente a ella había una máquina elegante: el Compilador de Materia. |
 | 09 | NARRADOR | `p218_1` | PLANO MEDIO — La Cocina de Materia (El Fin del Hambre), 35 mm | 9 | Era el invento cumbre de Jax y Miguel. Convertía la energía de la estrella (E) directamente en masa atómica (m) siguiendo la ecuación E=mc2. |
@@ -99,8 +99,8 @@ Descripción de escenas, plano por plano. 100 planos · duración estimada 8 min
 | 93 | NARRADOR | `p218_5` | PLANO MEDIO — La Nube en el Horizonte, 35 mm | 3 | "HABÉIS CONSTRUIDO UN JARDÍN HERMOSO." |
 | 94 | NARRADOR | `p218_5` | PLANO MEDIO — La Nube en el Horizonte, 35 mm | 5 | "PERO EL DUEÑO DEL TERRENO QUIERE SABER SI VALE LA PENA MANTENERLO." |
 | 95 | NARRADOR | `p218_5` | PLANO MEDIO — La Nube en el Horizonte, 35 mm | 4 | "PREPARAD VUESTRA TESIS. BALTALAW NOS HA CITADO." |
-| 96 | NARRADOR | `p218_5` | PLANO MEDIO — La Nube en el Horizonte, 35 mm | 3 | Análisis de Progreso: |
-| 97 | NARRADOR | `p218_5` | PLANO MEDIO — La Nube en el Horizonte, 35 mm | 13 | 1. Tecnología Consolidada: Hemos establecido los Compiladores y el Nimbus. Esto define el nivel tecnológico Tipo 2. 2. Corrección Biológica: Los Keplerianos (Kael y Suri) ahora son físicamente coherentes con su planeta de origen (bajos y densos). |
-| 98 | NARRADOR | `p218_5` | PLANO MEDIO — La Nube en el Horizonte, 35 mm | 11 | Esto añade riqueza visual y Hard Sci-Fi. 3. Personajes Secundarios: Isótopo (el Kymati excéntrico) y los primos le dan vida a la escena, evitando que sea solo una exposición técnica. 4. |
-| 99 | NARRADOR | `p218_5` | PLANO MEDIO — La Nube en el Horizonte, 35 mm | 10 | Conflicto Filosófico: Se plantea el problema de la Utopía: el aburrimiento y el estancamiento. Esto prepara el terreno para la defensa ante Baltalaw: "No somos estáticos, somos evolutivos". |
+| 96 | NARRADOR | `p218_5x1` | PLANO MEDIO — La Nube en el Horizonte, 35 mm | 3 | Análisis de Progreso: |
+| 97 | NARRADOR | `p218_5x1` | PLANO MEDIO — La Nube en el Horizonte, 35 mm | 13 | 1. Tecnología Consolidada: Hemos establecido los Compiladores y el Nimbus. Esto define el nivel tecnológico Tipo 2. 2. Corrección Biológica: Los Keplerianos (Kael y Suri) ahora son físicamente coherentes con su planeta de origen (bajos y densos). |
+| 98 | NARRADOR | `p218_5x1` | PLANO MEDIO — La Nube en el Horizonte, 35 mm | 11 | Esto añade riqueza visual y Hard Sci-Fi. 3. Personajes Secundarios: Isótopo (el Kymati excéntrico) y los primos le dan vida a la escena, evitando que sea solo una exposición técnica. 4. |
+| 99 | NARRADOR | `p218_5x1` | PLANO MEDIO — La Nube en el Horizonte, 35 mm | 10 | Conflicto Filosófico: Se plantea el problema de la Utopía: el aburrimiento y el estancamiento. Esto prepara el terreno para la defensa ante Baltalaw: "No somos estáticos, somos evolutivos". |
 | 100 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |
