@@ -38,7 +38,8 @@ herramientas/       Scripts auxiliares (voces)
 | 12 | El Faro de Calor y la Borradora Cósmica | ✅ | ⏳ | pendiente |
 | 13 | El Laboratorio del Volcán y el Vidrio Verde | ✅ | ⏳ | pendiente |
 | 14 | Los Profetas Silenciosos del Vidrio | ✅ | ⏳ | pendiente |
-| 15 a 200 | Por escribir | | | |
+| 15 | El Ojo de Vidrio y la Peste Roja | ✅ | ⏳ | pendiente |
+| 16 a 200 | Por escribir | | | |
 
 ✅ listo · ⏳ pendiente.
 

@@ -149,6 +149,14 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 - PACTO DE LA MONTAÑA: Prohibido Pasar al túnel de lava; comida por medicina y herramientas. Miguel estrecha el antebrazo del Alfa de igual a igual.
 - Los nativos los llaman Brujos de la Montaña. Dilema moral de Miguel: curó para ganar poder.
 
+## Cap. Xv — Continuidad
+
+- PESTE ROJA: hongo fitopatógeno en el maíz morado de los bancales (manchas rojas polvorientas). Los nativos creían que era castigo de los espíritus.
+- MICROSCOPIO simple estilo Leeuwenhoek: lente convexa del tamaño de un guisante (vidrio del volcán pulido a mano), placa de madera, espejo de metal pulido, tornillo de madera.
+- Miguel ve hifas, esporas y microbios del charco donde beben los nativos.
+- CALDO BORDELÉS: sulfato de cobre + cal muerta, aplicado con mochilas de fumigar (vejigas y cañas). FERTILIZANTE NPK: guano + ceniza volcánica + huesos molidos.
+- Las células Draken tienen dos núcleos. Miguel decide estudiar biología (cuaderno de papel de corteza): su papá murió de infección pulmonar por pobreza.
+
 ## Reglas De Dirección
 
 - Nunca todo plano y desde lejos: alternar primerísimo plano de manos/ objetos, primer plano de rostro, plano por encima del hombro, detalle, contrapicado, reacciones.
