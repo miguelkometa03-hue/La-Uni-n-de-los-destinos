@@ -466,7 +466,7 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 
 ## Cap. Lxxx — Continuidad
 
-- Mes 32: Sótano Blindado (Nivel -3). Zarek trabaja prisionero en una caja de cristal con collarín explosivo; estabiliza nucleótidos (cianuro CN-). Primer prototipo de microscopio electrónico (50.000 V): imagen borrosa del bacteriófago T4, objetivo 0,2 nm; Zarek sintetiza el gen de miosina superrápida con base X; bioimpresora 3D con hidrogel de celulosa de acero (2 G) imprime una oreja. Faltan 10 meses; el siguiente paso es un cerebro de Limosno aumentado. Las células madre son de Lian.
+- Mes 32: Sótano Blindado (Nivel -3). Zarek trabaja prisionero en una caja de cristal con collarín explosivo; estabiliza nucleótidos (cianuro CN-). Primer prototipo de microscopio electrónico (50.000 V): imagen borrosa del bacteriófago T4, objetivo 0,2 nm; Zarek sintetiza el gen de miosina superrápida con base X; bioimpresora 3D con hidrogel de celulosa de acero (2 G) imprime una oreja. Faltan 16 meses; el siguiente paso es un cerebro de Limosno aumentado. Las células madre son de Lian.
 
 ## Cap. Lxxxi — Continuidad
 
