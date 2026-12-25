@@ -121,7 +121,7 @@ herramientas/       Scripts auxiliares (voces)
 | 95 | El Programa Almacenado | ✅ | ⏳ | pendiente |
 | 96 | El Primer Algoritmo | ✅ | ⏳ | pendiente |
 | 97 | La Maquina que Esperara a Miguel | ✅ | ⏳ | pendiente |
-| 98 | El Oraculo de los SQUID y el Muro de Fuego | — | — | lo escribe el autor |
+| 98 | El Oraculo de los SQUID y el Muro de Fuego | ✅ | ⏳ | pendiente |
 | 99 a 200 | Por escribir | | | |
 
 ✅ listo · ⏳ pendiente.
