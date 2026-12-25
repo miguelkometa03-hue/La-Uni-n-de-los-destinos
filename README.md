@@ -93,9 +93,7 @@ herramientas/       Scripts auxiliares (voces)
 | 67 | La Batidora del Diablo y el Cojinete de Aire | ✅ | ⏳ | pendiente |
 | 68 | El Metro y la Micropipeta | ✅ | ⏳ | pendiente |
 | 69 | El Petroleo y el Detector de Wolframita | ✅ | ⏳ | pendiente |
-| 69 | (sin recibir: se repitió el Cap. 68) | ⏳ | ⏳ | pendiente |
-| 70 | El Petroleo y el Detector de Wolframita | ✅ | ⏳ | pendiente |
-| 71 a 200 | Por escribir | | | |
+| 70 a 200 | Por escribir | | | |
 
 ✅ listo · ⏳ pendiente.
 
