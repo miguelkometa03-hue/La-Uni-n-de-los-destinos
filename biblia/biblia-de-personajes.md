@@ -465,7 +465,7 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 
 ## Cap. Lxxx — Continuidad
 
-- Mes 32: Sótano Blindado (Nivel -3). Zarek trabaja prisionero en una caja de cristal con collarín explosivo; estabiliza nucleótidos (cianuro CN-). Microscopio electrónico (100.000 V, 0,2 nm) ve el bacteriófago T4; Zarek sintetiza el gen de miosina superrápida con base X; bioimpresora 3D con hidrogel de celulosa de acero (2 G) imprime una oreja. Faltan 10 meses; el siguiente paso es un cerebro de Limosno aumentado. Las células madre son de Lian.
+- Mes 32: Sótano Blindado (Nivel -3). Zarek trabaja prisionero en una caja de cristal con collarín explosivo; estabiliza nucleótidos (cianuro CN-). Primer prototipo de microscopio electrónico (50.000 V): imagen borrosa del bacteriófago T4, objetivo 0,2 nm; Zarek sintetiza el gen de miosina superrápida con base X; bioimpresora 3D con hidrogel de celulosa de acero (2 G) imprime una oreja. Faltan 10 meses; el siguiente paso es un cerebro de Limosno aumentado. Las células madre son de Lian.
 
 ## Cap. Lxxxi — Continuidad
 
@@ -481,7 +481,55 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 
 ## Cap. Lxxxiv — Continuidad
 
-- Mes 35-36, Torre Soberana, Subnivel -5: pechblenda traída; Zarek procesa el mineral y Miguel rechaza armar una bomba («somos Fermi»). Centrífugas en cascada (Suri salva el sector de una falla) y reactor de piscina con barras de cadmio: luz azul de Cherenkov, hasta 10 MW. Miguel pide a Suri sepultar el reactor si el Reino de Hierro toma la Torre. El Almirante de Hierro ve el resplandor a 50 km. Falta el láser y el escáner.
+- Mes 35-36, Torre Soberana, Subnivel -5: pechblenda traída; Zarek procesa el mineral (UF6) y Miguel rechaza la bomba («No somos Oppenheimer. Somos Fermi»). Centrífugas en cascada (Suri detecta la resonancia y salva el sector) y reactor de piscina: luz azul de Cherenkov hasta 10 MW. Miguel pide a Suri sepultar el reactor si el Reino de Hierro toma la Torre; ella jura que Korus brillará en la oscuridad durante mil años. El Almirante de Hierro ve el resplandor a 50 km. Falta el láser (puño) y el escáner (cerebro).
+
+## Línea de tiempo (planeta Kepler-452b)
+
+Mes 0 = caída de Miguel en el valle del Serpens (Cap. 55). Plazo dado por Baltalaw: 4 años (48 meses). Los meses van tal como los fija cada capítulo; «?» = el capítulo no trae encabezado de mes.
+
+| Cap. | Mes | Hito principal |
+|---|---|---|
+| 54 | — (Tierra/Baltalaw) | Shimaitín rompe el frasco; Miguel enviado a Kepler-452b con 4 años de plazo |
+| 55 | 0-1 (?) | Cantera de Korus, antracita, horno de tiro, Maestro Herrero Boro |
+| 56 | 2 | Pólvora, cañón ante el Rey Varik, acero inoxidable, Tratado de Korus |
+| 57 | ? (entre 2 y 9) | Microscopio, jabón, penicilina, pila de Volta, telégrafo Morse; Borek |
+| 58 | 9 | Victoria con artillería, Kael humillado, sabotaje al Gran Puente de Hierro |
+| 59 | ? (9-12) | Duelo de las Esferas, minas de carbón al Ministerio de Ciencia |
+| 60 | 12 | Los Diez discípulos, Gorda Berta, alternador de 110 V |
+| 61 | 14 | Envenenamiento con arsénico y mercurio |
+| 62 | 15 | Espectroscopio, Boro perdona a Miguel, petróleo |
+| 63 | 16 | Nevera de absorción con amoníaco |
+| 64 | 17 | Logia del Prisma, nitrato de plata, argiria de Varik |
+| 65 | 18 | Levadura «Maná del Pálido», Primer Senado |
+| 66 | 18 (día 3 de los disturbios) | República Tecnocrática, trono quemado |
+| 67 | 19 | Hospital La Mano Blanca, cojinete de aire |
+| 68 | 20 | Metro, litro y kilo; micropipeta |
+| 69 | 21 | Petróleo, detector de metales, wolframita |
+| 70 | 24 | Ley de Salud Universal, Triple Hélice |
+| 71 | 26 | Escribas del ADN, Dulce Limosno |
+| 72 | 27 | Insulina recombinante, censo de sangre |
+| 73 | 28 | Hijos del Lodo; Lian (8) y Suri (8) adoptados; PCR |
+| 74 | 30 | Cáncer industrial, Cobalto-60, Sudor Rojo |
+| 75 | ? (entre 30 y 31) | Zarek, Gran Visir de Marfil; guerra química |
+| 76 | 31 | Ataque de cloro y vidrio con sangre; Lian ofrece su sangre |
+| 77 | 31 (día 3 tras el ataque) | Globo de hidrógeno y cámara infrarroja |
+| 78 | 31 (semana 2) | Paracaídas, visión nocturna, despegue |
+| 79 | 31 (día del asalto) | Captura de Zarek |
+| 80 | 32 | Sótano blindado; primer microscopio, bioimpresora |
+| 81 | 32 (semana 1) | Tubo de vacío, rana del sabotaje, punto verde |
+| 82 | 33 | Ley de Patentes Estratégicas, estigmatadores, primera imagen nítida |
+| 83 | 34 | Teléfonos espía, Tratado de la Torre, Nova Atlántida |
+| 84 | 35-36 | Reactor, luz de Cherenkov, flota del Reino de Hierro |
+
+**Edades:** Miguel 14 al inicio de la serie. Suri 8 en el Mes 28, 9 en el Mes 33. Lian 8 en el Mes 28, 9 en el Mes 31.
+
+**Pendientes de coherencia:**
+- El Cap. 80 (Mes 32) precede en el texto al 81 (Mes 32, semana 1), que construye el tubo que el 80 ya usa; el 80 quedó como prototipo borroso.
+- Mes 35 en el encabezado del Cap. 84, pero su texto salta al Mes 36 en la piscina.
+- Plazo de 4 años (48 meses) en el Cap. 54, pero el Cap. 80 dice «quedaban 10 meses» en el Mes 32.
+- Caps. 54, 55, 57, 59 y 75 no traen mes en el encabezado.
+- El Cap. 54 describe el planeta con 1,2 G y el Cap. 55 con 2 G.
+- Tulo es «Cónsul» desde el Cap. 68 pero en el Cap. 66 era «Voz del Senado».
 
 ## Reglas De Dirección
 
