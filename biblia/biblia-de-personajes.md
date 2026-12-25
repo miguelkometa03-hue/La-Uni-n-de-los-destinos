@@ -382,6 +382,18 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 
 - Espectroscopio (prisma de cuarzo, rendija de obsidiana): confirma conicalcita con arsénico y azufre en el carbón; Boro perdona a Miguel y Borek recibe pensión; el petróleo como combustible, lubricante y futuro plástico y asfalto.
 
+## Cap. Lxiii — Continuidad
+
+- Mes 14 (verano): cultivos y sangre pudridos; Miguel construye una NEVERA DE ABSORCIÓN con amoníaco (NH3) de salmiac (NH4Cl) de las fumarolas del Monte Korus y cal viva (CaO): «El Monstruo de Hielo», -15 °C. Con el espectroscopio descubre que la sangre kepleriana usa COBALTO: el tónico de hierro los asfixió; debe inventar una «Inmortalidad de Cobalto». Varik confisca la nevera; Miguel convertirá la torre en congelador gigante. Borek (silla de ruedas) es asistente de datos.
+
+## Cap. Lxiv — Continuidad
+
+- Mes 18: la Logia del Prisma (29 enmascarados en la cisterna bajo la Torre) imprime panfletos con LITOGRAFÍA; Sombra rocía NITRATO DE PLATA (AgNO3) en toallas y corona de Varik: argiria visible ante el pueblo; fuego griego y licopodio proyectan el Ojo del Prisma. Pacto con Kael: Senado, presupuesto de guerra al 20%, Varik exiliado, devolver la nevera.
+
+## Cap. Lxv — Continuidad
+
+- Mes 16 (según numeración del autor): Varik con argiria y eretismo por mercurio, ley marcial. Levadura (Saccharomyces cerevisiae) en biorreactores: «El Maná del Pálido»; carteles de datos y prueba de yodo contra el pan falso. Kael rechaza matar a Miguel; pacto: Primer Senado, Kael Cónsul de Seguridad, Miguel Cónsul de Ciencia. Motín en el Hospital de la Torre, turba linchó a la Guardia Real; la Gorda Berta electrifica las rejas.
+
 ## Reglas De Dirección
 
 - Nunca todo plano y desde lejos: alternar primerísimo plano de manos/ objetos, primer plano de rostro, plano por encima del hombro, detalle, contrapicado, reacciones.

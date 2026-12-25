@@ -86,7 +86,10 @@ herramientas/       Scripts auxiliares (voces)
 | 60 | La Gorda Berta y Los Diez | ✅ | ⏳ | pendiente |
 | 61 | El Tonico Envenenado | ✅ | ⏳ | pendiente |
 | 62 | El Espectroscopio y la Redencion ante el Gremio | ✅ | ⏳ | pendiente |
-| 63 a 200 | Por escribir | | | |
+| 63 | La Nevera de Amoniaco y la Sangre de Cobalto | ✅ | ⏳ | pendiente |
+| 64 | La Logia del Prisma y el Rey Manchado | ✅ | ⏳ | pendiente |
+| 65 | El Mana del Palido y el Primer Senado | ✅ | ⏳ | pendiente |
+| 66 a 200 | Por escribir | | | |
 
 ✅ listo · ⏳ pendiente.
 
