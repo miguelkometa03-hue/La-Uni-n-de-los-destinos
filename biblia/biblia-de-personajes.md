@@ -141,6 +141,14 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 - El papá de Miguel murió por falta de medicina.
 - "Somos brujos." Plan: bajar a ofrecer medicina a los nativos del valle bajo.
 
+## Cap. Xiv — Continuidad
+
+- ALDEA NATIVA del valle bajo: círculo de chozas de ramas y pieles. El ALFA (macho enorme, pecho de ocre rojo, cicatrices) y el CHAMÁN (viejo, encorvado, plumas, huesos y sonajero). Se comunican por gestos.
+- Miguel y Shimaitín llegan limpios con jabón de lejía. Shimaitín es el Espíritu que susurra y lleva la BATERÍA DE BAGDAD (vasija sellada con brea, cobre y hierro en vinagre).
+- Curan a un joven con gangrena incipiente (alcohol + Aceite Rojo). La lanza del Alfa queda cubierta de COBRE PURO por electrólisis.
+- PACTO DE LA MONTAÑA: Prohibido Pasar al túnel de lava; comida por medicina y herramientas. Miguel estrecha el antebrazo del Alfa de igual a igual.
+- Los nativos los llaman Brujos de la Montaña. Dilema moral de Miguel: curó para ganar poder.
+
 ## Reglas De Dirección
 
 - Nunca todo plano y desde lejos: alternar primerísimo plano de manos/ objetos, primer plano de rostro, plano por encima del hombro, detalle, contrapicado, reacciones.

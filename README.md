@@ -37,7 +37,8 @@ herramientas/       Scripts auxiliares (voces)
 | 11 | La Tiranía de la Herramienta | ✅ | ⏳ | pendiente |
 | 12 | El Faro de Calor y la Borradora Cósmica | ✅ | ⏳ | pendiente |
 | 13 | El Laboratorio del Volcán y el Vidrio Verde | ✅ | ⏳ | pendiente |
-| 14 a 200 | Por escribir | | | |
+| 14 | Los Profetas Silenciosos del Vidrio | ✅ | ⏳ | pendiente |
+| 15 a 200 | Por escribir | | | |
 
 ✅ listo · ⏳ pendiente.
 
