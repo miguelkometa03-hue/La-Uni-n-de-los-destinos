@@ -1,6 +1,6 @@
 # Biblia de personajes y mundo — La Unión de los destinos
 
-Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capítulos. Actualizada hasta el Cap. 89.
+Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capítulos. Actualizada hasta el Cap. 110 (ver «Revisión de la biblia tras el Cap. 110» al final).
 
 
 ## Miguel Ángel
@@ -527,7 +527,7 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 
 ## Cap. Lxxxviii — Continuidad
 
-- Mes 38: Doc diagnostica a Miguel arritmia cardíaca crónica y le da un año de vida o menos. En el nivel -4, Zarek muestra el clon adulto con genética de Suri flotando en el tanque: corteza inhibida durante la gestación («Tábula Rasa»), cuerpo vivo sin ningún pensamiento. Suri lo llama «mi hermana» y amenaza con romper el tanque si al abrir los ojos no hay nadie dentro. Miguel fabrica YBCO (Y2O3 + BaCO3 + CuO) y levita un imán con nitrógeno líquido (Meissner más anclaje de flujo); con 200 sensores SQUID construye «El Cartógrafo» y lee el cerebro de un lémur. Shimaitín advierte que eso lee la actividad, no la estructura sináptica: el escaneo profundo sería destructivo. Miguel tendría que morir en la silla.
+- Mes 38: Doc diagnostica a Miguel arritmia cardíaca crónica y le da un año de vida o menos. En el nivel -4, Zarek muestra el clon adulto (genética de LIAN, no de Suri; corregido en el canon) flotando en el tanque: corteza inhibida durante la gestación («Tábula Rasa»), cuerpo vivo sin ningún pensamiento. Suri lo llama «mi hermana» y amenaza con romper el tanque si al abrir los ojos no hay nadie dentro. Miguel fabrica YBCO (Y2O3 + BaCO3 + CuO) y levita un imán con nitrógeno líquido (Meissner más anclaje de flujo); con 200 sensores SQUID construye «El Cartógrafo» y lee el cerebro de un lémur. Shimaitín advierte que eso lee la actividad, no la estructura sináptica: el escaneo profundo sería destructivo. Miguel tendría que morir en la silla.
 
 ## Cap. Lxxxix — Continuidad
 
@@ -709,3 +709,47 @@ Mes 0 = caída de Miguel en el valle del Serpens (Cap. 55). Plazo dado por Balta
 - **Lían (futuro):** más idealista y filósofo, como lo fue Miguel, pero no cree que la ciencia sea buena para todos; su mirada es espiritual.
 - **El Ábaco:** con programas bien construidos las máquinas parecen pensar por sí mismas (explica los once números sin programar).
 - **Suri:** muy inteligente, pero sus dotes se inclinan a la política y la dirección más que a la ciencia; aún es demasiado joven para desarrollarlas.
+
+
+## Revisión de la biblia tras el Cap. 110 (25-12-2026)
+
+**Correcciones de coherencia**
+- Cabecera: la biblia estaba «actualizada hasta el Cap. 89»; ahora llega al 110.
+- Cap. 88 (continuidad): decía «genética de Suri»; el canon es LIAN. Corregido arriba.
+- **Plazo:** las notas del arco de computación hablaban de 48 meses de los Auditores. El plazo vigente es el que propuso Shimaitín: **5 años (60 meses)**, vencido sin objetivos en el Cap. 108 (Mes 60). En el Cap. 109 se borra la huella térmica y se conceden **45 años más (total 50)**. Los «48 meses» quedan como una estimación anterior, superada.
+- **Edades:** Lían cumple 10 en el Mes 40 (así aparece en el Cap. 100) y Suri 10 hacia el Mes 42. Ambos son NIÑOS hasta los saltos del Cap. 110 (+1, +3 y +10 años, aprox. Año 20 de 50). Al final del Cap. 110 Lían y Suri rondan los 24-25 años y Milian (cuerpo de unos 18 al nacer) unos 32.
+- Meses: Cap. 99 = Mes 40; 100 = 40-41; 102 = 42-43; 103 = 44; 104 = 46; 105 = 48; 106 = 50; 107 = 57; 108 = 60; 109 = 60 (00:01); 110 = Mes 61 y saltos.
+- **Lína/Lina:** Lina (maestra de Suri, inventora de la regla de cálculo) y Lían (niño del pantano) son personas distintas. En el texto se escribe «Lían» con tilde.
+
+**Milian (antes Miguel)**
+- Desde el Cap. 100 se llama MILIAN. Cuerpo masculino de unos 18 años (genoma de Lían), trigueño, cabello corto oscuro, cicatriz en el esternón, sin ombligo. Sigue viéndose como adulto joven; la «regla de los 14 años» se refiere a su edad mental/biográfica al inicio de la serie, no al cuerpo actual.
+- En los animatics se le dibuja con la cara de siempre (piel #d9cbb8, ojos oscuros) y SIN sexualizar. En los textos de escena a veces aún dice «Miguel» en voz de otros por costumbre; es correcto (Suri lo hace al principio).
+- Shimaitín le habla por INTERCOMUNICADOR NEURAL (voz = ondas verdes, `shim_voz`). Nunca se dibuja a Shimaitín en forma física después del Cap. 98.
+
+**Aspecto fijo de los personajes de reparto (como aparecen en los animatics)**
+| Personaje | Aspecto | Carácter |
+|---|---|---|
+| Zarek | Piel #d8b08c, pelo gris, lentes oscuros, cuadernos | Memoria eidética, irónico, cronista («cuaderno N») |
+| Suri | Piel #d7b08a, pelo negro con coleta, ojos grandes | Niña intelectual; vocación política; nunca sexualizada |
+| Lina | Mismo tono que Suri, trenzas largas | Maestra, rigurosa, inventora |
+| Doc | Bata blanca, cabello cano | Cirujano; «un nombre al lado de cada número» |
+| El Viejo | Pelo blanco, lentes | Ingeniero de energía, escéptico, sabio |
+| Kael | Piel #c89a72, pelo gris acero | General retirado, leal, práctico, gruñón |
+| Tulo | Senador/cónsul mercader | Político; con la disolución del Senado pierde poder |
+| Oma | Piel #b88a62, barba blanca | Patriarca de los Hijos del Lodo; frases cortas; «el río guarda» |
+| Lían | Niño del pantano; cangrejo Don Fermín (le falta una pinza desde el Año 2) | Idealista, espiritual; no cree que la ciencia sea buena para todos |
+| Embajador del Reino de Hierro | Piel #c89a72, barba postiza oscura | Diplomático de día, comprador de noche |
+| Capataz | Sombrero ocre | Figura menor del pantano/obra |
+
+**Deudas abiertas (no olvidar)**
+1. **Genoma de Lían:** pidió una respuesta y una disculpa («Las dos», Cap. 100). Milian aún no las da por completo. Debe pagarse antes del Cap. 125.
+2. **Parte perdida del cerebro de Milian:** nunca se sabe qué es. NO se «recupera».
+3. **Conflicto del búnker del pantano** (Cap. 85): gente del clan se quema trabajando; sigue sin resolverse del todo.
+4. **Consejo de Gremios** (Cap. 102): voz, sin voto; vigilar que no crezca sin explicación.
+5. **Reino de Hierro:** ruptura pública, comercio secreto de noche.
+6. **IA útil / computación cuántica:** solo anunciada en el Cap. 110 (cristal con mota de luz). Nadie la nombra aún.
+
+**Reglas que siguen vigentes**
+- Nunca fórmula, proporciones ni ignición de la termita en ninguna escena (aprobado por el autor): se conserva la escena y sus acciones.
+- Lían y Suri: niños tratados siempre con respeto; después de los saltos, adultos jóvenes, nunca sexualizados.
+- La narración sigue a Milian; lo que él no sabe no se narra.

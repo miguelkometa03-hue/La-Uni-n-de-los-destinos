@@ -28,3 +28,4 @@ Reglas: narración desde Milian. Shimaitín habla por intercomunicador cerebral 
 ## Actualización (tras el Cap. 110)
 - La computación/IA permanece detenida hasta el arco de computación cuántica. El Cap. 101 explica los once números como un descuido, sin avance informático.
 - Caps. 99–110 construidos. El Cap. 110 cierra el arco y anuncia la computación cuántica (cristal con mota de luz) sin nombrarla.
+- Siguiente bloque: ver `hoja-de-ruta-111-120.md`.
