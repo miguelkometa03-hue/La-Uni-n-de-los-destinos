@@ -545,6 +545,10 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 
 - Mes 39, semana 4: hace falta memoria que no se borre. Lina propone la línea de retardo de mercurio (el número existe mientras da vueltas por el tubo) y falla al calentarse el taller. Misfar, mirando una cuenta de su ábaco que se queda arriba sin gastar nada, da con la solución: ANILLOS DE FERRITA que conservan la imantación. Suri explica el direccionamiento: media corriente por fila y media por columna, solo cambia el anillo del cruce. Escriben el 42, Miguel manda cortar la luz del taller y a las once el 42 sigue ahí: el primer dato que sobrevive a la oscuridad. Al vaciar el tubo, Misfar manipula el mercurio con las manos desnudas; Doc le riñe recordándole al Rey Varik y deja unos guantes que Misfar no usa jamás (siembra de su muerte en el 97). Marcador: Misfar 2 - La Máquina 2.
 
+## Cap. Xciv — Continuidad
+
+- Mes 39, semana 5: capítulo de teoría. Miguel explica la máquina universal de Turing con la receta del pan del cocinero (mirar, hacer, decidir si se sigue). Al pedirle a Misfar que describa en voz alta cómo suma, el viejo descubre que él mismo es el procedimiento: «computador» era un oficio humano antes de la máquina. Desde aquí deja de competir con ella y empieza a corregirla. Gag central: programan a Grunk con cuatro tarjetas y da media hora de vueltas a la mesa porque Suri olvidó escribir la tarjeta de parar; queda en la pared «lo que no está escrito, no pasa; y lo que está escrito, pasa aunque sea idiota». De noche, con Zarek, Miguel llega por primera vez a la consecuencia que evitaba: si la mente es una cinta, una cinta se copia, y la copia estará igual de convencida de ser la original. El capítulo NO lo resuelve.
+
 ## Línea de tiempo (planeta Kepler-452b)
 
 Mes 0 = caída de Miguel en el valle del Serpens (Cap. 55). Plazo dado por Baltalaw: 4 años (48 meses). Los meses van tal como los fija cada capítulo.

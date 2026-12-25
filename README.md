@@ -117,7 +117,7 @@ herramientas/       Scripts auxiliares (voces)
 | 91 | Las Compuertas | ✅ | ⏳ | pendiente |
 | 92 | El Acarreo y la Regla de Calculo | ✅ | ⏳ | pendiente |
 | 93 | Donde Duerme un Numero | ✅ | ⏳ | pendiente |
-| 94 | La Cinta Infinita | ⏳ | — | arco de computación |
+| 94 | La Cinta Infinita | ✅ | ⏳ | pendiente |
 | 95 | El Programa Almacenado | ⏳ | — | arco de computación |
 | 96 | El Primer Algoritmo | ⏳ | — | arco de computación |
 | 97 | La Maquina que Esperara a Miguel | ⏳ | — | arco de computación |
