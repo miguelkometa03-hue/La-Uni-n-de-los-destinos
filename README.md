@@ -119,7 +119,7 @@ herramientas/       Scripts auxiliares (voces)
 | 93 | Donde Duerme un Numero | ✅ | ⏳ | pendiente |
 | 94 | La Cinta Infinita | ✅ | ⏳ | pendiente |
 | 95 | El Programa Almacenado | ✅ | ⏳ | pendiente |
-| 96 | El Primer Algoritmo | ⏳ | — | arco de computación |
+| 96 | El Primer Algoritmo | ✅ | ⏳ | pendiente |
 | 97 | La Maquina que Esperara a Miguel | ⏳ | — | arco de computación |
 | 98 | El Oraculo de los SQUID y el Muro de Fuego | — | — | lo escribe el autor |
 | 99 a 200 | Por escribir | | | |

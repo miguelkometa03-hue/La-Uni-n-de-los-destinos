@@ -1,0 +1,1069 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>La Unión de los destinos — Cap. XCVI: El Primer Algoritmo</title>
+<style>
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0;background:#070a0d;color:#e8eef4;
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  body{padding:10px 10px 34px}
+  .wrap{max-width:860px;margin:0 auto}
+  header{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:8px;flex-wrap:wrap}
+  h1{font-size:14px;letter-spacing:.12em;text-transform:uppercase;margin:0;color:#7fd4c1;font-weight:800}
+  .sub{font-size:11px;color:#7d8c99;letter-spacing:.06em}
+
+  .stage{position:relative;width:100%;aspect-ratio:16/9;background:#000;border-radius:12px;
+    overflow:hidden;border:1px solid #1b2730;box-shadow:0 0 0 1px #0d1418 inset}
+  .stage svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+
+  .chip{position:absolute;font-size:11px;font-weight:800;letter-spacing:.08em;
+    padding:4px 8px;border-radius:6px;background:rgba(4,8,11,.72);border:1px solid rgba(120,170,190,.35);
+    color:#bfe8ff;text-transform:uppercase;backdrop-filter:blur(2px)}
+  #shotChip{top:8px;left:8px}
+  #whoChip{top:8px;right:8px;color:#ffd98a;border-color:rgba(255,200,110,.4)}
+  #whoChip.miguel{color:#8ec5ff;border-color:rgba(90,160,255,.5)}
+  #whoChip.shim{color:#7ff0b6;border-color:rgba(90,240,170,.5)}
+  #whoChip.zarek{color:#ffb3b3;border-color:rgba(255,120,120,.5)}
+  #whoChip.suri{color:#9fe8ff;border-color:rgba(120,220,255,.5)}
+  #whoChip.kael{color:#d0d8c8;border-color:rgba(200,210,190,.45)}
+  #whoChip.lina{color:#ffb3d9;border-color:rgba(255,150,210,.45)}
+  #whoChip.viejo{color:#b0c4de;border-color:rgba(170,190,220,.5)}
+  #whoChip.piro{color:#ffe0a3;border-color:rgba(255,215,150,.5)}
+  #whoChip.narr{color:#c9b28a;border-color:rgba(200,170,120,.4)}
+
+  .subtitle{position:absolute;left:0;right:0;bottom:0;padding:10px 14px 14px;
+    background:linear-gradient(to top,rgba(0,0,0,.92),rgba(0,0,0,.55) 70%,transparent);
+    font-size:clamp(14px,4.1vw,21px);line-height:1.28;font-weight:700;text-align:center;
+    color:#fff;text-shadow:0 2px 6px #000;min-height:56px;display:flex;align-items:flex-end;justify-content:center}
+  .subtitle strong{color:#ffe89a}
+  .subtitle em{color:#9fd8ff;font-style:italic}
+
+  .metaline{margin-top:8px;font-size:11.5px;color:#7d8c99;line-height:1.45;word-break:break-word}
+  .metaline b{color:#a9d7e8;font-weight:700}
+  .promptline{margin-top:4px;font-size:11px;color:#5f7484;line-height:1.4;font-style:italic;word-break:break-word}
+
+  .controls{display:flex;gap:8px;margin-top:12px}
+  button{flex:1;padding:13px 8px;border-radius:10px;border:1px solid #22313c;background:#101a21;
+    color:#d8e8f2;font-size:13px;font-weight:800;letter-spacing:.04em;cursor:pointer;transition:.12s}
+  button:active{transform:scale(.97);background:#17252f}
+  #btnPlay{background:#12414a;border-color:#1d6b78;color:#9ff0ff;flex:1.4}
+  #btnPlay.on{background:#4a1f1f;border-color:#8a3a3a;color:#ffb3b3}
+  #btnVoz{margin-top:8px;width:100%;flex:none;background:#1b2a17;border-color:#3a6b34;color:#9df08a}
+  #btnVoz.on{background:#2f6b3a;border-color:#6fe08a;color:#eaffea}
+
+  .bar{height:5px;background:#12202a;border-radius:99px;margin-top:10px;overflow:hidden}
+  .bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#2f8f7a,#7fd4c1);transition:width .3s}
+
+  .biblia{margin-top:22px;border-top:1px solid #16232c;padding-top:14px}
+  .biblia h2{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#7fd4c1;margin:0 0 10px}
+  .refs{display:flex;gap:8px;margin-bottom:10px;flex-wrap:wrap}
+  .ref{flex:1 1 220px;background:#0c1419;border:1px solid #17242d;border-radius:8px;overflow:hidden}
+  .ref svg{display:block;width:100%;height:auto}
+  .ref span{display:block;font-size:10.5px;padding:6px 8px;color:#93a6b3;letter-spacing:.05em}
+  .card{background:#0c1419;border:1px solid #17242d;border-left:3px solid #2a4d86;
+    border-radius:8px;padding:10px 12px;margin-bottom:8px}
+  .card::after{content:"";display:block;clear:both}
+  .card.shim{border-left-color:#2f6b3a}
+  .card.clon{border-left-color:#6a6a6a}
+  .card.madre{border-left-color:#c98a1e}
+  .card.aud{border-left-color:#c0392b}
+  .card.zarek{border-left-color:#c0392b}
+  .card.suri{border-left-color:#2f9a8a}
+  .card.viejo{border-left-color:#5a7a9a}
+  .card.piro{border-left-color:#b8862a}
+  .card.lina{border-left-color:#b04a7a}
+  .card.kael{border-left-color:#8a9a7a}
+  .card.torre{border-left-color:#3a7bd8}
+  .card.reino{border-left-color:#6a2a2a}
+  .card h3{margin:0 0 5px;font-size:12.5px;letter-spacing:.05em;color:#dff0ff}
+  .card p{margin:0;font-size:11.5px;line-height:1.5;color:#93a6b3}
+  .card p b{color:#cfe3f0}
+  .thumb{float:left;margin:2px 10px 6px 0;border-radius:8px;border:1px solid #1b2730}
+  .nota{font-size:10.5px;color:#7d8c99;margin-top:6px;line-height:1.45;font-style:italic}
+
+  .pulso{animation:pulso 1s infinite}
+  @keyframes pulso{0%,100%{opacity:1}50%{opacity:.35}}
+  .temblor{animation:temblor .28s infinite}
+  @keyframes temblor{0%,100%{transform:translate(0,0)}25%{transform:translate(-1.5px,1px)}75%{transform:translate(1.5px,-1px)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <h1>La Unión de los destinos</h1>
+    <div class="sub">CAP. XCVI · EL PRIMER ALGORITMO · ANIMATIC</div>
+  </header>
+
+  <div class="stage" id="stage">
+    <svg id="svg" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs>
+        <pattern id="rain" width="26" height="60" patternUnits="userSpaceOnUse">
+          <line x1="14" y1="0" x2="8" y2="46" stroke="#cfe3f0" stroke-width="1.6" opacity=".55"/>
+        </pattern>
+        <pattern id="stars" width="90" height="90" patternUnits="userSpaceOnUse">
+          <circle cx="10" cy="20" r="1.4" fill="#fff" opacity=".9"/>
+          <circle cx="55" cy="62" r="1.1" fill="#fff" opacity=".6"/>
+          <circle cx="76" cy="14" r="1.6" fill="#cfe0ff" opacity=".8"/>
+          <circle cx="32" cy="80" r="1" fill="#fff" opacity=".5"/>
+        </pattern>
+        <radialGradient id="halo">
+          <stop offset="0" stop-color="#ffe9a3" stop-opacity=".9"/>
+          <stop offset="1" stop-color="#ffe9a3" stop-opacity="0"/>
+        </radialGradient>
+        <radialGradient id="zafiro">
+          <stop offset="0" stop-color="#eaf8ff" stop-opacity=".95"/>
+          <stop offset=".45" stop-color="#3a8aff" stop-opacity=".8"/>
+          <stop offset="1" stop-color="#0a2a7a" stop-opacity="0"/>
+        </radialGradient>
+        <radialGradient id="fuego">
+          <stop offset="0" stop-color="#fff0b0" stop-opacity="1"/>
+          <stop offset=".5" stop-color="#ffb84d" stop-opacity=".8"/>
+          <stop offset="1" stop-color="#ff6b1c" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+      <g id="art"></g>
+    </svg>
+
+    <div class="chip" id="shotChip">PLANO 01</div>
+    <div class="chip" id="whoChip">NARRADOR</div>
+    <div class="subtitle" id="subtitle">Cargando…</div>
+  </div>
+
+  <div class="metaline" id="camline"></div>
+  <div class="promptline" id="promptline"></div>
+
+  <div class="controls">
+    <button id="btnPrev">◀ ANTERIOR</button>
+    <button id="btnPlay">▶ REPRODUCIR</button>
+    <button id="btnNext">SIGUIENTE ▶</button>
+  </div>
+  <button id="btnVoz">🔊 ACTIVAR VOCES</button>
+
+  <div class="bar"><i id="bar"></i></div>
+
+  <section class="biblia">
+    <h2>Biblia de personajes</h2>
+    <div class="card viejo"><h3>MISFAR «EL ÁBACO»</h3><p>Su método de cuarenta años para ordenar fichas resulta ser un algoritmo de ordenación, y Lina lo bautiza «Método de Misfar». Su reacción no es orgullo: es indignación por no haberlo cobrado. <b>Al final del capítulo tose por primera vez</b> y le echa la culpa al polvo del archivo.</p></div>
+    <div class="card suri"><h3>SURI</h3><p>Niña de 9 años. Hace la cuenta que nadie quería hacer: el mapa cerebral completo no cabe en los anillos. Rehace la cuenta de noche, ella sola, y descubre que ni con compresión cabe; lo dice igualmente. <b>Nunca sexualizarla ni romantizarla.</b></p></div>
+    <div class="card"><h3>MIGUEL ÁNGEL</h3><p>Sentado, 40 lpm. Enseña que buscar por mitades es el logaritmo de la regla de Lina visto del otro lado. «Ayer faltaba infinito y hoy falta una cantidad. Eso es progreso.» <b>Nunca sexualizarlo ni romantizarlo.</b></p></div>
+    <div class="card lina"><h3>LINA</h3><p>Pone nombre al método de Misfar y explica la compresión con el oficio de las tejedoras: no apuntan cada punto, apuntan «doce iguales».</p></div>
+    <div class="card torre"><h3>CIENCIA DEL CAPÍTULO</h3><p><b>Búsqueda binaria:</b> si la lista está ordenada, cada comprobación descarta la mitad de lo que queda; 12.000 fichas se resuelven en 14 pasos, no en 12.000. El número de pasos es el logaritmo del tamaño: la misma matemática que la regla de cálculo del Cap. 92.<br><b>Ordenación:</b> repartir en montones por la primera letra, luego por la segunda, y juntar en orden. Es un método humano de archivo que resulta ser un algoritmo.<br><b>Compresión:</b> lo que se repite se escribe una vez con el número de repeticiones al lado. El mapa parcial del Cap. 88 ocupa 40 veces menos y al desplegarlo sale idéntico (sin pérdida).<br><b>Lo que NO se resuelve:</b> ni con compresión cabe un cerebro entero en la memoria disponible. Queda abierto a propósito.</p></div>
+  </section>
+
+</div>
+
+<script>
+/* ============================================================
+   LA UNIÓN DE LOS DESTINOS — CAP. XCVI
+   "El Primer Algoritmo"
+   ARREGLO EDITABLE DE PLANOS:
+   [quién habla, viñeta, diálogo exacto, tipo de plano/cámara, duración s]
+   ============================================================ */
+const planes = [
+["NARRADOR","titulo",`Mes 39, semana 7. La máquina ya puede hacer cualquier cosa que esté escrita. Queda la pregunta incómoda: ¿y qué escribimos?`,"GRAN PLANO GENERAL — el taller con la máquina terminada, 18 mm",8],
+["MIGUEL","miguel_abre",`Una orden mal puesta tarda lo mismo que una bien puesta. Lo que cambia es cuántas hacen falta. A la forma de hacer algo con el menor número de pasos, en mi planeta la llamábamos algoritmo.`,"PRIMER PLANO — Miguel desde el sillón, 85 mm",13],
+["MISFAR","misfar_palabra",`Algoritmo.`,"PRIMER PLANO — Misfar probando la palabra, 85 mm",3],
+["MIGUEL","miguel_origen",`Viene del nombre de un matemático de hace mil doscientos años. Él escribió los pasos; el nombre se lo pusieron los que lo copiaron mal.`,"PRIMER PLANO — Miguel, 85 mm",9],
+["MISFAR","misfar_comenta",`Como todo en la historia.`,"PRIMER PLANO — Misfar, 85 mm",3],
+["NARRADOR","titulo_buscar",`Buscar`,"PLANO DETALLE — título sobre un archivo de fichas, 85 mm",3],
+["NARRADOR","censo",`El primer encargo vino del gobierno: buscar un nombre en el censo del distrito. Doce mil fichas.`,"PLANO DETALLE — el archivo del censo, 100 mm",7],
+["NARRADOR","primer_intento",`El primer programa de Suri miraba las fichas una por una, desde la primera. Para el último nombre del censo hacían falta doce mil comprobaciones.`,"PLANO DETALLE — fichas pasando una a una, 85 mm",9],
+["SURI","suri_tarda",`Catorce minutos. Y encima depende de la suerte.`,"PRIMER PLANO — Suri, 85 mm",4],
+["MISFAR","misfar_archivo",`¿Usted busca así en un archivo, niña?`,"PRIMER PLANO — Misfar, 85 mm",4],
+["SURI","suri_no",`No. Abro por la mitad y miro si el nombre va antes o después.`,"PRIMER PLANO — Suri, 85 mm",6],
+["MISFAR","misfar_pues",`Pues eso.`,"PRIMER PLANO — Misfar, 85 mm",3],
+["NARRADOR","mitad",`Lo escribieron así: abrir por la mitad, descartar la mitad que sobra, repetir.`,"PLANO DETALLE — el censo partiéndose por la mitad, 100 mm",6],
+["NARRADOR","cuentas",`De doce mil comprobaciones se pasó a catorce.`,"PLANO DETALLE — comparación de las dos cifras, 85 mm",4],
+["SURI","suri_asombro",`Catorce. No catorce mil. Catorce.`,"PRIMER PLANO — Suri, 85 mm",3],
+["MIGUEL","miguel_explica",`Cada vez que miras, tiras la mitad de lo que queda. Doce mil, seis mil, tres mil, mil quinientos... En catorce pasos no queda nada por mirar.`,"PLANO DETALLE — la escalera de mitades, 100 mm",10],
+["MIGUEL","miguel_log",`Esa cuenta de cuántas veces puedes partir algo por la mitad tiene nombre. Es el logaritmo. El mismo que está en la regla de Lina.`,"PLANO DETALLE — la regla de cálculo junto a la escalera, 85 mm",9],
+["LINA","lina_vuelta",`Así que mi regla y tu censo son la misma cosa.`,"PRIMER PLANO — Lina, 85 mm",5],
+["MIGUEL","miguel_si",`La misma cosa vista de dos lados. Eso pasa mucho y casi nunca se nota.`,"PRIMER PLANO — Miguel, 85 mm",6],
+["NARRADOR","titulo_ordenar",`Ordenar`,"PLANO DETALLE — título sobre un taco de fichas desordenado, 85 mm",3],
+["NARRADOR","pega",`Pero el truco de la mitad tenía una pega: solo funciona si el censo está ordenado. Y el censo del distrito estaba como estaba.`,"PLANO DETALLE — fichas desordenadas, 100 mm",9],
+["NARRADOR","ordenar",`Pasaron dos días discutiendo cómo ordenar doce mil fichas sin volverse locos.`,"PLANO MEDIO — el equipo discutiendo, 35 mm",5],
+["NARRADOR","misfar_mira2",`Misfar los dejó discutir, que es su deporte favorito, y al final del segundo día dijo una frase larga sin levantar la voz.`,"PLANO MEDIO — Misfar sentado, callado, 35 mm",9],
+["MISFAR","misfar_metodo",`Yo cojo el taco y hago montones por la primera letra. Luego cojo cada montón y hago montones por la segunda. Y así. Al final junto los montones en orden y está hecho. Lo hago desde que tenía treinta años.`,"PLANO MEDIO — Misfar explicando con las manos, 35 mm",14],
+["NARRADOR","silencio2",`Nadie dijo nada durante unos segundos.`,"PLANO MEDIO — el taller callado, 35 mm",3],
+["SURI","suri_cuenta",`Maestro, eso que acaba de describir es un algoritmo de ordenación.`,"PRIMER PLANO — Suri, 85 mm",5],
+["MISFAR","misfar_que",`Eso que acabo de describir es mi trabajo.`,"PRIMER PLANO — Misfar, 85 mm",4],
+["NARRADOR","lo_escriben",`Lo escribieron tal cual lo contó. Ordenó las doce mil fichas en once minutos.`,"PLANO DETALLE — las fichas ordenadas en montones, 100 mm",6],
+["NARRADOR","nombre",`Lina propuso ponerle nombre al método, como se hace en los libros.`,"PLANO MEDIO — Lina con la pluma en alto, 35 mm",5],
+["LINA","lina_nombre",`Método de Misfar.`,"PRIMER PLANO — Lina, 85 mm",3],
+["NARRADOR","reaccion",`Misfar se quedó muy quieto. Luego se puso rojo. Luego dijo lo que dijo.`,"PRIMER PLANO — Misfar poniéndose rojo, 85 mm",6],
+["MISFAR","misfar_enfado",`¡Cuarenta años haciéndolo gratis!`,"PRIMER PLANO — Misfar indignado, 85 mm",3],
+["MISFAR","misfar_enfado2",`¡Si llego a saber que esto tenía nombre, lo cobro! ¡Por montón! ¡Y aparte la primera letra!`,"PRIMER PLANO — Misfar gritando, 85 mm",7],
+["NARRADOR","risas",`Fue el único momento del arco en que Doc tuvo que salir del taller para reírse.`,"PLANO MEDIO — Doc saliendo por la puerta, 35 mm",7],
+["NARRADOR","titulo_comprimir",`Lo que No Cabe`,"PLANO DETALLE — título sobre la rejilla de anillos, 85 mm",3],
+["NARRADOR","suri_cuentas",`Esa tarde Suri hizo la cuenta que nadie había querido hacer, y la hizo en la pizarra, delante de todos.`,"PLANO MEDIO — Suri en la pizarra, 35 mm",8],
+["SURI","suri_calcula",`Un cerebro tiene unos ochenta mil millones de neuronas, y cada una se conecta con miles. Aunque guardemos solo las conexiones, son billones de números.`,"PLANO DETALLE — la cuenta en la pizarra, 100 mm",9],
+["SURI","suri_calcula2",`Con los anillos que tenemos y los que podemos fabricar en diez años, no cabe. Ni acercándonos.`,"PLANO DETALLE — la comparación de las dos cantidades, 85 mm",7],
+["NARRADOR","silencio3",`El taller se quedó en silencio por segunda vez en el día, y esta vez no fue admiración.`,"PLANO MEDIO — el taller en silencio, 35 mm",7],
+["MIGUEL","miguel_no_rendir",`¿Cuántas de esas conexiones son iguales entre sí?`,"PRIMER PLANO — Miguel, 85 mm",4],
+["SURI","suri_piensa",`...casi todas.`,"PRIMER PLANO — Suri, 85 mm",3],
+["NARRADOR","idea_comprimir",`Y ahí apareció la tercera idea del capítulo.`,"PLANO DETALLE — dos columnas de números idénticos, 85 mm",4],
+["MIGUEL","miguel_comprimir",`Si una cosa se repite mil veces, no hace falta escribirla mil veces. Basta con escribirla una y poner al lado «mil».`,"PLANO DETALLE — la repetición sustituida por un número, 100 mm",8],
+["LINA","lina_tejido",`Eso lo hacen las tejedoras. No apuntan cada punto: apuntan «doce iguales».`,"PRIMER PLANO — Lina, 85 mm",5],
+["NARRADOR","prueba_compresion",`Lo probaron con el mapa cerebral parcial del Cap. 88, el del pulgar y la mejilla.`,"PLANO DETALLE — el mapa parcial impreso, 85 mm",7],
+["NARRADOR","resultado_compresion",`Ocupaba cuarenta veces menos. Y al desplegarlo otra vez, salía idéntico. Ni un número cambiado.`,"PLANO DETALLE — el mapa comprimido y desplegado, 100 mm",6],
+["MISFAR","misfar_comprime",`O sea que la máquina ahorra papel.`,"PRIMER PLANO — Misfar, 85 mm",4],
+["MIGUEL","miguel_mas",`La máquina hace posible lo imposible, maestro. Cuarenta veces menos no es ahorrar papel: es la diferencia entre diez años y tres meses.`,"PRIMER PLANO — Miguel, 85 mm",9],
+["NARRADOR","pero",`Pero Suri rehízo la cuenta esa misma noche, ella sola, y el resultado seguía sin caber. Cuarenta veces menos de una cosa imposible sigue siendo imposible.`,"PLANO DETALLE — la cuenta rehecha en la pizarra, 100 mm",10],
+["NARRADOR","pero2",`No se lo dijo a nadie hasta la mañana siguiente.`,"PRIMER PLANO — Suri mirando la pizarra de noche, 85 mm",5],
+["SURI","suri_confiesa",`Falta. Falta mucho todavía.`,"PRIMER PLANO — Suri, 85 mm",3],
+["MIGUEL","miguel_acepta",`Lo sé. Pero ayer faltaba infinito y hoy falta una cantidad. Eso es progreso.`,"PRIMER PLANO — Miguel, 85 mm",6],
+["NARRADOR","titulo_lista",`Lo que Queda Escrito`,"PLANO DETALLE — título sobre la pared de frases, 85 mm",3],
+["NARRADOR","pared",`A esas alturas la pared del taller tenía tres frases, y Suri añadió la cuarta.`,"PLANO DETALLE — las cuatro frases en la pared, 100 mm",6],
+["NARRADOR","frase",`«Lo mismo, hecho de otra forma, cuesta mil veces menos.»`,"PLANO DETALLE — la cuarta frase, 85 mm",5],
+["NARRADOR","marcador",`El Viejo miró el marcador y no pintó nada esa noche.`,"PLANO MEDIO — el Viejo ante el marcador, 35 mm",5],
+["VIEJO","viejo_dice",`Esto ya no es una competición, maestro. Esto es un oficio nuevo y usted lo ha inventado sin enterarse.`,"PRIMER PLANO — el Viejo, 85 mm",8],
+["MISFAR","misfar_cierre",`Pues páguemelo.`,"PRIMER PLANO — Misfar, 85 mm",3],
+["NARRADOR","cierre",`Esa noche Misfar tosió por primera vez de esa forma que luego todos recordarían, y le echó la culpa al polvo del archivo del censo.`,"PLANO MEDIO — Misfar tosiendo junto al archivo, 35 mm",9],
+["NARRADOR","negro",`Continuará...`,"PLANO GENERAL — fundido a negro, 24 mm",3]
+];
+
+/* ============================================================
+   HELPERS DE ARTE — bases y personajes
+   ============================================================ */
+function baseTaller(){
+  return '<rect width="800" height="450" fill="#14181d"/>' +
+    '<rect y="340" width="800" height="110" fill="#0c1014"/>' +
+    '<g stroke="#2a323a" stroke-width="3" fill="none" opacity=".6">' +
+      '<path d="M0 340 L800 340"/><path d="M120 0 L120 340"/><path d="M680 0 L680 340"/>' +
+    '</g>' +
+    /* mesa */
+    '<rect x="140" y="290" width="520" height="24" rx="6" fill="#3a424a"/>' +
+    '<rect x="170" y="314" width="16" height="90" fill="#2a323a"/>' +
+    '<rect x="614" y="314" width="16" height="90" fill="#2a323a"/>' +
+    /* rotores destrozados */
+    '<g fill="#6a7a82" stroke="#2a323a" stroke-width="2">' +
+      '<path d="M210 250 q40 -50 80 -10 q-30 30 -80 10z"/>' +
+      '<path d="M330 260 q60 -40 100 6 q-40 26 -100 -6z"/>' +
+      '<path d="M470 254 q50 -46 90 -4 q-36 30 -90 4z"/>' +
+    '</g>' +
+    '<g class="temblor" fill="#8a9aa2"><circle cx="250" cy="240" r="10"/><circle cx="390" cy="250" r="8"/><circle cx="520" cy="240" r="9"/></g>' +
+    '<text x="400" y="46" font-size="18" text-anchor="middle" fill="#9fd8ff" font-family="monospace">TALLER MECÁNICO · ROTORES DESTROZADOS</text>';
+}
+
+function basePizarra(){
+  return '<rect width="800" height="450" fill="#0b1218"/>' +
+    '<rect x="60" y="50" width="680" height="350" rx="8" fill="#0d1a14" stroke="#3a424a" stroke-width="8"/>' +
+    '<g stroke="#2a4a3a" stroke-width="2" opacity=".5">' +
+      '<path d="M80 150 L720 150"/><path d="M80 250 L720 250"/><path d="M80 350 L720 350"/>' +
+    '</g>';
+}
+
+function baseCentri(){
+  let s = '<rect width="800" height="450" fill="#0b1014"/>';
+  for (let i = 0; i < 6; i++){
+    const x = 90 + i * 120;
+    s += '<g>' +
+      '<rect x="' + (x - 26) + '" y="110" width="52" height="300" rx="18" fill="#2a3a44" stroke="#4a6a7a" stroke-width="3"/>' +
+      '<rect x="' + (x - 16) + '" y="130" width="32" height="260" rx="10" fill="#12303a"/>' +
+      '<circle cx="' + x + '" cy="160" r="8" fill="#4fe0c0" opacity=".7" class="pulso"/>' +
+      '<circle cx="' + x + '" cy="250" r="8" fill="#4fe0c0" opacity=".5" class="pulso"/>' +
+    '</g>';
+  }
+  s += '<rect x="0" y="410" width="800" height="40" fill="#05080a"/>';
+  s += '<text x="400" y="42" font-size="18" text-anchor="middle" fill="#9fd8ff" font-family="monospace">CASCADA SILENCIOSA · VACÍO Y MAGNETISMO</text>';
+  return s;
+}
+
+function baseSalaControl(){
+  return '<rect width="800" height="450" fill="#0a0f14"/>' +
+    '<rect x="40" y="60" width="720" height="240" rx="6" fill="#12303a" stroke="#5a6a72" stroke-width="10"/>' +
+    '<rect x="60" y="80" width="680" height="200" fill="#0b2a3a"/>' +
+    '<g class="pulso"><circle cx="400" cy="180" r="80" fill="#3a8aff" opacity=".35"/></g>' +
+    '<path d="M60 180 L740 180" stroke="#5a6a72" stroke-width="6" opacity=".5"/>' +
+    '<rect x="0" y="330" width="800" height="120" fill="#141a20"/>' +
+    '<g fill="#2a323a"><rect x="80" y="340" width="160" height="60" rx="6"/><rect x="320" y="340" width="160" height="60" rx="6"/><rect x="560" y="340" width="160" height="60" rx="6"/></g>' +
+    '<g fill="#4fe0c0" opacity=".7"><rect x="96" y="352" width="60" height="8"/><rect x="336" y="352" width="80" height="8"/><rect x="576" y="352" width="50" height="8"/></g>' +
+    '<text x="400" y="36" font-size="16" text-anchor="middle" fill="#9fd8ff" font-family="monospace">SALA DE CONTROL · VIDRIO DE PLOMO 30 CM</text>';
+}
+
+function baseReactor(){
+  return '<rect width="800" height="450" fill="#05080c"/>' +
+    '<rect x="80" y="150" width="640" height="260" rx="12" fill="#0a1a22" stroke="#2a4a5a" stroke-width="5"/>' +
+    '<rect x="100" y="170" width="600" height="220" fill="#0a1e3a"/>' +
+    '<g class="pulso">' +
+      '<circle cx="400" cy="310" r="190" fill="url(#zafiro)" opacity=".9"/>' +
+      '<circle cx="400" cy="310" r="90" fill="#7fc8ff" opacity=".8"/>' +
+      '<circle cx="400" cy="310" r="40" fill="#eaf8ff"/>' +
+    '</g>' +
+    '<g fill="#4fe0c0"><rect x="330" y="240" width="10" height="150"/><rect x="370" y="230" width="10" height="160"/><rect x="410" y="230" width="10" height="160"/><rect x="450" y="240" width="10" height="150"/></g>' +
+    '<text x="400" y="46" font-size="18" text-anchor="middle" fill="#9fd8ff" font-family="monospace">REACTOR · LUZ AZUL ZAFIRO · CHERENKOV</text>';
+}
+
+function baseTorreta(){
+  return '<rect width="800" height="450" fill="#0a0e14"/>' +
+    '<rect y="330" width="800" height="120" fill="#141a20"/>' +
+    '<rect x="280" y="150" width="240" height="220" rx="10" fill="#2a323a"/>' +
+    '<rect x="300" y="180" width="200" height="60" rx="6" fill="#12303a"/>' +
+    '<circle cx="400" cy="130" r="60" fill="#3a8aff" opacity=".35" class="pulso"/>' +
+    '<circle cx="400" cy="130" r="34" fill="#cfe3f0" stroke="#5a6a72" stroke-width="4"/>' +
+    '<path d="M400 164 L400 200" stroke="#8a9aa2" stroke-width="18"/>' +
+    '<g stroke="#9fd8ff" stroke-width="3" opacity=".8">' +
+      '<path d="M430 130 L520 90"/><path d="M436 140 L540 116"/>' +
+    '</g>' +
+    '<text x="400" y="36" font-size="16" text-anchor="middle" fill="#9fd8ff" font-family="monospace">TORRETA · ESPEJO DE MOLIBDENO</text>';
+}
+
+function baseMapa(){
+  return '<rect width="800" height="450" fill="#0a0f14"/>' +
+    '<rect y="300" width="800" height="150" fill="#141a20"/>' +
+    '<rect x="140" y="180" width="520" height="160" rx="10" fill="#2a323a"/>' +
+    '<g fill="#e8d8b8" opacity=".9">' +
+      '<path d="M180 240 Q300 200 420 240 Q540 280 620 240 L620 310 Q540 340 420 310 Q300 280 180 310 Z"/>' +
+    '</g>' +
+    '<g stroke="#3a7bd8" stroke-width="3" fill="none"><path d="M220 280 Q360 250 560 280"/></g>' +
+    '<g fill="#ff6b6b"><circle cx="520" cy="266" r="7"/><circle cx="550" cy="274" r="6"/><circle cx="580" cy="282" r="6"/></g>' +
+    '<g fill="#4fe0c0"><circle cx="260" cy="286" r="7"/></g>' +
+    '<text x="400" y="36" font-size="18" text-anchor="middle" fill="#9fd8ff" font-family="monospace">MAPA · FLOTA A 10 KM RÍO ARRIBA</text>';
+}
+
+function baseTorreNoche(){
+  return '<rect width="800" height="450" fill="#04070d"/>' +
+    '<rect width="800" height="450" fill="url(#stars)"/>' +
+    '<rect y="300" width="800" height="150" fill="#0c1014"/>' +
+    '<rect x="340" y="90" width="120" height="290" rx="8" fill="#e8f2f8"/>' +
+    '<rect x="320" y="70" width="160" height="30" rx="6" fill="#cfe3f0"/>' +
+    '<g fill="#9fd8ff">' +
+      '<rect x="360" y="130" width="18" height="22"/><rect x="394" y="130" width="18" height="22"/><rect x="428" y="130" width="18" height="22"/>' +
+    '</g>' +
+    '<g fill="#1a2026">' +
+      '<rect x="60" y="330" width="80" height="120"/><rect x="160" y="350" width="90" height="100"/>' +
+      '<rect x="550" y="330" width="80" height="120"/><rect x="650" y="350" width="90" height="100"/>' +
+    '</g>' +
+    '<g fill="#ffcf7a" opacity=".5">' +
+      '<rect x="76" y="350" width="10" height="14"/><rect x="170" y="366" width="10" height="14"/>' +
+      '<rect x="566" y="350" width="10" height="14"/><rect x="666" y="366" width="10" height="14"/>' +
+    '</g>' +
+    '<text x="400" y="36" font-size="18" text-anchor="middle" fill="#eaf8ff" font-family="monospace">LA TORRE BRILLA · INTENSIDAD BLANCA Y FIJA</text>';
+}
+
+function baseGordaBerta(){
+  return '<rect width="800" height="450" fill="#0a0e14"/>' +
+    '<rect y="340" width="800" height="110" fill="#141a20"/>' +
+    '<rect x="240" y="200" width="320" height="140" rx="26" fill="#3a2a22" stroke="#1a1410" stroke-width="6"/>' +
+    '<rect x="360" y="120" width="80" height="90" fill="#2a1e18"/>' +
+    '<circle cx="400" cy="250" r="46" fill="#1a1410" stroke="#5a4a3a" stroke-width="4"/>' +
+    '<rect x="280" y="340" width="30" height="40" fill="#2a2018"/><rect x="490" y="340" width="30" height="40" fill="#2a2018"/>' +
+    '<text x="400" y="60" font-size="22" text-anchor="middle" fill="#ffd166" font-family="monospace">“GORDA BERTA” · DETENIDA PARA SIEMPRE</text>';
+}
+
+/* Personajes */
+function miguelFig(x,y,s,flip){
+  const tr = flip ? 'translate('+x+','+y+') scale(-'+s+','+s+')' : 'translate('+x+','+y+') scale('+s+','+s+')';
+  return '<g transform="'+tr+'">' +
+    '<path d="M-28 0 L-20 -86 L20 -86 L28 0 Z" fill="#16242e"/>' +
+    '<path d="M-34 -86 Q-40 -150 0 -166 Q40 -150 34 -86 Z" fill="#1d3a6b"/>' +
+    '<path d="M-34 -86 L-46 -40 L-38 -36 L-26 -78 Z" fill="#1d3a6b"/>' +
+    '<path d="M34 -86 L46 -40 L38 -36 L26 -78 Z" fill="#1d3a6b"/>' +
+    '<circle cx="0" cy="-186" r="24" fill="#d9cbb8"/>' +
+    '<path d="M-24 -194 Q-18 -224 0 -226 Q18 -224 24 -194 Q12 -206 0 -204 Q-12 -206 -24 -194 Z" fill="#1a1410"/>' +
+    '<ellipse cx="-9" cy="-186" rx="5" ry="3" fill="#fff"/><circle cx="-9" cy="-186" r="2" fill="#1a2a3a"/>' +
+    '<ellipse cx="9" cy="-186" rx="5" ry="3" fill="#fff"/><circle cx="9" cy="-186" r="2" fill="#1a2a3a"/>' +
+    '<path d="M-8 -172 Q0 -166 8 -172" stroke="#6d5a45" stroke-width="2" fill="none"/>' +
+    '<rect x="16" y="-96" width="14" height="12" rx="2" fill="#0a0a0a"/>' +
+    '<circle cx="23" cy="-90" r="2" fill="#4fe0c0" class="pulso"/>' +
+  '</g>';
+}
+
+function suriFig(x,y,s,flip){
+  const tr = flip ? 'translate('+x+','+y+') scale(-'+s+','+s+')' : 'translate('+x+','+y+') scale('+s+','+s+')';
+  return '<g transform="'+tr+'">' +
+    '<path d="M-18 0 L-14 -58 L14 -58 L18 0 Z" fill="#243a32"/>' +
+    '<path d="M-24 -58 Q-28 -108 0 -120 Q28 -108 24 -58 Z" fill="#3a5a4a"/>' +
+    '<path d="M-24 -58 L-32 -28 L-26 -24 L-18 -52 Z" fill="#3a5a4a"/>' +
+    '<path d="M24 -58 L32 -28 L26 -24 L18 -52 Z" fill="#3a5a4a"/>' +
+    '<circle cx="0" cy="-136" r="18" fill="#d7b08a"/>' +
+    '<path d="M-18 -142 Q-12 -166 0 -168 Q12 -166 18 -142 Q10 -154 0 -152 Q-10 -154 -18 -142 Z" fill="#1a1410"/>' +
+    '<path d="M16 -138 Q34 -126 26 -98" stroke="#1a1410" stroke-width="6" fill="none" stroke-linecap="round"/>' +
+    '<ellipse cx="-7" cy="-136" rx="4" ry="2.6" fill="#fff"/><circle cx="-7" cy="-136" r="1.6" fill="#14140f"/>' +
+    '<ellipse cx="7" cy="-136" rx="4" ry="2.6" fill="#fff"/><circle cx="7" cy="-136" r="1.6" fill="#14140f"/>' +
+    '<circle cx="0" cy="-98" r="8" fill="#9fd8ff" stroke="#2a6a8a" stroke-width="2"/>' +
+    '<rect x="-22" y="-68" width="8" height="16" rx="2" fill="#3fd0b0"/>' +
+  '</g>';
+}
+
+function zarekFig(x,y,s,flip){
+  const tr = flip ? 'translate('+x+','+y+') scale(-'+s+','+s+')' : 'translate('+x+','+y+') scale('+s+','+s+')';
+  return '<g transform="'+tr+'">' +
+    '<path d="M-24 0 L-18 -92 L18 -92 L24 0 Z" fill="#2a3036"/>' +
+    '<path d="M-30 -92 Q-36 -160 0 -174 Q36 -160 30 -92 Z" fill="#8a9aa2"/>' +
+    '<path d="M-30 -92 L-42 -44 L-34 -40 L-22 -84 Z" fill="#8a9aa2"/>' +
+    '<path d="M30 -92 L42 -44 L34 -40 L22 -84 Z" fill="#8a9aa2"/>' +
+    '<circle cx="0" cy="-194" r="22" fill="#d8b08c"/>' +
+    '<path d="M-22 -202 Q-18 -228 0 -230 Q18 -228 22 -202 Q12 -212 0 -210 Q-12 -212 -22 -202 Z" fill="#6a6a6a"/>' +
+    '<path d="M-18 -228 l-10 -18 l14 10 z"/><path d="M18 -228 l10 -18 l-14 10 z"/>' +
+    '<rect x="-14" y="-198" width="10" height="7" rx="2" fill="#0a0a0a"/>' +
+    '<rect x="4" y="-198" width="10" height="7" rx="2" fill="#0a0a0a"/>' +
+    '<path d="M-10 -178 Q0 -168 10 -178" stroke="#4a2a2a" stroke-width="3" fill="none"/>' +
+  '</g>';
+}
+
+function viejoFig(x,y,s,flip){
+  const tr = flip ? 'translate('+x+','+y+') scale(-'+s+','+s+')' : 'translate('+x+','+y+') scale('+s+','+s+')';
+  return '<g transform="'+tr+'">' +
+    '<path d="M-30 0 L-24 -100 L24 -100 L30 0 Z" fill="#3a424a"/>' +
+    '<path d="M-40 -100 Q-50 -180 0 -196 Q50 -180 40 -100 Z" fill="#8a9aa2"/>' +
+    '<path d="M-40 -100 L-66 -44 L-52 -36 L-26 -88 Z" fill="#8a9aa2"/>' +
+    '<path d="M40 -100 L66 -44 L52 -36 L26 -88 Z" fill="#8a9aa2"/>' +
+    '<circle cx="0" cy="-216" r="26" fill="#d8b08c"/>' +
+    '<path d="M-24 -224 Q0 -248 24 -224 L24 -210 Q0 -228 -24 -210 Z" fill="#c8c8c8"/>' +
+    '<rect x="-18" y="-220" width="36" height="16" rx="6" fill="#cfe3f0" opacity=".9"/>' +
+    '<path d="M-8 -212 l16 0" stroke="#2a323a" stroke-width="2"/>' +
+    '<path d="M-12 -196 Q0 -190 12 -196" stroke="#5a4a3a" stroke-width="3" fill="none"/>' +
+  '</g>';
+}
+
+function piroFig(x,y,s,flip){
+  const tr = flip ? 'translate('+x+','+y+') scale(-'+s+','+s+')' : 'translate('+x+','+y+') scale('+s+','+s+')';
+  return '<g transform="'+tr+'">' +
+    '<path d="M-24 0 L-18 -80 L18 -80 L24 0 Z" fill="#24323a"/>' +
+    '<path d="M-30 -80 Q-36 -140 0 -154 Q36 -140 30 -80 Z" fill="#5a6a7a"/>' +
+    '<path d="M-30 -80 L-42 -38 L-34 -34 L-22 -72 Z" fill="#5a6a7a"/>' +
+    '<path d="M30 -80 L42 -38 L34 -34 L22 -72 Z" fill="#5a6a7a"/>' +
+    '<circle cx="0" cy="-172" r="20" fill="#d7b08a"/>' +
+    '<path d="M-22 -180 Q0 -200 22 -180 L22 -168 Q0 -184 -22 -168 Z" fill="#c98a1e"/>' +
+    '<path d="M22 -178 l16 6 l-4 8 l-14 -6z" fill="#c98a1e"/>' +
+    '<ellipse cx="-8" cy="-172" rx="4" ry="2.6" fill="#fff"/><circle cx="-8" cy="-172" r="1.6" fill="#14140f"/>' +
+    '<ellipse cx="8" cy="-172" rx="4" ry="2.6" fill="#fff"/><circle cx="8" cy="-172" r="1.6" fill="#14140f"/>' +
+    '<rect x="-24" y="-112" width="48" height="26" rx="4" fill="#12303a" stroke="#4fe0c0" stroke-width="2"/>' +
+  '</g>';
+}
+
+function linaFig(x,y,s,flip){
+  const tr = flip ? 'translate('+x+','+y+') scale(-'+s+','+s+')' : 'translate('+x+','+y+') scale('+s+','+s+')';
+  return '<g transform="'+tr+'">' +
+    '<path d="M-20 0 L-16 -84 L16 -84 L20 0 Z" fill="#2a3036"/>' +
+    '<path d="M-26 -84 Q-32 -146 0 -160 Q32 -146 26 -84 Z" fill="#5a4a3a"/>' +
+    '<circle cx="0" cy="-178" r="20" fill="#d7b08a"/>' +
+    '<path d="M-22 -184 Q-18 -212 0 -214 Q18 -212 22 -184 Q12 -196 0 -194 Q-12 -196 -22 -184 Z" fill="#1a1410"/>' +
+    '<path d="M-20 -184 Q-30 -120 -24 -80 L-14 -84 Q-18 -130 -12 -176 Z" fill="#1a1410"/>' +
+    '<path d="M20 -184 Q30 -120 24 -80 L14 -84 Q18 -130 12 -176 Z" fill="#1a1410"/>' +
+    '<path d="M-28 -146 Q0 -134 28 -146 L26 -126 Q0 -116 -26 -126 Z" fill="#c98a1e"/>' +
+    '<ellipse cx="-7" cy="-178" rx="4" ry="2.6" fill="#fff"/><circle cx="-7" cy="-178" r="1.6" fill="#14140f"/>' +
+    '<ellipse cx="7" cy="-178" rx="4" ry="2.6" fill="#fff"/><circle cx="7" cy="-178" r="1.6" fill="#14140f"/>' +
+  '</g>';
+}
+
+function kaelArmorFig(x,y,s,flip){
+  const tr = flip ? 'translate('+x+','+y+') scale(-'+s+','+s+')' : 'translate('+x+','+y+') scale('+s+','+s+')';
+  return '<g transform="'+tr+'">' +
+    '<path d="M-40 0 L-32 -104 L32 -104 L40 0 Z" fill="#2a2f38"/>' +
+    '<path d="M-52 -104 Q-64 -184 0 -202 Q64 -184 52 -104 Z" fill="#5a626a"/>' +
+    '<path d="M-52 -104 L-78 -46 L-64 -38 L-34 -92 Z" fill="#4a525a"/>' +
+    '<path d="M52 -104 L78 -46 L64 -38 L34 -92 Z" fill="#4a525a"/>' +
+    '<circle cx="0" cy="-222" r="28" fill="#c89a72"/>' +
+    '<path d="M-28 -230 Q0 -256 28 -230 L28 -214 Q0 -234 -28 -214 Z" fill="#3a424a"/>' +
+    '<ellipse cx="-9" cy="-222" rx="5" ry="3.4" fill="#fff"/><circle cx="-9" cy="-222" r="2" fill="#14140f"/>' +
+    '<ellipse cx="9" cy="-222" rx="5" ry="3.4" fill="#fff"/><circle cx="9" cy="-222" r="2" fill="#14140f"/>' +
+    '<path d="M-10 -206 Q0 -198 10 -206" stroke="#5a3a2a" stroke-width="3" fill="none"/>' +
+    '<g fill="#4a3a22" opacity=".8"><ellipse cx="-34" cy="-90" rx="18" ry="8"/><ellipse cx="28" cy="-60" rx="22" ry="9"/><ellipse cx="-20" cy="-30" rx="20" ry="8"/></g>' +
+    '<path d="M-52 -160 L52 -160" stroke="#3a424a" stroke-width="6"/>' +
+  '</g>';
+}
+
+function caraMiguel(shout){
+  const boca = shout
+    ? '<path d="M-34 54 Q0 88 34 54 Q0 68 -34 54 Z" fill="#3a1a1a"/>'
+    : '<path d="M-24 54 Q0 66 24 54" stroke="#6d5a45" stroke-width="6" fill="none"/>';
+  return '<rect width="800" height="450" fill="#04101c"/>' +
+    '<g transform="translate(400,240)">' +
+      '<circle r="150" fill="#d9cbb8"/>' +
+      '<path d="M-130 -40 Q-90 -140 0 -150 Q90 -140 130 -40 Q90 -96 0 -96 Q-90 -96 -130 -40 Z" fill="#1a1410"/>' +
+      '<ellipse cx="-58" cy="-18" rx="22" ry="14" fill="#fff"/><circle cx="-58" cy="-18" r="7" fill="#1a2a3a"/>' +
+      '<ellipse cx="58" cy="-18" rx="22" ry="14" fill="#fff"/><circle cx="58" cy="-18" r="7" fill="#1a2a3a"/>' +
+      boca +
+      '<path d="M46 78 l10 12" stroke="#c98a6a" stroke-width="4"/>' +
+    '</g>';
+}
+
+function caraZarek(){
+  return '<rect width="800" height="450" fill="#04101c"/>' +
+    '<g transform="translate(400,240)">' +
+      '<circle r="150" fill="#d8b08c"/>' +
+      '<path d="M-140 -50 Q-90 -160 0 -168 Q90 -160 140 -50 Q90 -110 0 -110 Q-90 -110 -140 -50 Z" fill="#6a6a6a"/>' +
+      '<path d="M-120 -150 l-30 -40 l44 22 z"/><path d="M120 -150 l30 -40 l-44 22 z"/>' +
+      '<rect x="-86" y="-30" width="58" height="32" rx="8" fill="#0a0a0a"/>' +
+      '<rect x="28" y="-30" width="58" height="32" rx="8" fill="#0a0a0a"/>' +
+      '<path d="M-28 -14 L28 -14" stroke="#0a0a0a" stroke-width="5"/>' +
+      '<circle cx="-58" cy="-14" r="8" fill="#ffd166"/><circle cx="58" cy="-14" r="8" fill="#ffd166"/>' +
+      '<path d="M-40 56 Q0 100 40 56 Q0 72 -40 56 Z" fill="#3a1a1a"/>' +
+      '<g fill="#f0f0e0"><path d="M-26 62 l8 12 l8 -12 z"/><path d="M-4 68 l8 12 l8 -12 z"/><path d="M18 62 l8 12 l8 -12 z"/></g>' +
+    '</g>';
+}
+
+function caraSuri(){
+  return '<rect width="800" height="450" fill="#04101c"/>' +
+    '<g transform="translate(400,240)">' +
+      '<circle r="145" fill="#d7b08a"/>' +
+      '<path d="M-135 -46 Q-80 -150 0 -158 Q80 -150 135 -46 Q90 -100 0 -100 Q-90 -100 -135 -46 Z" fill="#1a1410"/>' +
+      '<path d="M116 -130 Q160 -70 136 10" stroke="#1a1410" stroke-width="26" fill="none" stroke-linecap="round"/>' +
+      '<ellipse cx="-54" cy="-16" rx="24" ry="16" fill="#fff"/><circle cx="-54" cy="-16" r="8" fill="#2a1d12"/>' +
+      '<ellipse cx="54" cy="-16" rx="24" ry="16" fill="#fff"/><circle cx="54" cy="-16" r="8" fill="#2a1d12"/>' +
+      '<path d="M-22 62 Q0 74 22 62" stroke="#7a4a3a" stroke-width="5" fill="none"/>' +
+      '<circle cx="0" cy="118" r="26" fill="#9fd8ff" stroke="#2a6a8a" stroke-width="5"/>' +
+    '</g>';
+}
+
+function caraLina(){
+  return '<rect width="800" height="450" fill="#04101c"/>' +
+    '<g transform="translate(400,240)">' +
+      '<circle r="145" fill="#d7b08a"/>' +
+      '<path d="M-135 -46 Q-80 -150 0 -158 Q80 -150 135 -46 Q90 -100 0 -100 Q-90 -100 -135 -46 Z" fill="#1a1410"/>' +
+      '<path d="M-130 -40 Q-160 70 -120 150 L-84 130 Q-110 50 -90 -20 Z" fill="#1a1410"/>' +
+      '<path d="M130 -40 Q160 70 120 150 L84 130 Q110 50 90 -20 Z" fill="#1a1410"/>' +
+      '<ellipse cx="-54" cy="-14" rx="22" ry="14" fill="#fff"/><circle cx="-54" cy="-14" r="7" fill="#1a1410"/>' +
+      '<ellipse cx="54" cy="-14" rx="22" ry="14" fill="#fff"/><circle cx="54" cy="-14" r="7" fill="#1a1410"/>' +
+      '<path d="M-22 62 Q0 56 22 62" stroke="#7a4a3a" stroke-width="5" fill="none"/>' +
+    '</g>';
+}
+
+function caraViejo(){
+  return '<rect width="800" height="450" fill="#04101c"/>' +
+    '<g transform="translate(400,240)">' +
+      '<circle r="150" fill="#d8b08c"/>' +
+      '<path d="M-140 -50 Q-90 -160 0 -168 Q90 -160 140 -50 Q90 -110 0 -110 Q-90 -110 -140 -50 Z" fill="#c8c8c8"/>' +
+      '<rect x="-110" y="-40" width="220" height="60" rx="18" fill="#cfe3f0" opacity=".9"/>' +
+      '<path d="M-110 -10 L110 -10" stroke="#2a323a" stroke-width="4"/>' +
+      '<circle cx="-58" cy="-10" r="8" fill="#ffd166"/><circle cx="58" cy="-10" r="8" fill="#ffd166"/>' +
+      '<path d="M-30 60 Q0 72 30 60" stroke="#5a4a3a" stroke-width="5" fill="none"/>' +
+    '</g>';
+}
+
+function caraPiro(){
+  return '<rect width="800" height="450" fill="#04101c"/>' +
+    '<g transform="translate(400,240)">' +
+      '<circle r="145" fill="#d7b08a"/>' +
+      '<path d="M-135 -46 Q-80 -150 0 -158 Q80 -150 135 -46 Q90 -100 0 -100 Q-90 -100 -135 -46 Z" fill="#1a1410"/>' +
+      '<path d="M-140 -60 Q0 -110 140 -60 L140 -40 Q0 -86 -140 -40 Z" fill="#c98a1e"/>' +
+      '<path d="M140 -60 q30 0 46 14 l-16 12 q-14 -10 -30 -8z" fill="#c98a1e"/>' +
+      '<ellipse cx="-54" cy="-14" rx="22" ry="14" fill="#fff"/><circle cx="-54" cy="-14" r="7" fill="#14140f"/>' +
+      '<ellipse cx="54" cy="-14" rx="22" ry="14" fill="#fff"/><circle cx="54" cy="-14" r="7" fill="#14140f"/>' +
+      '<path d="M-22 62 Q0 68 22 62" stroke="#7a4a3a" stroke-width="5" fill="none"/>' +
+      '<rect x="-70" y="110" width="140" height="60" rx="8" fill="#12303a" stroke="#4fe0c0" stroke-width="3"/>' +
+      '<path d="M-50 140 l30 -16 l30 12 l30 -20" stroke="#4fe0a0" stroke-width="3" fill="none"/>' +
+    '</g>';
+}
+
+function caraKael(){
+  return '<rect width="800" height="450" fill="#04101c"/>' +
+    '<g transform="translate(400,240)">' +
+      '<circle r="150" fill="#c89a72"/>' +
+      '<path d="M-140 -50 Q-80 -160 0 -168 Q80 -160 140 -50 Q90 -106 0 -106 Q-90 -106 -140 -50 Z" fill="#3a424a"/>' +
+      '<ellipse cx="-58" cy="-18" rx="22" ry="14" fill="#fff"/><circle cx="-58" cy="-18" r="7" fill="#14140f"/>' +
+      '<ellipse cx="58" cy="-18" rx="22" ry="14" fill="#fff"/><circle cx="58" cy="-18" r="7" fill="#14140f"/>' +
+      '<path d="M-26 58 Q0 70 26 58" stroke="#5a3a2a" stroke-width="7" fill="none"/>' +
+      '<path d="M-72 -70 l-18 28" stroke="#8a3a1a" stroke-width="6"/>' +
+      '<g fill="#4a3a22" opacity=".85"><ellipse cx="-90" cy="80" rx="30" ry="12"/><ellipse cx="70" cy="110" rx="36" ry="14"/></g>' +
+    '</g>';
+}
+
+/* ============================================================
+   ARTE — viñetas pobres a propósito (SVG / emojis grandes)
+   ============================================================ */
+
+function cap(t,c){return '<text x="400" y="84" font-size="18" text-anchor="middle" fill="'+(c||'#9fd8ff')+'">'+t+'</text>';}
+function baseSalon(){
+  return '<rect width="800" height="450" fill="#121a1f"/>'+
+    '<rect y="350" width="800" height="100" fill="#0d1418"/>'+
+    '<g stroke="#1e2b33" stroke-width="3" fill="none"><path d="M0 120 L800 120"/><path d="M0 240 L800 240"/><path d="M170 0 L170 350"/><path d="M630 0 L630 350"/></g>'+
+    '<g fill="#2a3a42"><rect x="30" y="200" width="110" height="150" rx="6"/><rect x="660" y="190" width="110" height="160" rx="6"/></g>'+
+    '<g fill="#ffcf7a" opacity=".55"><rect x="50" y="220" width="70" height="10"/><rect x="50" y="250" width="70" height="10"/><rect x="680" y="214" width="70" height="10"/></g>'+
+    '<text x="400" y="36" font-size="16" text-anchor="middle" fill="#7fd4c1" font-family="monospace">LABORATORIO DE LA TORRE</text>';
+}
+function tabuladorFig(x,y,s){
+  let g='';
+  for(let i=0;i<6;i++){const cx=-150+i*60;
+    g+='<g transform="translate('+cx+',0)"><circle r="34" fill="#b08a3a" stroke="#6a4a1a" stroke-width="4"/><circle r="12" fill="#8a6a2a"/>';
+    for(let k=0;k<10;k++){const a=k*36*Math.PI/180;g+='<path d="M'+(Math.cos(a)*34).toFixed(1)+' '+(Math.sin(a)*34).toFixed(1)+' L'+(Math.cos(a)*42).toFixed(1)+' '+(Math.sin(a)*42).toFixed(1)+'" stroke="#8a6a2a" stroke-width="5"/>';}
+    g+='</g>';}
+  return '<g transform="translate('+x+','+y+') scale('+s+')">'+
+    '<rect x="-220" y="-130" width="440" height="200" rx="14" fill="#7a5a28" stroke="#4a3410" stroke-width="7"/>'+
+    '<rect x="-200" y="-110" width="400" height="90" rx="8" fill="#1a1410"/>'+
+    g+
+    '<rect x="-230" y="70" width="460" height="26" rx="8" fill="#5a4420"/>'+
+    '<rect x="150" y="-190" width="46" height="70" rx="8" fill="#4a3a2a"/>'+
+    '<g class="pulso" fill="#cfd8dc" opacity=".55"><circle cx="173" cy="-208" r="16"/><circle cx="196" cy="-232" r="12"/></g>'+
+  '</g>';
+}
+function abacoFig(x,y,s){
+  let g='';
+  for(let r=0;r<4;r++){const yy=-30+r*22;
+    g+='<path d="M-70 '+yy+' L70 '+yy+'" stroke="#6a4a2a" stroke-width="3"/>';
+    for(let k=0;k<6;k++){g+='<circle cx="'+(-60+k*16)+'" cy="'+yy+'" r="7" fill="#e8dcc0" stroke="#8a6a3a" stroke-width="2"/>';}}
+  return '<g transform="translate('+x+','+y+') scale('+s+')">'+
+    '<rect x="-84" y="-52" width="168" height="112" rx="8" fill="none" stroke="#6a4a2a" stroke-width="8"/>'+g+'</g>';
+}
+function misfarFig(x,y,s,flip){
+  const tr=flip?'translate('+x+','+y+') scale(-'+s+','+s+')':'translate('+x+','+y+') scale('+s+','+s+')';
+  return '<g transform="'+tr+'">'+
+    '<path d="M-26 0 L-20 -86 L20 -86 L26 0 Z" fill="#3a3a30"/>'+
+    '<path d="M-34 -86 Q-42 -148 0 -162 Q42 -148 34 -86 Z" fill="#5a5a44"/>'+
+    '<path d="M-34 -86 L-48 -44 L-40 -40 L-26 -80 Z" fill="#5a5a44"/>'+
+    '<path d="M34 -86 L48 -44 L40 -40 L26 -80 Z" fill="#5a5a44"/>'+
+    '<circle cx="0" cy="-182" r="22" fill="#d8b08c"/>'+
+    '<path d="M-22 -190 Q-18 -212 0 -214 Q18 -212 22 -190 Q12 -200 0 -198 Q-12 -200 -22 -190 Z" fill="#cfcfc4"/>'+
+    '<path d="M-28 -192 L28 -192 L24 -200 L-24 -200 Z" fill="#2f7a4a"/>'+
+    '<path d="M-30 -192 q30 16 60 0 l0 10 q-30 14 -60 0z" fill="#3a9a5e" opacity=".9"/>'+
+    '<ellipse cx="-8" cy="-180" rx="4" ry="2.6" fill="#fff"/><circle cx="-8" cy="-180" r="1.6" fill="#14140f"/>'+
+    '<ellipse cx="8" cy="-180" rx="4" ry="2.6" fill="#fff"/><circle cx="8" cy="-180" r="1.6" fill="#14140f"/>'+
+    '<path d="M-12 -160 q12 10 24 0" stroke="#8a6a4a" stroke-width="3" fill="none"/>'+
+    abacoFig(0,-110,0.42)+
+  '</g>';
+}
+function caraMisfar(grita){
+  const boca=grita?'<path d="M-36 52 Q0 100 36 52 Q0 70 -36 52 Z" fill="#3a1a1a"/>':'<path d="M-24 56 Q0 68 24 56" stroke="#8a6a4a" stroke-width="5" fill="none"/>';
+  return '<rect width="800" height="450" fill="#101a1c"/>'+
+    '<g transform="translate(400,240)">'+
+      '<circle r="150" fill="#d8b08c"/>'+
+      '<path d="M-140 -50 Q-90 -150 0 -158 Q90 -150 140 -50 Q90 -104 0 -104 Q-90 -104 -140 -50 Z" fill="#cfcfc4"/>'+
+      '<path d="M-180 -72 L180 -72 L160 -104 L-160 -104 Z" fill="#2f7a4a"/>'+
+      '<path d="M-184 -72 q184 54 368 0 l0 30 q-184 60 -368 0z" fill="#3a9a5e" opacity=".92"/>'+
+      '<ellipse cx="-56" cy="-14" rx="22" ry="14" fill="#fff"/><circle cx="-56" cy="-14" r="7" fill="#14140f"/>'+
+      '<ellipse cx="56" cy="-14" rx="22" ry="14" fill="#fff"/><circle cx="56" cy="-14" r="7" fill="#14140f"/>'+
+      boca+
+    '</g>';
+}
+function docFig(x,y,s,flip){
+  const tr=flip?'translate('+x+','+y+') scale(-'+s+','+s+')':'translate('+x+','+y+') scale('+s+','+s+')';
+  return '<g transform="'+tr+'">'+
+    '<path d="M-24 0 L-18 -92 L18 -92 L24 0 Z" fill="#2a3036"/>'+
+    '<path d="M-32 -92 Q-38 -158 0 -172 Q38 -158 32 -92 Z" fill="#e8f2f8"/>'+
+    '<circle cx="0" cy="-192" r="22" fill="#c89a72"/>'+
+    '<path d="M-22 -200 Q-18 -224 0 -226 Q18 -224 22 -200 Q12 -210 0 -208 Q-12 -210 -22 -200 Z" fill="#3a3028"/>'+
+    '<path d="M-16 -160 q16 30 32 0" stroke="#5a6a72" stroke-width="5" fill="none"/>'+
+    '<circle cx="0" cy="-122" r="9" fill="#5a6a72"/>'+
+  '</g>';
+}
+function caraDoc(){
+  return '<rect width="800" height="450" fill="#101a1c"/>'+
+    '<g transform="translate(400,240)">'+
+      '<circle r="150" fill="#c89a72"/>'+
+      '<path d="M-140 -50 Q-90 -160 0 -168 Q90 -160 140 -50 Q90 -110 0 -110 Q-90 -110 -140 -50 Z" fill="#3a3028"/>'+
+      '<ellipse cx="-58" cy="-18" rx="22" ry="14" fill="#fff"/><circle cx="-58" cy="-18" r="7" fill="#14140f"/>'+
+      '<ellipse cx="58" cy="-18" rx="22" ry="14" fill="#fff"/><circle cx="58" cy="-18" r="7" fill="#14140f"/>'+
+      '<path d="M-26 58 Q0 68 26 58" stroke="#5a3a2a" stroke-width="6" fill="none"/>'+
+    '</g>';
+}
+function tuloFig(x,y,s,flip){
+  const tr=flip?'translate('+x+','+y+') scale(-'+s+','+s+')':'translate('+x+','+y+') scale('+s+','+s+')';
+  return '<g transform="'+tr+'">'+
+    '<path d="M-48 0 L-38 -96 L38 -96 L48 0 Z" fill="#6a2a4a"/>'+
+    '<path d="M-56 -96 Q-66 -168 0 -186 Q66 -168 56 -96 Z" fill="#8a3a5a"/>'+
+    '<circle cx="0" cy="-206" r="26" fill="#d8b08c"/>'+
+    '<path d="M-24 -214 Q-18 -236 0 -238 Q18 -236 24 -214 Q12 -224 0 -222 Q-12 -224 -24 -214 Z" fill="#2a2018"/>'+
+    '<path d="M-14 -186 q14 14 28 0" stroke="#5a3a2a" stroke-width="4" fill="none"/>'+
+    '<g fill="#d8b04a"><circle cx="-30" cy="-120" r="6"/><circle cx="30" cy="-120" r="6"/></g>'+
+  '</g>';
+}
+function caraTulo(){
+  return '<rect width="800" height="450" fill="#140c14"/>'+
+    '<g transform="translate(400,240)">'+
+      '<circle r="155" fill="#d8b08c"/>'+
+      '<path d="M-140 -56 Q-90 -160 0 -170 Q90 -160 140 -56 Q90 -110 0 -110 Q-90 -110 -140 -56 Z" fill="#2a2018"/>'+
+      '<ellipse cx="-58" cy="-14" rx="22" ry="13" fill="#fff"/><circle cx="-58" cy="-14" r="7" fill="#14140f"/>'+
+      '<ellipse cx="58" cy="-14" rx="22" ry="13" fill="#fff"/><circle cx="58" cy="-14" r="7" fill="#14140f"/>'+
+      '<path d="M-36 56 Q0 88 36 56 Q0 70 -36 56 Z" fill="#3a1a1a"/>'+
+    '</g>';
+}
+function sillonFig(x,y,s){
+  return '<g transform="translate('+x+','+y+') scale('+s+')">'+
+    '<rect x="-96" y="-30" width="192" height="36" rx="12" fill="#3a2a2a"/>'+
+    '<rect x="-96" y="-150" width="30" height="124" rx="10" fill="#4a3434"/>'+
+    '<rect x="66" y="-150" width="30" height="124" rx="10" fill="#4a3434"/>'+
+    '<rect x="-80" y="-170" width="160" height="146" rx="14" fill="#5a3a3a"/>'+
+    '<path d="M-80 -10 q80 30 160 0 l0 26 q-80 24 -160 0z" fill="#8a9aa2" opacity=".85"/>'+
+    '<circle cx="0" cy="-196" r="24" fill="#d9cbb8"/>'+
+    '<path d="M-24 -204 Q-18 -230 0 -232 Q18 -230 24 -204 Q12 -216 0 -214 Q-12 -216 -24 -204 Z" fill="#1a1410"/>'+
+    '<ellipse cx="-9" cy="-196" rx="4.6" ry="3" fill="#fff"/><circle cx="-9" cy="-196" r="2" fill="#1a2a3a"/>'+
+    '<ellipse cx="9" cy="-196" rx="4.6" ry="3" fill="#fff"/><circle cx="9" cy="-196" r="2" fill="#1a2a3a"/>'+
+    '<path d="M-10 -178 q10 6 20 0" stroke="#6d5a45" stroke-width="3" fill="none"/>'+
+  '</g>';
+}
+function manoFig(x,y,s,marcas){
+  let m='';
+  if(marcas){const v=['1','2','4','8','16'];for(let i=0;i<5;i++){m+='<text x="'+(-80+i*40)+'" y="-150" font-size="22" text-anchor="middle" fill="#ffd166" font-family="monospace">'+v[i]+'</text>';}}
+  return '<g transform="translate('+x+','+y+') scale('+s+')">'+
+    '<path d="M-90 40 q0 -70 20 -80 q0 -60 20 -60 q16 0 18 58 q4 -72 22 -72 q18 0 20 72 q6 -64 24 -62 q18 2 18 66 q10 -44 26 -40 q20 6 10 90 q-12 80 -88 80 q-84 0 -90 -52z" fill="#d9cbb8" stroke="#b09a84" stroke-width="4"/>'+m+
+  '</g>';
+}
+function bombillas(n,val){
+  let s='';
+  for(let i=0;i<n;i++){const on=(val>>(n-1-i))&1;const x=400-((n-1)*46)/2+i*46;
+    s+='<g transform="translate('+x+',250)"><circle r="18" fill="'+(on?'#ffe89a':'#2a3036')+'" stroke="#5a626a" stroke-width="3"/>'+
+       (on?'<circle r="30" fill="#ffe89a" opacity=".28" class="pulso"/>':'')+
+       '<text y="56" font-size="18" text-anchor="middle" fill="'+(on?'#ffe89a':'#5a626a')+'" font-family="monospace">'+(on?'1':'0')+'</text></g>';}
+  return s;
+}
+function marcadorFig(a,b){
+  return '<rect width="800" height="450" fill="#0d1418"/>'+
+    '<g transform="translate(400,240)">'+
+      '<rect x="-300" y="-130" width="600" height="260" rx="12" fill="#14301f" stroke="#3a5a44" stroke-width="8"/>'+
+      '<path d="M0 -110 L0 110" stroke="#3a5a44" stroke-width="4"/>'+
+      '<text x="-150" y="-60" font-size="24" text-anchor="middle" fill="#cfe3d8" font-family="monospace">MISFAR</text>'+
+      '<text x="150" y="-60" font-size="24" text-anchor="middle" fill="#cfe3d8" font-family="monospace">LA MÁQUINA</text>'+
+      '<text x="-150" y="60" font-size="54" text-anchor="middle" fill="#ffe89a" font-family="monospace">'+a+'</text>'+
+      '<text x="150" y="60" font-size="54" text-anchor="middle" fill="#9fd8ff" font-family="monospace">'+b+'</text>'+
+    '</g>';
+}
+
+function releFig(x,y,s,on){
+  return '<g transform="translate('+x+','+y+') scale('+s+')">'+
+    '<rect x="-60" y="-50" width="120" height="100" rx="8" fill="#2a323a" stroke="#5a626a" stroke-width="4"/>'+
+    '<rect x="-40" y="-30" width="26" height="46" rx="4" fill="#8a6a2a"/>'+
+    '<g stroke="#b08a3a" stroke-width="3" fill="none">'+
+      '<path d="M-40 -30 q-10 10 0 20"/><path d="M-40 -14 q-10 10 0 20"/><path d="M-40 2 q-10 10 0 20"/>'+
+    '</g>'+
+    '<path d="M0 -34 L'+(on?'44 -10':'48 -34')+'" stroke="#cfe3f0" stroke-width="7" stroke-linecap="round"/>'+
+    '<circle cx="48" cy="-10" r="6" fill="'+(on?'#4fe0a0':'#5a626a')+'"/>'+
+    '<circle cx="0" cy="-34" r="6" fill="#8a9aa2"/>'+
+  '</g>';
+}
+function tuboFig(x,y,s,on){
+  return '<g transform="translate('+x+','+y+') scale('+s+')">'+
+    '<path d="M-30 40 L-30 -30 q0 -40 30 -40 q30 0 30 40 L30 40 z" fill="#cfe3f0" opacity=".3" stroke="#8a9aa2" stroke-width="4"/>'+
+    '<rect x="-34" y="40" width="68" height="22" rx="6" fill="#3a424a"/>'+
+    (on?'<g class="pulso"><ellipse cy="0" rx="16" ry="30" fill="#ff9a3a" opacity=".85"/><ellipse cy="0" rx="30" ry="46" fill="#ff9a3a" opacity=".25"/></g>':'<ellipse cy="0" rx="14" ry="28" fill="#3a3a42"/>')+
+    '<g stroke="#6a727a" stroke-width="4"><path d="M-16 62 L-16 86"/><path d="M0 62 L0 90"/><path d="M16 62 L16 86"/></g>'+
+  '</g>';
+}
+function tablaVerdad(x,y,s,t,filas){
+  let g='<text x="0" y="-70" font-size="26" text-anchor="middle" fill="#4fe0c0" font-family="monospace">'+t+'</text>';
+  for(let i=0;i<filas.length;i++){
+    g+='<text x="0" y="'+(-20+i*34)+'" font-size="22" text-anchor="middle" fill="#cfe3d8" font-family="monospace">'+filas[i]+'</text>';}
+  return '<g transform="translate('+x+','+y+') scale('+s+')"><rect x="-150" y="-100" width="300" height="'+(60+filas.length*34)+'" rx="10" fill="#0d1a14" stroke="#3a5a44" stroke-width="5"/>'+g+'</g>';
+}
+function bitFig(x,y,s,on){
+  return '<g transform="translate('+x+','+y+') scale('+s+')">'+
+    '<circle r="40" fill="'+(on?'#ffe89a':'#2a3036')+'" stroke="#5a626a" stroke-width="5"/>'+
+    (on?'<circle r="60" fill="#ffe89a" opacity=".25" class="pulso"/>':'')+
+    '<text y="12" font-size="34" text-anchor="middle" fill="'+(on?'#4a3a10':'#5a626a')+'" font-family="monospace">'+(on?'1':'0')+'</text>'+
+  '</g>';
+}
+function reglaCalculo(x,y,s){
+  let m='';
+  const v=[1,2,3,4,5,6,7,8,9,10];
+  for(let i=0;i<v.length;i++){const px=-260+Math.log10(v[i])*520;
+    m+='<path d="M'+px.toFixed(0)+' -26 L'+px.toFixed(0)+' -6" stroke="#4a3a2a" stroke-width="3"/><text x="'+px.toFixed(0)+'" y="-34" font-size="15" text-anchor="middle" fill="#4a3a2a">'+v[i]+'</text>';
+    m+='<path d="M'+px.toFixed(0)+' 6 L'+px.toFixed(0)+' 26" stroke="#4a3a2a" stroke-width="3"/><text x="'+px.toFixed(0)+'" y="46" font-size="15" text-anchor="middle" fill="#4a3a2a">'+v[i]+'</text>';}
+  return '<g transform="translate('+x+','+y+') scale('+s+')">'+
+    '<rect x="-290" y="-60" width="580" height="120" rx="8" fill="#e8dcc0" stroke="#8a7a5a" stroke-width="5"/>'+
+    '<rect x="-290" y="-4" width="580" height="8" fill="#c8b89a"/>'+m+
+  '</g>';
+}
+
+function tacoFig(x,y,s,orden){
+  let g='';const h=[52,78,38,96,64,86,44,70];
+  for(let i=0;i<8;i++){
+    const v=orden?[38,44,52,64,70,78,86,96][i]:h[i];
+    g+='<rect x="'+((i-3.5)*58-24)+'" y="'+(-v)+'" width="48" height="'+v+'" rx="4" fill="#e8dcc0" stroke="#b09a84" stroke-width="4"/>';
+  }
+  return '<g transform="translate('+x+','+y+') scale('+s+')">'+g+'</g>';
+}
+function barrasFig(x,y,s,vals,col){
+  let g='';
+  for(let i=0;i<vals.length;i++){
+    g+='<rect x="'+((i-(vals.length-1)/2)*70-26)+'" y="'+(-vals[i])+'" width="52" height="'+vals[i]+'" rx="5" fill="'+col+'" opacity=".85"/>';
+  }
+  return '<g transform="translate('+x+','+y+') scale('+s+')">'+g+'<path d="M-300 0 L300 0" stroke="#5a6a72" stroke-width="4"/></g>';
+}
+
+const ART = {
+"titulo": baseTaller() + '<rect x="140" y="120" width="520" height="150" rx="14" fill="rgba(0,0,0,.8)"/><text x="400" y="190" font-size="26" text-anchor="middle" fill="#4fe0c0" font-family="monospace">EL PRIMER ALGORITMO</text><text x="400" y="238" font-size="16" text-anchor="middle" fill="#9fd8ff">Mes 39 · semana 7</text>',
+"miguel_abre": caraMiguel(false) + cap("“lo llamábamos algoritmo”","#ffe89a"),
+"misfar_palabra": caraMisfar(false) + cap("“algoritmo”","#b0c4de"),
+"miguel_origen": caraMiguel(false) + cap("“el nombre se lo pusieron los que lo copiaron mal”","#9fd8ff"),
+"misfar_comenta": caraMisfar(false) + cap("“como todo en la historia”","#b0c4de"),
+"titulo_buscar": '<rect width="800" height="450" fill="#140e0a"/><g transform="translate(400,290)"><rect x="-240" y="-90" width="480" height="180" rx="8" fill="#4a4030" stroke="#2a2418" stroke-width="5"/><g fill="#e8dcc0">'+(function(){let s="";for(let i=0;i<22;i++){s+='<rect x="'+(-225+i*21)+'" y="-76" width="15" height="150"/>';}return s;})()+'</g></g><rect x="220" y="90" width="360" height="100" rx="12" fill="rgba(0,0,0,.82)"/><text x="400" y="155" font-size="30" text-anchor="middle" fill="#ffd166" font-family="monospace">BUSCAR</text>',
+"censo": '<rect width="800" height="450" fill="#140e0a"/><g transform="translate(400,250)"><rect x="-280" y="-110" width="560" height="220" rx="8" fill="#4a4030" stroke="#2a2418" stroke-width="5"/><g fill="#e8dcc0">'+(function(){let s="";for(let i=0;i<26;i++){s+='<rect x="'+(-265+i*20.5)+'" y="-96" width="14" height="190"/>';}return s;})()+'</g></g><text x="400" y="400" font-size="20" text-anchor="middle" fill="#ffd166" font-family="monospace">12.000 FICHAS</text>',
+"primer_intento": '<rect width="800" height="450" fill="#0d1116"/><g fill="#e8dcc0" stroke="#b09a84" stroke-width="3">'+(function(){let s="";for(let i=0;i<9;i++){s+='<rect x="'+(50+i*84)+'" y="200" width="66" height="100" rx="5"/>';}return s;})()+'</g><g stroke="#ff8a8a" stroke-width="4" fill="none">'+(function(){let s="";for(let i=0;i<9;i++){s+='<path d="M'+(83+i*84)+' 170 l0 24"/>';}return s;})()+'</g>' + cap("una por una, desde la primera","#ff8a8a"),
+"suri_tarda": caraSuri() + cap("“catorce minutos, y depende de la suerte”","#9fd8ff"),
+"misfar_archivo": caraMisfar(false) + cap("“¿usted busca así en un archivo?”","#b0c4de"),
+"suri_no": caraSuri() + cap("“abro por la mitad”","#ffe89a"),
+"misfar_pues": caraMisfar(false) + cap("“pues eso”","#b0c4de"),
+"mitad": '<rect width="800" height="450" fill="#0d1116"/><g transform="translate(400,250)"><rect x="-300" y="-40" width="300" height="80" rx="8" fill="#2a3a2a" stroke="#4fe0a0" stroke-width="4"/><rect x="0" y="-40" width="300" height="80" rx="8" fill="#3a2a2a" stroke="#ff6b6b" stroke-width="4" opacity=".4"/><path d="M0 -90 L0 90" stroke="#ffd166" stroke-width="6"/><text x="-150" y="10" font-size="19" text-anchor="middle" fill="#4fe0a0" font-family="monospace">AQUÍ ESTÁ</text><text x="150" y="10" font-size="19" text-anchor="middle" fill="#ff6b6b" font-family="monospace">FUERA</text></g>',
+"cuentas": '<rect width="800" height="450" fill="#0d1116"/><g font-family="monospace" text-anchor="middle"><text x="220" y="230" font-size="42" fill="#ff8a8a">12.000</text><text x="220" y="280" font-size="16" fill="#8a9aa2">una por una</text><text x="400" y="230" font-size="30" fill="#5a6a72">→</text><text x="580" y="230" font-size="42" fill="#4fe0a0">14</text><text x="580" y="280" font-size="16" fill="#8a9aa2">por mitades</text></g>',
+"suri_asombro": caraSuri() + cap("“catorce. no catorce mil.”","#4fe0a0"),
+"miguel_explica": '<rect width="800" height="450" fill="#0d1116"/><g font-family="monospace" font-size="19" fill="#cfe3d8">'+(function(){let s="";const v=[12000,6000,3000,1500,750,375,188,94,47,24,12,6,3,1];for(let i=0;i<14;i++){s+='<rect x="'+(60+i*48)+'" y="'+(360-Math.log2(v[i])*22)+'" width="38" height="'+(Math.log2(v[i])*22)+'" fill="#4fe0a0" opacity=".5"/>';}return s;})()+'</g><text x="400" y="110" font-size="18" text-anchor="middle" fill="#4fe0a0" font-family="monospace">12000 → 6000 → 3000 → ... → 1</text>',
+"miguel_log": '<rect width="800" height="450" fill="#140e0a"/>' + reglaCalculo(400,170,0.8) + '<g font-family="monospace" font-size="18" fill="#ffd166"><text x="400" y="300" text-anchor="middle">cuántas veces puedes partir por la mitad</text><text x="400" y="350" text-anchor="middle" font-size="26">= LOGARITMO</text></g>',
+"lina_vuelta": caraLina() + cap("“mi regla y tu censo son la misma cosa”","#ffb3d9"),
+"miguel_si": caraMiguel(false) + cap("“eso pasa mucho y casi nunca se nota”","#ffe89a"),
+"titulo_ordenar": '<rect width="800" height="450" fill="#0d1116"/>' + tacoFig(400,320,1.0,false) + '<rect x="210" y="80" width="380" height="100" rx="12" fill="rgba(0,0,0,.82)"/><text x="400" y="145" font-size="30" text-anchor="middle" fill="#ffd166" font-family="monospace">ORDENAR</text>',
+"pega": '<rect width="800" height="450" fill="#0d1116"/><g fill="#e8dcc0" stroke="#b09a84" stroke-width="3">'+(function(){let s="";for(let i=0;i<16;i++){s+='<g transform="translate('+(90+(i*89)%640)+','+(150+(i*107)%230)+') rotate('+((i*53)%70-35)+')"><rect x="-34" y="-46" width="68" height="92" rx="5"/></g>';}return s;})()+'</g>' + cap("solo funciona si está ordenado","#ff8a8a"),
+"ordenar": baseTaller() + suriFig(240,380,0.95,false) + linaFig(420,380,1.0,false) + viejoFig(600,400,0.85,false) + cap("dos días discutiendo","#9fd8ff"),
+"misfar_mira2": baseTaller() + misfarFig(400,375,1.25,false) + cap("los dejó discutir","#b0c4de"),
+"misfar_metodo": '<rect width="800" height="450" fill="#140e0a"/>'+[["A",130],["B",270],["C",410],["D",550],["E",690]].map(function(t,i){const n=3+((i*7)%4);let s='<text x="'+t[1]+'" y="400" font-size="22" text-anchor="middle" fill="#ffd166" font-family="monospace">'+t[0]+'</text>';for(let k=0;k<n;k++){s+='<rect x="'+(t[1]-34)+'" y="'+(350-k*26)+'" width="68" height="22" rx="4" fill="#e8dcc0" stroke="#b09a84" stroke-width="3"/>';}return s;}).join(""),
+"silencio2": baseTaller() + suriFig(250,380,0.95,false) + misfarFig(430,375,1.1,false) + linaFig(610,380,0.9,false) + cap("nadie dijo nada","#9fd8ff"),
+"suri_cuenta": caraSuri() + cap("“eso es un algoritmo de ordenación”","#ffe89a"),
+"misfar_que": caraMisfar(false) + cap("“eso es mi trabajo”","#b0c4de"),
+"lo_escriben": '<rect width="800" height="450" fill="#0d1116"/>' + tacoFig(400,320,1.0,true) + cap("doce mil fichas en once minutos","#4fe0a0"),
+"nombre": baseTaller() + linaFig(400,380,1.25,false) + cap("ponerle nombre al método","#ffb3d9"),
+"lina_nombre": caraLina() + cap("“Método de Misfar”","#ffe89a"),
+"reaccion": caraMisfar(false) + cap("se puso rojo","#ff8a8a"),
+"misfar_enfado": caraMisfar(true) + cap("“¡cuarenta años haciéndolo gratis!”","#ffe89a"),
+"misfar_enfado2": caraMisfar(true) + cap("“¡por montón! ¡y aparte la primera letra!”","#ffe89a"),
+"risas": baseTaller() + docFig(620,390,1.1) + misfarFig(260,375,1.0,true) + cap("Doc tuvo que salir para reírse","#ffe0a3"),
+"titulo_comprimir": '<rect width="800" height="450" fill="#0d1116"/><g transform="translate(400,290)"><g fill="none" stroke="#5a4a44" stroke-width="8">'+(function(){let s="";for(let r=0;r<4;r++)for(let k=0;k<6;k++){s+='<circle cx="'+((k-2.5)*62)+'" cy="'+((r-1.5)*52)+'" r="18"/>';}return s;})()+'</g></g><rect x="180" y="70" width="440" height="100" rx="12" fill="rgba(0,0,0,.82)"/><text x="400" y="135" font-size="26" text-anchor="middle" fill="#ff8a8a" font-family="monospace">LO QUE NO CABE</text>',
+"suri_cuentas": basePizarra() + suriFig(280,380,1.1,false) + cap("la cuenta que nadie quería hacer","#9fd8ff"),
+"suri_calcula": basePizarra() + '<g font-family="monospace" fill="#cfe3d8"><text x="400" y="150" font-size="21" text-anchor="middle">80.000.000.000 neuronas</text><text x="400" y="196" font-size="21" text-anchor="middle">× miles de conexiones</text><text x="400" y="260" font-size="25" text-anchor="middle" fill="#ff8a8a">= billones de números</text></g>',
+"suri_calcula2": '<rect width="800" height="450" fill="#0d1116"/>' + barrasFig(400,340,1.0,[8,240],"#ff8a8a") + '<g font-family="monospace" font-size="16" text-anchor="middle"><text x="365" y="380" fill="#4fe0a0">lo que tenemos</text><text x="435" y="408" fill="#ff8a8a">lo que hace falta</text></g>',
+"silencio3": baseTaller() + suriFig(250,380,0.95,false) + sillonFig(430,370,0.85) + linaFig(620,380,0.9,false) + cap("esta vez no fue admiración","#ff8a8a"),
+"miguel_no_rendir": caraMiguel(false) + cap("“¿cuántas son iguales entre sí?”","#9fd8ff"),
+"suri_piensa": caraSuri() + cap("“...casi todas”","#ffe89a"),
+"idea_comprimir": '<rect width="800" height="450" fill="#0d1116"/><g font-family="monospace" font-size="20" fill="#8a9aa2">'+(function(){let s="";for(let i=0;i<11;i++){s+='<text x="300" y="'+(90+i*30)+'" text-anchor="end">0 1 1 0 1</text>';}return s;})()+'</g><text x="520" y="250" font-size="22" fill="#4fe0a0" font-family="monospace">× 11</text>',
+"miguel_comprimir": '<rect width="800" height="450" fill="#0d1116"/><g transform="translate(400,250)"><rect x="-300" y="-60" width="260" height="120" rx="10" fill="#1a222a" stroke="#ff8a8a" stroke-width="4"/><text x="-170" y="-10" font-size="17" text-anchor="middle" fill="#ff8a8a" font-family="monospace">mil veces</text><text x="-170" y="24" font-size="17" text-anchor="middle" fill="#ff8a8a" font-family="monospace">lo mismo</text><text x="0" y="10" font-size="28" text-anchor="middle" fill="#5a6a72">→</text><rect x="40" y="-60" width="260" height="120" rx="10" fill="#1a222a" stroke="#4fe0a0" stroke-width="4"/><text x="170" y="-10" font-size="17" text-anchor="middle" fill="#4fe0a0" font-family="monospace">una vez</text><text x="170" y="24" font-size="17" text-anchor="middle" fill="#4fe0a0" font-family="monospace">+ «mil»</text></g>',
+"lina_tejido": caraLina() + cap("“las tejedoras apuntan «doce iguales»”","#ffb3d9"),
+"prueba_compresion": '<rect width="800" height="450" fill="#0d1116"/><g transform="translate(400,250)"><rect x="-180" y="-130" width="360" height="260" rx="8" fill="#101820" stroke="#3a424a" stroke-width="4"/><g fill="#4fe0a0" opacity=".55">'+(function(){let s="";for(let i=0;i<60;i++){s+='<circle cx="'+(-160+(i*53)%320)+'" cy="'+(-110+(i*71)%230)+'" r="4"/>';}return s;})()+'</g><text y="150" font-size="16" text-anchor="middle" fill="#8a9aa2" font-family="monospace">pulgar + mejilla (Cap. 88)</text></g>',
+"resultado_compresion": '<rect width="800" height="450" fill="#0d1116"/>' + barrasFig(400,330,1.0,[240,6],"#4fe0a0") + '<text x="400" y="390" font-size="19" text-anchor="middle" fill="#4fe0a0" font-family="monospace">40 veces menos · idéntico al desplegar</text>',
+"misfar_comprime": caraMisfar(false) + cap("“o sea que ahorra papel”","#b0c4de"),
+"miguel_mas": caraMiguel(false) + cap("“entre diez años y tres meses”","#ffe89a"),
+"pero": basePizarra() + '<g font-family="monospace" fill="#ff8a8a"><text x="400" y="170" font-size="20" text-anchor="middle">÷ 40</text><text x="400" y="240" font-size="24" text-anchor="middle">SIGUE SIN CABER</text></g>',
+"pero2": '<rect width="800" height="450" fill="#07090c"/>' + suriFig(330,390,1.1,false) + '<rect x="470" y="150" width="260" height="190" rx="8" fill="#14301f" stroke="#3a5a44" stroke-width="5"/>' + cap("no se lo dijo a nadie hasta la mañana","#9fd8ff"),
+"suri_confiesa": caraSuri() + cap("“falta mucho todavía”","#ff8a8a"),
+"miguel_acepta": caraMiguel(false) + cap("“ayer faltaba infinito y hoy falta una cantidad”","#ffe89a"),
+"titulo_lista": '<rect width="800" height="450" fill="#1a2026"/><rect x="170" y="150" width="460" height="100" rx="12" fill="rgba(0,0,0,.6)"/><text x="400" y="215" font-size="24" text-anchor="middle" fill="#e8e8e0" font-family="monospace">LO QUE QUEDA ESCRITO</text>',
+"pared": '<rect width="800" height="450" fill="#1a2026"/><g font-family="monospace" text-anchor="middle" fill="#e8e8e0" font-size="16"><text x="400" y="110" opacity=".45">LA MEMORIA QUE SE BORRA NO ES MEMORIA</text><text x="400" y="170" opacity=".45">LO QUE NO ESTÁ ESCRITO, NO PASA</text><text x="400" y="230" opacity=".45">Y LO QUE ESTÁ ESCRITO, PASA AUNQUE SEA IDIOTA</text><text x="400" y="310" font-size="19" fill="#ffd166">LO MISMO, HECHO DE OTRA FORMA,</text><text x="400" y="344" font-size="19" fill="#ffd166">CUESTA MIL VECES MENOS</text></g>',
+"frase": '<rect width="800" height="450" fill="#1a2026"/><g font-family="monospace" text-anchor="middle" fill="#ffd166"><text x="400" y="220" font-size="22">LO MISMO, HECHO DE OTRA FORMA,</text><text x="400" y="262" font-size="22">CUESTA MIL VECES MENOS</text></g>',
+"marcador": marcadorFig("2","3"),
+"viejo_dice": caraViejo() + cap("“usted lo ha inventado sin enterarse”","#ffe89a"),
+"misfar_cierre": caraMisfar(false) + cap("“pues páguemelo”","#ffe89a"),
+"cierre": '<rect width="800" height="450" fill="#07090c"/><g transform="translate(600,290)"><rect x="-120" y="-90" width="240" height="180" rx="8" fill="#4a4030" stroke="#2a2418" stroke-width="5"/></g>' + misfarFig(300,400,1.1,false) + cap("le echó la culpa al polvo del archivo","#ff8a8a"),
+"negro": '<rect width="800" height="450" fill="#000"/><text x="400" y="240" font-size="46" text-anchor="middle" fill="#8fa8bb" letter-spacing="6">CONTINUARÁ...</text>'
+};
+
+/* ============================================================
+   MOTOR DEL ANIMATIC
+   ============================================================ */
+const $ = id => document.getElementById(id);
+const artG = $("art"), shotChip = $("shotChip"), whoChip = $("whoChip"),
+      subtitle = $("subtitle"), camline = $("camline"), promptline = $("promptline"),
+      bar = $("bar"), btnPlay = $("btnPlay"), btnVoz = $("btnVoz");
+
+let idx = 0, playing = false, voicesOn = false, timer = null, timer2 = null,
+    speakingNow = false, pendingAdvance = false;
+
+function deUnicode(s){
+  let out = "";
+  for (const ch of s){
+    const cp = ch.codePointAt(0);
+    if (cp >= 0x1D5D4 && cp <= 0x1D5ED) out += String.fromCharCode(65 + cp - 0x1D5D4);
+    else if (cp >= 0x1D5EE && cp <= 0x1D607) out += String.fromCharCode(97 + cp - 0x1D5EE);
+    else if (cp >= 0x1D608 && cp <= 0x1D621) out += String.fromCharCode(65 + cp - 0x1D608);
+    else if (cp >= 0x1D622 && cp <= 0x1D63B) out += String.fromCharCode(97 + cp - 0x1D622);
+    else if (cp >= 0x1D63C && cp <= 0x1D655) out += String.fromCharCode(65 + cp - 0x1D63C);
+    else if (cp >= 0x1D656 && cp <= 0x1D66F) out += String.fromCharCode(97 + cp - 0x1D656);
+    else if (cp >= 0x1D7CE && cp <= 0x1D7D7) out += String.fromCharCode(48 + cp - 0x1D7CE);
+    else if (cp >= 0x1D7EC && cp <= 0x1D7F5) out += String.fromCharCode(48 + cp - 0x1D7EC);
+    else out += ch;
+  }
+  return out;
+}
+
+function fmt(t){
+  return t.replace(/\*\*(.+?)\*\*/g,"<strong>$1</strong>")
+          .replace(/\*(.+?)\*/g,"<em>$1</em>");
+}
+function limpio(t){
+  return deUnicode(t).replace(/\*\*/g,"").replace(/\*/g,"")
+          .replace(/[«»]/g,"").trim();
+}
+
+function paletaPara(q){
+  if (q === "MIGUEL") return "El Pálido sentado en un sillón con manta, taller de relés";
+  if (q === "MISFAR") return "anciano con visera verde y ábaco de hueso, archivo de fichas";
+  if (q === "SURI") return "niña de 9 años, overol gris-verde, pizarra verde con cuentas";
+  if (q === "LINA") return "mujer de cabello largo, bufanda ámbar, pluma en la mano";
+  if (q === "DOC") return "cirujano con bata blanca saliendo por una puerta";
+  if (q === "VIEJO") return "ingeniero mayor ante un marcador de tiza";
+  return "archivo de fichas de madera, montones de tarjetas, pizarra con cuentas grandes, pared con frases de tiza";
+}
+
+function promptIA(p){
+  const [quien, vin, , plano, dur] = p;
+  return "Prompt IA futuro: " + plano + ". Personaje: " + quien +
+         ". Acción/viñeta: " + vin + ". Paleta: " + paletaPara(quien) +
+         ". Estilo animatic 2D, líneas simples, sin texto en pantalla. Duración " + dur + "s.";
+}
+
+function render(){
+  const p = planes[idx];
+  const [quien, vin, dialogo, plano, dur] = p;
+
+  artG.innerHTML = ART[vin] || ART["titulo"];
+
+  shotChip.textContent = "PLANO " + String(idx + 1).padStart(2, "0") + " · " + vin;
+  whoChip.textContent = quien;
+  const cls = quien === "MISFAR" ? "viejo"
+    : quien === "MIGUEL" ? "miguel"
+    : quien === "SHIMAITÍN" ? "shim"
+    : quien === "ZAREK" ? "zarek"
+    : quien === "SURI" ? "suri"
+    : quien === "VIEJO" ? "viejo"
+    : quien === "PIRO" ? "piro"
+    : quien === "LINA" ? "lina"
+    : quien === "KAEL" ? "kael"
+    : "narr";
+  whoChip.className = "chip " + cls;
+
+  subtitle.innerHTML = fmt(dialogo);
+
+  camline.innerHTML = "<b>Cámara/lente:</b> " + plano + " &nbsp;·&nbsp; <b>Duración:</b> " + dur + "s";
+  promptline.textContent = promptIA(p);
+
+  bar.style.width = ((idx) / (planes.length - 1) * 100) + "%";
+}
+
+let vozES = null;
+function cargarVoces(){
+  if (!("speechSynthesis" in window)) return;
+  const vs = speechSynthesis.getVoices() || [];
+  const es = vs.filter(v => /^es/i.test(v.lang || ""));
+  vozES = es.find(v => /es-(ES|MX|CO|US|AR)/i.test(v.lang)) || es[0] || null;
+}
+if ("speechSynthesis" in window){
+  cargarVoces();
+  speechSynthesis.onvoiceschanged = cargarVoces;
+}
+
+function hablar(texto, quien){
+  if (!("speechSynthesis" in window)) return;
+  try { speechSynthesis.cancel(); } catch(e){}
+  const u = new SpeechSynthesisUtterance(limpio(texto));
+  u.lang = vozES ? vozES.lang : "es-ES";
+  if (vozES) u.voice = vozES;
+
+  if (quien === "MISFAR"){ u.rate = 1.0; u.pitch = 0.7; }
+  else if (quien === "MIGUEL"){ u.rate = 0.92; u.pitch = 0.85; }
+  else if (quien === "SURI"){ u.rate = 1.05; u.pitch = 1.35; }
+  else if (quien === "ZAREK"){ u.rate = 1.15; u.pitch = 0.7; }
+  else if (quien === "VIEJO"){ u.rate = 0.88; u.pitch = 0.7; }
+  else if (quien === "PIRO"){ u.rate = 1.02; u.pitch = 0.95; }
+  else if (quien === "LINA"){ u.rate = 0.95; u.pitch = 1.15; }
+  else if (quien === "KAEL"){ u.rate = 0.9; u.pitch = 0.65; }
+  else if (quien === "SHIMAITÍN"){ u.rate = 1.1; u.pitch = 0.55; }
+  else { u.rate = 0.96; u.pitch = 0.9; }
+
+  speakingNow = true;
+  u.onend = () => {
+    speakingNow = false;
+    if (pendingAdvance){ pendingAdvance = false; clearTimeout(timer2); siguiente(); }
+  };
+  u.onerror = () => { speakingNow = false; };
+  try { speechSynthesis.speak(u); } catch(e){ speakingNow = false; }
+}
+
+function programar(){
+  clearTimeout(timer); clearTimeout(timer2);
+  const dur = planes[idx][4];
+  timer = setTimeout(() => {
+    if (!playing) return;
+    if (speakingNow){
+      pendingAdvance = true;
+      timer2 = setTimeout(() => {
+        if (pendingAdvance){
+          pendingAdvance = false; speakingNow = false;
+          try { speechSynthesis.cancel(); } catch(e){}
+          siguiente();
+        }
+      }, 9000);
+    } else {
+      siguiente();
+    }
+  }, dur * 1000);
+}
+
+function lanzarPlano(){
+  render();
+  clearTimeout(timer); clearTimeout(timer2);
+  pendingAdvance = false;
+  if (voicesOn) hablar(planes[idx][2], planes[idx][0]);
+  else speakingNow = false;
+  if (playing) programar();
+}
+
+function siguiente(){
+  idx = (idx + 1) % planes.length;
+  lanzarPlano();
+}
+function anterior(){
+  idx = (idx - 1 + planes.length) % planes.length;
+  lanzarPlano();
+}
+
+btnPlay.addEventListener("click", () => {
+  playing = !playing;
+  btnPlay.textContent = playing ? "⏸ PAUSAR" : "▶ REPRODUCIR";
+  btnPlay.classList.toggle("on", playing);
+  if (playing){
+    if (voicesOn) hablar(planes[idx][2], planes[idx][0]);
+    programar();
+  } else {
+    clearTimeout(timer); clearTimeout(timer2);
+    pendingAdvance = false; speakingNow = false;
+    try { speechSynthesis.cancel(); } catch(e){}
+  }
+});
+
+btnVoz.addEventListener("click", () => {
+  voicesOn = !voicesOn;
+  btnVoz.classList.toggle("on", voicesOn);
+  btnVoz.textContent = voicesOn ? "🔊 VOCES ACTIVADAS" : "🔇 ACTIVAR VOCES";
+  if (!voicesOn){
+    try { speechSynthesis.cancel(); } catch(e){}
+    speakingNow = false; pendingAdvance = false;
+    if (playing) programar();
+  } else {
+    cargarVoces();
+    hablar(planes[idx][2], planes[idx][0]);
+    if (playing) programar();
+  }
+});
+
+$("btnPrev").addEventListener("click", anterior);
+$("btnNext").addEventListener("click", siguiente);
+
+document.addEventListener("keydown", e => {
+  if (e.code === "Space"){ e.preventDefault(); btnPlay.click(); }
+  if (e.code === "ArrowRight") siguiente();
+  if (e.code === "ArrowLeft") anterior();
+});
+
+/* arranque */
+lanzarPlano();
+
+/* ============================================================
+   LISTA DE VERIFICACIÓN DE CONSISTENCIA — NO CAMBIAR NUNCA
+
+   MISFAR — el método de ordenar es suyo y lleva su nombre.
+   - 70 años, visera verde, ábaco al cuello, HABLA GRITANDO.
+   - PRIMERA TOS al final del capítulo: es el mercurio del Cap. 93.
+     No explicarlo aquí. Muere en el Cap. 97.
+   SURI — niña de 9 años. NUNCA sexualizarla ni romantizarla.
+   - Ella trae la mala noticia dos veces y no se la calla.
+   MIGUEL — sentado, 40 lpm. NUNCA sexualizarlo ni romantizarlo.
+   LINA — bautiza el método y explica la compresión con el tejido.
+
+   TONO — cómico en el centro (la indignación de Misfar por no cobrar),
+   honesto al final. NO se celebra un triunfo que no existe.
+
+   CIENCIA — NO CAMBIAR
+   - Buscar por mitades: 12.000 fichas en 14 pasos = logaritmo.
+   - Ordenar por montones de letras es un algoritmo de ordenación.
+   - La compresión aquí es SIN PÉRDIDA: al desplegar sale idéntico.
+   - Aun comprimiendo 40 veces, el cerebro completo NO CABE.
+     Este déficit queda abierto y es deuda de la serie.
+
+   REGLAS DE DIRECCIÓN
+   - La regla de cálculo del Cap. 92 reaparece en el plano del logaritmo.
+   - La pared acumula ya cuatro frases; se leen juntas una vez.
+   - El marcador NO cambia en este capítulo.
+   ============================================================ */
+</script>
+</body>
+</html>
