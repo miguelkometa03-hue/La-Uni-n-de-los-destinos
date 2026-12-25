@@ -227,6 +227,22 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 - Universitas Drakensis cerca de la presa. La filosofía fracasa (Alfa: Cazo, luego existo). Física: átomo, Tubo de Crookes y primera radiografía, con la mano de Sumi-Dinami (hija del Alfa, escamas turquesa, anillo de cobre).
 - Sumi y Dientes-Chuecos (ex ladrón, ahora en logística) son los dos primeros estudiantes: nace la Facultad de Ciencias. Próximo: Química Inorgánica.
 
+## Cap. Xxvii — Continuidad
+
+- De 100 estudiantes quedan seis (Sumi Dinami, Dientes-Chuecos y cuatro jóvenes): el Gremio de la Vida. Biología molecular: célula como ciudad amurallada; extracción de ADN de Fruta-Hígado; azul de metileno y cromosomas. Brindis: Por el Genoma. Inicia la caza de la inmortalidad.
+
+## Cap. Xxviii — Continuidad
+
+- Triodo (tungsteno, rejilla de cobre, placa de níquel, vacío con mercurio): primera radio. Capacitores y bobinas.
+- Motor de ciclo Otto de 4 cilindros, bioetanol al 99%, bujía de caolín: camión Hércules (40 km/h).
+- Miguel siente que explotan a los mineros; murmullos: el Gran Sharmu ama más a sus máquinas que a sus hijos.
+
+## Cap. Xxix — Continuidad
+
+- Derrumbe en la Mina Sur: Gorko queda con paraplejia irreversible. Revuelta ludita (el Chamán, la madre de Gorko); huelga general y apagón; solo queda la Torre de la Universidad.
+- La radio capta a la IA de Custodia de la nave Prometeo (Protocolo Lázaro): los cuerpos originales de Miguel (14 años) y Shimaitín están en estasis criogénica (soporte vital 15%). Los Auditores (naves clase Borrador) queman planetas y se acercan a Drako.
+- Miguel pide Silencio Total a la IA y se dirige a la tribu por megafonía: Les he fallado.
+
 ## Reglas De Dirección
 
 - Nunca todo plano y desde lejos: alternar primerísimo plano de manos/ objetos, primer plano de rostro, plano por encima del hombro, detalle, contrapicado, reacciones.

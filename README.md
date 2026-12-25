@@ -50,7 +50,10 @@ herramientas/       Scripts auxiliares (voces)
 | 24 | El Muro que Detuvo al Rio y la Rebelion de la Panza Llena | ✅ | ⏳ | pendiente |
 | 25 | El Templo de Cloro y la Ducha de la Inmortalidad | ✅ | ⏳ | pendiente |
 | 26 | La Pizarra de los Huesos y el Pienso luego como | ✅ | ⏳ | pendiente |
-| 27 a 200 | Por escribir | | | |
+| 27 | La Desercion Masiva y el Hilo Blanco de la Vida | ✅ | ⏳ | pendiente |
+| 28 | La Sinfonia de las Valvulas y el Rugido del Alcohol | ✅ | ⏳ | pendiente |
+| 29 | El Silencio de la Huelga y la Voz del Cielo | ✅ | ⏳ | pendiente |
+| 30 a 200 | Por escribir | | | |
 
 ✅ listo · ⏳ pendiente.
 
