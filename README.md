@@ -110,7 +110,10 @@ herramientas/       Scripts auxiliares (voces)
 | 84 | La Piedra que Grita | ✅ | ⏳ | pendiente |
 | 85 | El Tigre Químico y la Nube de Vapor | ✅ | ⏳ | pendiente |
 | 86 | La Suspensión Magnética y el Espejo de Molibdeno | ✅ | ⏳ | pendiente |
-| 87 a 200 | Por escribir | | | |
+| 87 | El Fuego Invisible | ✅ | ⏳ | pendiente |
+| 88 | El Cartógrafo de la Mente | ✅ | ⏳ | pendiente |
+| 89 | El Telar de Carne | ✅ | ⏳ | pendiente |
+| 90 a 200 | Por escribir | | | |
 
 ✅ listo · ⏳ pendiente.
 

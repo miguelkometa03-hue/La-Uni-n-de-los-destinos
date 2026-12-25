@@ -1,0 +1,1080 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>La Unión de los destinos — Cap. LXXXIX: El Telar de Carne</title>
+<style>
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0;background:#070a0d;color:#e8eef4;
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  body{padding:10px 10px 34px}
+  .wrap{max-width:860px;margin:0 auto}
+  header{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:8px;flex-wrap:wrap}
+  h1{font-size:14px;letter-spacing:.12em;text-transform:uppercase;margin:0;color:#7fd4c1;font-weight:800}
+  .sub{font-size:11px;color:#7d8c99;letter-spacing:.06em}
+
+  .stage{position:relative;width:100%;aspect-ratio:16/9;background:#000;border-radius:12px;
+    overflow:hidden;border:1px solid #1b2730;box-shadow:0 0 0 1px #0d1418 inset}
+  .stage svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+
+  .chip{position:absolute;font-size:11px;font-weight:800;letter-spacing:.08em;
+    padding:4px 8px;border-radius:6px;background:rgba(4,8,11,.72);border:1px solid rgba(120,170,190,.35);
+    color:#bfe8ff;text-transform:uppercase;backdrop-filter:blur(2px)}
+  #shotChip{top:8px;left:8px}
+  #whoChip{top:8px;right:8px;color:#ffd98a;border-color:rgba(255,200,110,.4)}
+  #whoChip.miguel{color:#8ec5ff;border-color:rgba(90,160,255,.5)}
+  #whoChip.shim{color:#7ff0b6;border-color:rgba(90,240,170,.5)}
+  #whoChip.zarek{color:#ffb3b3;border-color:rgba(255,120,120,.5)}
+  #whoChip.suri{color:#9fe8ff;border-color:rgba(120,220,255,.5)}
+  #whoChip.kael{color:#d0d8c8;border-color:rgba(200,210,190,.45)}
+  #whoChip.lina{color:#ffb3d9;border-color:rgba(255,150,210,.45)}
+  #whoChip.viejo{color:#b0c4de;border-color:rgba(170,190,220,.5)}
+  #whoChip.piro{color:#ffe0a3;border-color:rgba(255,215,150,.5)}
+  #whoChip.narr{color:#c9b28a;border-color:rgba(200,170,120,.4)}
+
+  .subtitle{position:absolute;left:0;right:0;bottom:0;padding:10px 14px 14px;
+    background:linear-gradient(to top,rgba(0,0,0,.92),rgba(0,0,0,.55) 70%,transparent);
+    font-size:clamp(14px,4.1vw,21px);line-height:1.28;font-weight:700;text-align:center;
+    color:#fff;text-shadow:0 2px 6px #000;min-height:56px;display:flex;align-items:flex-end;justify-content:center}
+  .subtitle strong{color:#ffe89a}
+  .subtitle em{color:#9fd8ff;font-style:italic}
+
+  .metaline{margin-top:8px;font-size:11.5px;color:#7d8c99;line-height:1.45;word-break:break-word}
+  .metaline b{color:#a9d7e8;font-weight:700}
+  .promptline{margin-top:4px;font-size:11px;color:#5f7484;line-height:1.4;font-style:italic;word-break:break-word}
+
+  .controls{display:flex;gap:8px;margin-top:12px}
+  button{flex:1;padding:13px 8px;border-radius:10px;border:1px solid #22313c;background:#101a21;
+    color:#d8e8f2;font-size:13px;font-weight:800;letter-spacing:.04em;cursor:pointer;transition:.12s}
+  button:active{transform:scale(.97);background:#17252f}
+  #btnPlay{background:#12414a;border-color:#1d6b78;color:#9ff0ff;flex:1.4}
+  #btnPlay.on{background:#4a1f1f;border-color:#8a3a3a;color:#ffb3b3}
+  #btnVoz{margin-top:8px;width:100%;flex:none;background:#1b2a17;border-color:#3a6b34;color:#9df08a}
+  #btnVoz.on{background:#2f6b3a;border-color:#6fe08a;color:#eaffea}
+
+  .bar{height:5px;background:#12202a;border-radius:99px;margin-top:10px;overflow:hidden}
+  .bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#2f8f7a,#7fd4c1);transition:width .3s}
+
+  .biblia{margin-top:22px;border-top:1px solid #16232c;padding-top:14px}
+  .biblia h2{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#7fd4c1;margin:0 0 10px}
+  .refs{display:flex;gap:8px;margin-bottom:10px;flex-wrap:wrap}
+  .ref{flex:1 1 220px;background:#0c1419;border:1px solid #17242d;border-radius:8px;overflow:hidden}
+  .ref svg{display:block;width:100%;height:auto}
+  .ref span{display:block;font-size:10.5px;padding:6px 8px;color:#93a6b3;letter-spacing:.05em}
+  .card{background:#0c1419;border:1px solid #17242d;border-left:3px solid #2a4d86;
+    border-radius:8px;padding:10px 12px;margin-bottom:8px}
+  .card::after{content:"";display:block;clear:both}
+  .card.shim{border-left-color:#2f6b3a}
+  .card.clon{border-left-color:#6a6a6a}
+  .card.madre{border-left-color:#c98a1e}
+  .card.aud{border-left-color:#c0392b}
+  .card.zarek{border-left-color:#c0392b}
+  .card.suri{border-left-color:#2f9a8a}
+  .card.viejo{border-left-color:#5a7a9a}
+  .card.piro{border-left-color:#b8862a}
+  .card.lina{border-left-color:#b04a7a}
+  .card.kael{border-left-color:#8a9a7a}
+  .card.torre{border-left-color:#3a7bd8}
+  .card.reino{border-left-color:#6a2a2a}
+  .card h3{margin:0 0 5px;font-size:12.5px;letter-spacing:.05em;color:#dff0ff}
+  .card p{margin:0;font-size:11.5px;line-height:1.5;color:#93a6b3}
+  .card p b{color:#cfe3f0}
+  .thumb{float:left;margin:2px 10px 6px 0;border-radius:8px;border:1px solid #1b2730}
+  .nota{font-size:10.5px;color:#7d8c99;margin-top:6px;line-height:1.45;font-style:italic}
+
+  .pulso{animation:pulso 1s infinite}
+  @keyframes pulso{0%,100%{opacity:1}50%{opacity:.35}}
+  .temblor{animation:temblor .28s infinite}
+  @keyframes temblor{0%,100%{transform:translate(0,0)}25%{transform:translate(-1.5px,1px)}75%{transform:translate(1.5px,-1px)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <h1>La Unión de los destinos</h1>
+    <div class="sub">CAP. LXXXIX · EL TELAR DE CARNE · ANIMATIC</div>
+  </header>
+
+  <div class="stage" id="stage">
+    <svg id="svg" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs>
+        <pattern id="rain" width="26" height="60" patternUnits="userSpaceOnUse">
+          <line x1="14" y1="0" x2="8" y2="46" stroke="#cfe3f0" stroke-width="1.6" opacity=".55"/>
+        </pattern>
+        <pattern id="stars" width="90" height="90" patternUnits="userSpaceOnUse">
+          <circle cx="10" cy="20" r="1.4" fill="#fff" opacity=".9"/>
+          <circle cx="55" cy="62" r="1.1" fill="#fff" opacity=".6"/>
+          <circle cx="76" cy="14" r="1.6" fill="#cfe0ff" opacity=".8"/>
+          <circle cx="32" cy="80" r="1" fill="#fff" opacity=".5"/>
+        </pattern>
+        <radialGradient id="halo">
+          <stop offset="0" stop-color="#ffe9a3" stop-opacity=".9"/>
+          <stop offset="1" stop-color="#ffe9a3" stop-opacity="0"/>
+        </radialGradient>
+        <radialGradient id="zafiro">
+          <stop offset="0" stop-color="#eaf8ff" stop-opacity=".95"/>
+          <stop offset=".45" stop-color="#3a8aff" stop-opacity=".8"/>
+          <stop offset="1" stop-color="#0a2a7a" stop-opacity="0"/>
+        </radialGradient>
+        <radialGradient id="fuego">
+          <stop offset="0" stop-color="#fff0b0" stop-opacity="1"/>
+          <stop offset=".5" stop-color="#ffb84d" stop-opacity=".8"/>
+          <stop offset="1" stop-color="#ff6b1c" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+      <g id="art"></g>
+    </svg>
+
+    <div class="chip" id="shotChip">PLANO 01</div>
+    <div class="chip" id="whoChip">NARRADOR</div>
+    <div class="subtitle" id="subtitle">Cargando…</div>
+  </div>
+
+  <div class="metaline" id="camline"></div>
+  <div class="promptline" id="promptline"></div>
+
+  <div class="controls">
+    <button id="btnPrev">◀ ANTERIOR</button>
+    <button id="btnPlay">▶ REPRODUCIR</button>
+    <button id="btnNext">SIGUIENTE ▶</button>
+  </div>
+  <button id="btnVoz">🔊 ACTIVAR VOCES</button>
+
+  <div class="bar"><i id="bar"></i></div>
+
+  <section class="biblia">
+    <h2>Biblia de personajes</h2>
+    <div class="card">
+      <h3>MIGUEL ÁNGEL · “EL PÁLIDO” · azul</h3>
+      <p><b>14 años al inicio de la serie; Mes 38 en la Torre Soberana.</b> Arritmia cardíaca crónica. Abrigo azul noche, manos con quemaduras y vendajes. <b>Nunca sexualizarlo ni romantizarlo.</b> Relación con Suri: estrictamente mentor–protector (ella es una niña).</p>
+      <p class="nota">Cap. 89: abandona la clonación acelerada y pasa a imprimir el cuerpo capa por capa. “No es un golem, Suri. Es mi bote salvavidas.”</p>
+    </div>
+    <div class="card suri">
+      <h3>SURI · la niña del dosímetro</h3>
+      <p>Niña de 9 años (8 al conocer a Miguel), huérfana del pantano, hija adoptiva de Miguel. Overol gris-verde, dosímetro en el pecho. <b>Nunca sexualizarla ni romantizarla.</b> El cuerpo impreso lleva SU genética y SUS células madre: es su rostro adulto, no ella.</p>
+      <p class="nota">Cap. 89: es quien da el diagnóstico técnico (la difusión de 200 micras) y quien pone el nombre moral a lo que han hecho: “Es un golem”.</p>
+    </div>
+    <div class="card zarek">
+      <h3>ZAREK · el alquimista prohibido</h3>
+      <p>Ex limpiador de la Torre apodado «el escriba», ex Gran Visir de Marfil, prisionero de Miguel. Aquí va con <b>traje de protección biológica completo</b> y visera. Prepara el baño de bloqueadores NMDA y tetrodotoxina.</p>
+      <p class="nota">“No puedes hacer ladrillos de carne. Necesitan sangre.”</p>
+    </div>
+    <div class="card clon">
+      <h3>EL CUERPO IMPRESO · «TÁBULA RASA»</h3>
+      <p>Figura femenina adulta con la genética de Suri, fabricada en cuatro meses de impresión continua. Esqueleto de hidroxiapatita con varillas de titanio; músculos con miostatina inhibida, cuatro veces más fuertes; corazón híbrido con válvulas de polímero-zirconio; cerebro impreso con las sinapsis bloqueadas: EEG en línea plana. <b>Sin ombligo</b>, con cicatriz en el esternón. <b>No es un personaje: no habla, no mira, no reacciona.</b></p>
+    </div>
+    <div class="card torre">
+      <h3>CIENCIA DEL CAPÍTULO</h3>
+      <p><b>El límite de las 200 micras:</b> el oxígeno solo difunde unas dos décimas de milímetro desde un capilar; más lejos, el tejido se necrosa. Por eso hay que imprimir primero la red vascular.<br>
+      <b>Tinta de sacrificio:</b> se imprime la red de vasos en hilos de azúcar, se vierte el tejido alrededor y luego se lava con agua: el azúcar se disuelve y deja túneles huecos.<br>
+      <b>Chasis:</b> hidroxiapatita con resina epoxi y refuerzo de titanio, por la gravedad de 2 G.<br>
+      <b>Músculo:</b> CRISPR-Cas9 sobre el gen de la miostatina, más la triple hélice nativa.<br>
+      <b>Cerebro vacío:</b> bloqueadores de receptores NMDA y tetrodotoxina diluida impiden que las neuronas se conecten mientras se imprimen.</p>
+    </div>
+  </section>
+
+</div>
+
+<script>
+/* ============================================================
+   LA UNIÓN DE LOS DESTINOS — CAP. LXXXIX
+   "El Telar de Carne"
+   ARREGLO EDITABLE DE PLANOS:
+   [quién habla, viñeta, diálogo exacto, tipo de plano/cámara, duración s]
+   ============================================================ */
+const planes = [
+["NARRADOR","titulo_tejidos",`Mes 38 en la Torre Soberana. Lugar: Laboratorio de Ingeniería de Tejidos, sala estéril del nivel 1. Estado del proyecto: fallo sistémico por necrosis.`,"GRAN PLANO GENERAL — sala estéril blanca con biorreactores, 18 mm",9],
+["NARRADOR","olor",`El olor era inconfundible. Olía a carnicería rancia.`,"PLANO DETALLE — vapor saliendo de un biorreactor abierto, 100 mm",4],
+["NARRADOR","biorreactor4",`Miguel abrió el biorreactor número 4. Dentro, lo que debería haber sido un hígado funcional a escala era una masa grisácea y podrida en el centro.`,"PLANO DETALLE — el hígado con el centro gris, 100 mm",10],
+["MIGUEL","hipoxia",`Muerte por hipoxia —dijo Miguel, tirando el órgano a la basura de residuos biológicos—.`,"PLANO MEDIO CORTO — Miguel tirando el órgano, 50 mm",6],
+["MIGUEL","rosadas",`Las células de la superficie están rosadas y felices. Las del centro se asfixiaron hace días.`,"PLANO DETALLE — corte del órgano: borde rosado, centro gris, 85 mm",7],
+["NARRADOR","zarek_traje",`Zarek, vestido con un traje de protección biológica completo, limpiaba las boquillas de la impresora 3D.`,"PLANO MEDIO — Zarek con traje biológico junto a la impresora, 35 mm",7],
+["ZAREK","ladrillos",`Te lo dije, Arquitecto. No puedes hacer ladrillos de carne. Necesitan sangre.`,"PRIMER PLANO — Zarek tras la visera, 85 mm",5],
+["ZAREK","alcantarillado",`Estás intentando construir una ciudad, el cuerpo, sin construir primero el alcantarillado y el acueducto.`,"PLANO MEDIO CORTO — Zarek señalando la impresora, 50 mm",6],
+["NARRADOR","suri_microscopio",`Suri miró a través del microscopio una muestra del tejido muerto.`,"PLANO MEDIO — Suri en el microscopio, 35 mm",5],
+["SURI","doscientas_micras",`El oxígeno solo se difunde doscientas micras, dos décimas de milímetro —dijo la niña—. Cualquier célula que esté más lejos de un capilar sanguíneo, muere.`,"PLANO DETALLE — esquema de difusión alrededor de un capilar, 85 mm",9],
+["SURI","kilometros",`Si quieres imprimir un cuerpo entero, Miguel, tienes que imprimir primero los vasos sanguíneos. Kilómetros de ellos.`,"PRIMER PLANO — Suri levantando la vista del microscopio, 85 mm",7],
+["NARRADOR","titulo_tinta",`La Tinta de Sacrificio`,"PLANO DETALLE — título sobre la pizarra, 85 mm",3],
+["NARRADOR","borro",`Miguel fue a la pizarra. Borró los esquemas de clonación acelerada.`,"PLANO MEDIO — Miguel borrando la pizarra, 35 mm",5],
+["MIGUEL","paradigma",`Cambio de paradigma. No vamos a hacer crecer un feto. Tardaría dieciocho años.`,"PRIMER PLANO — Miguel ante la pizarra, 85 mm",6],
+["MIGUEL","imprimir",`Vamos a imprimir un cuerpo adulto. Capa por capa.`,"PLANO MEDIO CORTO — Miguel dibujando capas, 50 mm",4],
+["MIGUEL","colapsan",`Pero la impresora no puede imprimir tubos huecos tan finos, los capilares, sin que se colapsen.`,"PLANO DETALLE — un tubo impreso colapsándose, 85 mm",7],
+["NARRADOR","dibujo_red",`Miguel dibujó una red.`,"PLANO DETALLE — red vascular dibujada con tiza, 100 mm",3],
+["MIGUEL","tinta_sacrificio",`Usaremos tinta de sacrificio.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["MIGUEL","polimero",`Zarek, necesito que sintetices un polímero que sea sólido a 37 °C pero que se disuelva en agua fría. O mejor... azúcar.`,"PLANO MEDIO CORTO — Miguel hablando a Zarek, 50 mm",8],
+["MIGUEL","caramelo",`Caramelo hilado.`,"PRIMERÍSIMO PLANO — hilos de caramelo endureciéndose, 100 mm",3],
+["MIGUEL","hilos_venas",`Imprimiremos la red de venas con hilos de azúcar.`,"PLANO DETALLE — la red de hilos de azúcar, 85 mm",4],
+["MIGUEL","colageno",`Luego verteremos las células y el colágeno alrededor.`,"PLANO DETALLE — gel de colágeno cubriendo los hilos, 85 mm",4],
+["MIGUEL","tuneles",`Cuando el tejido se endurezca, lavamos con agua. El azúcar se disuelve y nos quedan túneles huecos perfectos dentro de la carne.`,"PLANO DETALLE — túneles huecos tras disolver el azúcar, 85 mm",8],
+["NARRADOR","titulo_chasis",`La Construcción del Chasis`,"PLANO DETALLE — título sobre la mesa de operaciones, 85 mm",3],
+["NARRADOR","esqueleto_primero",`Empezaron por el esqueleto.`,"PLANO MEDIO — mesa de operaciones vacía, 35 mm",3],
+["NARRADOR","hueso_tarda",`Imprimir hueso real tarda demasiado. Miguel optó por materiales compuestos.`,"PLANO DETALLE — muestras de material óseo, 100 mm",5],
+["MIGUEL","hidroxiapatita",`Usaremos hidroxiapatita, el mineral natural del hueso, mezclada con resina epoxi biocompatible.`,"PLANO DETALLE — polvo blanco de hidroxiapatita, 100 mm, fórmula visible: Ca₅(PO₄)₃(OH)",5],
+["MIGUEL","titanio",`Y reforzaremos los huesos largos, fémur y tibia, con varillas de titanio extraído y purificado por Grunk en la fundición.`,"PLANO DETALLE — varillas de titanio junto a un fémur, 85 mm, fórmula visible: Ti",8],
+["MIGUEL","irrompibles",`Mi nuevo cuerpo pesará más, pero en esta gravedad de 2 G necesito huesos irrompibles.`,"PRIMER PLANO — Miguel, 85 mm",6],
+["NARRADOR","impresora_zumba",`La impresora robótica, brazos mecánicos controlados por tarjetas perforadas, zumbaba día y noche.`,"PLANO MEDIO — brazos mecánicos de la impresora, 35 mm",6],
+["NARRADOR","zzzt",`Zzzzt... Zzzzt...`,"PRIMERÍSIMO PLANO — la boquilla depositando polvo, 100 mm",3],
+["NARRADOR","capas",`Depositaba capas de polvo blanco y un aglutinante.`,"PLANO DETALLE — capas de polvo blanco, 85 mm",4],
+["NARRADOR","una_semana",`En una semana, tenían un esqueleto blanco, brillante y perfecto, tendido sobre la mesa de operaciones.`,"GRAN PLANO GENERAL — el esqueleto completo sobre la mesa, 18 mm",7],
+["NARRADOR","gorila",`Era el esqueleto de una mujer, basado en el ADN de Suri, pero con la densidad de un gorila.`,"PLANO DETALLE — corte de un fémur con varilla de titanio, 85 mm",8],
+["NARRADOR","titulo_telar",`El Telar de Músculos`,"PLANO DETALLE — título sobre la impresora, 85 mm",3],
+["NARRADOR","magia_kepler",`Aquí venía la magia de Kepler-452b.`,"PLANO DETALLE — hélice de ADN de tres hebras, 85 mm",3],
+["NARRADOR","celulas_suri",`Miguel tomó las células madre de Suri.`,"PLANO DETALLE — vial de células madre, 100 mm",4],
+["NARRADOR","crispr",`Usó la técnica CRISPR-Cas9, con la enzima Cas9 que habían aislado trabajosamente, para editar un gen específico: la miostatina.`,"PLANO DETALLE — esquema de corte del gen de la miostatina, 85 mm",8],
+["MIGUEL","inhibir",`Al inhibir la miostatina, los músculos no dejan de crecer. Se vuelven densos y compactos.`,"PRIMER PLANO — Miguel ante el esquema, 85 mm",6],
+["MIGUEL","cuatro_veces",`Combinado con la estructura de triple hélice del ADN nativo, estas fibras musculares serán cuatro veces más fuertes que las humanas.`,"PLANO DETALLE — fibras musculares densas, 85 mm",8],
+["NARRADOR","tres_cabezales",`La impresora tenía tres cabezales.`,"PLANO MEDIO — los tres cabezales de la impresora, 35 mm",3],
+["NARRADOR","cabezal_a",`Cabezal A, estructura: depositaba colágeno y los hilos de azúcar para las venas.`,"PLANO DETALLE — cabezal A depositando hilos, 100 mm",6],
+["NARRADOR","cabezal_b",`Cabezal B, músculo: inyectaba mioblastos, células musculares inmaduras, alineados magnéticamente.`,"PLANO DETALLE — cabezal B alineando fibras, 100 mm",5],
+["NARRADOR","cabezal_c",`Cabezal C, soporte vital: rociaba oxígeno y nutrientes constantemente para que lo impreso no muriera mientras se imprimía lo siguiente.`,"PLANO DETALLE — cabezal C rociando nutrientes, 100 mm, fórmula visible: O₂",8],
+["NARRADOR","un_milimetro",`Era un proceso lento y agónico. Imprimían un milímetro de altura por hora.`,"PLANO DETALLE — regla marcando un milímetro, 100 mm",6],
+["NARRADOR","turnos",`Miguel y Zarek hacían turnos de doce horas vigilando que las boquillas no se atascaran. Si la impresora paraba, el tejido se secaba y había que empezar de cero.`,"PLANO MEDIO — Miguel y Zarek relevándose, 35 mm",11],
+["NARRADOR","titulo_corazon",`El Corazón`,"PLANO DETALLE — título sobre la bandeja quirúrgica, 85 mm",3],
+["NARRADOR","torax",`Llegaron al tórax.`,"PLANO MEDIO — la caja torácica impresa, 35 mm",3],
+["NARRADOR","no_normal",`El corazón no podía ser normal. Un corazón humano normal fallaría al intentar bombear sangre a través de músculos tan densos en gravedad 2 G.`,"PLANO DETALLE — esquema del corazón reforzado, 85 mm",9],
+["MIGUEL","cuatro_camaras",`Cuatro cámaras, sí. Pero paredes ventriculares reforzadas.`,"PLANO DETALLE — corte del corazón con paredes gruesas, 85 mm",4],
+["MIGUEL","valvulas",`Y válvulas de polímero-zirconio. No se desgastarán.`,"PLANO DETALLE — válvula de polímero-zirconio, 100 mm, fórmula visible: Zr",4],
+["MIGUEL","hibrido",`Es un corazón híbrido. Mitad carne de Suri, mitad ingeniería de Zarek.`,"PRIMER PLANO — Miguel sosteniendo el órgano, 85 mm",5],
+["NARRADOR","inerte",`Cuando lo terminaron de imprimir, era un órgano inerte sobre la mesa.`,"PLANO DETALLE — el corazón inmóvil sobre la mesa, 100 mm",5],
+["NARRADOR","perfusion",`Miguel lo conectó a una máquina de perfusión, un corazón-pulmón artificial.`,"PLANO MEDIO — el corazón conectado a la perfusión, 35 mm",5],
+["NARRADOR","descarga",`Le dio una descarga eléctrica.`,"PRIMERÍSIMO PLANO — electrodos sobre el músculo, 100 mm",3],
+["NARRADOR","thump",`¡THUMP!`,"PRIMERÍSIMO PLANO — el corazón contrayéndose, 100 mm",3],
+["NARRADOR","thump2",`El corazón se contrajo con una fuerza brutal, sacudiendo los tubos. ¡THUMP-THUMP!`,"PLANO DETALLE — los tubos sacudidos por el latido, 85 mm",5],
+["MIGUEL","bomba",`Funciona —dijo Miguel—. Es una bomba hidráulica perfecta.`,"PRIMER PLANO — Miguel, 85 mm",4],
+["NARRADOR","titulo_cerebro",`El Cerebro: la Arquitectura del Silencio`,"PLANO DETALLE — título sobre el molde craneal, 85 mm",3],
+["NARRADOR","mas_critica",`Esta era la parte más crítica, y donde la ciencia se volvía dura y cruel.`,"PLANO DETALLE — la cavidad craneal vacía, 85 mm",6],
+["NARRADOR","vacio",`Miguel tenía que imprimir un cerebro capaz de alojar su mente, pero que estuviera vacío.`,"PLANO DETALLE — molde del cerebro vacío, 85 mm",6],
+["MIGUEL","al_azar",`Si imprimimos neuronas y dejamos que se conecten al azar, se formará una conciencia primitiva. Un alma confusa.`,"PRIMER PLANO — Miguel, 85 mm",7],
+["MIGUEL","matar",`Si luego intento entrar yo, tendré que matar a esa conciencia.`,"PRIMER PLANO — Miguel, 85 mm",5],
+["MIGUEL","no_puedo",`No puedo hacer eso.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["NARRADOR","solucion",`La solución: inhibición sináptica. Zarek preparó un baño químico especial.`,"PLANO DETALLE — cubeta con el baño químico, 100 mm",5],
+["ZAREK","nmda",`Contiene bloqueadores de receptores NMDA —explicó Zarek—. Y tetrodotoxina diluida.`,"PLANO DETALLE — frasco de tetrodotoxina, 85 mm",5],
+["ZAREK","en_su_sitio",`Las neuronas se imprimirán en su sitio. Formarán la estructura física: corteza, hipocampo, cerebelo.`,"PLANO DETALLE — capas de corteza, hipocampo y cerebelo, 85 mm",6],
+["ZAREK","no_hablar",`Pero no podrán hablar entre ellas. No habrá chispas. No habrá sinapsis.`,"PLANO DETALLE — sinapsis apagadas, 85 mm",5],
+["ZAREK","coma",`Será un cerebro en coma profundo desde su nacimiento. Hardware sin software.`,"PRIMER PLANO — Zarek tras la visera, 85 mm",5],
+["NARRADOR","micras",`La impresora depositó las capas de materia gris y blanca con una precisión de micras.`,"PLANO DETALLE — capas grises y blancas, 85 mm",6],
+["NARRADOR","gelatina",`Era una gelatina delicada.`,"PRIMERÍSIMO PLANO — la superficie temblorosa del tejido, 100 mm",3],
+["NARRADOR","dos_semanas",`Tardaron dos semanas solo en imprimir el cerebro.`,"PLANO DETALLE — calendario marcado, 100 mm",4],
+["NARRADOR","conectaron",`Cuando terminaron, lo conectaron al sistema vascular del cuerpo.`,"PLANO DETALLE — tubos conectados a la base del cerebro, 85 mm",4],
+["NARRADOR","sangre",`Sangre oxigenada fluyó hacia la cabeza.`,"PLANO DETALLE — sangre entrando por los capilares, 100 mm",3],
+["NARRADOR","rosado",`El cerebro se volvió rosado. Estaba vivo biológicamente.`,"PLANO DETALLE — el cerebro rosado, 85 mm",4],
+["NARRADOR","linea_plana",`Pero el electroencefalograma mostraba una línea plana perfecta.`,"PLANO DETALLE — EEG en línea plana, 100 mm",4],
+["MIGUEL","tabula_rasa",`Tábula Rasa.`,"PRIMER PLANO — Miguel susurrando ante la pantalla, 85 mm",3],
+["NARRADOR","titulo_despertar",`El Despertar de la Carne`,"PLANO DETALLE — título sobre el tanque de maduración, 85 mm",3],
+["NARRADOR","completo",`El cuerpo estaba completo.`,"GRAN PLANO GENERAL — el cuerpo en el tanque de maduración, 18 mm",3],
+["NARRADOR","figura",`Era una figura femenina adulta, con la genética de Suri, sumergida en el tanque de maduración.`,"PLANO MEDIO — silueta sumergida a contraluz, 35 mm",7],
+["NARRADOR","translucida",`La piel era translúcida todavía: necesitaba curtirse.`,"PLANO DETALLE — piel translúcida bajo la luz, 85 mm",4],
+["NARRADOR","sin_ombligo",`No tenía ombligo: no había nacido de madre. Tenía una cicatriz en el pecho donde cerraron la caja torácica tras meter el corazón.`,"PLANO DETALLE — la cicatriz del esternón, 85 mm",9],
+["NARRADOR","activo",`Miguel activó la circulación.`,"PLANO DETALLE — la palanca de circulación, 100 mm",3],
+["NARRADOR","disolvieron",`Disolvieron los hilos de azúcar. La sangre artificial fluyó por primera vez por los kilómetros de capilares impresos.`,"PLANO DETALLE — la red vascular llenándose de rojo, 85 mm",7],
+["NARRADOR","sonrojo",`La piel se sonrojó. Los músculos se tensaron.`,"PLANO DETALLE — la piel pasando de gris a rosado, 85 mm",4],
+["NARRADOR","respiro",`El cuerpo respiró por primera vez, por reflejo del tronco encefálico.`,"PLANO MEDIO — el pecho subiendo en el líquido, 35 mm",5],
+["NARRADOR","pecho",`El pecho subió y bajó.`,"PLANO DETALLE — burbujas saliendo con la respiración, 100 mm",3],
+["NARRADOR","suri_cristal",`Suri se acercó al cristal.`,"PLANO MEDIO — Suri frente al tanque, 35 mm",3],
+["SURI","esta_viva",`Está viva —dijo—. Pero no hay nadie en casa.`,"PRIMER PLANO — rostro de Suri contra el cristal, 85 mm",4],
+["SURI","golem",`Da miedo, Miguel. Es un golem.`,"PRIMER PLANO — Suri, 85 mm",3],
+["NARRADOR","miro_creacion",`Miguel miró su creación.`,"PLANO MEDIO — Miguel ante el tanque, 35 mm",3],
+["NARRADOR","cuatro_meses",`Había tardado cuatro meses de impresión continua.`,"PLANO DETALLE — registro de cuatro meses de turnos, 100 mm",4],
+["NARRADOR","usado",`Había usado química avanzada, genética CRISPR, ingeniería de tejidos y física de fluidos.`,"PLANO DETALLE — las cuatro disciplinas en la pizarra, 85 mm",6],
+["NARRADOR","no_magia",`No era magia. Era fabricación avanzada.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["MIGUEL","bote",`No es un golem, Suri. Es mi bote salvavidas.`,"PRIMER PLANO — Miguel junto a Suri, 85 mm",4],
+["MIGUEL","muebles",`Ahora... tengo que averiguar cómo mudar mis muebles, mi mente, a esa casa nueva sin que se quemen en el proceso.`,"PLANO MEDIO CORTO — Miguel y el tanque al fondo, 50 mm",8],
+["NARRADOR","inv_tecnica",`Técnica: bioimpresión 3D con tinta de sacrificio para la vascularización.`,"PLANO DETALLE — ficha técnica, 85 mm",5],
+["NARRADOR","inv_materiales",`Materiales: hidroxiapatita para el hueso, colágeno reforzado, células madre iPSC.`,"PLANO DETALLE — ficha de materiales, 85 mm",5],
+["NARRADOR","inv_genetica",`Genética: edición de la miostatina para la fuerza y ADN de triple hélice para la estabilidad.`,"PLANO DETALLE — ficha de genética, 85 mm",7],
+["NARRADOR","inv_neuro",`Neurociencia: inhibición química del desarrollo sináptico para evitar que se forme una conciencia previa.`,"PLANO DETALLE — ficha de neurociencia, 85 mm",6],
+["NARRADOR","cierre",`Ahora había un cuerpo construido con dolor y ciencia, no cultivado por arte de magia. El escenario estaba listo para la transferencia.`,"GRAN PLANO GENERAL — el tanque iluminado en la sala a oscuras, 18 mm",8],
+["NARRADOR","negro",`Continuará...`,"PLANO GENERAL — fundido a negro, 24 mm",3]
+];
+
+/* ============================================================
+   HELPERS DE ARTE — bases y personajes
+   ============================================================ */
+function baseTaller(){
+  return '<rect width="800" height="450" fill="#14181d"/>' +
+    '<rect y="340" width="800" height="110" fill="#0c1014"/>' +
+    '<g stroke="#2a323a" stroke-width="3" fill="none" opacity=".6">' +
+      '<path d="M0 340 L800 340"/><path d="M120 0 L120 340"/><path d="M680 0 L680 340"/>' +
+    '</g>' +
+    /* mesa */
+    '<rect x="140" y="290" width="520" height="24" rx="6" fill="#3a424a"/>' +
+    '<rect x="170" y="314" width="16" height="90" fill="#2a323a"/>' +
+    '<rect x="614" y="314" width="16" height="90" fill="#2a323a"/>' +
+    /* rotores destrozados */
+    '<g fill="#6a7a82" stroke="#2a323a" stroke-width="2">' +
+      '<path d="M210 250 q40 -50 80 -10 q-30 30 -80 10z"/>' +
+      '<path d="M330 260 q60 -40 100 6 q-40 26 -100 -6z"/>' +
+      '<path d="M470 254 q50 -46 90 -4 q-36 30 -90 4z"/>' +
+    '</g>' +
+    '<g class="temblor" fill="#8a9aa2"><circle cx="250" cy="240" r="10"/><circle cx="390" cy="250" r="8"/><circle cx="520" cy="240" r="9"/></g>' +
+    '<text x="400" y="46" font-size="18" text-anchor="middle" fill="#9fd8ff" font-family="monospace">TALLER MECÁNICO · ROTORES DESTROZADOS</text>';
+}
+
+function basePizarra(){
+  return '<rect width="800" height="450" fill="#0b1218"/>' +
+    '<rect x="60" y="50" width="680" height="350" rx="8" fill="#0d1a14" stroke="#3a424a" stroke-width="8"/>' +
+    '<g stroke="#2a4a3a" stroke-width="2" opacity=".5">' +
+      '<path d="M80 150 L720 150"/><path d="M80 250 L720 250"/><path d="M80 350 L720 350"/>' +
+    '</g>';
+}
+
+function baseCentri(){
+  let s = '<rect width="800" height="450" fill="#0b1014"/>';
+  for (let i = 0; i < 6; i++){
+    const x = 90 + i * 120;
+    s += '<g>' +
+      '<rect x="' + (x - 26) + '" y="110" width="52" height="300" rx="18" fill="#2a3a44" stroke="#4a6a7a" stroke-width="3"/>' +
+      '<rect x="' + (x - 16) + '" y="130" width="32" height="260" rx="10" fill="#12303a"/>' +
+      '<circle cx="' + x + '" cy="160" r="8" fill="#4fe0c0" opacity=".7" class="pulso"/>' +
+      '<circle cx="' + x + '" cy="250" r="8" fill="#4fe0c0" opacity=".5" class="pulso"/>' +
+    '</g>';
+  }
+  s += '<rect x="0" y="410" width="800" height="40" fill="#05080a"/>';
+  s += '<text x="400" y="42" font-size="18" text-anchor="middle" fill="#9fd8ff" font-family="monospace">CASCADA SILENCIOSA · VACÍO Y MAGNETISMO</text>';
+  return s;
+}
+
+function baseSalaControl(){
+  return '<rect width="800" height="450" fill="#0a0f14"/>' +
+    '<rect x="40" y="60" width="720" height="240" rx="6" fill="#12303a" stroke="#5a6a72" stroke-width="10"/>' +
+    '<rect x="60" y="80" width="680" height="200" fill="#0b2a3a"/>' +
+    '<g class="pulso"><circle cx="400" cy="180" r="80" fill="#3a8aff" opacity=".35"/></g>' +
+    '<path d="M60 180 L740 180" stroke="#5a6a72" stroke-width="6" opacity=".5"/>' +
+    '<rect x="0" y="330" width="800" height="120" fill="#141a20"/>' +
+    '<g fill="#2a323a"><rect x="80" y="340" width="160" height="60" rx="6"/><rect x="320" y="340" width="160" height="60" rx="6"/><rect x="560" y="340" width="160" height="60" rx="6"/></g>' +
+    '<g fill="#4fe0c0" opacity=".7"><rect x="96" y="352" width="60" height="8"/><rect x="336" y="352" width="80" height="8"/><rect x="576" y="352" width="50" height="8"/></g>' +
+    '<text x="400" y="36" font-size="16" text-anchor="middle" fill="#9fd8ff" font-family="monospace">SALA DE CONTROL · VIDRIO DE PLOMO 30 CM</text>';
+}
+
+function baseReactor(){
+  return '<rect width="800" height="450" fill="#05080c"/>' +
+    '<rect x="80" y="150" width="640" height="260" rx="12" fill="#0a1a22" stroke="#2a4a5a" stroke-width="5"/>' +
+    '<rect x="100" y="170" width="600" height="220" fill="#0a1e3a"/>' +
+    '<g class="pulso">' +
+      '<circle cx="400" cy="310" r="190" fill="url(#zafiro)" opacity=".9"/>' +
+      '<circle cx="400" cy="310" r="90" fill="#7fc8ff" opacity=".8"/>' +
+      '<circle cx="400" cy="310" r="40" fill="#eaf8ff"/>' +
+    '</g>' +
+    '<g fill="#4fe0c0"><rect x="330" y="240" width="10" height="150"/><rect x="370" y="230" width="10" height="160"/><rect x="410" y="230" width="10" height="160"/><rect x="450" y="240" width="10" height="150"/></g>' +
+    '<text x="400" y="46" font-size="18" text-anchor="middle" fill="#9fd8ff" font-family="monospace">REACTOR · LUZ AZUL ZAFIRO · CHERENKOV</text>';
+}
+
+function baseTorreta(){
+  return '<rect width="800" height="450" fill="#0a0e14"/>' +
+    '<rect y="330" width="800" height="120" fill="#141a20"/>' +
+    '<rect x="280" y="150" width="240" height="220" rx="10" fill="#2a323a"/>' +
+    '<rect x="300" y="180" width="200" height="60" rx="6" fill="#12303a"/>' +
+    '<circle cx="400" cy="130" r="60" fill="#3a8aff" opacity=".35" class="pulso"/>' +
+    '<circle cx="400" cy="130" r="34" fill="#cfe3f0" stroke="#5a6a72" stroke-width="4"/>' +
+    '<path d="M400 164 L400 200" stroke="#8a9aa2" stroke-width="18"/>' +
+    '<g stroke="#9fd8ff" stroke-width="3" opacity=".8">' +
+      '<path d="M430 130 L520 90"/><path d="M436 140 L540 116"/>' +
+    '</g>' +
+    '<text x="400" y="36" font-size="16" text-anchor="middle" fill="#9fd8ff" font-family="monospace">TORRETA · ESPEJO DE MOLIBDENO</text>';
+}
+
+function baseMapa(){
+  return '<rect width="800" height="450" fill="#0a0f14"/>' +
+    '<rect y="300" width="800" height="150" fill="#141a20"/>' +
+    '<rect x="140" y="180" width="520" height="160" rx="10" fill="#2a323a"/>' +
+    '<g fill="#e8d8b8" opacity=".9">' +
+      '<path d="M180 240 Q300 200 420 240 Q540 280 620 240 L620 310 Q540 340 420 310 Q300 280 180 310 Z"/>' +
+    '</g>' +
+    '<g stroke="#3a7bd8" stroke-width="3" fill="none"><path d="M220 280 Q360 250 560 280"/></g>' +
+    '<g fill="#ff6b6b"><circle cx="520" cy="266" r="7"/><circle cx="550" cy="274" r="6"/><circle cx="580" cy="282" r="6"/></g>' +
+    '<g fill="#4fe0c0"><circle cx="260" cy="286" r="7"/></g>' +
+    '<text x="400" y="36" font-size="18" text-anchor="middle" fill="#9fd8ff" font-family="monospace">MAPA · FLOTA A 10 KM RÍO ARRIBA</text>';
+}
+
+function baseTorreNoche(){
+  return '<rect width="800" height="450" fill="#04070d"/>' +
+    '<rect width="800" height="450" fill="url(#stars)"/>' +
+    '<rect y="300" width="800" height="150" fill="#0c1014"/>' +
+    '<rect x="340" y="90" width="120" height="290" rx="8" fill="#e8f2f8"/>' +
+    '<rect x="320" y="70" width="160" height="30" rx="6" fill="#cfe3f0"/>' +
+    '<g fill="#9fd8ff">' +
+      '<rect x="360" y="130" width="18" height="22"/><rect x="394" y="130" width="18" height="22"/><rect x="428" y="130" width="18" height="22"/>' +
+    '</g>' +
+    '<g fill="#1a2026">' +
+      '<rect x="60" y="330" width="80" height="120"/><rect x="160" y="350" width="90" height="100"/>' +
+      '<rect x="550" y="330" width="80" height="120"/><rect x="650" y="350" width="90" height="100"/>' +
+    '</g>' +
+    '<g fill="#ffcf7a" opacity=".5">' +
+      '<rect x="76" y="350" width="10" height="14"/><rect x="170" y="366" width="10" height="14"/>' +
+      '<rect x="566" y="350" width="10" height="14"/><rect x="666" y="366" width="10" height="14"/>' +
+    '</g>' +
+    '<text x="400" y="36" font-size="18" text-anchor="middle" fill="#eaf8ff" font-family="monospace">LA TORRE BRILLA · INTENSIDAD BLANCA Y FIJA</text>';
+}
+
+function baseGordaBerta(){
+  return '<rect width="800" height="450" fill="#0a0e14"/>' +
+    '<rect y="340" width="800" height="110" fill="#141a20"/>' +
+    '<rect x="240" y="200" width="320" height="140" rx="26" fill="#3a2a22" stroke="#1a1410" stroke-width="6"/>' +
+    '<rect x="360" y="120" width="80" height="90" fill="#2a1e18"/>' +
+    '<circle cx="400" cy="250" r="46" fill="#1a1410" stroke="#5a4a3a" stroke-width="4"/>' +
+    '<rect x="280" y="340" width="30" height="40" fill="#2a2018"/><rect x="490" y="340" width="30" height="40" fill="#2a2018"/>' +
+    '<text x="400" y="60" font-size="22" text-anchor="middle" fill="#ffd166" font-family="monospace">“GORDA BERTA” · DETENIDA PARA SIEMPRE</text>';
+}
+
+/* Personajes */
+function miguelFig(x,y,s,flip){
+  const tr = flip ? 'translate('+x+','+y+') scale(-'+s+','+s+')' : 'translate('+x+','+y+') scale('+s+','+s+')';
+  return '<g transform="'+tr+'">' +
+    '<path d="M-28 0 L-20 -86 L20 -86 L28 0 Z" fill="#16242e"/>' +
+    '<path d="M-34 -86 Q-40 -150 0 -166 Q40 -150 34 -86 Z" fill="#1d3a6b"/>' +
+    '<path d="M-34 -86 L-46 -40 L-38 -36 L-26 -78 Z" fill="#1d3a6b"/>' +
+    '<path d="M34 -86 L46 -40 L38 -36 L26 -78 Z" fill="#1d3a6b"/>' +
+    '<circle cx="0" cy="-186" r="24" fill="#d9cbb8"/>' +
+    '<path d="M-24 -194 Q-18 -224 0 -226 Q18 -224 24 -194 Q12 -206 0 -204 Q-12 -206 -24 -194 Z" fill="#1a1410"/>' +
+    '<ellipse cx="-9" cy="-186" rx="5" ry="3" fill="#fff"/><circle cx="-9" cy="-186" r="2" fill="#1a2a3a"/>' +
+    '<ellipse cx="9" cy="-186" rx="5" ry="3" fill="#fff"/><circle cx="9" cy="-186" r="2" fill="#1a2a3a"/>' +
+    '<path d="M-8 -172 Q0 -166 8 -172" stroke="#6d5a45" stroke-width="2" fill="none"/>' +
+    '<rect x="16" y="-96" width="14" height="12" rx="2" fill="#0a0a0a"/>' +
+    '<circle cx="23" cy="-90" r="2" fill="#4fe0c0" class="pulso"/>' +
+  '</g>';
+}
+
+function suriFig(x,y,s,flip){
+  const tr = flip ? 'translate('+x+','+y+') scale(-'+s+','+s+')' : 'translate('+x+','+y+') scale('+s+','+s+')';
+  return '<g transform="'+tr+'">' +
+    '<path d="M-18 0 L-14 -58 L14 -58 L18 0 Z" fill="#243a32"/>' +
+    '<path d="M-24 -58 Q-28 -108 0 -120 Q28 -108 24 -58 Z" fill="#3a5a4a"/>' +
+    '<path d="M-24 -58 L-32 -28 L-26 -24 L-18 -52 Z" fill="#3a5a4a"/>' +
+    '<path d="M24 -58 L32 -28 L26 -24 L18 -52 Z" fill="#3a5a4a"/>' +
+    '<circle cx="0" cy="-136" r="18" fill="#d7b08a"/>' +
+    '<path d="M-18 -142 Q-12 -166 0 -168 Q12 -166 18 -142 Q10 -154 0 -152 Q-10 -154 -18 -142 Z" fill="#1a1410"/>' +
+    '<path d="M16 -138 Q34 -126 26 -98" stroke="#1a1410" stroke-width="6" fill="none" stroke-linecap="round"/>' +
+    '<ellipse cx="-7" cy="-136" rx="4" ry="2.6" fill="#fff"/><circle cx="-7" cy="-136" r="1.6" fill="#14140f"/>' +
+    '<ellipse cx="7" cy="-136" rx="4" ry="2.6" fill="#fff"/><circle cx="7" cy="-136" r="1.6" fill="#14140f"/>' +
+    '<circle cx="0" cy="-98" r="8" fill="#9fd8ff" stroke="#2a6a8a" stroke-width="2"/>' +
+    '<rect x="-22" y="-68" width="8" height="16" rx="2" fill="#3fd0b0"/>' +
+  '</g>';
+}
+
+function zarekFig(x,y,s,flip){
+  const tr = flip ? 'translate('+x+','+y+') scale(-'+s+','+s+')' : 'translate('+x+','+y+') scale('+s+','+s+')';
+  return '<g transform="'+tr+'">' +
+    '<path d="M-24 0 L-18 -92 L18 -92 L24 0 Z" fill="#2a3036"/>' +
+    '<path d="M-30 -92 Q-36 -160 0 -174 Q36 -160 30 -92 Z" fill="#8a9aa2"/>' +
+    '<path d="M-30 -92 L-42 -44 L-34 -40 L-22 -84 Z" fill="#8a9aa2"/>' +
+    '<path d="M30 -92 L42 -44 L34 -40 L22 -84 Z" fill="#8a9aa2"/>' +
+    '<circle cx="0" cy="-194" r="22" fill="#d8b08c"/>' +
+    '<path d="M-22 -202 Q-18 -228 0 -230 Q18 -228 22 -202 Q12 -212 0 -210 Q-12 -212 -22 -202 Z" fill="#6a6a6a"/>' +
+    '<path d="M-18 -228 l-10 -18 l14 10 z"/><path d="M18 -228 l10 -18 l-14 10 z"/>' +
+    '<rect x="-14" y="-198" width="10" height="7" rx="2" fill="#0a0a0a"/>' +
+    '<rect x="4" y="-198" width="10" height="7" rx="2" fill="#0a0a0a"/>' +
+    '<path d="M-10 -178 Q0 -168 10 -178" stroke="#4a2a2a" stroke-width="3" fill="none"/>' +
+  '</g>';
+}
+
+function viejoFig(x,y,s,flip){
+  const tr = flip ? 'translate('+x+','+y+') scale(-'+s+','+s+')' : 'translate('+x+','+y+') scale('+s+','+s+')';
+  return '<g transform="'+tr+'">' +
+    '<path d="M-30 0 L-24 -100 L24 -100 L30 0 Z" fill="#3a424a"/>' +
+    '<path d="M-40 -100 Q-50 -180 0 -196 Q50 -180 40 -100 Z" fill="#8a9aa2"/>' +
+    '<path d="M-40 -100 L-66 -44 L-52 -36 L-26 -88 Z" fill="#8a9aa2"/>' +
+    '<path d="M40 -100 L66 -44 L52 -36 L26 -88 Z" fill="#8a9aa2"/>' +
+    '<circle cx="0" cy="-216" r="26" fill="#d8b08c"/>' +
+    '<path d="M-24 -224 Q0 -248 24 -224 L24 -210 Q0 -228 -24 -210 Z" fill="#c8c8c8"/>' +
+    '<rect x="-18" y="-220" width="36" height="16" rx="6" fill="#cfe3f0" opacity=".9"/>' +
+    '<path d="M-8 -212 l16 0" stroke="#2a323a" stroke-width="2"/>' +
+    '<path d="M-12 -196 Q0 -190 12 -196" stroke="#5a4a3a" stroke-width="3" fill="none"/>' +
+  '</g>';
+}
+
+function piroFig(x,y,s,flip){
+  const tr = flip ? 'translate('+x+','+y+') scale(-'+s+','+s+')' : 'translate('+x+','+y+') scale('+s+','+s+')';
+  return '<g transform="'+tr+'">' +
+    '<path d="M-24 0 L-18 -80 L18 -80 L24 0 Z" fill="#24323a"/>' +
+    '<path d="M-30 -80 Q-36 -140 0 -154 Q36 -140 30 -80 Z" fill="#5a6a7a"/>' +
+    '<path d="M-30 -80 L-42 -38 L-34 -34 L-22 -72 Z" fill="#5a6a7a"/>' +
+    '<path d="M30 -80 L42 -38 L34 -34 L22 -72 Z" fill="#5a6a7a"/>' +
+    '<circle cx="0" cy="-172" r="20" fill="#d7b08a"/>' +
+    '<path d="M-22 -180 Q0 -200 22 -180 L22 -168 Q0 -184 -22 -168 Z" fill="#c98a1e"/>' +
+    '<path d="M22 -178 l16 6 l-4 8 l-14 -6z" fill="#c98a1e"/>' +
+    '<ellipse cx="-8" cy="-172" rx="4" ry="2.6" fill="#fff"/><circle cx="-8" cy="-172" r="1.6" fill="#14140f"/>' +
+    '<ellipse cx="8" cy="-172" rx="4" ry="2.6" fill="#fff"/><circle cx="8" cy="-172" r="1.6" fill="#14140f"/>' +
+    '<rect x="-24" y="-112" width="48" height="26" rx="4" fill="#12303a" stroke="#4fe0c0" stroke-width="2"/>' +
+  '</g>';
+}
+
+function linaFig(x,y,s,flip){
+  const tr = flip ? 'translate('+x+','+y+') scale(-'+s+','+s+')' : 'translate('+x+','+y+') scale('+s+','+s+')';
+  return '<g transform="'+tr+'">' +
+    '<path d="M-20 0 L-16 -84 L16 -84 L20 0 Z" fill="#2a3036"/>' +
+    '<path d="M-26 -84 Q-32 -146 0 -160 Q32 -146 26 -84 Z" fill="#5a4a3a"/>' +
+    '<circle cx="0" cy="-178" r="20" fill="#d7b08a"/>' +
+    '<path d="M-22 -184 Q-18 -212 0 -214 Q18 -212 22 -184 Q12 -196 0 -194 Q-12 -196 -22 -184 Z" fill="#1a1410"/>' +
+    '<path d="M-20 -184 Q-30 -120 -24 -80 L-14 -84 Q-18 -130 -12 -176 Z" fill="#1a1410"/>' +
+    '<path d="M20 -184 Q30 -120 24 -80 L14 -84 Q18 -130 12 -176 Z" fill="#1a1410"/>' +
+    '<path d="M-28 -146 Q0 -134 28 -146 L26 -126 Q0 -116 -26 -126 Z" fill="#c98a1e"/>' +
+    '<ellipse cx="-7" cy="-178" rx="4" ry="2.6" fill="#fff"/><circle cx="-7" cy="-178" r="1.6" fill="#14140f"/>' +
+    '<ellipse cx="7" cy="-178" rx="4" ry="2.6" fill="#fff"/><circle cx="7" cy="-178" r="1.6" fill="#14140f"/>' +
+  '</g>';
+}
+
+function kaelArmorFig(x,y,s,flip){
+  const tr = flip ? 'translate('+x+','+y+') scale(-'+s+','+s+')' : 'translate('+x+','+y+') scale('+s+','+s+')';
+  return '<g transform="'+tr+'">' +
+    '<path d="M-40 0 L-32 -104 L32 -104 L40 0 Z" fill="#2a2f38"/>' +
+    '<path d="M-52 -104 Q-64 -184 0 -202 Q64 -184 52 -104 Z" fill="#5a626a"/>' +
+    '<path d="M-52 -104 L-78 -46 L-64 -38 L-34 -92 Z" fill="#4a525a"/>' +
+    '<path d="M52 -104 L78 -46 L64 -38 L34 -92 Z" fill="#4a525a"/>' +
+    '<circle cx="0" cy="-222" r="28" fill="#c89a72"/>' +
+    '<path d="M-28 -230 Q0 -256 28 -230 L28 -214 Q0 -234 -28 -214 Z" fill="#3a424a"/>' +
+    '<ellipse cx="-9" cy="-222" rx="5" ry="3.4" fill="#fff"/><circle cx="-9" cy="-222" r="2" fill="#14140f"/>' +
+    '<ellipse cx="9" cy="-222" rx="5" ry="3.4" fill="#fff"/><circle cx="9" cy="-222" r="2" fill="#14140f"/>' +
+    '<path d="M-10 -206 Q0 -198 10 -206" stroke="#5a3a2a" stroke-width="3" fill="none"/>' +
+    '<g fill="#4a3a22" opacity=".8"><ellipse cx="-34" cy="-90" rx="18" ry="8"/><ellipse cx="28" cy="-60" rx="22" ry="9"/><ellipse cx="-20" cy="-30" rx="20" ry="8"/></g>' +
+    '<path d="M-52 -160 L52 -160" stroke="#3a424a" stroke-width="6"/>' +
+  '</g>';
+}
+
+function caraMiguel(shout){
+  const boca = shout
+    ? '<path d="M-34 54 Q0 88 34 54 Q0 68 -34 54 Z" fill="#3a1a1a"/>'
+    : '<path d="M-24 54 Q0 66 24 54" stroke="#6d5a45" stroke-width="6" fill="none"/>';
+  return '<rect width="800" height="450" fill="#04101c"/>' +
+    '<g transform="translate(400,240)">' +
+      '<circle r="150" fill="#d9cbb8"/>' +
+      '<path d="M-130 -40 Q-90 -140 0 -150 Q90 -140 130 -40 Q90 -96 0 -96 Q-90 -96 -130 -40 Z" fill="#1a1410"/>' +
+      '<ellipse cx="-58" cy="-18" rx="22" ry="14" fill="#fff"/><circle cx="-58" cy="-18" r="7" fill="#1a2a3a"/>' +
+      '<ellipse cx="58" cy="-18" rx="22" ry="14" fill="#fff"/><circle cx="58" cy="-18" r="7" fill="#1a2a3a"/>' +
+      boca +
+      '<path d="M46 78 l10 12" stroke="#c98a6a" stroke-width="4"/>' +
+    '</g>';
+}
+
+function caraZarek(){
+  return '<rect width="800" height="450" fill="#04101c"/>' +
+    '<g transform="translate(400,240)">' +
+      '<circle r="150" fill="#d8b08c"/>' +
+      '<path d="M-140 -50 Q-90 -160 0 -168 Q90 -160 140 -50 Q90 -110 0 -110 Q-90 -110 -140 -50 Z" fill="#6a6a6a"/>' +
+      '<path d="M-120 -150 l-30 -40 l44 22 z"/><path d="M120 -150 l30 -40 l-44 22 z"/>' +
+      '<rect x="-86" y="-30" width="58" height="32" rx="8" fill="#0a0a0a"/>' +
+      '<rect x="28" y="-30" width="58" height="32" rx="8" fill="#0a0a0a"/>' +
+      '<path d="M-28 -14 L28 -14" stroke="#0a0a0a" stroke-width="5"/>' +
+      '<circle cx="-58" cy="-14" r="8" fill="#ffd166"/><circle cx="58" cy="-14" r="8" fill="#ffd166"/>' +
+      '<path d="M-40 56 Q0 100 40 56 Q0 72 -40 56 Z" fill="#3a1a1a"/>' +
+      '<g fill="#f0f0e0"><path d="M-26 62 l8 12 l8 -12 z"/><path d="M-4 68 l8 12 l8 -12 z"/><path d="M18 62 l8 12 l8 -12 z"/></g>' +
+    '</g>';
+}
+
+function caraSuri(){
+  return '<rect width="800" height="450" fill="#04101c"/>' +
+    '<g transform="translate(400,240)">' +
+      '<circle r="145" fill="#d7b08a"/>' +
+      '<path d="M-135 -46 Q-80 -150 0 -158 Q80 -150 135 -46 Q90 -100 0 -100 Q-90 -100 -135 -46 Z" fill="#1a1410"/>' +
+      '<path d="M116 -130 Q160 -70 136 10" stroke="#1a1410" stroke-width="26" fill="none" stroke-linecap="round"/>' +
+      '<ellipse cx="-54" cy="-16" rx="24" ry="16" fill="#fff"/><circle cx="-54" cy="-16" r="8" fill="#2a1d12"/>' +
+      '<ellipse cx="54" cy="-16" rx="24" ry="16" fill="#fff"/><circle cx="54" cy="-16" r="8" fill="#2a1d12"/>' +
+      '<path d="M-22 62 Q0 74 22 62" stroke="#7a4a3a" stroke-width="5" fill="none"/>' +
+      '<circle cx="0" cy="118" r="26" fill="#9fd8ff" stroke="#2a6a8a" stroke-width="5"/>' +
+    '</g>';
+}
+
+function caraLina(){
+  return '<rect width="800" height="450" fill="#04101c"/>' +
+    '<g transform="translate(400,240)">' +
+      '<circle r="145" fill="#d7b08a"/>' +
+      '<path d="M-135 -46 Q-80 -150 0 -158 Q80 -150 135 -46 Q90 -100 0 -100 Q-90 -100 -135 -46 Z" fill="#1a1410"/>' +
+      '<path d="M-130 -40 Q-160 70 -120 150 L-84 130 Q-110 50 -90 -20 Z" fill="#1a1410"/>' +
+      '<path d="M130 -40 Q160 70 120 150 L84 130 Q110 50 90 -20 Z" fill="#1a1410"/>' +
+      '<ellipse cx="-54" cy="-14" rx="22" ry="14" fill="#fff"/><circle cx="-54" cy="-14" r="7" fill="#1a1410"/>' +
+      '<ellipse cx="54" cy="-14" rx="22" ry="14" fill="#fff"/><circle cx="54" cy="-14" r="7" fill="#1a1410"/>' +
+      '<path d="M-22 62 Q0 56 22 62" stroke="#7a4a3a" stroke-width="5" fill="none"/>' +
+    '</g>';
+}
+
+function caraViejo(){
+  return '<rect width="800" height="450" fill="#04101c"/>' +
+    '<g transform="translate(400,240)">' +
+      '<circle r="150" fill="#d8b08c"/>' +
+      '<path d="M-140 -50 Q-90 -160 0 -168 Q90 -160 140 -50 Q90 -110 0 -110 Q-90 -110 -140 -50 Z" fill="#c8c8c8"/>' +
+      '<rect x="-110" y="-40" width="220" height="60" rx="18" fill="#cfe3f0" opacity=".9"/>' +
+      '<path d="M-110 -10 L110 -10" stroke="#2a323a" stroke-width="4"/>' +
+      '<circle cx="-58" cy="-10" r="8" fill="#ffd166"/><circle cx="58" cy="-10" r="8" fill="#ffd166"/>' +
+      '<path d="M-30 60 Q0 72 30 60" stroke="#5a4a3a" stroke-width="5" fill="none"/>' +
+    '</g>';
+}
+
+function caraPiro(){
+  return '<rect width="800" height="450" fill="#04101c"/>' +
+    '<g transform="translate(400,240)">' +
+      '<circle r="145" fill="#d7b08a"/>' +
+      '<path d="M-135 -46 Q-80 -150 0 -158 Q80 -150 135 -46 Q90 -100 0 -100 Q-90 -100 -135 -46 Z" fill="#1a1410"/>' +
+      '<path d="M-140 -60 Q0 -110 140 -60 L140 -40 Q0 -86 -140 -40 Z" fill="#c98a1e"/>' +
+      '<path d="M140 -60 q30 0 46 14 l-16 12 q-14 -10 -30 -8z" fill="#c98a1e"/>' +
+      '<ellipse cx="-54" cy="-14" rx="22" ry="14" fill="#fff"/><circle cx="-54" cy="-14" r="7" fill="#14140f"/>' +
+      '<ellipse cx="54" cy="-14" rx="22" ry="14" fill="#fff"/><circle cx="54" cy="-14" r="7" fill="#14140f"/>' +
+      '<path d="M-22 62 Q0 68 22 62" stroke="#7a4a3a" stroke-width="5" fill="none"/>' +
+      '<rect x="-70" y="110" width="140" height="60" rx="8" fill="#12303a" stroke="#4fe0c0" stroke-width="3"/>' +
+      '<path d="M-50 140 l30 -16 l30 12 l30 -20" stroke="#4fe0a0" stroke-width="3" fill="none"/>' +
+    '</g>';
+}
+
+function caraKael(){
+  return '<rect width="800" height="450" fill="#04101c"/>' +
+    '<g transform="translate(400,240)">' +
+      '<circle r="150" fill="#c89a72"/>' +
+      '<path d="M-140 -50 Q-80 -160 0 -168 Q80 -160 140 -50 Q90 -106 0 -106 Q-90 -106 -140 -50 Z" fill="#3a424a"/>' +
+      '<ellipse cx="-58" cy="-18" rx="22" ry="14" fill="#fff"/><circle cx="-58" cy="-18" r="7" fill="#14140f"/>' +
+      '<ellipse cx="58" cy="-18" rx="22" ry="14" fill="#fff"/><circle cx="58" cy="-18" r="7" fill="#14140f"/>' +
+      '<path d="M-26 58 Q0 70 26 58" stroke="#5a3a2a" stroke-width="7" fill="none"/>' +
+      '<path d="M-72 -70 l-18 28" stroke="#8a3a1a" stroke-width="6"/>' +
+      '<g fill="#4a3a22" opacity=".85"><ellipse cx="-90" cy="80" rx="30" ry="12"/><ellipse cx="70" cy="110" rx="36" ry="14"/></g>' +
+    '</g>';
+}
+
+/* ============================================================
+   ARTE — viñetas pobres a propósito (SVG / emojis grandes)
+   ============================================================ */
+
+function cap(t,c){return '<text x="400" y="84" font-size="18" text-anchor="middle" fill="'+(c||'#9fd8ff')+'">'+t+'</text>';}
+function baseEsteril(){
+  return '<rect width="800" height="450" fill="#101a1e"/>'+
+    '<rect y="350" width="800" height="100" fill="#0b1316"/>'+
+    '<g stroke="#223038" stroke-width="3" fill="none"><path d="M0 110 L800 110"/><path d="M0 230 L800 230"/><path d="M200 0 L200 350"/><path d="M600 0 L600 350"/></g>'+
+    '<g fill="#dfe8ec" opacity=".12"><rect x="60" y="20" width="200" height="40" rx="10"/><rect x="540" y="20" width="200" height="40" rx="10"/></g>'+
+    '<text x="400" y="36" font-size="16" text-anchor="middle" fill="#9fd8ff" font-family="monospace">SALA ESTÉRIL NIVEL 1 · INGENIERÍA DE TEJIDOS</text>';
+}
+function mesaOp(){
+  return '<g transform="translate(400,320)">'+
+    '<rect x="-300" y="-16" width="600" height="32" rx="10" fill="#8a9aa2"/>'+
+    '<rect x="-250" y="16" width="26" height="90" fill="#5a626a"/>'+
+    '<rect x="224" y="16" width="26" height="90" fill="#5a626a"/>'+
+  '</g>';
+}
+function esqueletoFig(x,y,s){
+  return '<g transform="translate('+x+','+y+') scale('+s+')" fill="#eceadf">'+
+    '<ellipse cx="0" cy="-150" rx="26" ry="30"/>'+
+    '<rect x="-7" y="-120" width="14" height="22" rx="4"/>'+
+    '<path d="M-34 -96 L34 -96 L28 -16 L-28 -16 Z"/>'+
+    '<g stroke="#c9c6b8" stroke-width="3"><path d="M-30 -84 L30 -84"/><path d="M-30 -66 L30 -66"/><path d="M-28 -48 L28 -48"/></g>'+
+    '<rect x="-150" y="-92" width="116" height="11" rx="5"/>'+
+    '<rect x="34" y="-92" width="116" height="11" rx="5"/>'+
+    '<rect x="-26" y="-16" width="16" height="130" rx="7"/>'+
+    '<rect x="10" y="-16" width="16" height="130" rx="7"/>'+
+  '</g>';
+}
+function corazonFig(x,y,s,late){
+  return '<g transform="translate('+x+','+y+') scale('+s+')"'+(late?' class="pulso"':'')+'>'+
+    '<path d="M0 60 C-80 0 -70 -70 -30 -70 C-10 -70 0 -52 0 -40 C0 -52 10 -70 30 -70 C70 -70 80 0 0 60 Z" fill="'+(late?'#c0392b':'#7a4a4a')+'"/>'+
+    '<g stroke="#8a2a2a" stroke-width="5" fill="none"><path d="M-20 -30 q20 20 40 0"/></g>'+
+    '<g stroke="#5a6a72" stroke-width="7" fill="none"><path d="M-26 -62 q-30 -30 -60 -20"/><path d="M26 -62 q30 -30 60 -20"/></g>'+
+  '</g>';
+}
+function impresora(){
+  return '<g transform="translate(400,210)">'+
+    '<rect x="-280" y="-150" width="560" height="40" rx="10" fill="#3a424a"/>'+
+    '<g fill="#5a626a"><rect x="-280" y="-110" width="24" height="200"/><rect x="256" y="-110" width="24" height="200"/></g>'+
+    '<rect x="-120" y="-120" width="240" height="46" rx="10" fill="#8a9aa2"/>'+
+    '<g><rect x="-96" y="-74" width="36" height="46" rx="6" fill="#4fe0c0"/><rect x="-18" y="-74" width="36" height="46" rx="6" fill="#c0392b"/><rect x="60" y="-74" width="36" height="46" rx="6" fill="#9fd8ff"/></g>'+
+    '<g stroke="#4fe0c0" stroke-width="3" class="pulso"><path d="M-78 -28 L-78 10"/></g>'+
+    '<g stroke="#c0392b" stroke-width="3" class="pulso"><path d="M0 -28 L0 10"/></g>'+
+    '<g stroke="#9fd8ff" stroke-width="3" class="pulso"><path d="M78 -28 L78 10"/></g>'+
+  '</g>';
+}
+function redVascular(col){
+  return '<g stroke="'+col+'" stroke-width="4" fill="none" opacity=".95">'+
+    '<path d="M400 120 L400 200"/>'+
+    '<path d="M400 200 q-70 30 -110 110"/><path d="M400 200 q70 30 110 110"/>'+
+    '<path d="M330 260 q-60 10 -90 70"/><path d="M470 260 q60 10 90 70"/>'+
+    '<path d="M290 310 q-40 20 -50 60"/><path d="M510 310 q40 20 50 60"/>'+
+    '<path d="M360 300 q-20 40 -14 80"/><path d="M440 300 q20 40 14 80"/>'+
+  '</g>';
+}
+function tanqueMad(x,y,s,cuerpo){
+  let c='';
+  if(cuerpo){c='<g opacity=".9">'+
+    '<ellipse cx="0" cy="-120" rx="22" ry="26" fill="#d7b08a"/>'+
+    '<path d="M-26 -140 q26 -30 52 0 q-10 40 -26 44 q-16 -4 -26 -44z" fill="#1a1410"/>'+
+    '<path d="M-20 -94 L20 -94 L26 -10 L-26 -10 Z" fill="#d7b08a"/>'+
+    '<path d="M0 -70 l0 40" stroke="#b08a6a" stroke-width="4"/>'+
+    '<path d="M-20 -90 q-26 40 -22 80" stroke="#d7b08a" stroke-width="13" fill="none" stroke-linecap="round"/>'+
+    '<path d="M20 -90 q26 40 22 80" stroke="#d7b08a" stroke-width="13" fill="none" stroke-linecap="round"/>'+
+    '<path d="M-14 -10 l-6 84" stroke="#d7b08a" stroke-width="15" stroke-linecap="round"/>'+
+    '<path d="M14 -10 l6 84" stroke="#d7b08a" stroke-width="15" stroke-linecap="round"/>'+
+  '</g>';}
+  return '<g transform="translate('+x+','+y+') scale('+s+')">'+
+    '<rect x="-110" y="-200" width="220" height="400" rx="26" fill="#12303a" opacity=".85" stroke="#4a6a7a" stroke-width="6"/>'+
+    '<rect x="-96" y="-186" width="192" height="372" rx="20" fill="#2a5a6a" opacity=".5"/>'+
+    c+
+    '<g class="pulso" fill="#dff6ff" opacity=".45"><circle cx="-54" cy="70" r="7"/><circle cx="48" cy="-30" r="5"/><circle cx="18" cy="130" r="6"/></g>'+
+    '<rect x="-120" y="-220" width="240" height="30" rx="8" fill="#3a424a"/>'+
+    '<rect x="-120" y="190" width="240" height="30" rx="8" fill="#3a424a"/>'+
+  '</g>';
+}
+function ficha(t1,t2,col){
+  return '<rect width="800" height="450" fill="#0a0f14"/>'+
+    '<g transform="translate(400,240)">'+
+      '<rect x="-310" y="-110" width="620" height="220" rx="14" fill="#0a1014" stroke="'+col+'" stroke-width="4"/>'+
+      '<text y="-30" font-size="22" text-anchor="middle" fill="'+col+'" font-family="monospace">'+t1+'</text>'+
+      '<text y="30" font-size="17" text-anchor="middle" fill="#dff6ff">'+t2+'</text>'+
+    '</g>';
+}
+function zarekTraje(x,y,s,flip){
+  const tr=flip?'translate('+x+','+y+') scale(-'+s+','+s+')':'translate('+x+','+y+') scale('+s+','+s+')';
+  return '<g transform="'+tr+'">'+
+    '<path d="M-30 0 L-24 -100 L24 -100 L30 0 Z" fill="#cfd8dc"/>'+
+    '<path d="M-40 -100 Q-50 -178 0 -194 Q50 -178 40 -100 Z" fill="#e8eef2"/>'+
+    '<path d="M-40 -100 L-64 -46 L-50 -38 L-26 -88 Z" fill="#e8eef2"/>'+
+    '<path d="M40 -100 L64 -46 L50 -38 L26 -88 Z" fill="#e8eef2"/>'+
+    '<circle cx="0" cy="-214" r="30" fill="#cfe3f0" opacity=".9" stroke="#8a9aa2" stroke-width="4"/>'+
+    '<rect x="-16" y="-222" width="10" height="7" rx="2" fill="#0a0a0a"/>'+
+    '<rect x="6" y="-222" width="10" height="7" rx="2" fill="#0a0a0a"/>'+
+    '<path d="M-26 -186 q26 -14 52 0" stroke="#8a9aa2" stroke-width="4" fill="none"/>'+
+  '</g>';
+}
+
+const ART = {
+"titulo_tejidos": baseEsteril() + impresora() + '<rect x="130" y="130" width="540" height="170" rx="12" fill="rgba(0,0,0,.72)"/><text x="400" y="200" font-size="24" text-anchor="middle" fill="#9fd8ff" font-family="monospace">INGENIERÍA DE TEJIDOS</text><text x="400" y="246" font-size="17" text-anchor="middle" fill="#ff8a8a">fallo sistémico por necrosis</text>',
+"olor": baseEsteril() + '<g transform="translate(400,270)"><rect x="-110" y="-60" width="220" height="130" rx="14" fill="#2a3a40" stroke="#5a6a72" stroke-width="5"/></g><g class="pulso" fill="#8a9a5a" opacity=".45"><circle cx="330" cy="170" r="40"/><circle cx="420" cy="140" r="50"/><circle cx="500" cy="176" r="38"/></g>' + cap("olía a carnicería rancia","#8a9a5a"),
+"biorreactor4": baseEsteril() + '<g transform="translate(400,250)"><ellipse rx="130" ry="80" fill="#8a3a3a"/><ellipse rx="70" ry="42" fill="#6a6a62"/></g>' + cap("biorreactor 4 · el centro, podrido","#ff8a8a"),
+"hipoxia": baseEsteril() + miguelFig(300,400,1.0,false) + '<g transform="translate(560,300)"><rect x="-60" y="-40" width="120" height="110" rx="10" fill="#2a3a40" stroke="#5a6a72" stroke-width="4"/><ellipse cy="-46" rx="44" ry="18" fill="#8a3a3a"/></g>' + cap("“muerte por hipoxia”","#ff8a8a"),
+"rosadas": '<rect width="800" height="450" fill="#140c10"/><g transform="translate(400,250)"><circle r="150" fill="#d86a7a"/><circle r="80" fill="#6a6a62"/><text x="0" y="200" font-size="17" text-anchor="middle" fill="#9fd8ff">borde vivo · centro asfixiado</text></g>',
+"zarek_traje": baseEsteril() + impresora() + zarekTraje(200,400,1.0,false) + cap("traje de protección biológica","#ffb3b3"),
+"ladrillos": baseEsteril() + zarekTraje(400,400,1.25,false) + cap("“no puedes hacer ladrillos de carne”","#ffb3b3"),
+"alcantarillado": baseEsteril() + zarekTraje(300,400,1.1,false) + impresora() + cap("“una ciudad sin acueducto”","#ffb3b3"),
+"suri_microscopio": baseEsteril() + suriFig(340,400,1.1,false) + '<g transform="translate(470,300)"><rect x="-40" y="40" width="110" height="16" rx="6" fill="#5a626a"/><rect x="-10" y="-80" width="22" height="120" fill="#8a9aa2"/><path d="M-20 -80 l44 0 l-10 -40 l-24 0z" fill="#8a9aa2"/></g>' + cap("muestra del tejido muerto","#9fd8ff"),
+"doscientas_micras": '<rect width="800" height="450" fill="#0d1116"/><g transform="translate(400,250)"><circle r="150" fill="none" stroke="#3a5a6a" stroke-width="3" stroke-dasharray="8 8"/><circle r="26" fill="#c0392b"/><circle r="92" fill="#d86a7a" opacity=".35"/><text x="0" y="-170" font-size="18" text-anchor="middle" fill="#9fd8ff">200 µm</text><text x="0" y="195" font-size="16" text-anchor="middle" fill="#ff8a8a">más lejos del capilar: necrosis</text></g>',
+"kilometros": caraSuri() + cap("“tienes que imprimir los vasos primero”","#9fd8ff"),
+"titulo_tinta": basePizarra() + '<text x="400" y="200" font-size="26" text-anchor="middle" fill="#4fe0c0" font-family="monospace">LA TINTA DE SACRIFICIO</text><text x="400" y="250" font-size="18" text-anchor="middle" fill="#9fd8ff">ingeniería vascular</text>',
+"borro": basePizarra() + miguelFig(300,400,1.05,false) + '<g fill="#1a2a22" opacity=".8"><rect x="420" y="140" width="250" height="150" rx="8"/></g>' + cap("borró la clonación acelerada","#9fd8ff"),
+"paradigma": caraMiguel(false) + cap("“tardaría dieciocho años”","#9fd8ff"),
+"imprimir": basePizarra() + '<g stroke="#4fe0c0" stroke-width="4" fill="none"><path d="M240 320 L560 320"/><path d="M250 290 L550 290"/><path d="M262 260 L538 260"/><path d="M276 230 L524 230"/></g>' + cap("capa por capa","#4fe0c0"),
+"colapsan": basePizarra() + '<g stroke="#ff8a8a" stroke-width="5" fill="none"><path d="M240 230 q80 -40 160 0 q80 40 160 0"/><path d="M240 290 q80 10 160 -30 q80 -40 160 10"/></g><text x="400" y="350" font-size="18" text-anchor="middle" fill="#ff8a8a">el tubo se colapsa</text>',
+"dibujo_red": basePizarra() + redVascular("#9fd8ff"),
+"tinta_sacrificio": caraMiguel(false) + cap("“tinta de sacrificio”","#9fd8ff"),
+"polimero": basePizarra() + miguelFig(260,400,1.0,false) + zarekTraje(560,400,1.0,true) + cap("“sólido a 37 °C, soluble en agua fría”","#9fd8ff"),
+"caramelo": '<rect width="800" height="450" fill="#140e08"/><g stroke="#d8a04a" stroke-width="6" fill="none"><path d="M120 150 q80 120 160 0 q80 -120 160 0 q80 120 160 0"/><path d="M120 260 q80 120 160 0 q80 -120 160 0 q80 120 160 0"/></g>' + cap("caramelo hilado","#ffd166"),
+"hilos_venas": baseEsteril() + redVascular("#d8a04a") + cap("la red de venas en hilos de azúcar","#ffd166"),
+"colageno": baseEsteril() + redVascular("#d8a04a") + '<rect x="200" y="110" width="400" height="300" rx="20" fill="#cfe3f0" opacity=".28"/>' + cap("células y colágeno alrededor","#9fd8ff"),
+"tuneles": baseEsteril() + redVascular("#0a0a0a") + '<rect x="200" y="110" width="400" height="300" rx="20" fill="#d86a7a" opacity=".35"/>' + cap("túneles huecos dentro de la carne","#9fd8ff"),
+"titulo_chasis": baseEsteril() + mesaOp() + '<rect x="150" y="130" width="500" height="140" rx="12" fill="rgba(0,0,0,.72)"/><text x="400" y="200" font-size="24" text-anchor="middle" fill="#eceadf" font-family="monospace">LA CONSTRUCCIÓN DEL CHASIS</text>',
+"esqueleto_primero": baseEsteril() + mesaOp() + cap("empezaron por el esqueleto","#9fd8ff"),
+"hueso_tarda": baseEsteril() + '<g transform="translate(400,260)"><ellipse rx="120" ry="40" fill="#eceadf"/><ellipse rx="60" ry="20" fill="#cfcabb"/></g>' + cap("materiales compuestos","#9fd8ff"),
+"hidroxiapatita": '<rect width="800" height="450" fill="#0d1116"/><g transform="translate(400,250)"><ellipse rx="150" ry="70" fill="#eceadf"/><text y="130" font-size="20" text-anchor="middle" fill="#9fd8ff" font-family="monospace">Ca₅(PO₄)₃(OH)</text></g>',
+"titanio": baseEsteril() + '<g transform="translate(400,260)"><rect x="-170" y="-14" width="340" height="28" rx="12" fill="#8a9aa2"/><rect x="-110" y="-40" width="220" height="80" rx="30" fill="#eceadf" opacity=".55"/><text y="110" font-size="19" text-anchor="middle" fill="#9fd8ff" font-family="monospace">Ti</text></g>' + cap("varillas de titanio en los huesos largos","#9fd8ff"),
+"irrompibles": caraMiguel(false) + cap("“huesos irrompibles en 2 G”","#9fd8ff"),
+"impresora_zumba": baseEsteril() + impresora() + cap("brazos mecánicos, día y noche","#9fd8ff"),
+"zzzt": baseEsteril() + impresora() + '<text x="400" y="400" font-size="30" text-anchor="middle" fill="#4fe0c0" font-family="monospace" class="pulso">Zzzzt... Zzzzt...</text>',
+"capas": baseEsteril() + '<g fill="#eceadf"><rect x="240" y="300" width="320" height="12"/><rect x="240" y="284" width="320" height="12" opacity=".9"/><rect x="240" y="268" width="320" height="12" opacity=".75"/><rect x="240" y="252" width="320" height="12" opacity=".6"/></g>' + cap("polvo blanco y aglutinante","#9fd8ff"),
+"una_semana": baseEsteril() + mesaOp() + esqueletoFig(400,300,0.95) + cap("un esqueleto blanco y perfecto","#9fd8ff"),
+"gorila": '<rect width="800" height="450" fill="#0d1116"/><g transform="translate(400,250)"><rect x="-200" y="-50" width="400" height="100" rx="40" fill="#eceadf"/><rect x="-200" y="-16" width="400" height="32" rx="14" fill="#8a9aa2"/><text y="110" font-size="17" text-anchor="middle" fill="#9fd8ff">fémur con varilla de titanio</text></g>',
+"titulo_telar": baseEsteril() + impresora() + '<rect x="150" y="150" width="500" height="130" rx="12" fill="rgba(0,0,0,.72)"/><text x="400" y="220" font-size="24" text-anchor="middle" fill="#c0392b" font-family="monospace">EL TELAR DE MÚSCULOS</text>',
+"magia_kepler": '<rect width="800" height="450" fill="#0a1014"/><g stroke-width="5" fill="none"><path d="M330 110 q80 50 0 100 q-80 50 0 100 q80 50 0 100" stroke="#4fe0c0"/><path d="M400 110 q80 50 0 100 q-80 50 0 100 q80 50 0 100" stroke="#9fd8ff"/><path d="M470 110 q80 50 0 100 q-80 50 0 100 q80 50 0 100" stroke="#c77dff"/></g>' + cap("la triple hélice de Kepler","#c77dff"),
+"celulas_suri": '<rect width="800" height="450" fill="#0d1116"/><g transform="translate(400,250)"><rect x="-40" y="-110" width="80" height="220" rx="20" fill="#cfe3f0" opacity=".5" stroke="#8a9aa2" stroke-width="4"/><rect x="-28" y="0" width="56" height="100" rx="14" fill="#d86a7a"/></g>' + cap("células madre de Suri","#9fd8ff"),
+"crispr": '<rect width="800" height="450" fill="#0a1014"/><g transform="translate(400,250)"><path d="M-240 0 L240 0" stroke="#4fe0c0" stroke-width="8"/><g fill="#9fd8ff"><rect x="-60" y="-26" width="120" height="52" rx="8"/></g><path d="M0 -90 L0 -30" stroke="#ff6b6b" stroke-width="7"/><path d="M-18 -46 L0 -26 L18 -46" fill="none" stroke="#ff6b6b" stroke-width="6"/><text y="110" font-size="18" text-anchor="middle" fill="#9fd8ff">CRISPR-Cas9 · miostatina</text></g>',
+"inhibir": caraMiguel(false) + cap("“los músculos no dejan de crecer”","#9fd8ff"),
+"cuatro_veces": '<rect width="800" height="450" fill="#140c10"/><g stroke="#c0392b" stroke-width="12" stroke-linecap="round"><path d="M180 160 L620 160"/><path d="M180 210 L620 210"/><path d="M180 260 L620 260"/><path d="M180 310 L620 310"/></g>' + cap("cuatro veces más fuertes","#ff8a8a"),
+"tres_cabezales": baseEsteril() + impresora() + cap("tres cabezales","#9fd8ff"),
+"cabezal_a": baseEsteril() + impresora() + '<circle cx="322" cy="220" r="26" fill="#4fe0c0" opacity=".5" class="pulso"/>' + cap("A · colágeno e hilos de azúcar","#4fe0c0"),
+"cabezal_b": baseEsteril() + impresora() + '<circle cx="400" cy="220" r="26" fill="#c0392b" opacity=".5" class="pulso"/>' + cap("B · mioblastos alineados","#ff8a8a"),
+"cabezal_c": baseEsteril() + impresora() + '<circle cx="478" cy="220" r="26" fill="#9fd8ff" opacity=".5" class="pulso"/>' + cap("C · oxígeno y nutrientes","#9fd8ff"),
+"un_milimetro": '<rect width="800" height="450" fill="#0d1116"/><g transform="translate(400,250)"><rect x="-260" y="-20" width="520" height="40" fill="#eceadf"/><g stroke="#14140f" stroke-width="3"><path d="M-240 -20 L-240 20"/><path d="M-180 -20 L-180 10"/><path d="M-120 -20 L-120 20"/><path d="M-60 -20 L-60 10"/><path d="M0 -20 L0 20"/></g><text y="80" font-size="20" text-anchor="middle" fill="#9fd8ff">1 mm por hora</text></g>',
+"turnos": baseEsteril() + impresora() + miguelFig(190,400,0.9,false) + zarekTraje(610,400,0.9,true) + cap("turnos de doce horas","#9fd8ff"),
+"titulo_corazon": baseEsteril() + '<rect x="150" y="130" width="500" height="140" rx="12" fill="rgba(0,0,0,.72)"/><text x="400" y="200" font-size="26" text-anchor="middle" fill="#c0392b" font-family="monospace">EL CORAZÓN</text>' + corazonFig(400,350,0.9,false),
+"torax": baseEsteril() + mesaOp() + '<g transform="translate(400,290)" fill="#eceadf"><path d="M-70 -40 L70 -40 L56 40 L-56 40 Z"/><g stroke="#c9c6b8" stroke-width="4"><path d="M-62 -24 L62 -24"/><path d="M-60 -4 L60 -4"/><path d="M-58 16 L58 16"/></g></g>' + cap("llegaron al tórax","#9fd8ff"),
+"no_normal": '<rect width="800" height="450" fill="#140c10"/>' + corazonFig(400,270,1.5,false) + cap("un corazón normal fallaría en 2 G","#ff8a8a"),
+"cuatro_camaras": '<rect width="800" height="450" fill="#140c10"/>' + corazonFig(400,270,1.6,false) + '<g stroke="#f0d0d0" stroke-width="5" fill="none"><path d="M400 180 L400 330"/><path d="M330 250 L470 250"/></g>' + cap("paredes ventriculares reforzadas","#ff8a8a"),
+"valvulas": '<rect width="800" height="450" fill="#0d1116"/><g transform="translate(400,250)"><circle r="110" fill="none" stroke="#8a9aa2" stroke-width="12"/><g fill="#cfe3f0"><path d="M0 -90 q70 60 0 90 q-70 -30 0 -90z"/><path d="M-78 44 q90 -10 78 46 q-70 20 -78 -46z"/><path d="M78 44 q-90 -10 -78 46 q70 20 78 -46z"/></g><text y="160" font-size="19" text-anchor="middle" fill="#9fd8ff" font-family="monospace">Zr</text></g>',
+"hibrido": caraMiguel(false) + cap("“mitad carne, mitad ingeniería”","#9fd8ff"),
+"inerte": baseEsteril() + mesaOp() + corazonFig(400,290,1.0,false) + cap("un órgano inerte","#7a4a4a"),
+"perfusion": baseEsteril() + corazonFig(400,280,1.0,false) + '<g stroke="#5a6a72" stroke-width="10" fill="none"><path d="M330 240 q-120 -40 -160 60"/><path d="M470 240 q120 -40 160 60"/></g><g fill="#2a323a"><rect x="110" y="300" width="110" height="80" rx="10"/><rect x="580" y="300" width="110" height="80" rx="10"/></g>' + cap("máquina de perfusión","#9fd8ff"),
+"descarga": '<rect width="800" height="450" fill="#140c10"/>' + corazonFig(400,270,1.3,false) + '<g stroke="#ffd166" stroke-width="7" class="pulso"><path d="M250 180 L330 230"/><path d="M550 180 L470 230"/></g>' + cap("descarga eléctrica","#ffd166"),
+"thump": '<rect width="800" height="450" fill="#1a0c0c"/>' + corazonFig(400,260,1.7,true) + '<text x="400" y="400" font-size="40" text-anchor="middle" fill="#ff6b6b" font-family="monospace" class="pulso">¡THUMP!</text>',
+"thump2": '<rect width="800" height="450" fill="#1a0c0c"/>' + corazonFig(400,250,1.5,true) + '<g stroke="#5a6a72" stroke-width="10" fill="none" class="temblor"><path d="M320 220 q-120 -40 -160 60"/><path d="M480 220 q120 -40 160 60"/></g>' + cap("¡THUMP-THUMP!","#ff6b6b"),
+"bomba": caraMiguel(false) + cap("“una bomba hidráulica perfecta”","#9fd8ff"),
+"titulo_cerebro": baseEsteril() + '<rect x="130" y="140" width="540" height="150" rx="12" fill="rgba(0,0,0,.72)"/><text x="400" y="200" font-size="22" text-anchor="middle" fill="#c77dff" font-family="monospace">EL CEREBRO</text><text x="400" y="246" font-size="17" text-anchor="middle" fill="#9fd8ff">la arquitectura del silencio</text>',
+"mas_critica": baseEsteril() + '<g transform="translate(400,270)"><path d="M-110 60 q0 -150 110 -150 q110 0 110 150 z" fill="none" stroke="#eceadf" stroke-width="7"/></g>' + cap("la cavidad craneal vacía","#9fd8ff"),
+"vacio": baseEsteril() + '<g transform="translate(400,270)"><path d="M-110 60 q0 -150 110 -150 q110 0 110 150 z" fill="#2a2a32" stroke="#eceadf" stroke-width="6"/></g>' + cap("un cerebro vacío","#9fd8ff"),
+"al_azar": caraMiguel(false) + cap("“se formaría un alma confusa”","#c77dff"),
+"matar": caraMiguel(false) + cap("“tendría que matar a esa conciencia”","#ff8a8a"),
+"no_puedo": caraMiguel(false) + cap("“No puedo hacer eso.”","#9fd8ff"),
+"solucion": baseEsteril() + '<g transform="translate(400,280)"><rect x="-150" y="-60" width="300" height="120" rx="14" fill="#2a3a40" stroke="#5a6a72" stroke-width="5"/><rect x="-134" y="-44" width="268" height="88" rx="10" fill="#6a4a8a" opacity=".6"/></g>' + cap("baño químico","#c77dff"),
+"nmda": '<rect width="800" height="450" fill="#0d1116"/><g transform="translate(400,250)"><rect x="-50" y="-110" width="100" height="220" rx="16" fill="#cfe3f0" opacity=".45" stroke="#8a9aa2" stroke-width="5"/><rect x="-36" y="10" width="72" height="90" rx="10" fill="#6a4a8a"/><text y="170" font-size="17" text-anchor="middle" fill="#c77dff">tetrodotoxina diluida</text></g>',
+"en_su_sitio": '<rect width="800" height="450" fill="#0a1014"/><g transform="translate(400,260)"><path d="M-150 70 q0 -170 150 -170 q150 0 150 170 z" fill="#3a3a44" stroke="#c77dff" stroke-width="5"/><path d="M-120 70 q0 -134 120 -134 q120 0 120 134 z" fill="#4a4a56"/><ellipse cx="90" cy="60" rx="60" ry="34" fill="#5a5a66"/></g>' + cap("corteza, hipocampo, cerebelo","#c77dff"),
+"no_hablar": '<rect width="800" height="450" fill="#0a1014"/><g transform="translate(400,250)"><g stroke="#5a5a66" stroke-width="4" fill="none"><circle cx="-120" cy="0" r="40"/><circle cx="120" cy="-40" r="34"/><circle cx="90" cy="70" r="30"/></g><g stroke="#3a3a44" stroke-width="4" stroke-dasharray="8 10"><path d="M-80 0 L86 -40"/><path d="M-80 10 L62 66"/></g><text y="170" font-size="17" text-anchor="middle" fill="#7d8c99">sin chispas · sin sinapsis</text></g>',
+"coma": caraZarek() + cap("“hardware sin software”","#ffb3b3"),
+"micras": baseEsteril() + '<g><rect x="240" y="280" width="320" height="14" fill="#9a9aa6"/><rect x="240" y="262" width="320" height="14" fill="#eceadf"/><rect x="240" y="244" width="320" height="14" fill="#9a9aa6"/><rect x="240" y="226" width="320" height="14" fill="#eceadf"/></g>' + cap("materia gris y blanca","#9fd8ff"),
+"gelatina": '<rect width="800" height="450" fill="#0d1116"/><g class="temblor" transform="translate(400,250)"><ellipse rx="170" ry="100" fill="#d8c8d8" opacity=".8"/><ellipse rx="120" ry="66" fill="#e8dce8" opacity=".6"/></g>' + cap("una gelatina delicada","#c77dff"),
+"dos_semanas": ficha("DOS SEMANAS","solo para imprimir el cerebro","#c77dff"),
+"conectaron": baseEsteril() + '<g transform="translate(400,250)"><path d="M-110 60 q0 -150 110 -150 q110 0 110 150 z" fill="#d8c8d8"/><g stroke="#c0392b" stroke-width="7" fill="none"><path d="M-40 60 q-40 70 -120 90"/><path d="M40 60 q40 70 120 90"/></g></g>' + cap("conectado al sistema vascular","#9fd8ff"),
+"sangre": baseEsteril() + redVascular("#c0392b") + cap("sangre oxigenada","#ff8a8a"),
+"rosado": baseEsteril() + '<g transform="translate(400,260)"><path d="M-130 70 q0 -170 130 -170 q130 0 130 170 z" fill="#e0a8b8"/><g stroke="#c08898" stroke-width="5" fill="none"><path d="M-80 -20 q40 -40 80 0 q40 40 80 0"/><path d="M-80 20 q40 -40 80 0 q40 40 80 0"/></g></g>' + cap("el cerebro se volvió rosado","#9fd8ff"),
+"linea_plana": '<rect width="800" height="450" fill="#060c10"/><g transform="translate(400,250)"><rect x="-290" y="-110" width="580" height="220" rx="12" fill="#0a1a14" stroke="#3a5a4a" stroke-width="6"/><path d="M-250 0 L250 0" stroke="#7ff0b6" stroke-width="5"/><text y="80" font-size="18" text-anchor="middle" fill="#7ff0b6">EEG · línea plana</text></g>',
+"tabula_rasa": caraMiguel(false) + cap("“Tábula Rasa”","#c77dff"),
+"titulo_despertar": baseEsteril() + tanqueMad(400,230,0.85,true) + '<rect x="130" y="130" width="540" height="150" rx="12" fill="rgba(0,0,0,.72)"/><text x="400" y="200" font-size="24" text-anchor="middle" fill="#9fd8ff" font-family="monospace">EL DESPERTAR DE LA CARNE</text><text x="400" y="246" font-size="17" text-anchor="middle" fill="#7d8c99">la incubación</text>',
+"completo": baseEsteril() + tanqueMad(400,230,0.85,true) + cap("el cuerpo estaba completo","#9fd8ff"),
+"figura": baseEsteril() + tanqueMad(400,272,1.1,true) + cap("silueta sumergida a contraluz","#9fd8ff"),
+"translucida": baseEsteril() + tanqueMad(400,272,1.1,true) + '<rect x="280" y="60" width="240" height="340" rx="20" fill="#dff6ff" opacity=".18"/>' + cap("piel translúcida todavía","#9fd8ff"),
+"sin_ombligo": '<rect width="800" height="450" fill="#101a1e"/><g transform="translate(400,250)"><rect x="-130" y="-120" width="260" height="260" rx="30" fill="#d7b08a"/><path d="M0 -90 l0 70" stroke="#b08a6a" stroke-width="7"/></g>' + cap("sin ombligo · cicatriz del esternón","#9fd8ff"),
+"activo": baseEsteril() + '<g transform="translate(400,250)"><rect x="-70" y="-50" width="140" height="100" rx="12" fill="#2a323a" stroke="#5a626a" stroke-width="4"/><path d="M0 30 L0 -40" stroke="#c0392b" stroke-width="12" stroke-linecap="round"/></g>' + cap("activó la circulación","#9fd8ff"),
+"disolvieron": baseEsteril() + redVascular("#c0392b") + cap("la sangre llenó los capilares","#ff8a8a"),
+"sonrojo": baseEsteril() + tanqueMad(400,272,1.1,true) + '<rect x="280" y="60" width="240" height="340" rx="20" fill="#d86a7a" opacity=".2"/>' + cap("la piel se sonrojó","#ff8a8a"),
+"respiro": baseEsteril() + tanqueMad(400,230,0.95,true) + cap("respiró por primera vez","#9fd8ff"),
+"pecho": baseEsteril() + tanqueMad(400,230,0.95,true) + '<g class="pulso" fill="#dff6ff" opacity=".8"><circle cx="420" cy="170" r="7"/><circle cx="436" cy="140" r="5"/><circle cx="412" cy="118" r="4"/></g>' + cap("burbujas con la respiración","#9fd8ff"),
+"suri_cristal": baseEsteril() + tanqueMad(520,230,0.8,true) + suriFig(230,390,1.2,false) + cap("Suri se acercó al cristal","#9fd8ff"),
+"esta_viva": caraSuri() + cap("“no hay nadie en casa”","#9fd8ff"),
+"golem": caraSuri() + cap("“Da miedo, Miguel. Es un golem.”","#ff8a8a"),
+"miro_creacion": baseEsteril() + tanqueMad(520,230,0.8,true) + miguelFig(230,390,1.1,false) + cap("Miguel miró su creación","#9fd8ff"),
+"cuatro_meses": ficha("CUATRO MESES","de impresión continua, sin parar la máquina","#9fd8ff"),
+"usado": basePizarra() + '<g font-size="20" fill="#4fe0c0" font-family="monospace"><text x="400" y="170" text-anchor="middle">QUÍMICA AVANZADA</text><text x="400" y="215" text-anchor="middle">GENÉTICA CRISPR</text><text x="400" y="260" text-anchor="middle">INGENIERÍA DE TEJIDOS</text><text x="400" y="305" text-anchor="middle">FÍSICA DE FLUIDOS</text></g>',
+"no_magia": caraMiguel(false) + cap("“No era magia. Era fabricación.”","#9fd8ff"),
+"bote": baseEsteril() + tanqueMad(540,230,0.75,true) + miguelFig(200,390,1.05,false) + suriFig(300,395,0.9,false) + cap("“es mi bote salvavidas”","#9fd8ff"),
+"muebles": caraMiguel(false) + cap("“mudar mis muebles a esa casa nueva”","#9fd8ff"),
+"inv_tecnica": ficha("TÉCNICA","Bioimpresión 3D con tinta de sacrificio","#4fe0c0"),
+"inv_materiales": ficha("MATERIALES","Hidroxiapatita, colágeno reforzado, células madre iPSC","#4fe0c0"),
+"inv_genetica": ficha("GENÉTICA","Miostatina editada · ADN de triple hélice","#c77dff"),
+"inv_neuro": ficha("NEUROCIENCIA","Inhibición sináptica: ninguna conciencia previa","#c77dff"),
+"cierre": '<rect width="800" height="450" fill="#060c10"/>' + tanqueMad(400,272,1.0,true) + cap("listo para la transferencia","#9fd8ff"),
+"negro": '<rect width="800" height="450" fill="#000"/><text x="400" y="240" font-size="46" text-anchor="middle" fill="#8fa8bb" letter-spacing="6">CONTINUARÁ...</text>'
+};
+
+/* ============================================================
+   MOTOR DEL ANIMATIC
+   ============================================================ */
+const $ = id => document.getElementById(id);
+const artG = $("art"), shotChip = $("shotChip"), whoChip = $("whoChip"),
+      subtitle = $("subtitle"), camline = $("camline"), promptline = $("promptline"),
+      bar = $("bar"), btnPlay = $("btnPlay"), btnVoz = $("btnVoz");
+
+let idx = 0, playing = false, voicesOn = false, timer = null, timer2 = null,
+    speakingNow = false, pendingAdvance = false;
+
+function deUnicode(s){
+  let out = "";
+  for (const ch of s){
+    const cp = ch.codePointAt(0);
+    if (cp >= 0x1D5D4 && cp <= 0x1D5ED) out += String.fromCharCode(65 + cp - 0x1D5D4);
+    else if (cp >= 0x1D5EE && cp <= 0x1D607) out += String.fromCharCode(97 + cp - 0x1D5EE);
+    else if (cp >= 0x1D608 && cp <= 0x1D621) out += String.fromCharCode(65 + cp - 0x1D608);
+    else if (cp >= 0x1D622 && cp <= 0x1D63B) out += String.fromCharCode(97 + cp - 0x1D622);
+    else if (cp >= 0x1D63C && cp <= 0x1D655) out += String.fromCharCode(65 + cp - 0x1D63C);
+    else if (cp >= 0x1D656 && cp <= 0x1D66F) out += String.fromCharCode(97 + cp - 0x1D656);
+    else if (cp >= 0x1D7CE && cp <= 0x1D7D7) out += String.fromCharCode(48 + cp - 0x1D7CE);
+    else if (cp >= 0x1D7EC && cp <= 0x1D7F5) out += String.fromCharCode(48 + cp - 0x1D7EC);
+    else out += ch;
+  }
+  return out;
+}
+
+function fmt(t){
+  return t.replace(/\*\*(.+?)\*\*/g,"<strong>$1</strong>")
+          .replace(/\*(.+?)\*/g,"<em>$1</em>");
+}
+function limpio(t){
+  return deUnicode(t).replace(/\*\*/g,"").replace(/\*/g,"")
+          .replace(/[«»]/g,"").trim();
+}
+
+function paletaPara(q){
+  if (q === "MIGUEL") return "El Pálido: piel pálida, abrigo azul noche, manos vendadas; sala estéril blanca";
+  if (q === "SURI") return "niña de 9 años, overol gris-verde, dosímetro azul, junto al microscopio";
+  if (q === "ZAREK") return "traje de protección biológica completo con visera, junto a la impresora 3D";
+  if (q === "SHIMAITÍN") return "altavoz y ondas verdes iridiscentes, sin cuerpo visible";
+  return "sala estéril del nivel 1, impresora 3D de tres cabezales, esqueleto blanco, corazón rojo, tanque de maduración azul verdoso";
+}
+
+function promptIA(p){
+  const [quien, vin, , plano, dur] = p;
+  return "Prompt IA futuro: " + plano + ". Personaje: " + quien +
+         ". Acción/viñeta: " + vin + ". Paleta: " + paletaPara(quien) +
+         ". Estilo animatic 2D, líneas simples, sin texto en pantalla. Duración " + dur + "s.";
+}
+
+function render(){
+  const p = planes[idx];
+  const [quien, vin, dialogo, plano, dur] = p;
+
+  artG.innerHTML = ART[vin] || ART["titulo_tejidos"];
+
+  shotChip.textContent = "PLANO " + String(idx + 1).padStart(2, "0") + " · " + vin;
+  whoChip.textContent = quien;
+  const cls = quien === "MIGUEL" ? "miguel"
+    : quien === "SHIMAITÍN" ? "shim"
+    : quien === "ZAREK" ? "zarek"
+    : quien === "SURI" ? "suri"
+    : quien === "VIEJO" ? "viejo"
+    : quien === "PIRO" ? "piro"
+    : quien === "LINA" ? "lina"
+    : quien === "KAEL" ? "kael"
+    : "narr";
+  whoChip.className = "chip " + cls;
+
+  subtitle.innerHTML = fmt(dialogo);
+
+  camline.innerHTML = "<b>Cámara/lente:</b> " + plano + " &nbsp;·&nbsp; <b>Duración:</b> " + dur + "s";
+  promptline.textContent = promptIA(p);
+
+  bar.style.width = ((idx) / (planes.length - 1) * 100) + "%";
+}
+
+let vozES = null;
+function cargarVoces(){
+  if (!("speechSynthesis" in window)) return;
+  const vs = speechSynthesis.getVoices() || [];
+  const es = vs.filter(v => /^es/i.test(v.lang || ""));
+  vozES = es.find(v => /es-(ES|MX|CO|US|AR)/i.test(v.lang)) || es[0] || null;
+}
+if ("speechSynthesis" in window){
+  cargarVoces();
+  speechSynthesis.onvoiceschanged = cargarVoces;
+}
+
+function hablar(texto, quien){
+  if (!("speechSynthesis" in window)) return;
+  try { speechSynthesis.cancel(); } catch(e){}
+  const u = new SpeechSynthesisUtterance(limpio(texto));
+  u.lang = vozES ? vozES.lang : "es-ES";
+  if (vozES) u.voice = vozES;
+
+  if (quien === "MIGUEL"){ u.rate = 0.92; u.pitch = 0.85; }
+  else if (quien === "SURI"){ u.rate = 1.05; u.pitch = 1.35; }
+  else if (quien === "ZAREK"){ u.rate = 1.15; u.pitch = 0.7; }
+  else if (quien === "VIEJO"){ u.rate = 0.88; u.pitch = 0.7; }
+  else if (quien === "PIRO"){ u.rate = 1.02; u.pitch = 0.95; }
+  else if (quien === "LINA"){ u.rate = 0.95; u.pitch = 1.15; }
+  else if (quien === "KAEL"){ u.rate = 0.9; u.pitch = 0.65; }
+  else if (quien === "SHIMAITÍN"){ u.rate = 1.1; u.pitch = 0.55; }
+  else { u.rate = 0.96; u.pitch = 0.9; }
+
+  speakingNow = true;
+  u.onend = () => {
+    speakingNow = false;
+    if (pendingAdvance){ pendingAdvance = false; clearTimeout(timer2); siguiente(); }
+  };
+  u.onerror = () => { speakingNow = false; };
+  try { speechSynthesis.speak(u); } catch(e){ speakingNow = false; }
+}
+
+function programar(){
+  clearTimeout(timer); clearTimeout(timer2);
+  const dur = planes[idx][4];
+  timer = setTimeout(() => {
+    if (!playing) return;
+    if (speakingNow){
+      pendingAdvance = true;
+      timer2 = setTimeout(() => {
+        if (pendingAdvance){
+          pendingAdvance = false; speakingNow = false;
+          try { speechSynthesis.cancel(); } catch(e){}
+          siguiente();
+        }
+      }, 9000);
+    } else {
+      siguiente();
+    }
+  }, dur * 1000);
+}
+
+function lanzarPlano(){
+  render();
+  clearTimeout(timer); clearTimeout(timer2);
+  pendingAdvance = false;
+  if (voicesOn) hablar(planes[idx][2], planes[idx][0]);
+  else speakingNow = false;
+  if (playing) programar();
+}
+
+function siguiente(){
+  idx = (idx + 1) % planes.length;
+  lanzarPlano();
+}
+function anterior(){
+  idx = (idx - 1 + planes.length) % planes.length;
+  lanzarPlano();
+}
+
+btnPlay.addEventListener("click", () => {
+  playing = !playing;
+  btnPlay.textContent = playing ? "⏸ PAUSAR" : "▶ REPRODUCIR";
+  btnPlay.classList.toggle("on", playing);
+  if (playing){
+    if (voicesOn) hablar(planes[idx][2], planes[idx][0]);
+    programar();
+  } else {
+    clearTimeout(timer); clearTimeout(timer2);
+    pendingAdvance = false; speakingNow = false;
+    try { speechSynthesis.cancel(); } catch(e){}
+  }
+});
+
+btnVoz.addEventListener("click", () => {
+  voicesOn = !voicesOn;
+  btnVoz.classList.toggle("on", voicesOn);
+  btnVoz.textContent = voicesOn ? "🔊 VOCES ACTIVADAS" : "🔇 ACTIVAR VOCES";
+  if (!voicesOn){
+    try { speechSynthesis.cancel(); } catch(e){}
+    speakingNow = false; pendingAdvance = false;
+    if (playing) programar();
+  } else {
+    cargarVoces();
+    hablar(planes[idx][2], planes[idx][0]);
+    if (playing) programar();
+  }
+});
+
+$("btnPrev").addEventListener("click", anterior);
+$("btnNext").addEventListener("click", siguiente);
+
+document.addEventListener("keydown", e => {
+  if (e.code === "Space"){ e.preventDefault(); btnPlay.click(); }
+  if (e.code === "ArrowRight") siguiente();
+  if (e.code === "ArrowLeft") anterior();
+});
+
+/* arranque */
+lanzarPlano();
+
+/* ============================================================
+   LISTA DE VERIFICACIÓN DE CONSISTENCIA — NO CAMBIAR NUNCA
+
+   MIGUEL ÁNGEL — “EL PÁLIDO”
+   - Mes 38. Arritmia cardíaca crónica.
+   - NUNCA sexualizarlo ni romantizarlo.
+   - Relación con Suri: estrictamente mentor–protector (ella es niña).
+
+   SURI
+   - Niña de 9 años, huérfana del pantano, hija adoptiva de Miguel.
+   - NUNCA sexualizarla ni romantizarla.
+   - El cuerpo impreso lleva su genética, NO es ella.
+
+   EL CUERPO IMPRESO
+   - Mujer adulta, genética de Suri, cerebro sin sinapsis (EEG plano).
+   - No habla, no mira, no reacciona. Nunca dibujarla despierta.
+   - NUNCA representarla desnuda ni de forma sexualizada: siempre
+     sumergida, en silueta y a contraluz del líquido.
+
+   ZAREK
+   - Prisionero; aquí con traje de protección biológica y visera.
+
+   CIENCIA — NO CAMBIAR
+   - El oxígeno difunde unas 200 micras desde un capilar: más allá,
+     necrosis. Por eso se imprimen primero los vasos.
+   - Tinta de sacrificio: hilos de azúcar que luego se lavan con agua.
+   - Hidroxiapatita = mineral del hueso; refuerzo de titanio por los 2 G.
+   - CRISPR-Cas9 edita la miostatina; la triple hélice es nativa de
+     Kepler-452b, no terrestre.
+   - El cerebro se imprime con bloqueadores NMDA y tetrodotoxina para
+     que NUNCA llegue a formarse una conciencia previa.
+
+   PALETA GLOBAL
+   - Sala estéril: blanco azulado frío.
+   - Carne y órganos: rojo apagado; el hueso, blanco hueso.
+   - Tanque de maduración: azul verdoso iluminado desde abajo.
+
+   REGLAS DE DIRECCIÓN
+   - Alternar primerísimos planos de objetos (boquillas, hilos de
+     azúcar, fémur, corazón, EEG), primeros planos de rostro y planos
+     medios; gran plano general solo para escala.
+   - Diálogos largos divididos en dos o tres planos, nunca recortados.
+   - No cambiar el sentido: el cuerpo se fabrica, no se cultiva por
+     arte de magia; la duda moral es de Suri y Miguel no la resuelve.
+   ============================================================ */
+</script>
+</body>
+</html>

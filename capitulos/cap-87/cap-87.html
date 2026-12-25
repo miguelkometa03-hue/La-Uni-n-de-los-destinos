@@ -1,0 +1,1068 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>La Unión de los destinos — Cap. LXXXVII: El Fuego Invisible</title>
+<style>
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0;background:#070a0d;color:#e8eef4;
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  body{padding:10px 10px 34px}
+  .wrap{max-width:860px;margin:0 auto}
+  header{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:8px;flex-wrap:wrap}
+  h1{font-size:14px;letter-spacing:.12em;text-transform:uppercase;margin:0;color:#7fd4c1;font-weight:800}
+  .sub{font-size:11px;color:#7d8c99;letter-spacing:.06em}
+
+  .stage{position:relative;width:100%;aspect-ratio:16/9;background:#000;border-radius:12px;
+    overflow:hidden;border:1px solid #1b2730;box-shadow:0 0 0 1px #0d1418 inset}
+  .stage svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+
+  .chip{position:absolute;font-size:11px;font-weight:800;letter-spacing:.08em;
+    padding:4px 8px;border-radius:6px;background:rgba(4,8,11,.72);border:1px solid rgba(120,170,190,.35);
+    color:#bfe8ff;text-transform:uppercase;backdrop-filter:blur(2px)}
+  #shotChip{top:8px;left:8px}
+  #whoChip{top:8px;right:8px;color:#ffd98a;border-color:rgba(255,200,110,.4)}
+  #whoChip.miguel{color:#8ec5ff;border-color:rgba(90,160,255,.5)}
+  #whoChip.shim{color:#7ff0b6;border-color:rgba(90,240,170,.5)}
+  #whoChip.zarek{color:#ffb3b3;border-color:rgba(255,120,120,.5)}
+  #whoChip.suri{color:#9fe8ff;border-color:rgba(120,220,255,.5)}
+  #whoChip.kael{color:#d0d8c8;border-color:rgba(200,210,190,.45)}
+  #whoChip.lina{color:#ffb3d9;border-color:rgba(255,150,210,.45)}
+  #whoChip.viejo{color:#b0c4de;border-color:rgba(170,190,220,.5)}
+  #whoChip.piro{color:#ffe0a3;border-color:rgba(255,215,150,.5)}
+  #whoChip.narr{color:#c9b28a;border-color:rgba(200,170,120,.4)}
+
+  .subtitle{position:absolute;left:0;right:0;bottom:0;padding:10px 14px 14px;
+    background:linear-gradient(to top,rgba(0,0,0,.92),rgba(0,0,0,.55) 70%,transparent);
+    font-size:clamp(14px,4.1vw,21px);line-height:1.28;font-weight:700;text-align:center;
+    color:#fff;text-shadow:0 2px 6px #000;min-height:56px;display:flex;align-items:flex-end;justify-content:center}
+  .subtitle strong{color:#ffe89a}
+  .subtitle em{color:#9fd8ff;font-style:italic}
+
+  .metaline{margin-top:8px;font-size:11.5px;color:#7d8c99;line-height:1.45;word-break:break-word}
+  .metaline b{color:#a9d7e8;font-weight:700}
+  .promptline{margin-top:4px;font-size:11px;color:#5f7484;line-height:1.4;font-style:italic;word-break:break-word}
+
+  .controls{display:flex;gap:8px;margin-top:12px}
+  button{flex:1;padding:13px 8px;border-radius:10px;border:1px solid #22313c;background:#101a21;
+    color:#d8e8f2;font-size:13px;font-weight:800;letter-spacing:.04em;cursor:pointer;transition:.12s}
+  button:active{transform:scale(.97);background:#17252f}
+  #btnPlay{background:#12414a;border-color:#1d6b78;color:#9ff0ff;flex:1.4}
+  #btnPlay.on{background:#4a1f1f;border-color:#8a3a3a;color:#ffb3b3}
+  #btnVoz{margin-top:8px;width:100%;flex:none;background:#1b2a17;border-color:#3a6b34;color:#9df08a}
+  #btnVoz.on{background:#2f6b3a;border-color:#6fe08a;color:#eaffea}
+
+  .bar{height:5px;background:#12202a;border-radius:99px;margin-top:10px;overflow:hidden}
+  .bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#2f8f7a,#7fd4c1);transition:width .3s}
+
+  .biblia{margin-top:22px;border-top:1px solid #16232c;padding-top:14px}
+  .biblia h2{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#7fd4c1;margin:0 0 10px}
+  .refs{display:flex;gap:8px;margin-bottom:10px;flex-wrap:wrap}
+  .ref{flex:1 1 220px;background:#0c1419;border:1px solid #17242d;border-radius:8px;overflow:hidden}
+  .ref svg{display:block;width:100%;height:auto}
+  .ref span{display:block;font-size:10.5px;padding:6px 8px;color:#93a6b3;letter-spacing:.05em}
+  .card{background:#0c1419;border:1px solid #17242d;border-left:3px solid #2a4d86;
+    border-radius:8px;padding:10px 12px;margin-bottom:8px}
+  .card::after{content:"";display:block;clear:both}
+  .card.shim{border-left-color:#2f6b3a}
+  .card.clon{border-left-color:#6a6a6a}
+  .card.madre{border-left-color:#c98a1e}
+  .card.aud{border-left-color:#c0392b}
+  .card.zarek{border-left-color:#c0392b}
+  .card.suri{border-left-color:#2f9a8a}
+  .card.viejo{border-left-color:#5a7a9a}
+  .card.piro{border-left-color:#b8862a}
+  .card.lina{border-left-color:#b04a7a}
+  .card.kael{border-left-color:#8a9a7a}
+  .card.torre{border-left-color:#3a7bd8}
+  .card.reino{border-left-color:#6a2a2a}
+  .card h3{margin:0 0 5px;font-size:12.5px;letter-spacing:.05em;color:#dff0ff}
+  .card p{margin:0;font-size:11.5px;line-height:1.5;color:#93a6b3}
+  .card p b{color:#cfe3f0}
+  .thumb{float:left;margin:2px 10px 6px 0;border-radius:8px;border:1px solid #1b2730}
+  .nota{font-size:10.5px;color:#7d8c99;margin-top:6px;line-height:1.45;font-style:italic}
+
+  .pulso{animation:pulso 1s infinite}
+  @keyframes pulso{0%,100%{opacity:1}50%{opacity:.35}}
+  .temblor{animation:temblor .28s infinite}
+  @keyframes temblor{0%,100%{transform:translate(0,0)}25%{transform:translate(-1.5px,1px)}75%{transform:translate(1.5px,-1px)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <h1>La Unión de los destinos</h1>
+    <div class="sub">CAP. LXXXVII · EL FUEGO INVISIBLE · ANIMATIC</div>
+  </header>
+
+  <div class="stage" id="stage">
+    <svg id="svg" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs>
+        <pattern id="rain" width="26" height="60" patternUnits="userSpaceOnUse">
+          <line x1="14" y1="0" x2="8" y2="46" stroke="#cfe3f0" stroke-width="1.6" opacity=".55"/>
+        </pattern>
+        <pattern id="stars" width="90" height="90" patternUnits="userSpaceOnUse">
+          <circle cx="10" cy="20" r="1.4" fill="#fff" opacity=".9"/>
+          <circle cx="55" cy="62" r="1.1" fill="#fff" opacity=".6"/>
+          <circle cx="76" cy="14" r="1.6" fill="#cfe0ff" opacity=".8"/>
+          <circle cx="32" cy="80" r="1" fill="#fff" opacity=".5"/>
+        </pattern>
+        <radialGradient id="halo">
+          <stop offset="0" stop-color="#ffe9a3" stop-opacity=".9"/>
+          <stop offset="1" stop-color="#ffe9a3" stop-opacity="0"/>
+        </radialGradient>
+        <radialGradient id="zafiro">
+          <stop offset="0" stop-color="#eaf8ff" stop-opacity=".95"/>
+          <stop offset=".45" stop-color="#3a8aff" stop-opacity=".8"/>
+          <stop offset="1" stop-color="#0a2a7a" stop-opacity="0"/>
+        </radialGradient>
+        <radialGradient id="fuego">
+          <stop offset="0" stop-color="#fff0b0" stop-opacity="1"/>
+          <stop offset=".5" stop-color="#ffb84d" stop-opacity=".8"/>
+          <stop offset="1" stop-color="#ff6b1c" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+      <g id="art"></g>
+    </svg>
+
+    <div class="chip" id="shotChip">PLANO 01</div>
+    <div class="chip" id="whoChip">NARRADOR</div>
+    <div class="subtitle" id="subtitle">Cargando…</div>
+  </div>
+
+  <div class="metaline" id="camline"></div>
+  <div class="promptline" id="promptline"></div>
+
+  <div class="controls">
+    <button id="btnPrev">◀ ANTERIOR</button>
+    <button id="btnPlay">▶ REPRODUCIR</button>
+    <button id="btnNext">SIGUIENTE ▶</button>
+  </div>
+  <button id="btnVoz">🔊 ACTIVAR VOCES</button>
+
+  <div class="bar"><i id="bar"></i></div>
+
+  <section class="biblia">
+    <h2>Biblia de personajes</h2>
+    <div class="card">
+      <h3>MIGUEL ÁNGEL · “EL PÁLIDO” · azul</h3>
+      <p><b>14 años al inicio de la serie; Mes 36, Día del Asedio.</b> Piel pálida, cabello oscuro, cicatriz en la barba, abrigo azul noche. Manos con quemaduras químicas y vendajes; ahora le tiemblan. <b>Nunca sexualizarlo ni romantizarlo.</b> Relación con Suri: estrictamente mentor–protector (ella es una niña).</p>
+      <p class="nota">Cap. 87: dispara el láser por primera vez a potencia real, hunde dos acorazados, vomita al ver el río, se llama a sí mismo fraude. Empieza su arritmia por estrés. “Y yo los he quemado vivos con una linterna.”</p>
+    </div>
+    <div class="card suri">
+      <h3>SURI · la niña del dosímetro</h3>
+      <p>Niña de 9 años (8 al conocer a Miguel), huérfana del pantano, hija adoptiva de Miguel. Cabello oscuro trenzado, overol gris-verde, dosímetro en el pecho. <b>Nunca sexualizarla ni romantizarla.</b></p>
+      <p class="nota">Cap. 87: por primera vez se rompe como la niña que es: se esconde bajo la mesa, grita y llora. Vuelve a su puesto para leer los voltajes. Al final pregunta si los marineros eran hombres malos.</p>
+    </div>
+    <div class="card zarek">
+      <h3>ZAREK · el alquimista prohibido</h3>
+      <p>Ex limpiador de la Torre apodado «el escriba», ex Gran Visir de Marfil, prisionero de Miguel. Bata gris, gafas, sonrisa maníaca. En el asedio está <b>encadenado a la consola de refrigeración</b>.</p>
+      <p class="nota">Cap. 87: avisa del Xenón-135 y se niega a levantar las barras; cede bajo amenaza. “Terrorífico, pero impresionante.”</p>
+    </div>
+    <div class="card kael">
+      <h3>GENERAL KAEL · la voz en la radio</h3>
+      <p>Guerrero fornido, armadura de combate, cicatriz. En el Cap. 87 no aparece en la Torre: solo su voz por la radio, entre explosiones. Informa de los cinco Acorazados Clase Leviatán y del hospital civil destruido.</p>
+    </div>
+    <div class="card lina">
+      <h3>LINA · la pulidora de luz</h3>
+      <p>Mujer de cabello largo, bufanda ámbar, gris de polvo de molibdeno. Cap. 87: grita desde la escalera que el espejo está al rojo vivo y que el agua de refrigeración se ha evaporado.</p>
+    </div>
+    <div class="card shim">
+      <h3>SHIMAITÍN · verde oscuro / negro · iridiscente</h3>
+      <p><b>NO es humano.</b> Baltalawiano, clase cefalópoda superior. Collar traductor → voz sintética plana, <b>sin cuerdas vocales</b>. En el Cap. 87 solo habla por los altavoces: “Eres un superviviente, Miguel. La evolución no es bonita. Es eficaz.”</p>
+    </div>
+    <div class="card reino">
+      <h3>EL REINO DE HIERRO · LA FLOTA</h3>
+      <p>Cinco <b>Acorazados Clase Leviatán</b>: metal negro, humo de carbón, torres giratorias, placas de acero cementado. El buque insignia es el <b>Orgullo de Hierro</b>. Dos destruidos (uno partido por la explosión de su caldera, otro incendiado); tres huyen corriente arriba.</p>
+    </div>
+    <div class="card torre">
+      <h3>LA TORRE SOBERANA · DÍA DEL ASEDIO</h3>
+      <p><b>Láser de CO₂:</b> 100 kW, 10,6 µm (infrarrojo invisible); espejo de molibdeno refrigerado por agua. Tras dos disparos queda deformado.<br>
+      <b>Reactor:</b> al 85%, entra en SCRAM por el pico de demanda y queda envenenado por Xenón-135: dos días sin poder encenderse.<br>
+      <b>Daños:</b> muro oeste castigado, un transformador reventado, la Torre a oscuras con luz de emergencia roja.</p>
+    </div>
+  </section>
+
+</div>
+
+<script>
+/* ============================================================
+   LA UNIÓN DE LOS DESTINOS — CAP. LXXXVII
+   "El Fuego Invisible"
+   ARREGLO EDITABLE DE PLANOS:
+   [quién habla, viñeta, diálogo exacto, tipo de plano/cámara, duración s]
+   ============================================================ */
+const planes = [
+["NARRADOR","titulo_asedio",`Mes 36, Día del Asedio. Ubicación: Sala de Control de la Torre (Nivel Superior). Estado del reactor: 85% de potencia, inestable.`,"GRAN PLANO GENERAL — la Torre bajo fuego de artillería al amanecer, 18 mm",8],
+["NARRADOR","torre_tiembla",`La Torre tembló.`,"PLANO GENERAL — la sala de control sacudida, 24 mm",3],
+["NARRADOR","golpe_seco",`No fue una vibración sutil. Fue un golpe seco, brutal, que hizo caer el polvo del techo sobre los paneles de control.`,"PLANO DETALLE — polvo cayendo sobre los paneles, 100 mm",8],
+["NARRADOR","boom",`¡BOOM!`,"PLANO DETALLE — onda de impacto contra el muro oeste, 85 mm",3],
+["NARRADOR","suri_grita",`Suri gritó. No fue un grito de alerta táctica. Fue un chillido agudo de niña aterrorizada.`,"PRIMER PLANO — rostro de Suri gritando, 85 mm",7],
+["NARRADOR","suri_mesa",`Se soltó de los controles y se metió debajo de la mesa de acero, abrazándose las rodillas, tapándose los oídos con fuerza.`,"PLANO MEDIO — Suri bajo la mesa de acero, 35 mm",8],
+["SURI","suri_pare",`¡Haz que pare! ¡Miguel, haz que pare!`,"PRIMER PLANO — Suri con los oídos tapados, 85 mm",4],
+["NARRADOR","miguel_tuberia",`Miguel estaba agarrado a una tubería para no caerse. El miedo le helaba la sangre.`,"PLANO MEDIO — Miguel agarrado a una tubería, 35 mm",6],
+["MIGUEL","miguel_blindaje",`Shimaitín —pensó—. He calculado mal el blindaje.`,"PRIMER PLANO — rostro de Miguel, 85 mm",4],
+["MIGUEL","miguel_blindaje2",`Si un proyectil penetra el muro oeste y toca el circuito primario de refrigeración, el agua se vaciará, el núcleo se fundirá y seremos una mancha radiactiva en el cráter de un volcán.`,"PLANO MEDIO — esquema del circuito primario y el muro oeste, 35 mm",12],
+["MIGUEL","miguel_medico",`¿En qué estaba pensando? Soy médico, por Dios. Nada de ser Oppenheimer.`,"PRIMER PLANO — Miguel con los ojos cerrados, 85 mm",5],
+["NARRADOR","zarek_encadenado",`Zarek, que estaba encadenado a la consola de refrigeración, miró a Miguel con los ojos desorbitados.`,"PLANO MEDIO — Zarek encadenado a la consola, 35 mm",7],
+["ZAREK","zarek_matando",`¡Nos están matando, Pálido! ¡Tus muros de ladrillo se están cayendo!`,"PRIMER PLANO — Zarek gritando, 85 mm",5],
+["ZAREK","zarek_suelta",`¡Dispara esa maldita cosa o suéltame para que pueda correr!`,"PLANO MEDIO CORTO — Zarek tirando de la cadena, 50 mm",5],
+["NARRADOR","titulo_monstruos",`Los Monstruos de Hierro`,"PLANO DETALLE — título sobre el río, 85 mm",3],
+["NARRADOR","kael_radio",`Kael irrumpió por la radio. Se oían explosiones de fondo y gritos de agonía.`,"PLANO DETALLE — el altavoz de la radio vibrando, 100 mm",6],
+["KAEL","kael_meandro",`¡Miguel! ¡Están en el meandro del río!`,"PRIMER PLANO — Kael gritando por la radio, 85 mm",4],
+["KAEL","kael_leviatan",`Son cinco Acorazados Clase Leviatán. Tienen placas de acero cementado. Mis cañones de campaña les hacen cosquillas.`,"GRAN PLANO GENERAL — cinco acorazados en el meandro, 18 mm",7],
+["KAEL","kael_hospital",`Están disparando munición explosiva de alto calibre. Han volado el hospital civil.`,"PLANO MEDIO — el hospital en llamas, 35 mm",5],
+["KAEL","kael_as",`¡Si tienes un as en la manga, úsalo ya!`,"PRIMER PLANO — Kael cubierto de ceniza, 85 mm",4],
+["NARRADOR","periscopio",`Miguel se arrastró hacia el periscopio de puntería. Le temblaban las manos tanto que apenas podía enfocar.`,"PLANO DETALLE — manos temblorosas en el periscopio, 100 mm",7],
+["NARRADOR","barcos",`Vio los barcos. Eran bestias feas de metal negro, escupiendo humo de carbón, con torres giratorias que lanzaban fuego rítmicamente.`,"GRAN PLANO GENERAL — los acorazados vistos por el periscopio, 18 mm",8],
+["NARRADOR","invencibles",`Eran invencibles para la tecnología de este mundo.`,"PLANO MEDIO — blindaje de acero cementado, 35 mm",4],
+["NARRADOR","panel_laser",`Miguel miró el panel del Láser. Nunca lo habían probado a potencia real.`,"PLANO DETALLE — panel del láser con el gatillo, 100 mm",6],
+["NARRADOR","duda_espejo",`¿Y si el espejo de molibdeno se fundía? El láser rebotaría dentro de la torreta y los cocinaría a ellos en un microsegundo.`,"PLANO DETALLE — el espejo de molibdeno en la torreta, 85 mm",9],
+["NARRADOR","duda_cond",`¿Y si los condensadores explotaban?`,"PLANO DETALLE — banco de condensadores, 100 mm",3],
+["MIGUEL","llama_suri",`Suri... Suri, te necesito.`,"PRIMER PLANO — Miguel con voz quebrada, 85 mm",3],
+["SURI","suri_pantano",`Tengo miedo. Quiero irme al pantano.`,"PRIMER PLANO — Suri sollozando bajo la mesa, 85 mm",3],
+["NARRADOR","miguel_agacha",`Miguel se agachó. No le habló como un general. Le habló como un padre asustado.`,"PLANO MEDIO — Miguel agachado junto a la mesa, 35 mm",6],
+["MIGUEL","miguel_miedo",`Yo también tengo miedo, pequeña. Estoy aterrorizado.`,"PRIMER PLANO — rostro de Miguel, 85 mm",4],
+["MIGUEL","miguel_suicidio",`Creo que he construido una máquina de suicidio.`,"PRIMER PLANO — Miguel, 85 mm",4],
+["MIGUEL","miguel_kael_muere",`Pero si no le damos al botón, Kael muere. Lina muere.`,"PLANO MEDIO CORTO — Miguel, 50 mm",5],
+["MIGUEL","miguel_voltajes",`Solo necesito que leas los voltajes. Si la aguja pasa de la línea roja, grita. ¿Vale?`,"PLANO MEDIO — Miguel señalando el dial a Suri, 35 mm",7],
+["NARRADOR","suri_sale",`Suri asintió, sorbiendo los mocos, y salió temblando de su escondite. Se limpió las lágrimas con la manga sucia y miró el dial con ojos rojos e hinchados.`,"PRIMER PLANO — Suri con los ojos hinchados ante el dial, 85 mm",10],
+["NARRADOR","titulo_carga",`La Carga de los Condensadores`,"PLANO DETALLE — título sobre el banco de condensadores, 85 mm",3],
+["MIGUEL","orden_zarek",`Zarek, desvía toda la potencia del reactor al banco de condensadores.`,"PLANO MEDIO CORTO — Miguel al intercomunicador, 50 mm",5],
+["NARRADOR","zarek_palancas",`Zarek movió las palancas. En el sótano, el reactor gimió. Las bombas de agua aullaron.`,"PLANO MEDIO — Zarek moviendo las palancas, 35 mm",6],
+["NARRADOR","luz_intensa",`La luz azul de la piscina se intensificó hasta ser cegadora.`,"GRAN PLANO GENERAL — la piscina azul cegadora, 18 mm",5],
+["NARRADOR","zumbido",`En la sala de control, el zumbido eléctrico subió de tono. HMMMMMMMM...`,"PLANO DETALLE — bobinas vibrando, 100 mm",5],
+["NARRADOR","ozono",`El aire olía a ozono puro. Los pelos de los brazos de Miguel se erizaron por la estática.`,"PRIMERÍSIMO PLANO — vello erizado por la estática, 100 mm",7],
+["NARRADOR","cargando",`Cargando... 80%... 90%...`,"PLANO DETALLE — aguja de carga subiendo, 100 mm",3],
+["MIGUEL","cables",`Los cables se están calentando —dijo Miguel, viendo el humo salir de las canaletas del suelo—. El aislamiento se derrite.`,"PLANO DETALLE — humo saliendo de las canaletas, 85 mm",8],
+["MIGUEL","aguanta",`¡Vamos, aguanta!`,"PRIMER PLANO — Miguel apretando los dientes, 85 mm",3],
+["SURI","suri_roja",`¡Voltaje en zona roja! ¡Va a estallar!`,"PRIMER PLANO — Suri chillando ante el dial rojo, 85 mm",4],
+["MIGUEL","disparando",`¡Disparando!`,"PRIMERÍSIMO PLANO — el dedo apretando el gatillo, 100 mm",3],
+["NARRADOR","titulo_fuego",`El Fuego Invisible`,"PLANO DETALLE — título sobre la boca del cañón, 85 mm",3],
+["NARRADOR","no_rayo",`No hubo un rayo rojo como en las películas. No hubo sonido de «pew-pew».`,"PLANO MEDIO — la torreta inmóvil y silenciosa, 35 mm",6],
+["NARRADOR","infrarrojo",`El Láser de CO₂ emite en el infrarrojo, 10,6 micras. Es luz invisible.`,"PLANO DETALLE — esquema del haz invisible, 85 mm, fórmula visible: CO₂, λ = 10,6 µm",6],
+["NARRADOR","crack",`Solo se oyó el CRACK seco del aire expandiéndose por el calor súbito en la boca del cañón.`,"PRIMERÍSIMO PLANO — boca del cañón y aire distorsionado, 100 mm",7],
+["NARRADOR","barco_intacto",`En el río, a un kilómetro de distancia, el barco líder, el Orgullo de Hierro, parecía intacto. Los marineros en cubierta se reían.`,"GRAN PLANO GENERAL — el Orgullo de Hierro intacto, 18 mm",9],
+["MARINERO","marinero",`¡El brujo ha fallado! ¡No ha salido nada!`,"PLANO MEDIO — marineros riéndose en cubierta, 35 mm",4],
+["NARRADOR","fisica",`Pero tres segundos después, la física hizo su trabajo.`,"PLANO DETALLE — punto diminuto en el casco, 100 mm",4],
+["NARRADOR","haz",`El haz de 100 kilovatios estaba enfocado en un punto de diez centímetros sobre el casco de acero.`,"PLANO DETALLE — el punto de diez centímetros sobre el blindaje, 100 mm",7],
+["NARRADOR","reflejo",`El acero pulido reflejaba casi todo el infrarrojo: absorbía apenas una décima parte. Pero una décima parte de cien kilovatios seguía siendo una fragua.`,"PLANO DETALLE — esquema de reflexión y absorción en el acero, 85 mm",9],
+["NARRADOR","absorcion",`Y cuanto más se calentaba el metal, menos reflejaba y más absorbía. La herida se alimentaba a sí misma.`,"PLANO DETALLE — el punto pasando de gris a rojo, 100 mm",8],
+["NARRADOR","incandescente",`La temperatura en ese punto subió a 1.500 °C en cuatro segundos. El blindaje brilló en blanco incandescente.`,"PLANO DETALLE — blindaje blanco incandescente, 85 mm",7],
+["NARRADOR","liquido",`Luego, se volvió líquido. El rayo atravesó el metal como si fuera mantequilla caliente.`,"PRIMERÍSIMO PLANO — el acero volviéndose líquido, 100 mm",6],
+["NARRADOR","dentro",`Siguió avanzando dentro del barco. Atravesó mamparos. Atravesó carne.`,"PLANO MEDIO — corte del barco con el haz atravesando mamparos, 35 mm",4],
+["NARRADOR","caldera",`Y golpeó la Caldera de Vapor a alta presión.`,"PLANO DETALLE — la caldera de vapor, 85 mm",4],
+["NARRADOR","bwoom",`¡BWOOM!`,"GRAN PLANO GENERAL — explosión de vapor, 18 mm",3],
+["NARRADOR","parte",`El barco no se hundió. Se partió por la mitad. La explosión de vapor destrozó el casco desde dentro.`,"GRAN PLANO GENERAL — el barco partido en dos, 18 mm",8],
+["NARRADOR","marineros_vuelan",`Los marineros salieron volando como muñecos rotos.`,"PLANO MEDIO — siluetas lanzadas al aire, 35 mm",4],
+["NARRADOR","titulo_panico",`El Pánico y la Duda`,"PLANO DETALLE — título sobre la sala de control, 85 mm",3],
+["NARRADOR","miguel_jadea",`En la Torre, Miguel soltó el gatillo, jadeando.`,"PRIMER PLANO — Miguel jadeando, 85 mm",4],
+["MIGUEL","dimos",`Le hemos dado. Dios mío... le hemos dado.`,"PRIMER PLANO — Miguel incrédulo, 85 mm",4],
+["LINA","lina_espejo",`¡El espejo! ¡El espejo de molibdeno está al rojo vivo! ¡El agua de refrigeración se ha evaporado!`,"PLANO MEDIO — Lina gritando desde la escalera, 35 mm",7],
+["NARRADOR","optica",`Miguel miró la temperatura de la óptica. Estaba a punto de deformarse. Si disparaban otra vez, el espejo se derretiría.`,"PLANO DETALLE — termómetro de la óptica en rojo, 100 mm",8],
+["NARRADOR","cuatro",`Pero quedaban cuatro barcos. Y ahora estaban furiosos. Giraron sus cañones hacia la Torre.`,"GRAN PLANO GENERAL — cuatro acorazados girando las torretas, 18 mm",6],
+["MIGUEL","recargando",`¡Recargando! ¡Necesitamos enfriar ese espejo! ¡Lina, tira lo que sea! ¡Aceite! ¡Agua sucia!`,"PLANO MEDIO CORTO — Miguel dando órdenes, 50 mm",6],
+["SURI","no_cargan",`¡No dispara! ¡Los condensadores no cargan!`,"PRIMER PLANO — Suri golpeando el panel, 85 mm",3],
+["NARRADOR","scram",`El reactor había entrado en modo de seguridad, SCRAM, por el pico de demanda. Las barras de control habían caído. El reactor se estaba apagando.`,"PLANO DETALLE — barras de control caídas en la piscina, 85 mm, fórmula visible: Cd",9],
+["MIGUEL","levanta",`¡Zarek! ¡Levanta las barras!`,"PRIMER PLANO — Miguel rugiendo al intercomunicador, 85 mm",3],
+["ZAREK","xenon",`¡Es suicidio! ¡Hay Xenón-135 en el núcleo! ¡Si las levanto ahora, tendremos inestabilidad de potencia! ¡Será Chernóbil!`,"PRIMER PLANO — Zarek aterrado, 85 mm, fórmula visible: Xe-135",7],
+["MIGUEL","polvora",`¡Si no las levantas, nos vuelan en pedazos con pólvora! ¡Hazlo!`,"PRIMER PLANO — Miguel, 85 mm",5],
+["NARRADOR","maldijo",`Zarek maldijo en tres idiomas y forzó el mecanismo hidráulico. El reactor rugió de nuevo. La aguja de potencia osciló salvajemente.`,"PLANO DETALLE — aguja de potencia oscilando, 100 mm",8],
+["SURI","vamos_morir",`Vamos a morir... vamos a morir...`,"PRIMER PLANO — Suri tapándose los ojos, 85 mm",3],
+["NARRADOR","titulo_segundo",`El Segundo Disparo`,"PLANO DETALLE — título sobre la torreta, 85 mm",3],
+["NARRADOR","espera_verde",`Miguel esperó a que la luz verde parpadeara. Apuntó al segundo barco.`,"PLANO DETALLE — luz verde parpadeando, 100 mm",5],
+["NARRADOR","haz_sucio",`Esta vez, el rayo no fue limpio. El espejo estaba deformado. El haz se dispersó un poco.`,"PLANO DETALLE — espejo deformado y haz disperso, 85 mm",7],
+["NARRADOR","barrio",`En lugar de cortar, el rayo barrió la cubierta del barco. Prendió fuego a las velas, a la madera, a la pintura y a los hombres.`,"PLANO MEDIO — la cubierta barrida por el fuego, 35 mm",10],
+["NARRADOR","antorcha",`El barco se convirtió en una antorcha flotante. Los gritos llegaban hasta la Torre.`,"GRAN PLANO GENERAL — el barco ardiendo en el río, 18 mm",6],
+["NARRADOR","panico_barcos",`Los otros tres barcos, viendo a sus compañeros desintegrarse por una fuerza invisible y arder espontáneamente, entraron en pánico.`,"GRAN PLANO GENERAL — tres barcos virando en pánico, 18 mm",8],
+["NARRADOR","viran",`Viraron bruscamente, chocando entre sí, intentando huir corriente arriba.`,"PLANO MEDIO — dos cascos chocando, 35 mm",4],
+["NARRADOR","no_disparo",`Miguel no disparó más.`,"PRIMER PLANO — la mano de Miguel soltando el gatillo, 85 mm",3],
+["NARRADOR","transformador",`Los condensadores echaron humo negro y una explosión menor en el sótano indicó que un transformador había reventado.`,"PLANO DETALLE — humo negro del banco de condensadores, 100 mm",7],
+["NARRADOR","luz_apaga",`La luz de la Torre se apagó. Solo quedó la luz de emergencia roja.`,"PLANO GENERAL — sala de control en luz roja de emergencia, 24 mm",6],
+["NARRADOR","titulo_culpa",`El Silencio de la Culpa`,"PLANO DETALLE — título sobre el balcón, 85 mm",3],
+["NARRADOR","silencio",`El silencio volvió a la sala de control. Solo se oía el llanto de Suri y la respiración agitada de Miguel.`,"PLANO MEDIO — Miguel y Suri en la sala roja, 35 mm",8],
+["NARRADOR","ganado",`Habían ganado.`,"PRIMER PLANO — el rostro de Miguel sin alegría, 85 mm",3],
+["NARRADOR","balcon",`Pero Miguel corrió al balcón y miró con sus binoculares.`,"PLANO MEDIO — Miguel en el balcón con binoculares, 35 mm",5],
+["NARRADOR","rio_aceite",`Vio el río lleno de aceite ardiendo. Vio cuerpos flotando. Olió la carne quemada.`,"GRAN PLANO GENERAL — el río en llamas con restos flotando, 18 mm",6],
+["NARRADOR","vomito",`Vomitó. Allí mismo, sobre la barandilla.`,"PLANO MEDIO — Miguel doblado sobre la barandilla, 35 mm",3],
+["NARRADOR","suri_abraza",`Suri se acercó, temblando. Se abrazó a la pierna de Miguel.`,"PLANO MEDIO — Suri abrazada a la pierna de Miguel, 35 mm",5],
+["SURI","son_malos",`¿Son malos? ¿Eran hombres malos?`,"PRIMER PLANO — Suri con voz pequeña, 85 mm",3],
+["NARRADOR","acaricia",`Miguel le acarició el pelo, con la mano manchada de bilis.`,"PLANO DETALLE — la mano de Miguel sobre el pelo de Suri, 100 mm",5],
+["MIGUEL","soldados",`Eran soldados, Suri. Tenían familias.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["MIGUEL","linterna",`Y yo los he quemado vivos con una linterna.`,"PRIMER PLANO — Miguel mirando el río, 85 mm",4],
+["NARRADOR","zarek_sube",`Zarek subió desde el sótano. Estaba pálido.`,"PLANO MEDIO — Zarek pálido en la escalera, 35 mm",4],
+["ZAREK","envenenado",`El reactor está envenenado por Xenón. No podremos encenderlo en dos días. Si vuelven mañana, estamos muertos.`,"PRIMER PLANO — Zarek, 85 mm, fórmula visible: Xe-135",7],
+["ZAREK","impresionante",`Pero... ha sido impresionante, Pálido. Terrorífico, pero impresionante.`,"PLANO MEDIO CORTO — Zarek, 50 mm",4],
+["NARRADOR","limpia_boca",`Miguel se limpió la boca.`,"PLANO DETALLE — Miguel limpiándose la boca, 100 mm",3],
+["MIGUEL","no_volveran",`No volverán. El miedo es más rápido que los barcos. Dirán que tenemos un Dragón.`,"PLANO MEDIO CORTO — Miguel, 50 mm",6],
+["MIGUEL","apagad",`Apagad todo. Quiero oscuridad.`,"PRIMER PLANO — Miguel, 85 mm",3],
+["NARRADOR","sienta",`Miguel se sentó en el suelo, abrazando a la niña.`,"PLANO MEDIO — Miguel y Suri sentados en el suelo, 35 mm",5],
+["NARRADOR","fraude",`Se sintió un fraude. Un médico que mataba. Un físico que casi funde un núcleo por incompetencia. Habían sobrevivido por pura suerte y fuerza bruta.`,"PRIMER PLANO — rostro de Miguel en la penumbra roja, 85 mm",9],
+["MIGUEL","soy_monstruo",`Shimaitín... ¿soy un monstruo?`,"PRIMER PLANO — Miguel susurrando, 85 mm",3],
+["SHIMAITÍN","superviviente",`Eres un superviviente, Miguel. La evolución no es bonita. Es eficaz.`,"PLANO DETALLE — el altavoz de Shimaitín, 85 mm",5],
+["SHIMAITÍN","construye",`Ahora que tienes seguridad... construye el escáner. Tu cuerpo biológico no aguantará este nivel de estrés por mucho más tiempo.`,"PLANO DETALLE — el altavoz, 85 mm",8],
+["NARRADOR","manos",`Miguel miró sus manos temblorosas. Tenía razón. El estrés le estaba provocando arritmias.`,"PRIMERÍSIMO PLANO — manos temblorosas de Miguel, 100 mm",6],
+["NARRADOR","salir",`Tenía que salir de ese cuerpo débil antes de que su propio corazón lo matara.`,"PRIMER PLANO — Miguel con la mano en el pecho, 85 mm",6],
+["NARRADOR","negro",`Continuará...`,"PLANO GENERAL — fundido a negro, 24 mm",3]
+];
+
+/* ============================================================
+   HELPERS DE ARTE — bases y personajes
+   ============================================================ */
+function baseTaller(){
+  return '<rect width="800" height="450" fill="#14181d"/>' +
+    '<rect y="340" width="800" height="110" fill="#0c1014"/>' +
+    '<g stroke="#2a323a" stroke-width="3" fill="none" opacity=".6">' +
+      '<path d="M0 340 L800 340"/><path d="M120 0 L120 340"/><path d="M680 0 L680 340"/>' +
+    '</g>' +
+    /* mesa */
+    '<rect x="140" y="290" width="520" height="24" rx="6" fill="#3a424a"/>' +
+    '<rect x="170" y="314" width="16" height="90" fill="#2a323a"/>' +
+    '<rect x="614" y="314" width="16" height="90" fill="#2a323a"/>' +
+    /* rotores destrozados */
+    '<g fill="#6a7a82" stroke="#2a323a" stroke-width="2">' +
+      '<path d="M210 250 q40 -50 80 -10 q-30 30 -80 10z"/>' +
+      '<path d="M330 260 q60 -40 100 6 q-40 26 -100 -6z"/>' +
+      '<path d="M470 254 q50 -46 90 -4 q-36 30 -90 4z"/>' +
+    '</g>' +
+    '<g class="temblor" fill="#8a9aa2"><circle cx="250" cy="240" r="10"/><circle cx="390" cy="250" r="8"/><circle cx="520" cy="240" r="9"/></g>' +
+    '<text x="400" y="46" font-size="18" text-anchor="middle" fill="#9fd8ff" font-family="monospace">TALLER MECÁNICO · ROTORES DESTROZADOS</text>';
+}
+
+function basePizarra(){
+  return '<rect width="800" height="450" fill="#0b1218"/>' +
+    '<rect x="60" y="50" width="680" height="350" rx="8" fill="#0d1a14" stroke="#3a424a" stroke-width="8"/>' +
+    '<g stroke="#2a4a3a" stroke-width="2" opacity=".5">' +
+      '<path d="M80 150 L720 150"/><path d="M80 250 L720 250"/><path d="M80 350 L720 350"/>' +
+    '</g>';
+}
+
+function baseCentri(){
+  let s = '<rect width="800" height="450" fill="#0b1014"/>';
+  for (let i = 0; i < 6; i++){
+    const x = 90 + i * 120;
+    s += '<g>' +
+      '<rect x="' + (x - 26) + '" y="110" width="52" height="300" rx="18" fill="#2a3a44" stroke="#4a6a7a" stroke-width="3"/>' +
+      '<rect x="' + (x - 16) + '" y="130" width="32" height="260" rx="10" fill="#12303a"/>' +
+      '<circle cx="' + x + '" cy="160" r="8" fill="#4fe0c0" opacity=".7" class="pulso"/>' +
+      '<circle cx="' + x + '" cy="250" r="8" fill="#4fe0c0" opacity=".5" class="pulso"/>' +
+    '</g>';
+  }
+  s += '<rect x="0" y="410" width="800" height="40" fill="#05080a"/>';
+  s += '<text x="400" y="42" font-size="18" text-anchor="middle" fill="#9fd8ff" font-family="monospace">CASCADA SILENCIOSA · VACÍO Y MAGNETISMO</text>';
+  return s;
+}
+
+function baseSalaControl(){
+  return '<rect width="800" height="450" fill="#0a0f14"/>' +
+    '<rect x="40" y="60" width="720" height="240" rx="6" fill="#12303a" stroke="#5a6a72" stroke-width="10"/>' +
+    '<rect x="60" y="80" width="680" height="200" fill="#0b2a3a"/>' +
+    '<g class="pulso"><circle cx="400" cy="180" r="80" fill="#3a8aff" opacity=".35"/></g>' +
+    '<path d="M60 180 L740 180" stroke="#5a6a72" stroke-width="6" opacity=".5"/>' +
+    '<rect x="0" y="330" width="800" height="120" fill="#141a20"/>' +
+    '<g fill="#2a323a"><rect x="80" y="340" width="160" height="60" rx="6"/><rect x="320" y="340" width="160" height="60" rx="6"/><rect x="560" y="340" width="160" height="60" rx="6"/></g>' +
+    '<g fill="#4fe0c0" opacity=".7"><rect x="96" y="352" width="60" height="8"/><rect x="336" y="352" width="80" height="8"/><rect x="576" y="352" width="50" height="8"/></g>' +
+    '<text x="400" y="36" font-size="16" text-anchor="middle" fill="#9fd8ff" font-family="monospace">SALA DE CONTROL · VIDRIO DE PLOMO 30 CM</text>';
+}
+
+function baseReactor(){
+  return '<rect width="800" height="450" fill="#05080c"/>' +
+    '<rect x="80" y="150" width="640" height="260" rx="12" fill="#0a1a22" stroke="#2a4a5a" stroke-width="5"/>' +
+    '<rect x="100" y="170" width="600" height="220" fill="#0a1e3a"/>' +
+    '<g class="pulso">' +
+      '<circle cx="400" cy="310" r="190" fill="url(#zafiro)" opacity=".9"/>' +
+      '<circle cx="400" cy="310" r="90" fill="#7fc8ff" opacity=".8"/>' +
+      '<circle cx="400" cy="310" r="40" fill="#eaf8ff"/>' +
+    '</g>' +
+    '<g fill="#4fe0c0"><rect x="330" y="240" width="10" height="150"/><rect x="370" y="230" width="10" height="160"/><rect x="410" y="230" width="10" height="160"/><rect x="450" y="240" width="10" height="150"/></g>' +
+    '<text x="400" y="46" font-size="18" text-anchor="middle" fill="#9fd8ff" font-family="monospace">REACTOR · LUZ AZUL ZAFIRO · CHERENKOV</text>';
+}
+
+function baseTorreta(){
+  return '<rect width="800" height="450" fill="#0a0e14"/>' +
+    '<rect y="330" width="800" height="120" fill="#141a20"/>' +
+    '<rect x="280" y="150" width="240" height="220" rx="10" fill="#2a323a"/>' +
+    '<rect x="300" y="180" width="200" height="60" rx="6" fill="#12303a"/>' +
+    '<circle cx="400" cy="130" r="60" fill="#3a8aff" opacity=".35" class="pulso"/>' +
+    '<circle cx="400" cy="130" r="34" fill="#cfe3f0" stroke="#5a6a72" stroke-width="4"/>' +
+    '<path d="M400 164 L400 200" stroke="#8a9aa2" stroke-width="18"/>' +
+    '<g stroke="#9fd8ff" stroke-width="3" opacity=".8">' +
+      '<path d="M430 130 L520 90"/><path d="M436 140 L540 116"/>' +
+    '</g>' +
+    '<text x="400" y="36" font-size="16" text-anchor="middle" fill="#9fd8ff" font-family="monospace">TORRETA · ESPEJO DE MOLIBDENO</text>';
+}
+
+function baseMapa(){
+  return '<rect width="800" height="450" fill="#0a0f14"/>' +
+    '<rect y="300" width="800" height="150" fill="#141a20"/>' +
+    '<rect x="140" y="180" width="520" height="160" rx="10" fill="#2a323a"/>' +
+    '<g fill="#e8d8b8" opacity=".9">' +
+      '<path d="M180 240 Q300 200 420 240 Q540 280 620 240 L620 310 Q540 340 420 310 Q300 280 180 310 Z"/>' +
+    '</g>' +
+    '<g stroke="#3a7bd8" stroke-width="3" fill="none"><path d="M220 280 Q360 250 560 280"/></g>' +
+    '<g fill="#ff6b6b"><circle cx="520" cy="266" r="7"/><circle cx="550" cy="274" r="6"/><circle cx="580" cy="282" r="6"/></g>' +
+    '<g fill="#4fe0c0"><circle cx="260" cy="286" r="7"/></g>' +
+    '<text x="400" y="36" font-size="18" text-anchor="middle" fill="#9fd8ff" font-family="monospace">MAPA · FLOTA A 10 KM RÍO ARRIBA</text>';
+}
+
+function baseTorreNoche(){
+  return '<rect width="800" height="450" fill="#04070d"/>' +
+    '<rect width="800" height="450" fill="url(#stars)"/>' +
+    '<rect y="300" width="800" height="150" fill="#0c1014"/>' +
+    '<rect x="340" y="90" width="120" height="290" rx="8" fill="#e8f2f8"/>' +
+    '<rect x="320" y="70" width="160" height="30" rx="6" fill="#cfe3f0"/>' +
+    '<g fill="#9fd8ff">' +
+      '<rect x="360" y="130" width="18" height="22"/><rect x="394" y="130" width="18" height="22"/><rect x="428" y="130" width="18" height="22"/>' +
+    '</g>' +
+    '<g fill="#1a2026">' +
+      '<rect x="60" y="330" width="80" height="120"/><rect x="160" y="350" width="90" height="100"/>' +
+      '<rect x="550" y="330" width="80" height="120"/><rect x="650" y="350" width="90" height="100"/>' +
+    '</g>' +
+    '<g fill="#ffcf7a" opacity=".5">' +
+      '<rect x="76" y="350" width="10" height="14"/><rect x="170" y="366" width="10" height="14"/>' +
+      '<rect x="566" y="350" width="10" height="14"/><rect x="666" y="366" width="10" height="14"/>' +
+    '</g>' +
+    '<text x="400" y="36" font-size="18" text-anchor="middle" fill="#eaf8ff" font-family="monospace">LA TORRE BRILLA · INTENSIDAD BLANCA Y FIJA</text>';
+}
+
+function baseGordaBerta(){
+  return '<rect width="800" height="450" fill="#0a0e14"/>' +
+    '<rect y="340" width="800" height="110" fill="#141a20"/>' +
+    '<rect x="240" y="200" width="320" height="140" rx="26" fill="#3a2a22" stroke="#1a1410" stroke-width="6"/>' +
+    '<rect x="360" y="120" width="80" height="90" fill="#2a1e18"/>' +
+    '<circle cx="400" cy="250" r="46" fill="#1a1410" stroke="#5a4a3a" stroke-width="4"/>' +
+    '<rect x="280" y="340" width="30" height="40" fill="#2a2018"/><rect x="490" y="340" width="30" height="40" fill="#2a2018"/>' +
+    '<text x="400" y="60" font-size="22" text-anchor="middle" fill="#ffd166" font-family="monospace">“GORDA BERTA” · DETENIDA PARA SIEMPRE</text>';
+}
+
+/* Personajes */
+function miguelFig(x,y,s,flip){
+  const tr = flip ? 'translate('+x+','+y+') scale(-'+s+','+s+')' : 'translate('+x+','+y+') scale('+s+','+s+')';
+  return '<g transform="'+tr+'">' +
+    '<path d="M-28 0 L-20 -86 L20 -86 L28 0 Z" fill="#16242e"/>' +
+    '<path d="M-34 -86 Q-40 -150 0 -166 Q40 -150 34 -86 Z" fill="#1d3a6b"/>' +
+    '<path d="M-34 -86 L-46 -40 L-38 -36 L-26 -78 Z" fill="#1d3a6b"/>' +
+    '<path d="M34 -86 L46 -40 L38 -36 L26 -78 Z" fill="#1d3a6b"/>' +
+    '<circle cx="0" cy="-186" r="24" fill="#d9cbb8"/>' +
+    '<path d="M-24 -194 Q-18 -224 0 -226 Q18 -224 24 -194 Q12 -206 0 -204 Q-12 -206 -24 -194 Z" fill="#1a1410"/>' +
+    '<ellipse cx="-9" cy="-186" rx="5" ry="3" fill="#fff"/><circle cx="-9" cy="-186" r="2" fill="#1a2a3a"/>' +
+    '<ellipse cx="9" cy="-186" rx="5" ry="3" fill="#fff"/><circle cx="9" cy="-186" r="2" fill="#1a2a3a"/>' +
+    '<path d="M-8 -172 Q0 -166 8 -172" stroke="#6d5a45" stroke-width="2" fill="none"/>' +
+    '<rect x="16" y="-96" width="14" height="12" rx="2" fill="#0a0a0a"/>' +
+    '<circle cx="23" cy="-90" r="2" fill="#4fe0c0" class="pulso"/>' +
+  '</g>';
+}
+
+function suriFig(x,y,s,flip){
+  const tr = flip ? 'translate('+x+','+y+') scale(-'+s+','+s+')' : 'translate('+x+','+y+') scale('+s+','+s+')';
+  return '<g transform="'+tr+'">' +
+    '<path d="M-18 0 L-14 -58 L14 -58 L18 0 Z" fill="#243a32"/>' +
+    '<path d="M-24 -58 Q-28 -108 0 -120 Q28 -108 24 -58 Z" fill="#3a5a4a"/>' +
+    '<path d="M-24 -58 L-32 -28 L-26 -24 L-18 -52 Z" fill="#3a5a4a"/>' +
+    '<path d="M24 -58 L32 -28 L26 -24 L18 -52 Z" fill="#3a5a4a"/>' +
+    '<circle cx="0" cy="-136" r="18" fill="#d7b08a"/>' +
+    '<path d="M-18 -142 Q-12 -166 0 -168 Q12 -166 18 -142 Q10 -154 0 -152 Q-10 -154 -18 -142 Z" fill="#1a1410"/>' +
+    '<path d="M16 -138 Q34 -126 26 -98" stroke="#1a1410" stroke-width="6" fill="none" stroke-linecap="round"/>' +
+    '<ellipse cx="-7" cy="-136" rx="4" ry="2.6" fill="#fff"/><circle cx="-7" cy="-136" r="1.6" fill="#14140f"/>' +
+    '<ellipse cx="7" cy="-136" rx="4" ry="2.6" fill="#fff"/><circle cx="7" cy="-136" r="1.6" fill="#14140f"/>' +
+    '<circle cx="0" cy="-98" r="8" fill="#9fd8ff" stroke="#2a6a8a" stroke-width="2"/>' +
+    '<rect x="-22" y="-68" width="8" height="16" rx="2" fill="#3fd0b0"/>' +
+  '</g>';
+}
+
+function zarekFig(x,y,s,flip){
+  const tr = flip ? 'translate('+x+','+y+') scale(-'+s+','+s+')' : 'translate('+x+','+y+') scale('+s+','+s+')';
+  return '<g transform="'+tr+'">' +
+    '<path d="M-24 0 L-18 -92 L18 -92 L24 0 Z" fill="#2a3036"/>' +
+    '<path d="M-30 -92 Q-36 -160 0 -174 Q36 -160 30 -92 Z" fill="#8a9aa2"/>' +
+    '<path d="M-30 -92 L-42 -44 L-34 -40 L-22 -84 Z" fill="#8a9aa2"/>' +
+    '<path d="M30 -92 L42 -44 L34 -40 L22 -84 Z" fill="#8a9aa2"/>' +
+    '<circle cx="0" cy="-194" r="22" fill="#d8b08c"/>' +
+    '<path d="M-22 -202 Q-18 -228 0 -230 Q18 -228 22 -202 Q12 -212 0 -210 Q-12 -212 -22 -202 Z" fill="#6a6a6a"/>' +
+    '<path d="M-18 -228 l-10 -18 l14 10 z"/><path d="M18 -228 l10 -18 l-14 10 z"/>' +
+    '<rect x="-14" y="-198" width="10" height="7" rx="2" fill="#0a0a0a"/>' +
+    '<rect x="4" y="-198" width="10" height="7" rx="2" fill="#0a0a0a"/>' +
+    '<path d="M-10 -178 Q0 -168 10 -178" stroke="#4a2a2a" stroke-width="3" fill="none"/>' +
+  '</g>';
+}
+
+function viejoFig(x,y,s,flip){
+  const tr = flip ? 'translate('+x+','+y+') scale(-'+s+','+s+')' : 'translate('+x+','+y+') scale('+s+','+s+')';
+  return '<g transform="'+tr+'">' +
+    '<path d="M-30 0 L-24 -100 L24 -100 L30 0 Z" fill="#3a424a"/>' +
+    '<path d="M-40 -100 Q-50 -180 0 -196 Q50 -180 40 -100 Z" fill="#8a9aa2"/>' +
+    '<path d="M-40 -100 L-66 -44 L-52 -36 L-26 -88 Z" fill="#8a9aa2"/>' +
+    '<path d="M40 -100 L66 -44 L52 -36 L26 -88 Z" fill="#8a9aa2"/>' +
+    '<circle cx="0" cy="-216" r="26" fill="#d8b08c"/>' +
+    '<path d="M-24 -224 Q0 -248 24 -224 L24 -210 Q0 -228 -24 -210 Z" fill="#c8c8c8"/>' +
+    '<rect x="-18" y="-220" width="36" height="16" rx="6" fill="#cfe3f0" opacity=".9"/>' +
+    '<path d="M-8 -212 l16 0" stroke="#2a323a" stroke-width="2"/>' +
+    '<path d="M-12 -196 Q0 -190 12 -196" stroke="#5a4a3a" stroke-width="3" fill="none"/>' +
+  '</g>';
+}
+
+function piroFig(x,y,s,flip){
+  const tr = flip ? 'translate('+x+','+y+') scale(-'+s+','+s+')' : 'translate('+x+','+y+') scale('+s+','+s+')';
+  return '<g transform="'+tr+'">' +
+    '<path d="M-24 0 L-18 -80 L18 -80 L24 0 Z" fill="#24323a"/>' +
+    '<path d="M-30 -80 Q-36 -140 0 -154 Q36 -140 30 -80 Z" fill="#5a6a7a"/>' +
+    '<path d="M-30 -80 L-42 -38 L-34 -34 L-22 -72 Z" fill="#5a6a7a"/>' +
+    '<path d="M30 -80 L42 -38 L34 -34 L22 -72 Z" fill="#5a6a7a"/>' +
+    '<circle cx="0" cy="-172" r="20" fill="#d7b08a"/>' +
+    '<path d="M-22 -180 Q0 -200 22 -180 L22 -168 Q0 -184 -22 -168 Z" fill="#c98a1e"/>' +
+    '<path d="M22 -178 l16 6 l-4 8 l-14 -6z" fill="#c98a1e"/>' +
+    '<ellipse cx="-8" cy="-172" rx="4" ry="2.6" fill="#fff"/><circle cx="-8" cy="-172" r="1.6" fill="#14140f"/>' +
+    '<ellipse cx="8" cy="-172" rx="4" ry="2.6" fill="#fff"/><circle cx="8" cy="-172" r="1.6" fill="#14140f"/>' +
+    '<rect x="-24" y="-112" width="48" height="26" rx="4" fill="#12303a" stroke="#4fe0c0" stroke-width="2"/>' +
+  '</g>';
+}
+
+function linaFig(x,y,s,flip){
+  const tr = flip ? 'translate('+x+','+y+') scale(-'+s+','+s+')' : 'translate('+x+','+y+') scale('+s+','+s+')';
+  return '<g transform="'+tr+'">' +
+    '<path d="M-20 0 L-16 -84 L16 -84 L20 0 Z" fill="#2a3036"/>' +
+    '<path d="M-26 -84 Q-32 -146 0 -160 Q32 -146 26 -84 Z" fill="#5a4a3a"/>' +
+    '<circle cx="0" cy="-178" r="20" fill="#d7b08a"/>' +
+    '<path d="M-22 -184 Q-18 -212 0 -214 Q18 -212 22 -184 Q12 -196 0 -194 Q-12 -196 -22 -184 Z" fill="#1a1410"/>' +
+    '<path d="M-20 -184 Q-30 -120 -24 -80 L-14 -84 Q-18 -130 -12 -176 Z" fill="#1a1410"/>' +
+    '<path d="M20 -184 Q30 -120 24 -80 L14 -84 Q18 -130 12 -176 Z" fill="#1a1410"/>' +
+    '<path d="M-28 -146 Q0 -134 28 -146 L26 -126 Q0 -116 -26 -126 Z" fill="#c98a1e"/>' +
+    '<ellipse cx="-7" cy="-178" rx="4" ry="2.6" fill="#fff"/><circle cx="-7" cy="-178" r="1.6" fill="#14140f"/>' +
+    '<ellipse cx="7" cy="-178" rx="4" ry="2.6" fill="#fff"/><circle cx="7" cy="-178" r="1.6" fill="#14140f"/>' +
+  '</g>';
+}
+
+function kaelArmorFig(x,y,s,flip){
+  const tr = flip ? 'translate('+x+','+y+') scale(-'+s+','+s+')' : 'translate('+x+','+y+') scale('+s+','+s+')';
+  return '<g transform="'+tr+'">' +
+    '<path d="M-40 0 L-32 -104 L32 -104 L40 0 Z" fill="#2a2f38"/>' +
+    '<path d="M-52 -104 Q-64 -184 0 -202 Q64 -184 52 -104 Z" fill="#5a626a"/>' +
+    '<path d="M-52 -104 L-78 -46 L-64 -38 L-34 -92 Z" fill="#4a525a"/>' +
+    '<path d="M52 -104 L78 -46 L64 -38 L34 -92 Z" fill="#4a525a"/>' +
+    '<circle cx="0" cy="-222" r="28" fill="#c89a72"/>' +
+    '<path d="M-28 -230 Q0 -256 28 -230 L28 -214 Q0 -234 -28 -214 Z" fill="#3a424a"/>' +
+    '<ellipse cx="-9" cy="-222" rx="5" ry="3.4" fill="#fff"/><circle cx="-9" cy="-222" r="2" fill="#14140f"/>' +
+    '<ellipse cx="9" cy="-222" rx="5" ry="3.4" fill="#fff"/><circle cx="9" cy="-222" r="2" fill="#14140f"/>' +
+    '<path d="M-10 -206 Q0 -198 10 -206" stroke="#5a3a2a" stroke-width="3" fill="none"/>' +
+    '<g fill="#4a3a22" opacity=".8"><ellipse cx="-34" cy="-90" rx="18" ry="8"/><ellipse cx="28" cy="-60" rx="22" ry="9"/><ellipse cx="-20" cy="-30" rx="20" ry="8"/></g>' +
+    '<path d="M-52 -160 L52 -160" stroke="#3a424a" stroke-width="6"/>' +
+  '</g>';
+}
+
+function caraMiguel(shout){
+  const boca = shout
+    ? '<path d="M-34 54 Q0 88 34 54 Q0 68 -34 54 Z" fill="#3a1a1a"/>'
+    : '<path d="M-24 54 Q0 66 24 54" stroke="#6d5a45" stroke-width="6" fill="none"/>';
+  return '<rect width="800" height="450" fill="#04101c"/>' +
+    '<g transform="translate(400,240)">' +
+      '<circle r="150" fill="#d9cbb8"/>' +
+      '<path d="M-130 -40 Q-90 -140 0 -150 Q90 -140 130 -40 Q90 -96 0 -96 Q-90 -96 -130 -40 Z" fill="#1a1410"/>' +
+      '<ellipse cx="-58" cy="-18" rx="22" ry="14" fill="#fff"/><circle cx="-58" cy="-18" r="7" fill="#1a2a3a"/>' +
+      '<ellipse cx="58" cy="-18" rx="22" ry="14" fill="#fff"/><circle cx="58" cy="-18" r="7" fill="#1a2a3a"/>' +
+      boca +
+      '<path d="M46 78 l10 12" stroke="#c98a6a" stroke-width="4"/>' +
+    '</g>';
+}
+
+function caraZarek(){
+  return '<rect width="800" height="450" fill="#04101c"/>' +
+    '<g transform="translate(400,240)">' +
+      '<circle r="150" fill="#d8b08c"/>' +
+      '<path d="M-140 -50 Q-90 -160 0 -168 Q90 -160 140 -50 Q90 -110 0 -110 Q-90 -110 -140 -50 Z" fill="#6a6a6a"/>' +
+      '<path d="M-120 -150 l-30 -40 l44 22 z"/><path d="M120 -150 l30 -40 l-44 22 z"/>' +
+      '<rect x="-86" y="-30" width="58" height="32" rx="8" fill="#0a0a0a"/>' +
+      '<rect x="28" y="-30" width="58" height="32" rx="8" fill="#0a0a0a"/>' +
+      '<path d="M-28 -14 L28 -14" stroke="#0a0a0a" stroke-width="5"/>' +
+      '<circle cx="-58" cy="-14" r="8" fill="#ffd166"/><circle cx="58" cy="-14" r="8" fill="#ffd166"/>' +
+      '<path d="M-40 56 Q0 100 40 56 Q0 72 -40 56 Z" fill="#3a1a1a"/>' +
+      '<g fill="#f0f0e0"><path d="M-26 62 l8 12 l8 -12 z"/><path d="M-4 68 l8 12 l8 -12 z"/><path d="M18 62 l8 12 l8 -12 z"/></g>' +
+    '</g>';
+}
+
+function caraSuri(){
+  return '<rect width="800" height="450" fill="#04101c"/>' +
+    '<g transform="translate(400,240)">' +
+      '<circle r="145" fill="#d7b08a"/>' +
+      '<path d="M-135 -46 Q-80 -150 0 -158 Q80 -150 135 -46 Q90 -100 0 -100 Q-90 -100 -135 -46 Z" fill="#1a1410"/>' +
+      '<path d="M116 -130 Q160 -70 136 10" stroke="#1a1410" stroke-width="26" fill="none" stroke-linecap="round"/>' +
+      '<ellipse cx="-54" cy="-16" rx="24" ry="16" fill="#fff"/><circle cx="-54" cy="-16" r="8" fill="#2a1d12"/>' +
+      '<ellipse cx="54" cy="-16" rx="24" ry="16" fill="#fff"/><circle cx="54" cy="-16" r="8" fill="#2a1d12"/>' +
+      '<path d="M-22 62 Q0 74 22 62" stroke="#7a4a3a" stroke-width="5" fill="none"/>' +
+      '<circle cx="0" cy="118" r="26" fill="#9fd8ff" stroke="#2a6a8a" stroke-width="5"/>' +
+    '</g>';
+}
+
+function caraLina(){
+  return '<rect width="800" height="450" fill="#04101c"/>' +
+    '<g transform="translate(400,240)">' +
+      '<circle r="145" fill="#d7b08a"/>' +
+      '<path d="M-135 -46 Q-80 -150 0 -158 Q80 -150 135 -46 Q90 -100 0 -100 Q-90 -100 -135 -46 Z" fill="#1a1410"/>' +
+      '<path d="M-130 -40 Q-160 70 -120 150 L-84 130 Q-110 50 -90 -20 Z" fill="#1a1410"/>' +
+      '<path d="M130 -40 Q160 70 120 150 L84 130 Q110 50 90 -20 Z" fill="#1a1410"/>' +
+      '<ellipse cx="-54" cy="-14" rx="22" ry="14" fill="#fff"/><circle cx="-54" cy="-14" r="7" fill="#1a1410"/>' +
+      '<ellipse cx="54" cy="-14" rx="22" ry="14" fill="#fff"/><circle cx="54" cy="-14" r="7" fill="#1a1410"/>' +
+      '<path d="M-22 62 Q0 56 22 62" stroke="#7a4a3a" stroke-width="5" fill="none"/>' +
+    '</g>';
+}
+
+function caraViejo(){
+  return '<rect width="800" height="450" fill="#04101c"/>' +
+    '<g transform="translate(400,240)">' +
+      '<circle r="150" fill="#d8b08c"/>' +
+      '<path d="M-140 -50 Q-90 -160 0 -168 Q90 -160 140 -50 Q90 -110 0 -110 Q-90 -110 -140 -50 Z" fill="#c8c8c8"/>' +
+      '<rect x="-110" y="-40" width="220" height="60" rx="18" fill="#cfe3f0" opacity=".9"/>' +
+      '<path d="M-110 -10 L110 -10" stroke="#2a323a" stroke-width="4"/>' +
+      '<circle cx="-58" cy="-10" r="8" fill="#ffd166"/><circle cx="58" cy="-10" r="8" fill="#ffd166"/>' +
+      '<path d="M-30 60 Q0 72 30 60" stroke="#5a4a3a" stroke-width="5" fill="none"/>' +
+    '</g>';
+}
+
+function caraPiro(){
+  return '<rect width="800" height="450" fill="#04101c"/>' +
+    '<g transform="translate(400,240)">' +
+      '<circle r="145" fill="#d7b08a"/>' +
+      '<path d="M-135 -46 Q-80 -150 0 -158 Q80 -150 135 -46 Q90 -100 0 -100 Q-90 -100 -135 -46 Z" fill="#1a1410"/>' +
+      '<path d="M-140 -60 Q0 -110 140 -60 L140 -40 Q0 -86 -140 -40 Z" fill="#c98a1e"/>' +
+      '<path d="M140 -60 q30 0 46 14 l-16 12 q-14 -10 -30 -8z" fill="#c98a1e"/>' +
+      '<ellipse cx="-54" cy="-14" rx="22" ry="14" fill="#fff"/><circle cx="-54" cy="-14" r="7" fill="#14140f"/>' +
+      '<ellipse cx="54" cy="-14" rx="22" ry="14" fill="#fff"/><circle cx="54" cy="-14" r="7" fill="#14140f"/>' +
+      '<path d="M-22 62 Q0 68 22 62" stroke="#7a4a3a" stroke-width="5" fill="none"/>' +
+      '<rect x="-70" y="110" width="140" height="60" rx="8" fill="#12303a" stroke="#4fe0c0" stroke-width="3"/>' +
+      '<path d="M-50 140 l30 -16 l30 12 l30 -20" stroke="#4fe0a0" stroke-width="3" fill="none"/>' +
+    '</g>';
+}
+
+function caraKael(){
+  return '<rect width="800" height="450" fill="#04101c"/>' +
+    '<g transform="translate(400,240)">' +
+      '<circle r="150" fill="#c89a72"/>' +
+      '<path d="M-140 -50 Q-80 -160 0 -168 Q80 -160 140 -50 Q90 -106 0 -106 Q-90 -106 -140 -50 Z" fill="#3a424a"/>' +
+      '<ellipse cx="-58" cy="-18" rx="22" ry="14" fill="#fff"/><circle cx="-58" cy="-18" r="7" fill="#14140f"/>' +
+      '<ellipse cx="58" cy="-18" rx="22" ry="14" fill="#fff"/><circle cx="58" cy="-18" r="7" fill="#14140f"/>' +
+      '<path d="M-26 58 Q0 70 26 58" stroke="#5a3a2a" stroke-width="7" fill="none"/>' +
+      '<path d="M-72 -70 l-18 28" stroke="#8a3a1a" stroke-width="6"/>' +
+      '<g fill="#4a3a22" opacity=".85"><ellipse cx="-90" cy="80" rx="30" ry="12"/><ellipse cx="70" cy="110" rx="36" ry="14"/></g>' +
+    '</g>';
+}
+
+/* ============================================================
+   ARTE — viñetas pobres a propósito (SVG / emojis grandes)
+   ============================================================ */
+
+function cap(t,c){return '<text x="400" y="84" font-size="18" text-anchor="middle" fill="'+(c||'#9fd8ff')+'">'+t+'</text>';}
+function baseRio(fuego){
+  let s='<rect width="800" height="450" fill="#0a1018"/>'+
+    '<rect width="800" height="450" fill="url(#stars)" opacity=".5"/>'+
+    '<rect y="250" width="800" height="200" fill="#12202a"/>'+
+    '<path d="M0 290 Q200 270 400 290 T800 280 L800 450 L0 450 Z" fill="#0d1a22"/>';
+  for(let i=0;i<5;i++){const x=90+i*150;
+    s+='<g transform="translate('+x+',300)">'+
+      '<path d="M-70 0 L70 0 L52 34 L-52 34 Z" fill="#1a1e24" stroke="#2a3038" stroke-width="3"/>'+
+      '<rect x="-30" y="-34" width="60" height="34" rx="4" fill="#232a32"/>'+
+      '<rect x="-10" y="-58" width="20" height="26" fill="#2a323a"/>'+
+      '<circle cx="0" cy="-20" r="10" fill="#3a424a"/>'+
+      '<path d="M8 -22 l34 -14" stroke="#4a525a" stroke-width="7" stroke-linecap="round"/>'+
+      '<g class="pulso" fill="#3a3f46" opacity=".8"><circle cx="0" cy="-72" r="12"/><circle cx="14" cy="-88" r="10"/></g>'+
+    '</g>';}
+  if(fuego){s+='<g class="pulso"><circle cx="240" cy="300" r="90" fill="url(#fuego)" opacity=".85"/><circle cx="430" cy="312" r="60" fill="url(#fuego)" opacity=".6"/></g>';}
+  return s+'<text x="400" y="36" font-size="16" text-anchor="middle" fill="#9fd8ff" font-family="monospace">RÍO KORUS · ACORAZADOS CLASE LEVIATÁN</text>';
+}
+function baseBalcon(){
+  return '<rect width="800" height="450" fill="#0a0e14"/>'+
+    '<rect y="230" width="800" height="220" fill="#101820"/>'+
+    '<g class="pulso"><circle cx="300" cy="300" r="110" fill="url(#fuego)" opacity=".6"/><circle cx="560" cy="320" r="80" fill="url(#fuego)" opacity=".45"/></g>'+
+    '<rect x="0" y="360" width="800" height="18" rx="6" fill="#3a424a"/>'+
+    '<g fill="#2a323a"><rect x="60" y="378" width="16" height="72"/><rect x="380" y="378" width="16" height="72"/><rect x="700" y="378" width="16" height="72"/></g>'+
+    '<text x="400" y="36" font-size="16" text-anchor="middle" fill="#ff8a8a" font-family="monospace">BALCÓN DE LA TORRE · EL RÍO ARDE</text>';
+}
+function baseRojo(){
+  return baseSalaControl().replace(/#3a8aff/g,'#c0392b').replace(/#4fe0c0/g,'#ff6b6b')+
+    '<rect width="800" height="450" fill="#c0392b" opacity=".16" class="pulso"/>';
+}
+function marineroFig(x,y,s,flip){
+  const tr=flip?'translate('+x+','+y+') scale(-'+s+','+s+')':'translate('+x+','+y+') scale('+s+','+s+')';
+  return '<g transform="'+tr+'">'+
+    '<path d="M-16 0 L-12 -56 L12 -56 L16 0 Z" fill="#2a3a4a"/>'+
+    '<path d="M-22 -56 Q-26 -100 0 -112 Q26 -100 22 -56 Z" fill="#3a5a6a"/>'+
+    '<circle cx="0" cy="-128" r="15" fill="#c89a72"/>'+
+    '<path d="M-15 -134 Q0 -148 15 -134 Z" fill="#e8e2d0"/>'+
+    '<path d="M-6 -124 q6 8 12 0" stroke="#5a3a2a" stroke-width="3" fill="none"/>'+
+  '</g>';
+}
+function caraSuriLlora(){
+  return caraSuri()+
+    '<path d="M346 236 q-8 40 2 64" stroke="#9fd8ff" stroke-width="7" fill="none" opacity=".9"/>'+
+    '<path d="M454 236 q8 40 -2 64" stroke="#9fd8ff" stroke-width="7" fill="none" opacity=".9"/>';
+}
+
+const ART = {
+"titulo_asedio": baseSalaControl() + '<rect x="150" y="120" width="500" height="200" rx="14" fill="rgba(0,0,0,.7)"/><text x="400" y="210" font-size="26" text-anchor="middle" fill="#ff8a8a" font-family="monospace">MES 36 · DÍA DEL ASEDIO</text><text x="400" y="250" font-size="16" text-anchor="middle" fill="#9fd8ff">reactor al 85% · inestable</text>',
+"torre_tiembla": baseSalaControl() + '<g class="temblor"><rect x="40" y="60" width="720" height="240" rx="6" fill="none" stroke="#ff8a8a" stroke-width="6"/></g>' + cap("la Torre tembló","#ff8a8a"),
+"golpe_seco": baseSalaControl() + '<g class="temblor" fill="#c8b89a" opacity=".55"><circle cx="200" cy="140" r="5"/><circle cx="330" cy="200" r="4"/><circle cx="470" cy="160" r="6"/><circle cx="610" cy="220" r="5"/><circle cx="260" cy="260" r="4"/></g>' + cap("polvo sobre los paneles","#9fd8ff"),
+"boom": baseRojo() + '<g class="pulso"><circle cx="400" cy="200" r="150" fill="url(#fuego)" opacity=".8"/></g><text x="400" y="220" font-size="52" text-anchor="middle" fill="#fff0b0" font-family="monospace" class="temblor">¡BOOM!</text>',
+"suri_grita": caraSuriLlora() + cap("un chillido de niña aterrorizada","#9fd8ff"),
+"suri_mesa": baseSalaControl() + '<rect x="240" y="300" width="320" height="22" rx="6" fill="#5a626a"/><rect x="260" y="322" width="16" height="90" fill="#3a424a"/><rect x="524" y="322" width="16" height="90" fill="#3a424a"/>' + suriFig(400,335,1.0,false) + cap("bajo la mesa de acero","#9fd8ff"),
+"suri_pare": caraSuriLlora() + cap("“¡Haz que pare, Miguel!”","#9fd8ff"),
+"miguel_tuberia": baseSalaControl() + miguelFig(400,345,1.25,false) + '<rect x="520" y="60" width="26" height="370" rx="8" fill="#5a626a"/>' + cap("agarrado a una tubería","#9fd8ff"),
+"miguel_blindaje": caraMiguel(false) + cap("“He calculado mal el blindaje.”","#9fd8ff"),
+"miguel_blindaje2": baseSalaControl() + '<g stroke="#ff8a8a" stroke-width="5" fill="none"><rect x="180" y="150" width="200" height="160" rx="8"/><path d="M380 230 L560 230"/><circle cx="620" cy="230" r="50"/></g><text x="280" y="340" font-size="15" text-anchor="middle" fill="#ff8a8a">MURO OESTE</text><text x="620" y="310" font-size="15" text-anchor="middle" fill="#9fd8ff">NÚCLEO</text>',
+"miguel_medico": caraMiguel(false) + cap("“Soy médico, por Dios.”","#9fd8ff"),
+"zarek_encadenado": baseSalaControl() + zarekFig(400,345,1.25,false) + '<path d="M300 300 q60 40 120 10" stroke="#8a9aa2" stroke-width="7" fill="none" stroke-dasharray="10 6"/>' + cap("encadenado a la consola","#ffb3b3"),
+"zarek_matando": caraZarek() + cap("“¡Nos están matando, Pálido!”","#ffb3b3"),
+"zarek_suelta": baseSalaControl() + zarekFig(400,345,1.25,false) + cap("“¡Dispara o suéltame!”","#ffb3b3"),
+"titulo_monstruos": baseRio(false) + '<rect x="150" y="140" width="500" height="150" rx="12" fill="rgba(0,0,0,.65)"/><text x="400" y="210" font-size="28" text-anchor="middle" fill="#ff8a8a" font-family="monospace">LOS MONSTRUOS DE HIERRO</text>',
+"kael_radio": baseSalaControl() + '<g transform="translate(400,230)"><rect x="-90" y="-70" width="180" height="140" rx="10" fill="#2a323a" stroke="#5a626a" stroke-width="4"/><circle r="44" fill="#0a1014" stroke="#4a525a" stroke-width="3"/><g class="pulso" stroke="#ff8a8a" stroke-width="3" fill="none"><circle r="60"/><circle r="78" opacity=".5"/></g></g>' + cap("la radio vibra","#ff8a8a"),
+"kael_meandro": caraKael() + cap("“¡Están en el meandro del río!”","#d0d8c8"),
+"kael_leviatan": baseRio(false) + cap("cinco acorazados clase Leviatán","#ff8a8a"),
+"kael_hospital": baseBalcon() + cap("han volado el hospital civil","#ff8a8a"),
+"kael_as": caraKael() + cap("“¡Úsalo ya!”","#d0d8c8"),
+"periscopio": baseSalaControl() + '<g transform="translate(400,250)"><rect x="-26" y="-180" width="52" height="300" rx="12" fill="#5a626a"/><circle cy="120" r="52" fill="#0a1014" stroke="#8a9aa2" stroke-width="6"/><g class="temblor" fill="#d9cbb8"><ellipse cx="-70" cy="110" rx="34" ry="18"/><ellipse cx="70" cy="110" rx="34" ry="18"/></g></g>' + cap("manos temblorosas en el periscopio","#9fd8ff"),
+"barcos": baseRio(false) + cap("bestias de metal negro","#9fd8ff"),
+"invencibles": baseRio(false) + '<g stroke="#8a9aa2" stroke-width="5" fill="none"><rect x="300" y="150" width="200" height="90" rx="6"/><path d="M300 180 L500 180"/><path d="M300 210 L500 210"/></g><text x="400" y="270" font-size="16" text-anchor="middle" fill="#9fd8ff">acero cementado</text>',
+"panel_laser": baseTorreta() + '<g transform="translate(400,300)"><rect x="-120" y="-60" width="240" height="120" rx="10" fill="#0a1014" stroke="#4fe0c0" stroke-width="3"/><circle cx="-50" cy="0" r="22" fill="#c0392b" class="pulso"/><rect x="10" y="-20" width="90" height="40" rx="6" fill="#2a323a"/></g>' + cap("nunca probado a potencia real","#9fd8ff"),
+"duda_espejo": baseTorreta() + cap("¿y si el espejo se funde?","#ff8a8a"),
+"duda_cond": baseSalaControl() + '<g fill="#2a323a" stroke="#5a626a" stroke-width="3"><rect x="140" y="180" width="60" height="150" rx="8"/><rect x="230" y="180" width="60" height="150" rx="8"/><rect x="320" y="180" width="60" height="150" rx="8"/><rect x="410" y="180" width="60" height="150" rx="8"/><rect x="500" y="180" width="60" height="150" rx="8"/></g><g class="pulso" fill="#ffd166"><circle cx="170" cy="170" r="8"/><circle cx="260" cy="170" r="8"/><circle cx="350" cy="170" r="8"/><circle cx="440" cy="170" r="8"/><circle cx="530" cy="170" r="8"/></g>' + cap("¿y si los condensadores explotan?","#ff8a8a"),
+"llama_suri": caraMiguel(false) + cap("“Suri, te necesito.”","#9fd8ff"),
+"suri_pantano": caraSuriLlora() + cap("“Quiero irme al pantano.”","#9fd8ff"),
+"miguel_agacha": baseSalaControl() + miguelFig(300,345,1.0,false) + suriFig(480,345,0.95,true) + cap("le habló como un padre asustado","#9fd8ff"),
+"miguel_miedo": caraMiguel(false) + cap("“Yo también tengo miedo, pequeña.”","#9fd8ff"),
+"miguel_suicidio": caraMiguel(false) + cap("“una máquina de suicidio”","#ff8a8a"),
+"miguel_kael_muere": baseSalaControl() + miguelFig(400,345,1.2,false) + cap("“Kael muere. Lina muere.”","#9fd8ff"),
+"miguel_voltajes": baseSalaControl() + miguelFig(260,345,1.1,false) + suriFig(540,345,1.15,true) + '<rect x="360" y="200" width="90" height="70" rx="8" fill="#0a1014" stroke="#ffd166" stroke-width="3"/><path d="M405 265 L430 215" stroke="#ff6b6b" stroke-width="4"/>' + cap("“si la aguja pasa de la línea roja, grita”","#9fd8ff"),
+"suri_sale": caraSuriLlora() + cap("ojos rojos e hinchados","#9fd8ff"),
+"titulo_carga": baseSalaControl() + '<rect x="150" y="140" width="500" height="150" rx="12" fill="rgba(0,0,0,.7)"/><text x="400" y="210" font-size="26" text-anchor="middle" fill="#ffd166" font-family="monospace">LA CARGA DE LOS CONDENSADORES</text>',
+"orden_zarek": baseSalaControl() + miguelFig(400,345,1.2,false) + cap("“desvía toda la potencia”","#9fd8ff"),
+"zarek_palancas": baseSalaControl() + zarekFig(400,345,1.25,false) + '<g stroke="#8a9aa2" stroke-width="10" stroke-linecap="round"><path d="M560 320 L600 240"/><path d="M620 320 L660 250"/></g>' + cap("las bombas de agua aullaron","#ffb3b3"),
+"luz_intensa": baseReactor() + '<g class="pulso"><circle cx="400" cy="310" r="240" fill="#9fd8ff" opacity=".5"/><circle cx="400" cy="310" r="140" fill="#eaf8ff" opacity=".7"/></g>' + cap("cegadora","#9fd8ff"),
+"zumbido": baseSalaControl() + '<g class="temblor" stroke="#4fe0c0" stroke-width="4" fill="none"><path d="M120 230 q30 -60 60 0 t60 0 t60 0 t60 0"/><path d="M440 230 q30 -60 60 0 t60 0 t60 0"/></g><text x="400" y="300" font-size="26" text-anchor="middle" fill="#4fe0c0" font-family="monospace">HMMMMMMMM...</text>',
+"ozono": baseSalaControl() + '<g transform="translate(400,250)"><ellipse rx="190" ry="90" fill="#d9cbb8"/><g stroke="#8a7a62" stroke-width="3" class="temblor"><path d="M-140 -40 l-10 -50"/><path d="M-80 -60 l-6 -54"/><path d="M-10 -70 l0 -56"/><path d="M60 -62 l8 -54"/><path d="M130 -42 l12 -50"/></g></g>' + cap("el aire olía a ozono","#9fd8ff"),
+"cargando": baseSalaControl() + '<g transform="translate(400,240)"><rect x="-200" y="-30" width="400" height="60" rx="14" fill="#0a1014" stroke="#4fe0c0" stroke-width="4"/><rect x="-190" y="-20" width="330" height="40" rx="10" fill="#4fe0c0" opacity=".8" class="pulso"/><text y="80" font-size="24" text-anchor="middle" fill="#ffe89a">90%</text></g>',
+"cables": baseSalaControl() + '<g class="pulso" fill="#5a626a" opacity=".7"><circle cx="220" cy="360" r="34"/><circle cx="300" cy="340" r="26"/><circle cx="520" cy="356" r="30"/></g>' + cap("el aislamiento se derrite","#ff8a8a"),
+"aguanta": caraMiguel(true) + cap("“¡Vamos, aguanta!”","#9fd8ff"),
+"suri_roja": caraSuriLlora() + cap("“¡Voltaje en zona roja!”","#ff8a8a"),
+"disparando": baseTorreta() + '<g transform="translate(400,280)"><circle r="70" fill="#2a323a" stroke="#5a626a" stroke-width="6"/><circle r="30" fill="#c0392b" class="pulso"/><path d="M-120 60 q60 -40 120 -40" stroke="#d9cbb8" stroke-width="22" fill="none" stroke-linecap="round"/></g>' + cap("“¡Disparando!”","#ffe89a"),
+"titulo_fuego": baseTorreta() + '<rect x="150" y="150" width="500" height="150" rx="12" fill="rgba(0,0,0,.7)"/><text x="400" y="220" font-size="28" text-anchor="middle" fill="#9fd8ff" font-family="monospace">EL FUEGO INVISIBLE</text>',
+"no_rayo": baseTorreta() + cap("ni rayo rojo ni «pew-pew»","#9fd8ff"),
+"infrarrojo": baseTorreta() + '<g transform="translate(400,250)"><path d="M-240 0 L240 0" stroke="#4a525a" stroke-width="6" stroke-dasharray="14 10"/><text y="-40" font-size="26" text-anchor="middle" fill="#9fd8ff" font-family="monospace">10,6 µm</text><text y="60" font-size="18" text-anchor="middle" fill="#7d8c99">infrarrojo · invisible</text></g>',
+"crack": baseTorreta() + '<g class="pulso"><circle cx="560" cy="250" r="40" fill="#fff0b0" opacity=".5"/></g><text x="400" y="150" font-size="34" text-anchor="middle" fill="#ffe89a" font-family="monospace">CRACK</text>',
+"barco_intacto": baseRio(false) + cap("el Orgullo de Hierro, intacto","#9fd8ff"),
+"marinero": baseRio(false) + marineroFig(300,300,1.0,false) + marineroFig(380,300,0.95,true) + marineroFig(460,300,1.0,false) + cap("“¡El brujo ha fallado!”","#ffd166"),
+"fisica": baseRio(false) + '<circle cx="240" cy="296" r="6" fill="#ffd166" class="pulso"/>' + cap("tres segundos después","#ffd166"),
+"haz": baseRio(false) + '<g transform="translate(240,296)"><circle r="16" fill="#ffd166" class="pulso"/><circle r="36" fill="none" stroke="#ffd166" stroke-width="2" stroke-dasharray="6 6"/><text y="-50" font-size="16" text-anchor="middle" fill="#ffd166">10 cm · 100 kW</text></g>',
+"reflejo": '<rect width="800" height="450" fill="#0a1018"/><g transform="translate(400,250)"><rect x="-200" y="20" width="400" height="40" fill="#8a9aa2"/><g stroke="#ffd166" stroke-width="5"><path d="M-160 -120 L0 20"/><path d="M0 20 L160 -120"/></g><path d="M0 20 L0 54" stroke="#ff6b6b" stroke-width="7"/><text x="-150" y="-130" font-size="15" fill="#ffd166">90% reflejado</text><text x="40" y="60" font-size="15" fill="#ff6b6b">10% absorbido</text></g>',
+"absorcion": baseRio(false) + '<g transform="translate(240,296)"><circle r="20" fill="#ff6b1c" class="pulso"/><circle r="44" fill="url(#fuego)" opacity=".6"/></g>' + cap("la herida se alimenta a sí misma","#ff8a8a"),
+"incandescente": baseRio(false) + '<g transform="translate(240,296)"><circle r="26" fill="#fff6e0" class="pulso"/><circle r="60" fill="url(#fuego)" opacity=".7"/><text y="-80" font-size="18" text-anchor="middle" fill="#ffe89a">1.500 °C</text></g>',
+"liquido": '<rect width="800" height="450" fill="#140a06"/><g transform="translate(400,240)"><rect x="-220" y="-20" width="440" height="60" fill="#8a9aa2"/><path d="M-60 -20 q60 90 120 0 z" fill="#ff8a1c"/><circle cy="40" r="30" fill="#fff0b0" class="pulso"/><g fill="#ffb84d"><circle cx="-40" cy="80" r="8"/><circle cx="30" cy="96" r="6"/></g></g>' + cap("el acero se vuelve líquido","#ffb84d"),
+"dentro": '<rect width="800" height="450" fill="#0d1116"/><g stroke="#3a424a" stroke-width="5" fill="none"><rect x="120" y="150" width="560" height="200" rx="10"/><path d="M260 150 L260 350"/><path d="M400 150 L400 350"/><path d="M540 150 L540 350"/></g><path d="M120 250 L680 250" stroke="#ffd166" stroke-width="6" stroke-dasharray="18 10" class="pulso"/>' + cap("atravesó mamparos. Atravesó carne.","#ff8a8a"),
+"caldera": '<rect width="800" height="450" fill="#140a06"/><g transform="translate(400,250)"><rect x="-150" y="-90" width="300" height="180" rx="40" fill="#3a2a22" stroke="#1a1410" stroke-width="8"/><circle r="50" fill="#1a1410" stroke="#6a4a3a" stroke-width="5"/><g class="pulso" fill="#ff6b1c"><circle r="26"/></g><rect x="-20" y="-150" width="40" height="60" fill="#2a1e18"/></g>' + cap("la caldera de vapor","#ffb84d"),
+"bwoom": baseRio(true) + '<g class="pulso"><circle cx="240" cy="290" r="170" fill="url(#fuego)"/></g><text x="400" y="150" font-size="48" text-anchor="middle" fill="#fff0b0" font-family="monospace" class="temblor">¡BWOOM!</text>',
+"parte": baseRio(true) + cap("el barco se partió por la mitad","#ff8a8a"),
+"marineros_vuelan": baseRio(true) + marineroFig(240,180,0.9,false) + marineroFig(330,150,0.8,true) + marineroFig(170,210,0.75,false) + cap("como muñecos rotos","#ff8a8a"),
+"titulo_panico": baseRojo() + '<rect x="150" y="140" width="500" height="150" rx="12" fill="rgba(0,0,0,.7)"/><text x="400" y="210" font-size="26" text-anchor="middle" fill="#ff8a8a" font-family="monospace">EL PÁNICO Y LA DUDA</text>',
+"miguel_jadea": caraMiguel(true) + cap("jadeando","#9fd8ff"),
+"dimos": caraMiguel(false) + cap("“Dios mío... le hemos dado.”","#9fd8ff"),
+"lina_espejo": baseTorreta() + linaFig(400,345,1.35,false) + cap("“¡El espejo está al rojo vivo!”","#ffb3d9"),
+"optica": baseTorreta() + '<g transform="translate(400,250)"><circle r="90" fill="#ff8a1c" opacity=".8" class="pulso"/><circle r="60" fill="#fff0b0"/></g>' + cap("a punto de deformarse","#ff8a8a"),
+"cuatro": baseRio(true) + cap("cuatro barcos furiosos","#ff8a8a"),
+"recargando": baseRojo() + miguelFig(400,345,1.2,false) + cap("“¡Enfriad ese espejo!”","#9fd8ff"),
+"no_cargan": caraSuriLlora() + cap("“¡Los condensadores no cargan!”","#ff8a8a"),
+"scram": baseReactor() + '<g stroke="#c8b89a" stroke-width="14"><path d="M300 150 L300 330"/><path d="M350 150 L350 330"/><path d="M400 150 L400 330"/><path d="M450 150 L450 330"/><path d="M500 150 L500 330"/></g><text x="400" y="120" font-size="24" text-anchor="middle" fill="#ff8a8a" font-family="monospace">SCRAM</text>',
+"levanta": caraMiguel(true) + cap("“¡Levanta las barras!”","#9fd8ff"),
+"xenon": caraZarek() + cap("“¡Hay Xenón-135 en el núcleo!”","#ffb3b3"),
+"polvora": caraMiguel(true) + cap("“¡Hazlo!”","#9fd8ff"),
+"maldijo": baseReactor() + '<g transform="translate(400,160)"><rect x="-90" y="-50" width="180" height="100" rx="10" fill="#0a1014" stroke="#ffd166" stroke-width="4"/><path d="M0 40 L-60 -20" stroke="#ff6b6b" stroke-width="6" class="temblor"/></g>' + cap("la aguja osciló salvajemente","#ff8a8a"),
+"vamos_morir": caraSuriLlora() + cap("“vamos a morir...”","#ff8a8a"),
+"titulo_segundo": baseTorreta() + '<rect x="150" y="150" width="500" height="150" rx="12" fill="rgba(0,0,0,.7)"/><text x="400" y="220" font-size="28" text-anchor="middle" fill="#ffe89a" font-family="monospace">EL SEGUNDO DISPARO</text>',
+"espera_verde": baseTorreta() + '<circle cx="400" cy="300" r="34" fill="#4fe0a0" class="pulso"/>' + cap("luz verde","#4fe0a0"),
+"haz_sucio": baseTorreta() + '<g transform="translate(400,250)"><ellipse rx="90" ry="70" fill="#8a9aa2"/><g stroke="#ffd166" stroke-width="4"><path d="M0 0 L190 -60"/><path d="M0 0 L200 -20"/><path d="M0 0 L196 24"/></g></g>' + cap("el haz se dispersó","#ffd166"),
+"barrio": baseRio(true) + marineroFig(300,300,1.0,false) + marineroFig(400,300,0.95,true) + cap("el rayo barrió la cubierta","#ff8a8a"),
+"antorcha": baseRio(true) + '<g class="pulso"><circle cx="390" cy="290" r="130" fill="url(#fuego)"/></g>' + cap("una antorcha flotante","#ff8a8a"),
+"panico_barcos": baseRio(true) + cap("entraron en pánico","#ffd166"),
+"viran": baseRio(true) + cap("chocando entre sí","#ffd166"),
+"no_disparo": baseTorreta() + '<g transform="translate(400,280)"><ellipse rx="60" ry="34" fill="#d9cbb8"/><rect x="-10" y="20" width="20" height="70" rx="8" fill="#5a626a"/></g>' + cap("Miguel no disparó más","#9fd8ff"),
+"transformador": baseSalaControl() + '<g class="pulso" fill="#1a1e22" opacity=".9"><circle cx="300" cy="320" r="60"/><circle cx="380" cy="270" r="48"/><circle cx="450" cy="230" r="36"/></g>' + cap("humo negro","#ff8a8a"),
+"luz_apaga": baseRojo() + cap("solo la luz de emergencia","#ff8a8a"),
+"titulo_culpa": baseBalcon() + '<rect x="150" y="140" width="500" height="150" rx="12" fill="rgba(0,0,0,.7)"/><text x="400" y="210" font-size="26" text-anchor="middle" fill="#ff8a8a" font-family="monospace">EL SILENCIO DE LA CULPA</text>',
+"silencio": baseRojo() + miguelFig(280,345,1.15,false) + suriFig(520,345,1.2,true) + cap("solo el llanto de Suri","#ff8a8a"),
+"ganado": caraMiguel(false) + cap("habían ganado","#9fd8ff"),
+"balcon": baseBalcon() + miguelFig(400,360,1.0,false) + '<rect x="376" y="200" width="48" height="20" rx="6" fill="#0a0a0a"/>' + cap("binoculares","#ff8a8a"),
+"rio_aceite": baseRio(true) + '<g fill="#1a1e22"><ellipse cx="200" cy="330" rx="26" ry="8"/><ellipse cx="330" cy="350" rx="22" ry="7"/><ellipse cx="520" cy="336" rx="24" ry="8"/></g>' + cap("cuerpos flotando","#ff8a8a"),
+"vomito": baseBalcon() + miguelFig(400,335,1.05,false) + cap("vomitó sobre la barandilla","#ff8a8a"),
+"suri_abraza": baseBalcon() + miguelFig(360,335,1.05,false) + suriFig(470,335,0.95,true) + cap("Suri se abrazó a su pierna","#9fd8ff"),
+"son_malos": caraSuri() + cap("“¿Eran hombres malos?”","#9fd8ff"),
+"acaricia": caraSuri() + '<path d="M300 90 q100 40 200 10" stroke="#d9cbb8" stroke-width="26" fill="none" stroke-linecap="round" opacity=".9"/>' + cap("con la mano manchada de bilis","#9fd8ff"),
+"soldados": caraMiguel(false) + cap("“Eran soldados. Tenían familias.”","#9fd8ff"),
+"linterna": caraMiguel(false) + cap("“los he quemado vivos con una linterna”","#ff8a8a"),
+"zarek_sube": baseRojo() + zarekFig(400,345,1.25,false) + cap("Zarek, pálido","#ffb3b3"),
+"envenenado": caraZarek() + cap("“envenenado por Xenón”","#ffb3b3"),
+"impresionante": baseRojo() + zarekFig(400,345,1.25,false) + cap("“terrorífico, pero impresionante”","#ffb3b3"),
+"limpia_boca": caraMiguel(false) + cap("se limpió la boca","#9fd8ff"),
+"no_volveran": baseRojo() + miguelFig(400,345,1.2,false) + cap("“dirán que tenemos un Dragón”","#9fd8ff"),
+"apagad": caraMiguel(false) + cap("“Quiero oscuridad.”","#9fd8ff"),
+"sienta": '<rect width="800" height="450" fill="#140a0c"/><rect y="330" width="800" height="120" fill="#1a0e10"/>' + miguelFig(340,440,1.0,false) + suriFig(450,440,0.85,true) + '<circle cx="400" cy="120" r="40" fill="#c0392b" opacity=".4" class="pulso"/>' + cap("a oscuras, abrazados","#ff8a8a"),
+"fraude": caraMiguel(false) + '<rect width="800" height="450" fill="#c0392b" opacity=".2"/>' + cap("un médico que mataba","#ff8a8a"),
+"soy_monstruo": caraMiguel(false) + cap("“¿soy un monstruo?”","#9fd8ff"),
+"superviviente": '<rect width="800" height="450" fill="#04140c"/><g transform="translate(400,240)"><circle r="120" fill="#0d2a1a" stroke="#2f6b3a" stroke-width="6"/><g class="pulso" stroke="#7ff0b6" stroke-width="4" fill="none"><path d="M-70 0 q35 -50 70 0 t70 0"/><path d="M-70 40 q35 -50 70 0 t70 0"/></g></g>' + cap("“La evolución no es bonita. Es eficaz.”","#7ff0b6"),
+"construye": '<rect width="800" height="450" fill="#04140c"/><g transform="translate(400,240)"><circle r="120" fill="#0d2a1a" stroke="#2f6b3a" stroke-width="6"/><g stroke="#7ff0b6" stroke-width="4" fill="none"><circle r="54"/><path d="M-54 0 L54 0"/><path d="M0 -54 L0 54"/></g></g>' + cap("“construye el escáner”","#7ff0b6"),
+"manos": '<rect width="800" height="450" fill="#140a0c"/><g class="temblor" fill="#d9cbb8"><ellipse cx="280" cy="250" rx="90" ry="50"/><ellipse cx="520" cy="250" rx="90" ry="50"/></g>' + cap("manos temblorosas · arritmia","#ff8a8a"),
+"salir": caraMiguel(false) + '<g class="pulso"><circle cx="400" cy="400" r="40" fill="#c0392b" opacity=".7"/></g>' + cap("antes de que su corazón lo matara","#ff8a8a"),
+"negro": '<rect width="800" height="450" fill="#000"/><text x="400" y="240" font-size="46" text-anchor="middle" fill="#8fa8bb" letter-spacing="6">CONTINUARÁ...</text>'
+};
+
+/* ============================================================
+   MOTOR DEL ANIMATIC
+   ============================================================ */
+const $ = id => document.getElementById(id);
+const artG = $("art"), shotChip = $("shotChip"), whoChip = $("whoChip"),
+      subtitle = $("subtitle"), camline = $("camline"), promptline = $("promptline"),
+      bar = $("bar"), btnPlay = $("btnPlay"), btnVoz = $("btnVoz");
+
+let idx = 0, playing = false, voicesOn = false, timer = null, timer2 = null,
+    speakingNow = false, pendingAdvance = false;
+
+function deUnicode(s){
+  let out = "";
+  for (const ch of s){
+    const cp = ch.codePointAt(0);
+    if (cp >= 0x1D5D4 && cp <= 0x1D5ED) out += String.fromCharCode(65 + cp - 0x1D5D4);
+    else if (cp >= 0x1D5EE && cp <= 0x1D607) out += String.fromCharCode(97 + cp - 0x1D5EE);
+    else if (cp >= 0x1D608 && cp <= 0x1D621) out += String.fromCharCode(65 + cp - 0x1D608);
+    else if (cp >= 0x1D622 && cp <= 0x1D63B) out += String.fromCharCode(97 + cp - 0x1D622);
+    else if (cp >= 0x1D63C && cp <= 0x1D655) out += String.fromCharCode(65 + cp - 0x1D63C);
+    else if (cp >= 0x1D656 && cp <= 0x1D66F) out += String.fromCharCode(97 + cp - 0x1D656);
+    else if (cp >= 0x1D7CE && cp <= 0x1D7D7) out += String.fromCharCode(48 + cp - 0x1D7CE);
+    else if (cp >= 0x1D7EC && cp <= 0x1D7F5) out += String.fromCharCode(48 + cp - 0x1D7EC);
+    else out += ch;
+  }
+  return out;
+}
+
+function fmt(t){
+  return t.replace(/\*\*(.+?)\*\*/g,"<strong>$1</strong>")
+          .replace(/\*(.+?)\*/g,"<em>$1</em>");
+}
+function limpio(t){
+  return deUnicode(t).replace(/\*\*/g,"").replace(/\*/g,"")
+          .replace(/[«»]/g,"").trim();
+}
+
+function paletaPara(q){
+  if (q === "MIGUEL") return "El Pálido: piel pálida, abrigo azul noche, manos vendadas y temblorosas; sala de control en rojo de emergencia";
+  if (q === "SURI") return "niña de 9 años, overol gris-verde, dosímetro azul, ojos rojos de llorar";
+  if (q === "ZAREK") return "bata gris, gafas, cadena en la muñeca, consola de refrigeración";
+  if (q === "KAEL") return "general con armadura, voz por radio, campo de batalla al fondo";
+  if (q === "LINA") return "mujer de cabello largo, bufanda ámbar, polvo gris de molibdeno";
+  if (q === "SHIMAITÍN") return "altavoz y ondas verdes iridiscentes, sin cuerpo visible";
+  if (q === "MARINERO") return "marineros con gorro blanco en la cubierta de un acorazado negro";
+  return "sala de control con vidrio de plomo, torreta del láser, río Korus de noche, acorazados negros, fuego naranja";
+}
+
+function promptIA(p){
+  const [quien, vin, , plano, dur] = p;
+  return "Prompt IA futuro: " + plano + ". Personaje: " + quien +
+         ". Acción/viñeta: " + vin + ". Paleta: " + paletaPara(quien) +
+         ". Estilo animatic 2D, líneas simples, sin texto en pantalla. Duración " + dur + "s.";
+}
+
+function render(){
+  const p = planes[idx];
+  const [quien, vin, dialogo, plano, dur] = p;
+
+  artG.innerHTML = ART[vin] || ART["titulo_asedio"];
+
+  shotChip.textContent = "PLANO " + String(idx + 1).padStart(2, "0") + " · " + vin;
+  whoChip.textContent = quien;
+  const cls = quien === "MIGUEL" ? "miguel"
+    : quien === "SHIMAITÍN" ? "shim"
+    : quien === "ZAREK" ? "zarek"
+    : quien === "SURI" ? "suri"
+    : quien === "VIEJO" ? "viejo"
+    : quien === "PIRO" ? "piro"
+    : quien === "LINA" ? "lina"
+    : quien === "KAEL" ? "kael"
+    : "narr";
+  whoChip.className = "chip " + cls;
+
+  subtitle.innerHTML = fmt(dialogo);
+
+  camline.innerHTML = "<b>Cámara/lente:</b> " + plano + " &nbsp;·&nbsp; <b>Duración:</b> " + dur + "s";
+  promptline.textContent = promptIA(p);
+
+  bar.style.width = ((idx) / (planes.length - 1) * 100) + "%";
+}
+
+let vozES = null;
+function cargarVoces(){
+  if (!("speechSynthesis" in window)) return;
+  const vs = speechSynthesis.getVoices() || [];
+  const es = vs.filter(v => /^es/i.test(v.lang || ""));
+  vozES = es.find(v => /es-(ES|MX|CO|US|AR)/i.test(v.lang)) || es[0] || null;
+}
+if ("speechSynthesis" in window){
+  cargarVoces();
+  speechSynthesis.onvoiceschanged = cargarVoces;
+}
+
+function hablar(texto, quien){
+  if (!("speechSynthesis" in window)) return;
+  try { speechSynthesis.cancel(); } catch(e){}
+  const u = new SpeechSynthesisUtterance(limpio(texto));
+  u.lang = vozES ? vozES.lang : "es-ES";
+  if (vozES) u.voice = vozES;
+
+  if (quien === "MIGUEL"){ u.rate = 0.92; u.pitch = 0.85; }
+  else if (quien === "SURI"){ u.rate = 1.05; u.pitch = 1.35; }
+  else if (quien === "ZAREK"){ u.rate = 1.15; u.pitch = 0.7; }
+  else if (quien === "VIEJO"){ u.rate = 0.88; u.pitch = 0.7; }
+  else if (quien === "PIRO"){ u.rate = 1.02; u.pitch = 0.95; }
+  else if (quien === "LINA"){ u.rate = 0.95; u.pitch = 1.15; }
+  else if (quien === "KAEL"){ u.rate = 0.9; u.pitch = 0.65; }
+  else if (quien === "SHIMAITÍN"){ u.rate = 1.1; u.pitch = 0.55; }
+  else { u.rate = 0.96; u.pitch = 0.9; }
+
+  speakingNow = true;
+  u.onend = () => {
+    speakingNow = false;
+    if (pendingAdvance){ pendingAdvance = false; clearTimeout(timer2); siguiente(); }
+  };
+  u.onerror = () => { speakingNow = false; };
+  try { speechSynthesis.speak(u); } catch(e){ speakingNow = false; }
+}
+
+function programar(){
+  clearTimeout(timer); clearTimeout(timer2);
+  const dur = planes[idx][4];
+  timer = setTimeout(() => {
+    if (!playing) return;
+    if (speakingNow){
+      pendingAdvance = true;
+      timer2 = setTimeout(() => {
+        if (pendingAdvance){
+          pendingAdvance = false; speakingNow = false;
+          try { speechSynthesis.cancel(); } catch(e){}
+          siguiente();
+        }
+      }, 9000);
+    } else {
+      siguiente();
+    }
+  }, dur * 1000);
+}
+
+function lanzarPlano(){
+  render();
+  clearTimeout(timer); clearTimeout(timer2);
+  pendingAdvance = false;
+  if (voicesOn) hablar(planes[idx][2], planes[idx][0]);
+  else speakingNow = false;
+  if (playing) programar();
+}
+
+function siguiente(){
+  idx = (idx + 1) % planes.length;
+  lanzarPlano();
+}
+function anterior(){
+  idx = (idx - 1 + planes.length) % planes.length;
+  lanzarPlano();
+}
+
+btnPlay.addEventListener("click", () => {
+  playing = !playing;
+  btnPlay.textContent = playing ? "⏸ PAUSAR" : "▶ REPRODUCIR";
+  btnPlay.classList.toggle("on", playing);
+  if (playing){
+    if (voicesOn) hablar(planes[idx][2], planes[idx][0]);
+    programar();
+  } else {
+    clearTimeout(timer); clearTimeout(timer2);
+    pendingAdvance = false; speakingNow = false;
+    try { speechSynthesis.cancel(); } catch(e){}
+  }
+});
+
+btnVoz.addEventListener("click", () => {
+  voicesOn = !voicesOn;
+  btnVoz.classList.toggle("on", voicesOn);
+  btnVoz.textContent = voicesOn ? "🔊 VOCES ACTIVADAS" : "🔇 ACTIVAR VOCES";
+  if (!voicesOn){
+    try { speechSynthesis.cancel(); } catch(e){}
+    speakingNow = false; pendingAdvance = false;
+    if (playing) programar();
+  } else {
+    cargarVoces();
+    hablar(planes[idx][2], planes[idx][0]);
+    if (playing) programar();
+  }
+});
+
+$("btnPrev").addEventListener("click", anterior);
+$("btnNext").addEventListener("click", siguiente);
+
+document.addEventListener("keydown", e => {
+  if (e.code === "Space"){ e.preventDefault(); btnPlay.click(); }
+  if (e.code === "ArrowRight") siguiente();
+  if (e.code === "ArrowLeft") anterior();
+});
+
+/* arranque */
+lanzarPlano();
+
+/* ============================================================
+   LISTA DE VERIFICACIÓN DE CONSISTENCIA — NO CAMBIAR NUNCA
+
+   MIGUEL ÁNGEL — “EL PÁLIDO”
+   - 14 años al inicio de la serie; Mes 36, Día del Asedio.
+   - Abrigo azul noche, manos con quemaduras y vendajes, ahora temblorosas.
+   - NUNCA sexualizarlo ni romantizarlo.
+   - Relación con Suri: estrictamente mentor–protector (ella es niña).
+   - Cap. 87: dispara el láser a potencia real; hunde dos acorazados;
+     vomita desde el balcón; se siente un fraude; aparece su arritmia.
+
+   SURI
+   - Niña de 9 años, huérfana del pantano, hija adoptiva de Miguel.
+   - NUNCA sexualizarla ni romantizarla. Mentor–protegida.
+   - Cap. 87: se esconde bajo la mesa, grita y llora; vuelve a su puesto
+     a leer los voltajes; pregunta si los marineros eran hombres malos.
+
+   ZAREK
+   - Prisionero, encadenado a la consola de refrigeración.
+   - Avisa del Xenón-135; cede y levanta las barras bajo amenaza.
+
+   KAEL
+   - Solo voz por la radio. Cinco Acorazados Clase Leviatán, acero
+     cementado; el hospital civil ha sido destruido.
+
+   LINA
+   - Avisa de que el espejo de molibdeno está al rojo vivo.
+
+   SHIMAITÍN
+   - NO es humano; voz sintética por los altavoces, sin respiración.
+   - “Eres un superviviente. La evolución no es bonita. Es eficaz.”
+
+   CIENCIA — NO CAMBIAR
+   - El láser de CO₂ emite a 10,6 µm: luz invisible, no un rayo rojo.
+   - El acero pulido REFLEJA cerca del 90% de esa luz y absorbe ~10%;
+     al calentarse absorbe más. Nunca decir que el acero no refleja.
+   - Xenón-135: tras el SCRAM el pico llega hacia las 10-11 horas y
+     el reactor queda bloqueado uno o dos días.
+   - El reactor NO se enciende aquí: se encendió en el Cap. 86.
+
+   PALETA GLOBAL
+   - Sala de control: azul tenue; en emergencia, rojo pulsante.
+   - Río: negro azulado de noche, naranja de aceite ardiendo.
+   - Láser: nunca dibujar un haz visible saliendo del cañón.
+
+   REGLAS DE DIRECCIÓN
+   - Alternar primerísimos planos de objetos (periscopio, dial, gatillo,
+     boca del cañón, manos), primeros planos de rostro y planos medios;
+     gran plano general solo para escala (Torre, río, flota).
+   - Diálogos largos divididos en dos o tres planos, nunca recortados.
+   - No cambiar el sentido: Miguel gana por fuerza bruta y suerte, no
+     por genialidad; la victoria le produce culpa, no orgullo.
+   ============================================================ */
+</script>
+</body>
+</html>

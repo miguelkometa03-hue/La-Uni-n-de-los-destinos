@@ -1,6 +1,6 @@
 # Biblia de personajes y mundo — La Unión de los destinos
 
-Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capítulos. Actualizada hasta el Cap. 86.
+Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capítulos. Actualizada hasta el Cap. 89.
 
 
 ## Miguel Ángel
@@ -84,6 +84,12 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 - Lleva un vial de veneno de pez globo (se lo da a Miguel en el Cap. 77; en el Cap. 84 lleva otro). La llaman «pequeña del pantano».
 - En el Cap. 85 sigue teniendo 9 años.
 - REGLA: Suri es la niña intelectual; sangre inmune, genoma y células madre son de LIAN.
+
+## El cuerpo nuevo (clon de Miguel)
+- Cuerpo femenino adulto (unos 18 años) con la genética y las células madre de SURI. Nunca ha tenido un pensamiento: la corteza se bloqueó mientras se formaba («Tábula Rasa», EEG en línea plana). Tiene tronco encefálico: respira, late, regula su temperatura.
+- Sin ombligo; cicatriz en el esternón. Esqueleto de hidroxiapatita con titanio; músculos con miostatina editada; corazón con válvulas de polímero-zirconio.
+- REGLA: no habla, no mira, no reacciona; nunca dibujarla despierta, desnuda ni sexualizada: siempre sumergida, en silueta y a contraluz.
+- Suri lo llama «mi hermana» y «un golem»; ha amenazado con romper el tanque si al abrir los ojos no hay nadie dentro.
 
 ## Hijos del Lodo
 - Gente del pantano (Delta del Río Serpens), el sector de donde vienen Lian y Suri. Patriarca: Oma, abuelo de Lian. Fuertes, pescadores de cangrejos, resistentes a tóxicos. Ciudadanos de Honor desde el Mes 30.
@@ -498,6 +504,18 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 
 - Mes 36: el rotor debe levitar sin tocar nada; Suri construye el control. Zarek, con escolta armada, entrega el combustible. Lina pule el espejo de molibdeno del láser. Mes 36, día final: se enciende el reactor, luz azul de Cherenkov (única vez); la Gorda Berta se detiene para siempre. Kael avisa: cinco acorazados del Reino de Hierro a 10 km, llegan al amanecer. Suri: «Es mejor explotar intentándolo que morir de rodillas».
 
+## Cap. Lxxxvii — Continuidad
+
+- Mes 36, Día del Asedio: cinco Acorazados Clase Leviatán del Reino de Hierro bombardean la Torre y destruyen el hospital civil. Suri se derrumba de miedo bajo la mesa y vuelve a su puesto a leer los voltajes. Primer disparo del láser de CO2 (100 kW, 10,6 um, invisible): el Orgullo de Hierro se parte al reventar su caldera. El espejo de molibdeno se deforma y el reactor entra en SCRAM; Zarek avisa del Xenon-135 y levanta las barras bajo amenaza. Segundo disparo sucio: un barco arde y los tres restantes huyen. La Torre queda a oscuras, el reactor envenenado dos días. Miguel vomita al ver el río y se siente un fraude; empieza su arritmia por estrés. Shimaitín le dice que construya el escáner.
+
+## Cap. Lxxxviii — Continuidad
+
+- Mes 38: Doc diagnostica a Miguel arritmia cardíaca crónica y le da un año de vida o menos. En el nivel -4, Zarek muestra el clon adulto con genética de Suri flotando en el tanque: corteza inhibida durante la gestación («Tábula Rasa»), cuerpo vivo sin ningún pensamiento. Suri lo llama «mi hermana» y amenaza con romper el tanque si al abrir los ojos no hay nadie dentro. Miguel fabrica YBCO (Y2O3 + BaCO3 + CuO) y levita un imán con nitrógeno líquido (Meissner más anclaje de flujo); con 200 sensores SQUID construye «El Cartógrafo» y lee el cerebro de un lémur. Shimaitín advierte que eso lee la actividad, no la estructura sináptica: el escaneo profundo sería destructivo. Miguel tendría que morir en la silla.
+
+## Cap. Lxxxix — Continuidad
+
+- Mes 38, sala estéril del nivel 1: los órganos impresos se necrosan por hipoxia. Suri da la clave: el oxígeno solo difunde 200 micras desde un capilar, así que hay que imprimir primero los vasos. Miguel abandona la clonación acelerada y pasa a la bioimpresión capa por capa con TINTA DE SACRIFICIO (hilos de azúcar que luego se lavan). Esqueleto de hidroxiapatita con varillas de titanio por los 2 G; músculos con miostatina editada por CRISPR-Cas9 y triple hélice nativa; corazón híbrido con válvulas de polímero-zirconio que late a la primera descarga; cerebro impreso con bloqueadores NMDA y tetrodotoxina: EEG en línea plana. Cuatro meses de impresión. Suri: «Está viva, pero no hay nadie en casa. Es un golem».
+
 ## Línea de tiempo (planeta Kepler-452b)
 
 Mes 0 = caída de Miguel en el valle del Serpens (Cap. 55). Plazo dado por Baltalaw: 4 años (48 meses). Los meses van tal como los fija cada capítulo.
@@ -537,6 +555,9 @@ Mes 0 = caída de Miguel en el valle del Serpens (Cap. 55). Plazo dado por Balta
 | 84 | 35 | Pechblenda, primer ensayo de centrífugas sin gas, piscina lista pero apagada |
 | 85 | 35 | Crisis industrial, flúor, fracaso de la primera cascada; Suri reprocha a Miguel (inicia el conflicto) |
 | 86 | 36 | ENCENDIDO DEL REACTOR (único en la serie), espejo de molibdeno, flota a 10 km |
+| 87 | 36 (día del asedio) | El láser invisible hunde dos acorazados; SCRAM y envenenamiento por xenón; culpa de Miguel |
+| 88 | 38 | Arritmia de Miguel; el clon del tanque; YBCO, levitación y «El Cartógrafo» (200 SQUID) |
+| 89 | 38 | Bioimpresión del cuerpo: tinta de sacrificio, esqueleto, corazón y cerebro sin sinapsis |
 
 **Edades:** Miguel 14 al inicio de la serie. Suri 8 en el Mes 28, 9 en el Mes 33. Lian 8 en el Mes 28, 9 en el Mes 31.
 
