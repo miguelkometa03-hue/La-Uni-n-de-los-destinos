@@ -74,6 +74,18 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 - Final del capítulo II: Miguel entra en una cápsula para transferir su mente a un cuerpo alienígena. "Trata de no vomitar; la primera vez marea un poco."
 - Draco (Cap. III–VI): selva de Categoría 5, dos lunas; acantilados de basalto columnar; cueva seca; pino de hidrocarburo; hongos azules paralizantes (bloqueadores de canales de sodio); río rápido; valle de flores púrpuras; roca de sílice; hormigas soldado gigantes; cordillera de basalto para triangular posición.
 
+## Lian (hijo adoptivo de Miguel)
+- NIÑO, hijo del clan de los Hijos del Lodo (Delta del Río Serpens). 8 años en el Mes 28; 9 años en el Mes 31. Naturista, ama la fauna y la flora; mascota: salamandra de dos cabezas.
+- Adoptado por Miguel porque su sangre resiste tóxicos y virus; su ADN/células son la base de PCR, iPSC y suero (Caps. 73-76). Pide aprender química al final del Cap. 76.
+- REGLA: todo lo genético/sangre/«soldados de» es de LIAN (niño), no de Suri.
+
+## Suri (hija adoptiva de Miguel)
+- NIÑA huérfana de 6 años (Mes 28), del mismo clan; adoptada por su alto intelecto y bajos recursos. Estudia lectura con Lina.
+- REGLA: Suri es la niña intelectual; no le corresponde la sangre inmune ni el papel de Lian.
+
+## Zarek
+- Contratado como LIMPIADOR de la Torre de Miguel (no era escriba por contrato); copió en secreto el contenido científico con memoria eidética, por eso se le llama «escriba». Robó tres libros. Hoy Gran Visir del Rey THOS de Marfil. Antagonista de la Guerra Química (Cap. 75).
+
 ## Paleta Global
 
 - Miguel: azul noche; en Drake, gris-verdoso.
@@ -436,7 +448,7 @@ Lista de consistencia de la serie. **No cambiar nunca** estos datos entre capít
 
 ## Cap. Lxxv — Continuidad
 
-- Catacumbas del Palacio de Marfil: ZAREK (ex limpiador/escriba de la Torre, memoria eidética, robó tres libros) es Gran Visir del Rey THOS. Demuestra el gas cloro con prisioneros, presenta la nitrocelulosa (pólvora sin humo) y cultiva sangre de Sudor Rojo para proyectiles con vidrio. Envía a Miguel un halcón con la fórmula de la nitroglicerina C3H5N3O9: comienza la Guerra Química.
+- Catacumbas del Palacio de Marfil: ZAREK (limpiador de la Torre, «escriba» por copiar su ciencia, memoria eidética, robó tres libros) es Gran Visir del Rey THOS. Demuestra el gas cloro con prisioneros, presenta la nitrocelulosa (pólvora sin humo) y cultiva sangre de Sudor Rojo para proyectiles con vidrio. Envía a Miguel un halcón con la fórmula de la nitroglicerina C3H5N3O9: comienza la Guerra Química.
 
 ## Reglas De Dirección
 
