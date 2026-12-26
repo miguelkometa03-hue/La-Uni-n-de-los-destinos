@@ -1,6 +1,6 @@
 # Imágenes, audio y música en Cloudflare R2
 
-Bucket público: https://pub-8dca442dbf164ea6a220c1652b259c21.r2.dev
+Bucket público: [https://pub-8dca442dbf164ea6a220c1652b259c21.r2.dev](https://pub-8dca442dbf164ea6a220c1652b259c21.r2.dev)
 
 Cada capítulo busca su imagen en R2 y, si no existe, deja el dibujo actual:
 
