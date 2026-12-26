@@ -912,11 +912,29 @@ function promptIA(p){
          ". Estilo animatic 2D, líneas simples, sin texto en pantalla. Duración " + dur + "s.";
 }
 
+/*ASSETS-R2*/
+const ASSET_BASE = (window.ASSET_BASE || "https://pub-8dca442dbf164ea6a220c1652b259c21.r2.dev");
+function capaImagen(){
+  const old = document.getElementById("imgR2"); if (old) old.remove();
+  const vb = artG.ownerSVGElement.viewBox.baseVal;
+  const base = ASSET_BASE + "/imagenes/cap-126/";
+  const vin = planes[idx][1];
+  const cand = [base + "plano-" + String(idx + 1).padStart(3, "0") + ".webp", base + vin + ".webp"];
+  const im = document.createElementNS("http://www.w3.org/2000/svg", "image");
+  im.setAttribute("id", "imgR2"); im.setAttribute("x", vb.x); im.setAttribute("y", vb.y);
+  im.setAttribute("width", vb.width); im.setAttribute("height", vb.height);
+  im.setAttribute("preserveAspectRatio", "xMidYMid slice");
+  let k = 0;
+  im.addEventListener("error", () => { k++; if (k < cand.length) im.setAttribute("href", cand[k]); else im.remove(); });
+  im.setAttribute("href", cand[0]);
+  artG.appendChild(im);
+}
 function render(){
   const p = planes[idx];
   const [quien, vin, dialogo, plano, dur] = p;
 
   artG.innerHTML = ART[vin] || ART["titulo"];
+  capaImagen();
 
   shotChip.textContent = "PLANO " + String(idx + 1).padStart(2, "0") + " · " + vin;
   whoChip.textContent = quien;
