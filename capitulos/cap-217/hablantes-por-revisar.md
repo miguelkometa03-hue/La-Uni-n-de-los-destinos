@@ -1,0 +1,42 @@
+# Cap. 217 — líneas de diálogo sin etiqueta en el original
+
+El original no dice quién habla en estas líneas; el hablante se dedujo por contexto. Corrige con: «Cap. 217, línea "..." la dice X».
+
+- **LYRA** — Miguel, si no intervengo genéticamente, morirá de cáncer en cinco años debido a la exposic
+- **LYRA** — Solicito permiso para iniciar el Protocolo de Ascensión. Reemplazar huesos con polímeros d
+- **LYRA** — No la toques sin su permiso.
+- **MIGUEL** — Repara el daño agudo. Cura el brazo, limpia la radiación. Pero no cambies quién es.
+- **LYRA** — Ella debe elegir dejar de ser humana. No voy a forzarla.
+- **LYRA** — Arquitecto, hemos auditado los registros de la Esfera.
+- **XYLAR** — El disparo láser que usó para traer a esta... "hembra primitiva"... consumió el 12% de la 
+- **LYRA** — Apagamos tres fundiciones industriales. Retrasamos la terraformación de Kepler.
+- **XYLAR** — ¿Y todo para qué? ¿Para traer a una sola humana rota?
+- **THAROK** — Su mente resolvió la Ecuación de Neguentropía con lápiz y papel en una cueva.
+- **MIGUEL** — Ella tiene la capacidad de comprensión intuitiva que a nosotros, con todos nuestros implan
+- **MIGUEL** — Cero vibró la voz de la IA Objeto no identificado materializado en el Puente de Mando.
+- **XYLAR** — No hay firma de nave. El objeto apareció espontáneamente.
+- **MIGUEL** — Emite una firma de energía Tipo V.
+- **XYLAR** — Parece que los dueños del universo no están enojados. Están impresionados.
+- **MIGUEL** — Acabamos de recibir inmunidad diplomática galáctica. Gracias a que la traje a ella.
+- **MIGUEL** — Pero si vuelve a gastar un Julio de más... el Senado lo destituirá, Miguel. Medalla o no.
+- **XYLAR** — ¿Estoy muerta? preguntó, con voz ronca.
+- **MIGUEL** — Estás en la Estación El Arquitecto respondió una voz femenina, pero no humana.
+- **LISSET** — Soy Suri. Gobernadora del Sistema Kepler.
+- **SURI** — Y... técnicamente, soy la hija de Miguel.
+- **LISSET** — Adopté a Suri cuando era una niña, hace un siglo.
+- **MIGUEL** — Ella es mayor que tú. Mucho mayor.
+- **LISSET** — Okay. Vale.
+- **MIGUEL** — Me salté la boda y fui directa a ser abuelastra de una alienígena.
+- **LISSET** — Supongo que es mejor que estar muerta en un bus del SITP.
+- **LISSET** — Dios mío... susurró ella, pegando la mano al cristal frío Es una Dyson Tipo I.
+- **MIGUEL** — Lo hiciste. Realmente lo hiciste.
+- **LISSET** — Bienvenida a Penumbra, Lisset.
+- **MIGUEL** — Aquí nadie te perseguirá. Aquí, tu mente es la ley.
+- **MIGUEL** — Pero cuesta mucho mantenerlo.
+- **SURI** — Mi padre quemó una fortuna para traerte. Espero que valgas la pena, humana.
+- **MIGUEL** — Aquí todos trabajamos. No aceptamos mascotas.
+- **SURI** — No soy una mascota, Gobernadora.
+- **MIGUEL** — Soy física teórica.
+- **SURI** — Y veo un error de cálculo en la alineación de esos espejos del sector 4. Están perdiendo u
+- **MIGUEL** — Dame una terminal y café, y te lo arreglo en dos horas.
+- **MIGUEL** — Consíganle ropa y café a la humana. Tenemos trabajo que hacer.

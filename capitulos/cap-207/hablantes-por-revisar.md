@@ -1,0 +1,52 @@
+# Cap. 207 — líneas de diálogo sin etiqueta en el original
+
+El original no dice quién habla en estas líneas; el hablante se dedujo por contexto. Corrige con: «Cap. 207, línea "..." la dice X».
+
+- **MIGUEL** — Sabemos que resiste el calor de la estrella.
+- **MIGUEL** — Proponemos el Proyecto: Corazón Blanco.
+- **MIGUEL** — Queremos usar el Elemento 126 para construir pozos de extracción en el núcleo de Trappist-
+- **MIGUEL** — Obtendríamos Energía Infinita para toda la Unión. Terminaríamos con la escasez para siempr
+- **MIGUEL** — Y ustedes proponen matar nuestra estrella, acortar su vida de trillones de años a unos poc
+- **MIGUEL** — Denegado.
+- **MIGUEL** — El Elemento 126 está... reservado para una tarea de mayor entropía.
+- **MIGUEL** — ¡Pero es un desperdicio! protestó el Kymati ¡Los cálculos indican...!
+- **MIGUEL** — Muchos creen que viajar en el tiempo es magia. No lo es. Es una transacción bancaria.
+- **MIGUEL** — Para enviar masa al pasado, debo pagarle al universo su equivalente en energía.
+- **MIGUEL** — Donde m es la masa, t es el tiempo a retroceder (110 años) y K es la Constante de Resisten
+- **MIGUEL** — Aquí está el problema: El Exponente.
+- **MIGUEL** — Enviar información (masa cero) es caro.
+- **MIGUEL** — Enviar materia (masa positiva) es... prohibitivo.
+- **MIGUEL** — Según Cero, la energía requerida para mover 55 kg a través de 3.400 millones de segundos h
+- **MIGUEL** — Eso es casi la producción total de energía del Sol de la Tierra en un segundo.
+- **MIGUEL** — Nuestra estrella, Trappist-1, es una enana roja. Tarda meses en producir eso.
+- **MIGUEL** — Si usáramos la estrella, sí. Congelaríamos Penumbra.
+- **ARTURO** — Por eso robé el Neutronio.
+- **MIGUEL** — La esfera de materia degenerada que trajimos contiene la energía potencial gravitatoria de
+- **MIGUEL** — Tienes un cuerpo aquí (el clon de 14 años).
+- **LYRA** — Quieres interactuar en 2014.
+- **MIGUEL** — ¿Vas a enviar el cuerpo físico a través del vórtice?
+- **LYRA** — ¿O vas a enviar solo tu mente y esperar que... aparezca un cuerpo allá?
+- **LYRA** — Si envío solo mi mente (datos), necesito un receptor allá.
+- **MIGUEL** — Mi cuerpo original de 14 años ya está allá.
+- **LYRA** — Podría, teóricamente, "poseer" a mi yo del pasado. Sobrescribir su mente inocente con mi m
+- **LYRA** — Ese niño eres tú, pero no eres tú. Ese niño es inocente. Si te metes en su cabeza, lo mata
+- **ARTURO** — Le robas su vida para vivirla tú.
+- **ARTURO** — Por eso, la única opción es la Inserción de Masa Exógena.
+- **MIGUEL** — Voy a enviar el cuerpo del clon.
+- **ARTURO** — Al llegar, habrá dos Migueles en Zipaquirá.
+- **MIGUEL** — El original (que vive en la finca con ustedes).
+- **ARTURO** — Y el Infiltrado (yo, el clon, que llegaré de la nada).
+- **MIGUEL** — Debo evitar encontrarme conmigo mismo a toda costa. Si me toco, la paradoja de la materia 
+- **MIGUEL** — La Tierra se mueve. El Sol se mueve. La Galaxia se mueve.
+- **JAX** — La Tierra de 2014 no está en el mismo lugar que la Tierra de hoy.
+- **MIGUEL** — Si viajas 110 años atrás en el mismo punto del espacio... aparecerás en el vacío, a millon
+- **JAX** — La cápsula no viaja por coordenadas cartesianas (X, Y, Z).
+- **MIGUEL** — La cápsula viaja anclada a la Gravedad.
+- **JAX** — El Ojo de Cronos ha rastreado la "huella" gravitatoria de la Tierra.
+- **MIGUEL** — La máquina se "enganchará" al pozo de gravedad de la Tierra del pasado como un imán.
+- **JAX** — Apareceré en la superficie. Específicamente, en las coordenadas de menor densidad poblacio
+- **JAX** — Deja las funciones motoras básicas en el cuerpo viejo para mantenerlo vivo en el hielo.
+- **MIGUEL** — Mueve el "Yo" y la Base de Datos al cuerpo nuevo.
+- **MIGUEL** — Maldita sea dijo el adolescente con la entonación de un anciano filósofo La pubertad. Habí
+- **MIGUEL** — Meteme en la cápsula.
+- **ARTURO** — Y enciende el Neutronio.

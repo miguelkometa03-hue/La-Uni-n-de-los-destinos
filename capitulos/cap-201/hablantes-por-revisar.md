@@ -1,0 +1,41 @@
+# Cap. 201 — líneas de diálogo sin etiqueta en el original
+
+El original no dice quién habla en estas líneas; el hablante se dedujo por contexto. Corrige con: «Cap. 201, línea "..." la dice X».
+
+- **MIGUEL** — Miro la llave inglesa. Sé para qué sirve. Pero no sé cómo se llama.
+- **JAX** — Y... ¿quién soy yo?
+- **MIGUEL** — Los símbolos... son garabatos gemía el Erudito He olvidado cómo leer. He olvidado la histo
+- **JAX** — ¿Cómo se abre? rugía uno Sé volar. Mis manos lo saben. Pero mi mente no encuentra el códig
+- **JAX** — Como cuando... cuando sintonizas mal la radio.
+- **JAX** — ¿Cuál es la fuente?
+- **JAX** — Viene de fuera.
+- **LYRA** — Es una onda portadora en la radiación de fondo cósmico.
+- **JAX** — Alguien está transmitiendo una señal de "Reset" a nuestros cerebros.
+- **JAX** — Sistemas digitales operativos. La señal solo afecta tejido biológico con conciencia comple
+- **MIGUEL** — El 60% de la población de la estación presenta Afasia y Amnesia Retrógrada.
+- **JAX** — Crea una burbuja de vacío absoluto alrededor de nosotros.
+- **MIGUEL** — Si la señal no puede entrar, no puede borrarnos.
+- **JAX** — Energía insuficiente. El Space-dark está siendo usado para el Proyecto Cronos.
+- **MIGUEL** — ¡Miguel! ¡Ven al apartamento! ¡Corre!
+- **JAX** — ¡Es tu mamá!
+- **ARTURO** — Mi papá me está esperando. Tengo que llevarle el almuerzo.
+- **MIGUEL** — ¿Usted es el doctor?
+- **ESPERANZA** — Dígale a este señor que no llore. Yo estoy bien. Solo que... no sé dónde dejé mis llaves.
+- **ESPERANZA** — A la espera.
+- **MIGUEL** — Desvía toda la energía del Ojo de Cronos.
+- **ESPERANZA** — Desvía toda la energía de la manufactura.
+- **MIGUEL** — Activa el Escudo de Exclusión de Space-dark alrededor de la Estación Esculapio y la Ciudad
+- **ESPERANZA** — Quiero oscuridad total.
+- **MIGUEL** — Corta toda comunicación con el exterior. Corta la radiación de fondo.
+- **ESPERANZA** — Que este sistema solar se vuelva un agujero negro de información.
+- **MIGUEL** — Advertencia: Eso detendrá la carga de la Máquina del Tiempo. Retrasará su viaje meses.
+- **ARTURO** — Me obligaron a pausar.
+- **MIGUEL** — Pero cometieron un error.
+- **ARTURO** — Ahora es personal.
+- **MIGUEL** — Ya no quiero solo viajar al pasado para ver a Lisset.
+- **ARTURO** — Quiero viajar al pasado para ganar.
+- **MIGUEL** — Voy a blindar mi mente. Voy a blindar mi máquina. Y cuando salga de esta burbuja, no voy a
+- **MIGUEL** — Voy al laboratorio.
+- **ARTURO** — Tengo que modificar el implante neuronal de todos.
+- **MIGUEL** — Vamos a instalar un Antivirus Mnemónico.
+- **ARTURO** — Nadie me vuelve a borrar un recuerdo. Nadie.

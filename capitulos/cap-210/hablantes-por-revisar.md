@@ -1,0 +1,51 @@
+# Cap. 210 — líneas de diálogo sin etiqueta en el original
+
+El original no dice quién habla en estas líneas; el hablante se dedujo por contexto. Corrige con: «Cap. 210, línea "..." la dice X».
+
+- **XYLAR** — Tecnología por Seguridad. Medicina por Recursos.
+- **XYLAR** — Pero hace tres ciclos, nuestros satélites detectaron una caída del 4% en la luminosidad de
+- **XYLAR** — Los cultivos en los domos agrícolas se congelaron. Las rutas comerciales se oscurecieron.
+- **XYLAR** — Y nuestros espías informan que usted regresó de una misión no autorizada con una batería d
+- **XYLAR** — Una batería que valía más que el PIB de tres planetas juntos.
+- **XYLAR** — Esa energía podría haber alimentado nuestras fundiciones por un siglo. Usted la quemó en m
+- **XYLAR** — ¿Dónde está el beneficio? ¿Dónde está el retorno de inversión?
+- **XYLAR** — El gasto energético fue una prueba de concepto.
+- **MIGUEL** — Estamos intentando perforar la barrera más dura del universo: El Tiempo.
+- **THAROK** — La Unión es fuerte, sí. Pero es finita.
+- **MIGUEL** — Una supernova, una plaga, o una decisión de los "Administradores" podría borrarnos mañana.
+- **THAROK** — Yo estoy comprando un seguro de vida eterno. Y la prima de ese seguro es... costosa.
+- **THAROK** — Propongo una moción.
+- **XYLAR** — Miguel Ángel será destituido del control de los recursos energéticos.
+- **THAROK** — El Ojo de Cronos será desmantelado y su energía redirigida a la red comercial.
+- **THAROK** — LA COLONIA MINERA DE ROSS-128B HA DEJADO DE REPORTAR.
+- **THAROK** — NEGATIVO respondió la IA NO HAY SEÑAL PORQUE NO HAY COLONIA.
+- **XYLAR** — NO HAY PLANETA.
+- **CERO** — Ahí fuera hay algo que puede borrar un mundo entero con un chasquido, sin disparar un solo
+- **MIGUEL** — Nos están auditando.
+- **CERO** — Nos están borrando porque somos Ineficientes.
+- **CERO** — Pero si no evolucionamos a una Civilización Tipo 2 ahora mismo, si no controlamos la energ
+- **XYLAR** — Ese planeta desapareció porque somos débiles. Porque somos un error de redondeo en el gran
+- **XYLAR** — Es la construcción de una Esfera de Dyson.
+- **MIGUEL** — Vamos a envolver nuestra estrella. Vamos a capturar el 100% de su energía.
+- **XYLAR** — Y vamos a usar esa energía para crear un Escudo de Realidad que ni siquiera esos "Borrador
+- **THAROK** — La democracia es un lujo para tiempos de paz.
+- **MIGUEL** — Estamos en guerra contra la Nada.
+- **THAROK** — Declaro el Estado de Emergencia Tecnocrática.
+- **MIGUEL** — El Senado queda disuelto como órgano ejecutivo. Pasarán a ser un consejo consultivo.
+- **THAROK** — Kael, despliega la flota. Protege los astilleros.
+- **MIGUEL** — Jax, pon a tus ingenieros a trabajar en los planos de la Esfera.
+- **THAROK** — Nadie duerme hasta que tengamos un techo sobre nuestra estrella.
+- **THAROK** — Les mentiste.
+- **ARTURO** — Dijiste que la Esfera es para protegernos de los "Borradores".
+- **THAROK** — Pero tú y yo sabemos que la quieres para tener energía para traer a tu novia del pasado.
+- **THAROK** — Necesito la energía para traer a Lisset, sí.
+- **MIGUEL** — Pero también es verdad que Baltalaw nos está borrando.
+- **THAROK** — Si traigo a Lisset, demostraré que podemos reescribir el código mejor que ellos.
+- **MIGUEL** — Ella es la clave. Su mente... ella entendió mi fórmula en 2014.
+- **THAROK** — Si la traigo, seremos dos genios contra el universo. Ella me ayudará a estabilizar la real
+- **ARTURO** — Pero no estaré solo.
+- **ARTURO** — Yo no seré viento. Yo seré roca.
+- **MIGUEL** — Voy a construir esa Esfera. Y nadie, ni tú ni los Auditores, me va a detener.
+- **ARTURO** — Cero ordenó Inicia la fase 1 de la Esfera de Dyson.
+- **MIGUEL** — Desmantelen el cinturón de asteroides. Necesitamos materia prima.
+- **ARTURO** — Y busca a Lisset en la línea de tiempo. Asegúrate de que siga viva en 2025. No dejes que l

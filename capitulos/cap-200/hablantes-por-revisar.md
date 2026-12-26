@@ -1,0 +1,46 @@
+# Cap. 200 — líneas de diálogo sin etiqueta en el original
+
+El original no dice quién habla en estas líneas; el hablante se dedujo por contexto. Corrige con: «Cap. 200, línea "..." la dice X».
+
+- **MIGUEL** — El elemento natural más pesado es el Uranio (92).
+- **MIGUEL** — Más allá de eso, los elementos son inestables. Se desintegran en milisegundos. Son radiact
+- **MIGUEL** — Si logramos empaquetar 126 protones y 184 neutrones en un solo núcleo, la Fuerza Nuclear F
+- **MIGUEL** — Crearemos el Unbihexio (Elemento 126).
+- **MIGUEL** — En Penumbra lo llamaremos "Materia Lázaro".
+- **JAX** — Y lo más importante: Es Cuánticamente Inerte.
+- **MIGUEL** — No le afecta la radiación, ni el magnetismo... ni las distorsiones temporales.
+- **JAX** — Es el único material con el que podemos construir el núcleo de la "Defensa Predictiva".
+- **CERO** — El material más duro del universo conocido.
+- **CERO** — No quiero solo el metal.
+- **MIGUEL** — Quiero que lo usen para tejer una malla con el Space-dark.
+- **CERO** — Vamos a crear un Meta-material Compuesto.
+- **MIGUEL** — Esta aleación debe vibrar en la cuarta dimensión.
+- **CERO** — Si algo golpea esto, la energía no se absorbe; se desvía al pasado o al futuro. Es invulne
+- **CERO** — Pero la geometría es rara. No tiene propulsores. No tiene armas.
+- **JAX** — Parece... un ataúd. O una cápsula de escape.
+- **MIGUEL** — ¡Tengo déjà vus físicos! ¡Las cosas pasan antes de que pasen!
+- **JAX** — Alerta Entrópica.
+- **MIGUEL** — La creación de Elemento 126 está generando una masa gravitatoria que curva el tiempo local
+- **JAX** — El universo está intentando rechazar la materia nueva.
+- **JAX** — ¡Es solo turbulencia cuántica!
+- **MIGUEL** — ¡Seguid soldando! ¡Si paramos ahora, el metal se desestabiliza y volamos todos!
+- **JAX** — Miguel... esto no es turbulencia.
+- **MIGUEL** — El cielo se está mareando.
+- **MIGUEL** — Y casi nos mata del susto con esos trucos de magia de la llave que sube y baja.
+- **MIGUEL** — Yo no sé de física nuclear. Pero sé de construcciones.
+- **ARTURO** — Vi los planos que le diste al ciborg.
+- **MIGUEL** — Eso no es un escudo para la IA.
+- **ARTURO** — No tiene ventanas. No tiene puertas grandes. Solo cabe una persona. Sentada.
+- **MIGUEL** — Y con ese metal que aguanta "distorsiones temporales"... y con el Ojo ese que mira para at
+- **ARTURO** — Mijo, tú no estás construyendo un muro.
+- **MIGUEL** — Estás construyendo una Máquina del Tiempo.
+- **ARTURO** — Si pudiera evitar que subiera a esa nave.
+- **MIGUEL** — Si pudiera quedarme en la finca. Contigo. Con mamá.
+- **ARTURO** — ¿No te gustaría?
+- **MIGUEL** — ¿No te gustaría que nunca hubiéramos muerto? ¿Que nunca hubiéramos tenido que ser resucita
+- **MIGUEL** — El pasado ya pasó. Dejalo quieto.
+- **ARTURO** — Esa máquina... huele a peligro. Huele a que vas a cambiar cosas que no te pertenecen.
+- **MIGUEL** — Pero ten cuidado.
+- **ARTURO** — Porque a veces uno arregla tanto una cosa, que la termina rompiendo del todo.
+- **MIGUEL** — Y esa mujer... la de la foto que miras cuando crees que nadie te ve...
+- **ARTURO** — Ojalá valga la pena el riesgo de romper el universo, Miguel.

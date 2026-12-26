@@ -1,0 +1,43 @@
+# Cap. 189 — líneas de diálogo sin etiqueta en el original
+
+El original no dice quién habla en estas líneas; el hablante se dedujo por contexto. Corrige con: «Cap. 189, línea "..." la dice X».
+
+- **ESPERANZA** — Estábamos en la cocina. Tú estabas haciendo arepas. Se te quemó una y me la diste a mí dic
+- **MIGUEL** — Y me diste una camándula de madera que era de mi abuela. Me dijiste: "No te olvides de rez
+- **ESPERANZA** — ¿Miguel? susurró ella, tocándole la cara Tienes... tienes la mirada de mi papá.
+- **ESPERANZA** — Para mí, pasaron cien años de trabajo. Para ustedes, fue un parpadeo.
+- **MIGUEL** — Pero soy yo. El niño de la finca. Solo que... crecí. Crecí mucho y muy lejos.
+- **MIGUEL** — Entonces... estamos muertos.
+- **ARTURO** — Ese alambre... el corrientazo. Nos mató.
+- **MIGUEL** — Y esto... señaló el agujero en la pared, donde se veían las naves espaciales y los alieníg
+- **ARTURO** — ¿Estamos en el Purgatorio, mijo? ¿Estamos pagando pecados?
+- **ARTURO** — Murieron en la Tierra, sí. En 2014.
+- **MIGUEL** — Pero yo no acepté eso.
+- **ARTURO** — Estudié. Aprendí cosas que en la Tierra ni se imaginan. Y los traje de vuelta.
+- **MIGUEL** — ¡Somos viajeros del tiempo, Tío!
+- **MIGUEL** — Me metí a ingeniero, papá. A veces es lo mismo.
+- **ESPERANZA** — Quiero presentarles a alguien.
+- **MIGUEL** — Él no es el diablo. Él es la razón por la que sé leer y escribir matemáticas.
+- **ESPERANZA** — Él es mi maestro. Mi jefe original. Y mi mejor amigo.
+- **MIGUEL** — Este es Shimaitín.
+- **MIGUEL** — Lamento la pared rota. Mi especie a veces es... entusiasta con los explosivos.
+- **SHIMAITÍN** — Por favor, acepten mis disculpas y la bienvenida a mi hogar.
+- **ARTURO** — Hoy, su hijo es más sabio que yo. Pero en aquel entonces... sí, fui su patrocinador.
+- **SHIMAITÍN** — Gracias por... bueno... por darle trabajo al muchacho. Aunque se lo llevó muy lejos.
+- **EMILIO** — Si pasaron cien años... ¿qué pasó con la finca? ¿Qué pasó con Zipaquirá?
+- **ESPERANZA** — ¿Mis vecinas? ¿La Doña Carmen? ¿El Padre Anselmo?
+- **ESPERANZA** — La finca ya no existe. Probablemente ahora es un edificio o una carretera.
+- **MIGUEL** — Tus vecinas, el Padre Anselmo... todos murieron de viejos hace décadas.
+- **ESPERANZA** — La Tierra sigue girando. Pero el mundo que ustedes conocían... ya no está.
+- **MIGUEL** — Ustedes son los únicos que quedan de esa época.
+- **ESPERANZA** — ¿Todos? ¿Hasta los nietos de la Carmen?
+- **MIGUEL** — Estamos solos, Arturo. Somos huérfanos de tiempo.
+- **ESPERANZA** — Me tienen a mí. Tienen a Jorge y a Emilio.
+- **MIGUEL** — Y tienen a este planeta entero.
+- **ESPERANZA** — Mirad afuera.
+- **ESPERANZA** — No sois refugiados. Sois los padres del fundador.
+- **MIGUEL** — Aquí sois reyes.
+- **MIGUEL** — Si la Doña Carmen se murió, que Dios la tenga en su gloria. Ella siempre fue muy chismosa 
+- **ARTURO** — Estamos aquí. Estamos sanos. Y Miguelito es el jefe.
+- **MIGUEL** — Y usted, Don Shimaitín... miró al alienígena ¿Aquí toman café?
+- **SHIMAITÍN** — Y Emilio... deja de tocar los tentáculos de Shimaitín, por favor.

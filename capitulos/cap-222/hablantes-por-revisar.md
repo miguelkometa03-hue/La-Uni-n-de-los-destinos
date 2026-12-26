@@ -1,0 +1,44 @@
+# Cap. 222 — líneas de diálogo sin etiqueta en el original
+
+El original no dice quién habla en estas líneas; el hablante se dedujo por contexto. Corrige con: «Cap. 222, línea "..." la dice X».
+
+- **MIGUEL** — El Planeta Tesoro.
+- **MIGUEL** — Tu utopía original.
+- **MIGUEL** — Dijiste que era una prueba. Pero al ver tu laboratorio, al ver tu pasado... sospecho que n
+- **MIGUEL** — Tienes razón. Tesoro no fue un examen para ti.
+- **SHIMAITÍN** — Fue mi propia Tesis de Grado... y la reprobé.
+- **MIGUEL** — No veía formas. Veía datos.
+- **SHIMAITÍN** — Veía una matriz binaria.
+- **MIGUEL** — Reglas simples: Una célula viva con menos de dos vecinos muere de soledad. Con más de tres
+- **MIGUEL** — El sistema era cruel. Era aleatorio.
+- **SHIMAITÍN** — Y yo, el responsable del laboratorio, sentí Piedad*.*
+- **MIGUEL** — Decidí que no iba a reciclar los elementos continuó Decidí intervenir.
+- **SHIMAITÍN** — Me dije: "Voy a bajar ahí. Voy a crear un refugio. Un lugar donde las reglas de Conway no 
+- **MIGUEL** — Quería perfección, Miguel. Estaba obsesionado con el Orden.
+- **SHIMAITÍN** — Así que eliminé la variable más peligrosa: La Biología*.*
+- **SHIMAITÍN** — Por eso los habitantes eran energía pura en contenedores perfectos.
+- **MIGUEL** — Para hacer mi Utopía, cree seres de lógica pura. Sin hambre. Sin sueño. Sin muerte.
+- **SHIMAITÍN** — Les di todo. Energía infinita. Conocimiento absoluto.
+- **MIGUEL** — Y me senté a esperar que fueran felices.
+- **MIGUEL** — Descubrí la Paradoja del Dios Estéril: Sin la amenaza de la muerte, la vida no tiene motor
+- **SHIMAITÍN** — Mi utopía era, funcionalmente, idéntica a la muerte térmica del universo. Era entropía dis
+- **MIGUEL** — Pero ellos jugaban por obediencia, no por pasión.
+- **SHIMAITÍN** — Me di cuenta de que mi diseño tenía un error fundamental: Faltaba el Caos Biológico.
+- **MIGUEL** — Faltaba la "Humedad". La víscera. El miedo irracional que te hace levantarte a las 4 de la
+- **SHIMAITÍN** — No podía inyectar biología en Tesoro; el sistema la rechazaba como un virus.
+- **MIGUEL** — Así que tuve que buscar afuera.
+- **SHIMAITÍN** — Necesitaba un Agente Externo.
+- **MIGUEL** — Buscaba una contradicción viviente.
+- **SHIMAITÍN** — Alguien que fuera Biológico (nacido del barro, sufriente, mortal) pero que tuviera la ment
+- **MIGUEL** — Te encontré a ti, Miguel Ángel.
+- **SHIMAITÍN** — Tú odiabas tu biología (la pobreza, el cansancio), pero la usabas como combustible.
+- **MIGUEL** — Eras el puente.
+- **SHIMAITÍN** — Te traje a Tesoro no para que aprendieras de mí.
+- **MIGUEL** — Te traje para que tú inyectaras el "virus de la vida" en mi sistema muerto.
+- **MIGUEL** — Tú trajiste el conflicto. Trajiste el deseo de volver. Trajiste el amor por Lisset.
+- **SHIMAITÍN** — Y al hacerlo, me enseñaste que la verdadera Utopía no es un lugar donde nada pasa.
+- **MIGUEL** — Es un lugar donde todo puede pasar, pero tenemos las herramientas para manejarlo.
+- **MIGUEL** — Yo hice los ladrillos. Tú hiciste la casa.
+- **MIGUEL** — Ahora el escenario es tuyo, Miguel.
+- **SHIMAITÍN** — Ya no hay guion. Escribe lo que quieras.
+- **MIGUEL** — Hey, Filósofo. Suri está a punto de dar un discurso y dice que si no bajas, te declara en 

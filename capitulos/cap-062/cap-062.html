@@ -1374,21 +1374,30 @@ function promptIA(p){
 }
 
 /*ASSETS-R2*/
+let capaSeq = 0;
 const ASSET_BASE = (window.ASSET_BASE || "https://pub-8dca442dbf164ea6a220c1652b259c21.r2.dev");
 function capaImagen(){
   const old = document.getElementById("imgR2"); if (old) old.remove();
-  const vb = artG.ownerSVGElement.viewBox.baseVal;
+  const my = ++capaSeq;
   const base = ASSET_BASE + "/imagenes/cap-062/";
   const vin = planes[idx][1];
   const cand = [base + "plano-" + String(idx + 1).padStart(3, "0") + ".webp", base + vin + ".webp"];
-  const im = document.createElementNS("http://www.w3.org/2000/svg", "image");
-  im.setAttribute("id", "imgR2"); im.setAttribute("x", vb.x); im.setAttribute("y", vb.y);
-  im.setAttribute("width", vb.width); im.setAttribute("height", vb.height);
-  im.setAttribute("preserveAspectRatio", "xMidYMid slice");
-  let k = 0;
-  im.addEventListener("error", () => { k++; if (k < cand.length) im.setAttribute("href", cand[k]); else im.remove(); });
-  im.setAttribute("href", cand[0]);
-  artG.appendChild(im);
+  const probar = (k) => {
+    if (k >= cand.length) return;
+    const t = new Image();
+    t.onload = () => {
+      if (my !== capaSeq) return;
+      const vb = artG.ownerSVGElement.viewBox.baseVal;
+      const im = document.createElementNS("http://www.w3.org/2000/svg", "image");
+      im.setAttribute("id", "imgR2"); im.setAttribute("x", vb.x); im.setAttribute("y", vb.y);
+      im.setAttribute("width", vb.width); im.setAttribute("height", vb.height);
+      im.setAttribute("preserveAspectRatio", "xMidYMid slice"); im.setAttribute("href", cand[k]);
+      artG.appendChild(im);
+    };
+    t.onerror = () => probar(k + 1);
+    t.src = cand[k];
+  };
+  probar(0);
 }
 function render(){
   const p = planes[idx];

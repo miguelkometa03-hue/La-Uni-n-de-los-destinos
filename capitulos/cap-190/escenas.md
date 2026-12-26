@@ -11,40 +11,40 @@ Descripción de escenas, plano por plano. 125 planos · duración estimada 10 mi
 | 05 | NARRADOR | `p190_0` | PLANO MEDIO — Raíces de Carne en Suelo de Cristal, 35 mm | 4 | El café era negro, espeso y humeante. |
 | 06 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Bueno |
 | 07 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 9 | No sabe igual que el de la finca, pero despierta. Tómese eso, mijo, que tiene cara de no haber dormido en cien años. |
-| 08 | NARRADOR | `p190_0` | PLANO MEDIO — Raíces de Carne en Suelo de Cristal, 35 mm | 8 | Miguel sonrió. A pesar de ser el gobernante del sistema solar, ante esa taza de café volvía a ser un niño. |
+| 08 | NARRADOR | `p190_0x1` | PLANO MEDIO — Raíces de Carne en Suelo de Cristal, 35 mm | 8 | Miguel sonrió. A pesar de ser el gobernante del sistema solar, ante esa taza de café volvía a ser un niño. |
 | 09 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Gracias, mamá. |
 | 10 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 6 | Tengo que ir al Centro de Mando. Hemos detectado... movimientos en el sector exterior. |
-| 11 | NARRADOR | `p190_0` | PLANO MEDIO — Raíces de Carne en Suelo de Cristal, 35 mm | 8 | Arturo bajó el periódico digital (una lámina de luz que traducía las noticias de la red Kymati al español). |
-| 12 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | ¿Esos "visitantes" de carne de los que hablaron las noticias? |
-| 13 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Miguel, no me mientas. ¿Son peligrosos? |
-| 14 | NARRADOR | `p190_0` | PLANO MEDIO — Raíces de Carne en Suelo de Cristal, 35 mm | 3 | Miguel bebió un sorbo. |
+| 11 | NARRADOR | `p190_0x1` | PLANO MEDIO — Raíces de Carne en Suelo de Cristal, 35 mm | 8 | Arturo bajó el periódico digital (una lámina de luz que traducía las noticias de la red Kymati al español). |
+| 12 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 5 | ¿Esos "visitantes" de carne de los que hablaron las noticias? |
+| 13 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 3 | Miguel, no me mientas. ¿Son peligrosos? |
+| 14 | NARRADOR | `p190_0x2` | PLANO MEDIO — Raíces de Carne en Suelo de Cristal, 35 mm | 3 | Miguel bebió un sorbo. |
 | 15 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 5 | Todo en el universo es peligroso, papá. Pero nosotros somos peores. |
-| 16 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 7 | Ustedes concéntrense en vivir. Yo me encargo de que nada entre al patio de la casa. |
-| 17 | NARRADOR | `p190_0` | PLANO MEDIO — Raíces de Carne en Suelo de Cristal, 35 mm | 7 | Jorge y Emilio entraron corriendo a la cocina, con sus mochilas de Space-dark levitando a sus espaldas. |
+| 16 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 7 | Ustedes concéntrense en vivir. Yo me encargo de que nada entre al patio de la casa. |
+| 17 | NARRADOR | `p190_0x2` | PLANO MEDIO — Raíces de Carne en Suelo de Cristal, 35 mm | 7 | Jorge y Emilio entraron corriendo a la cocina, con sus mochilas de Space-dark levitando a sus espaldas. |
 | 18 | EMILIO | `cara_lian` | PRIMER PLANO — Lian, 85 mm | 3 | ¡Tío, vamos tarde! |
 | 19 | EMILIO | `cara_lian` | PRIMER PLANO — Lian, 85 mm | 5 | ¡Hoy tengo clase de "Pilotaje de Drones en Gravedad Cero"! |
 | 20 | JORGE | `cara_zarek` | PRIMER PLANO — Zarek, 85 mm | 4 | ¡Y yo tengo "Historia de las Civilizaciones Galácticas"! |
 | 21 | JORGE | `cara_zarek` | PRIMER PLANO — Zarek, 85 mm | 6 | Tío Miguel, ¿es verdad que hubo una guerra donde se tiraron agujeros negros? |
-| 22 | NARRADOR | `p190_0` | PLANO MEDIO — Raíces de Carne en Suelo de Cristal, 35 mm | 6 | Miguel los miró. Ya no había miedo en sus ojos. Había hambre de futuro. |
-| 23 | EMILIO | `cara_lian` | PRIMER PLANO — Lian, 85 mm | 6 | Sí. Y si no se apuran, van a llegar tarde a aprender cómo no repetirla. |
+| 22 | NARRADOR | `p190_0x3` | PLANO MEDIO — Raíces de Carne en Suelo de Cristal, 35 mm | 6 | Miguel los miró. Ya no había miedo en sus ojos. Había hambre de futuro. |
+| 23 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 6 | Sí. Y si no se apuran, van a llegar tarde a aprender cómo no repetirla. |
 | 24 | JORGE | `cara_zarek` | PRIMER PLANO — Zarek, 85 mm | 3 | Largo de aquí. |
 | 25 | NARRADOR | `p190_1` | PLANO MEDIO — El Jardinero de la Entropía (Arturo), 35 mm | 4 | Arturo llegó a los Domos Agrícolas del Nivel 4. |
 | 26 | NARRADOR | `p190_1` | PLANO MEDIO — El Jardinero de la Entropía (Arturo), 35 mm | 10 | Era un espacio inmenso, del tamaño de una ciudad, cubierto por un cielo artificial que simulaba el ciclo solar de la Tierra para los cultivos importados. |
 | 27 | NARRADOR | `p190_1` | PLANO MEDIO — El Jardinero de la Entropía (Arturo), 35 mm | 4 | Pero algo estaba mal. Era demasiado perfecto. |
 | 28 | NARRADOR | `p190_1` | PLANO MEDIO — El Jardinero de la Entropía (Arturo), 35 mm | 7 | Las filas de maíz eran simétricas al milímetro. No había una sola hoja amarilla. No había insectos. |
 | 29 | NARRADOR | `p190_1` | PLANO MEDIO — El Jardinero de la Entropía (Arturo), 35 mm | 5 | Un droide supervisor, con forma de araña metálica, se acercó. |
-| 30 | EMILIO | `cara_lian` | PRIMER PLANO — Lian, 85 mm | 3 | Identificación: Arturo Ángel. Cargo: Supervisor Orgánico. |
+| 30 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Identificación: Arturo Ángel. Cargo: Supervisor Orgánico. |
 | 31 | JORGE | `cara_zarek` | PRIMER PLANO — Zarek, 85 mm | 4 | Informe: Eficiencia al 100%. No se requiere intervención. |
-| 32 | NARRADOR | `p190_1` | PLANO MEDIO — El Jardinero de la Entropía (Arturo), 35 mm | 6 | Arturo se agachó y tocó la tierra. Estaba estéril de vida, solo nutrida químicamente. |
-| 33 | NARRADOR | `p190_1` | PLANO MEDIO — El Jardinero de la Entropía (Arturo), 35 mm | 5 | Arrancó una mazorca. Era grande, pero al abrirla, los granos eran pálidos. |
+| 32 | NARRADOR | `p190_1x1` | PLANO MEDIO — El Jardinero de la Entropía (Arturo), 35 mm | 6 | Arturo se agachó y tocó la tierra. Estaba estéril de vida, solo nutrida químicamente. |
+| 33 | NARRADOR | `p190_1x1` | PLANO MEDIO — El Jardinero de la Entropía (Arturo), 35 mm | 5 | Arrancó una mazorca. Era grande, pero al abrirla, los granos eran pálidos. |
 | 34 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 3 | Eficiencia mis polainas |
-| 35 | NARRADOR | `p190_1` | PLANO MEDIO — El Jardinero de la Entropía (Arturo), 35 mm | 3 | Miró al droide. |
+| 35 | NARRADOR | `p190_1x1` | PLANO MEDIO — El Jardinero de la Entropía (Arturo), 35 mm | 3 | Miró al droide. |
 | 36 | JORGE | `cara_zarek` | PRIMER PLANO — Zarek, 85 mm | 4 | Oiga, aparato. ¿Ustedes dejan descansar la tierra? |
 | 37 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 4 | Negativo. Rotación de cultivos innecesaria. Nutrientes inyectados directamente. |
 | 38 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 3 | Por eso sabe a plástico |
 | 39 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 6 | La tierra se cansa, hermano. La tierra necesita dormir, necesita gusanos, necesita caos. |
 | 40 | JORGE | `cara_zarek` | PRIMER PLANO — Zarek, 85 mm | 11 | Si ustedes hacen todo perfecto, la planta se vuelve perezosa. No lucha por crecer. Y si no lucha, no tiene sabor. Y si viene una plaga, se muere de un susto. |
-| 41 | NARRADOR | `p190_1` | PLANO MEDIO — El Jardinero de la Entropía (Arturo), 35 mm | 3 | Arturo se remangó la camisa. |
+| 41 | NARRADOR | `p190_1x2` | PLANO MEDIO — El Jardinero de la Entropía (Arturo), 35 mm | 3 | Arturo se remangó la camisa. |
 | 42 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 3 | Voy a desprogramar el Sector 7. |
 | 43 | JORGE | `cara_zarek` | PRIMER PLANO — Zarek, 85 mm | 8 | Vamos a meter abono orgánico. Vamos a traer lombrices (o lo que sea que tengan aquí que cumpla esa función). |
 | 44 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 4 | Y vamos a dejar que algunas hierbas malas crezcan. |
@@ -56,16 +56,16 @@ Descripción de escenas, plano por plano. 125 planos · duración estimada 10 mi
 | 50 | NARRADOR | `p190_2` | PLANO MEDIO — La Diplomacia de la Empanada (Esperanza), 35 mm | 8 | Se encontró con un grupo de jóvenes Kymati (alienígenas de cinco patas) que estaban haciendo mantenimiento en los conductos de ventilación. |
 | 51 | NARRADOR | `p190_2` | PLANO MEDIO — La Diplomacia de la Empanada (Esperanza), 35 mm | 8 | Al verla, los alienígenas se tensaron y sus luces parpadearon en gris (miedo/respeto). Sabían que ella era la "Madre del Creador". |
 | 52 | NARRADOR | `p190_2` | PLANO MEDIO — La Diplomacia de la Empanada (Esperanza), 35 mm | 6 | Esperanza los miró. Para ella, ya no eran monstruos. Eran "muchachos trabajando lejos de casa". |
-| 53 | JORGE | `cara_zarek` | PRIMER PLANO — Zarek, 85 mm | 3 | Buenos días |
-| 54 | NARRADOR | `p190_2` | PLANO MEDIO — La Diplomacia de la Empanada (Esperanza), 35 mm | 5 | Uno de los Kymati, pequeño para su especie, respondió tímidamente. |
+| 53 | ESPERANZA | `cara_oma` | PRIMER PLANO — Oma, 85 mm | 3 | Buenos días |
+| 54 | NARRADOR | `p190_2x1` | PLANO MEDIO — La Diplomacia de la Empanada (Esperanza), 35 mm | 5 | Uno de los Kymati, pequeño para su especie, respondió tímidamente. |
 | 55 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 4 | Saludos, Progenitora. Estamos optimizando el flujo de aire. |
-| 56 | NARRADOR | `p190_2` | PLANO MEDIO — La Diplomacia de la Empanada (Esperanza), 35 mm | 5 | Esperanza notó que las luces del pequeño parpadeaban un poco tenues. |
-| 57 | JORGE | `cara_zarek` | PRIMER PLANO — Zarek, 85 mm | 3 | ¿Ustedes comen? |
-| 58 | JORGE | `cara_zarek` | PRIMER PLANO — Zarek, 85 mm | 4 | Se ven flacuchentos. O bueno, bajitos de luz. |
+| 56 | NARRADOR | `p190_2x1` | PLANO MEDIO — La Diplomacia de la Empanada (Esperanza), 35 mm | 5 | Esperanza notó que las luces del pequeño parpadeaban un poco tenues. |
+| 57 | ESPERANZA | `cara_oma` | PRIMER PLANO — Oma, 85 mm | 3 | ¿Ustedes comen? |
+| 58 | ESPERANZA | `cara_oma` | PRIMER PLANO — Oma, 85 mm | 4 | Se ven flacuchentos. O bueno, bajitos de luz. |
 | 59 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 5 | Nuestra ingesta de energía está programada para dentro de dos ciclos. |
 | 60 | ESPERANZA | `cara_oma` | PRIMER PLANO — Oma, 85 mm | 3 | Nada de ciclos |
 | 61 | ESPERANZA | `cara_oma` | PRIMER PLANO — Oma, 85 mm | 6 | Vengan. Acabo de hacer unas cosas que mi hijo llama "empanadas sintéticas", pero quedaron buenas. |
-| 62 | NARRADOR | `p190_2` | PLANO MEDIO — La Diplomacia de la Empanada (Esperanza), 35 mm | 10 | Diez minutos después, tres alienígenas biomecánicos estaban sentados en la sala de Esperanza, sosteniendo empanadas con sus tentáculos con extrema delicadeza, mientras ella les contaba historias de Zipaquirá. |
+| 62 | NARRADOR | `p190_2x2` | PLANO MEDIO — La Diplomacia de la Empanada (Esperanza), 35 mm | 10 | Diez minutos después, tres alienígenas biomecánicos estaban sentados en la sala de Esperanza, sosteniendo empanadas con sus tentáculos con extrema delicadeza, mientras ella les contaba historias de Zipaquirá. |
 | 63 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 3 | La textura es... ineficiente pero agradable |
 | 64 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 3 | Genera calor interno. |
 | 65 | ESPERANZA | `cara_oma` | PRIMER PLANO — Oma, 85 mm | 3 | Se llama amor, mijo |
@@ -76,56 +76,56 @@ Descripción de escenas, plano por plano. 125 planos · duración estimada 10 mi
 | 70 | NARRADOR | `p190_3` | PLANO MEDIO — Los "Gamers" de la Guerra (Jorge y Emilio), 35 mm | 5 | Cientos de objetivos biológicos (simulando al Sínodo) se movían caóticamente. |
 | 71 | NARRADOR | `p190_3` | PLANO MEDIO — Los "Gamers" de la Guerra (Jorge y Emilio), 35 mm | 6 | Los Kymati no podían predecirlos. Sus disparos fallaban porque la biología no sigue líneas rectas. |
 | 72 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 3 | ¡Turno de los Cadetes Humanos! |
-| 73 | NARRADOR | `p190_3` | PLANO MEDIO — Los "Gamers" de la Guerra (Jorge y Emilio), 35 mm | 5 | Emilio se sentó en la silla de control. Agarró los mandos. |
-| 74 | NARRADOR | `p190_3` | PLANO MEDIO — Los "Gamers" de la Guerra (Jorge y Emilio), 35 mm | 5 | Para él, no era física. Era Call of Duty o Halo. |
+| 73 | NARRADOR | `p190_3x1` | PLANO MEDIO — Los "Gamers" de la Guerra (Jorge y Emilio), 35 mm | 5 | Emilio se sentó en la silla de control. Agarró los mandos. |
+| 74 | NARRADOR | `p190_3x1` | PLANO MEDIO — Los "Gamers" de la Guerra (Jorge y Emilio), 35 mm | 5 | Para él, no era física. Era Call of Duty o Halo. |
 | 75 | ESPERANZA | `cara_oma` | PRIMER PLANO — Oma, 85 mm | 4 | Jorge, cúbreme las seis. Voy a entrar a saco. |
-| 76 | NARRADOR | `p190_3` | PLANO MEDIO — Los "Gamers" de la Guerra (Jorge y Emilio), 35 mm | 3 | Emilio no calculó. Reaccionó. |
-| 77 | NARRADOR | `p190_3` | PLANO MEDIO — Los "Gamers" de la Guerra (Jorge y Emilio), 35 mm | 4 | Sus manos se movían por instinto, anticipando el caos. |
-| 78 | NARRADOR | `p190_3` | PLANO MEDIO — Los "Gamers" de la Guerra (Jorge y Emilio), 35 mm | 3 | ZAP-ZAP-ZAP. |
-| 79 | NARRADOR | `p190_3` | PLANO MEDIO — Los "Gamers" de la Guerra (Jorge y Emilio), 35 mm | 12 | Derribó a los objetivos simulados con una agresividad y una falta de lógica que dejó al instructor pasmado. Hizo maniobras que, técnicamente, deberían haber hecho vomitar al piloto, pero como era un dron, funcionaron. |
+| 76 | NARRADOR | `p190_3x1` | PLANO MEDIO — Los "Gamers" de la Guerra (Jorge y Emilio), 35 mm | 3 | Emilio no calculó. Reaccionó. |
+| 77 | NARRADOR | `p190_3x1` | PLANO MEDIO — Los "Gamers" de la Guerra (Jorge y Emilio), 35 mm | 4 | Sus manos se movían por instinto, anticipando el caos. |
+| 78 | NARRADOR | `p190_3x1` | PLANO MEDIO — Los "Gamers" de la Guerra (Jorge y Emilio), 35 mm | 3 | ZAP-ZAP-ZAP. |
+| 79 | NARRADOR | `p190_3x2` | PLANO MEDIO — Los "Gamers" de la Guerra (Jorge y Emilio), 35 mm | 12 | Derribó a los objetivos simulados con una agresividad y una falta de lógica que dejó al instructor pasmado. Hizo maniobras que, técnicamente, deberían haber hecho vomitar al piloto, pero como era un dron, funcionaron. |
 | 80 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 3 | Puntuación: 99% |
 | 81 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 3 | Estilo: Caótico/Letal. |
-| 82 | NARRADOR | `p190_3` | PLANO MEDIO — Los "Gamers" de la Guerra (Jorge y Emilio), 35 mm | 4 | Un estudiante Kymati se acercó, vibrando en amarillo (curiosidad). |
+| 82 | NARRADOR | `p190_3x2` | PLANO MEDIO — Los "Gamers" de la Guerra (Jorge y Emilio), 35 mm | 4 | Un estudiante Kymati se acercó, vibrando en amarillo (curiosidad). |
 | 83 | ESPERANZA | `cara_oma` | PRIMER PLANO — Oma, 85 mm | 5 | ¿Cómo calculaste la trayectoria parabólica del objetivo 4 sin usar la CTE? |
-| 84 | NARRADOR | `p190_3` | PLANO MEDIO — Los "Gamers" de la Guerra (Jorge y Emilio), 35 mm | 3 | Emilio se encogió de hombros. |
-| 85 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 6 | No sé, bro. Simplemente sabía que se iba a mover ahí. Se llama "tener reflejos". |
+| 84 | NARRADOR | `p190_3x2` | PLANO MEDIO — Los "Gamers" de la Guerra (Jorge y Emilio), 35 mm | 3 | Emilio se encogió de hombros. |
+| 85 | EMILIO | `cara_lian` | PRIMER PLANO — Lian, 85 mm | 6 | No sé, bro. Simplemente sabía que se iba a mover ahí. Se llama "tener reflejos". |
 | 86 | ESPERANZA | `cara_oma` | PRIMER PLANO — Oma, 85 mm | 8 | Ustedes piensan mucho. A veces hay que disparar a donde va a estar el malo, no a donde está. |
-| 87 | NARRADOR | `p190_3` | PLANO MEDIO — Los "Gamers" de la Guerra (Jorge y Emilio), 35 mm | 3 | Jorge, más analítico, miró la simulación. |
-| 88 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 6 | Emilio, esos patrones de vuelo del enemigo... se parecen a los de un virus. |
+| 87 | NARRADOR | `p190_3x3` | PLANO MEDIO — Los "Gamers" de la Guerra (Jorge y Emilio), 35 mm | 3 | Jorge, más analítico, miró la simulación. |
+| 88 | JORGE | `cara_zarek` | PRIMER PLANO — Zarek, 85 mm | 6 | Emilio, esos patrones de vuelo del enemigo... se parecen a los de un virus. |
 | 89 | ESPERANZA | `cara_oma` | PRIMER PLANO — Oma, 85 mm | 4 | Se multiplican si no los matas rápido. |
-| 90 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 6 | Tío Miguel tiene razón. Lo que viene no son naves. Es una enfermedad. |
+| 90 | JORGE | `cara_zarek` | PRIMER PLANO — Zarek, 85 mm | 6 | Tío Miguel tiene razón. Lo que viene no son naves. Es una enfermedad. |
 | 91 | NARRADOR | `p190_4` | PLANO MEDIO — La Sombra en el Laboratorio, 35 mm | 10 | Miguel estaba con las Gemelas y Borek, mirando los datos que Arturo había enviado involuntariamente desde el Domo Agrícola, cruzados con los datos de la Sonda de Kepler. |
 | 92 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Mirad esto |
 | 93 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 4 | Mi padre dice que las plantas "perfectas" son débiles. |
-| 94 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 6 | Suri dice que Kepler sobrevivió gracias a un escudo que usa "esporas voraces". |
+| 94 | JORGE | `cara_zarek` | PRIMER PLANO — Zarek, 85 mm | 6 | Suri dice que Kepler sobrevivió gracias a un escudo que usa "esporas voraces". |
 | 95 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 7 | Y Jorge acaba de demostrar en el simulador que el caos vence a la lógica biológica. |
 | 96 | NARRADOR | `p190_4` | PLANO MEDIO — La Sombra en el Laboratorio, 35 mm | 3 | Borek analizó los datos. |
-| 97 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 5 | Jefe, estamos construyendo muros de ladrillo para detener una inundación. |
+| 97 | BOREK | `cara_tulo` | PRIMER PLANO — Tulo, 85 mm | 5 | Jefe, estamos construyendo muros de ladrillo para detener una inundación. |
 | 98 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 6 | El Sínodo de Ósmosis no va a atacarnos con láseres. Nos va a infectar. |
-| 99 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 5 | Van a intentar hackear nuestra biología, y la de tus padres. |
-| 100 | NARRADOR | `p190_4` | PLANO MEDIO — La Sombra en el Laboratorio, 35 mm | 3 | Miguel asintió. |
+| 99 | BOREK | `cara_tulo` | PRIMER PLANO — Tulo, 85 mm | 5 | Van a intentar hackear nuestra biología, y la de tus padres. |
+| 100 | NARRADOR | `p190_4x1` | PLANO MEDIO — La Sombra en el Laboratorio, 35 mm | 3 | Miguel asintió. |
 | 101 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 6 | Entonces dejemos de pensar como arquitectos y empecemos a pensar como doctores... o como granjeros. |
-| 102 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 5 | Autorizo a Arturo a modificar los cultivos. Necesitamos cepas resistentes. |
+| 102 | BOREK | `cara_tulo` | PRIMER PLANO — Tulo, 85 mm | 5 | Autorizo a Arturo a modificar los cultivos. Necesitamos cepas resistentes. |
 | 103 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 6 | Autorizo a los Primos a rediseñar los protocolos de los drones. Necesitamos imprevisibilidad. |
-| 104 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 8 | Y autorizo a Esperanza... bueno, que ella siga alimentando a la tropa. La moral alta también es un arma. |
-| 105 | NARRADOR | `p190_4` | PLANO MEDIO — La Sombra en el Laboratorio, 35 mm | 6 | Una alarma de Espacio Profundo sonó. Pero esta vez no era una sonda pequeña. |
-| 106 | NARRADOR | `p190_4` | PLANO MEDIO — La Sombra en el Laboratorio, 35 mm | 3 | Era una masa. |
-| 107 | NARRADOR | `p190_4` | PLANO MEDIO — La Sombra en el Laboratorio, 35 mm | 8 | Una mancha orgánica del tamaño de una luna pequeña había entrado en el sistema solar exterior, devorando la radiación de fondo. |
+| 104 | BOREK | `cara_tulo` | PRIMER PLANO — Tulo, 85 mm | 8 | Y autorizo a Esperanza... bueno, que ella siga alimentando a la tropa. La moral alta también es un arma. |
+| 105 | NARRADOR | `p190_4x1` | PLANO MEDIO — La Sombra en el Laboratorio, 35 mm | 6 | Una alarma de Espacio Profundo sonó. Pero esta vez no era una sonda pequeña. |
+| 106 | NARRADOR | `p190_4x2` | PLANO MEDIO — La Sombra en el Laboratorio, 35 mm | 3 | Era una masa. |
+| 107 | NARRADOR | `p190_4x2` | PLANO MEDIO — La Sombra en el Laboratorio, 35 mm | 8 | Una mancha orgánica del tamaño de una luna pequeña había entrado en el sistema solar exterior, devorando la radiación de fondo. |
 | 108 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | Ya vienen |
 | 109 | MIGUEL | `cara_miguel` | PRIMER PLANO — Miguel, 85 mm | 3 | El Sínodo ha llegado. |
-| 110 | ARTURO | `cara_viejo` | PRIMER PLANO — Viejo, 85 mm | 4 | Llamad a la familia. Se acabó el recreo. |
-| 111 | NARRADOR | `p190_4` | PLANO MEDIO — La Sombra en el Laboratorio, 35 mm | 3 | Análisis de Desarrollo: |
-| 112 | NARRADOR | `p190_4` | PLANO MEDIO — La Sombra en el Laboratorio, 35 mm | 7 | 1. Integración de Talentos: Cada miembro de la familia aporta algo que los Kymati (pura lógica) no tienen: |
-| 113 | NARRADOR | `p190_4` | PLANO MEDIO — La Sombra en el Laboratorio, 35 mm | 3 | <!-- end list --> |
-| 114 | NARRADOR | `p190_4` | PLANO MEDIO — La Sombra en el Laboratorio, 35 mm | 8 | - Arturo: Entendimiento de los sistemas vivos imperfectos. - Esperanza: Cohesión social y emocional. - Primos: Intuición táctica y reflejos no lineales. |
-| 115 | NARRADOR | `p190_4` | PLANO MEDIO — La Sombra en el Laboratorio, 35 mm | 3 | <!-- end list --> |
-| 116 | NARRADOR | `p190_4` | PLANO MEDIO — La Sombra en el Laboratorio, 35 mm | 10 | 1. Preparación del Conflicto: La llegada de la "Nave-Luna" biológica del Sínodo plantea un reto que no se resuelve con fuerza bruta, sino con adaptación. 2. |
-| 117 | NARRADOR | `p190_4` | PLANO MEDIO — La Sombra en el Laboratorio, 35 mm | 6 | Tono: Se mantiene el equilibrio entre la cotidianidad (arepas, empanadas) y la escala cósmica épica. |
-| 118 | NARRADOR | `p190_4` | PLANO MEDIO — La Sombra en el Laboratorio, 35 mm | 3 | Siguiente Paso: |
-| 119 | NARRADOR | `p190_4` | PLANO MEDIO — La Sombra en el Laboratorio, 35 mm | 3 | La Batalla de las Esporas. |
-| 120 | NARRADOR | `p190_4` | PLANO MEDIO — La Sombra en el Laboratorio, 35 mm | 4 | El Sínodo no dispara. Suelta una nube. |
-| 121 | NARRADOR | `p190_4x1` | PLANO MEDIO — La Sombra en el Laboratorio, 35 mm | 7 | Penumbra es "invadida" por organismos microscópicos que intentan comerse el Space-dark y asimilar a la población. |
-| 122 | NARRADOR | `p190_4x1` | PLANO MEDIO — La Sombra en el Laboratorio, 35 mm | 3 | Los escudos físicos fallan. |
-| 123 | NARRADOR | `p190_4x1` | PLANO MEDIO — La Sombra en el Laboratorio, 35 mm | 5 | Arturo tendrá que usar sus "químicos agrícolas" a gran escala. |
-| 124 | NARRADOR | `p190_4x1` | PLANO MEDIO — La Sombra en el Laboratorio, 35 mm | 8 | Y Miguel tendrá que enfrentarse psíquicamente a la "Mente Colmena" del Sínodo para proteger la mente de sus padres. |
+| 110 | BOREK | `cara_tulo` | PRIMER PLANO — Tulo, 85 mm | 4 | Llamad a la familia. Se acabó el recreo. |
+| 111 | NARRADOR | `p190_4x2` | PLANO MEDIO — La Sombra en el Laboratorio, 35 mm | 3 | Análisis de Desarrollo: |
+| 112 | NARRADOR | `p190_4x3` | PLANO MEDIO — La Sombra en el Laboratorio, 35 mm | 7 | 1. Integración de Talentos: Cada miembro de la familia aporta algo que los Kymati (pura lógica) no tienen: |
+| 113 | NARRADOR | `p190_4x3` | PLANO MEDIO — La Sombra en el Laboratorio, 35 mm | 3 | <!-- end list --> |
+| 114 | NARRADOR | `p190_4x3` | PLANO MEDIO — La Sombra en el Laboratorio, 35 mm | 8 | - Arturo: Entendimiento de los sistemas vivos imperfectos. - Esperanza: Cohesión social y emocional. - Primos: Intuición táctica y reflejos no lineales. |
+| 115 | NARRADOR | `p190_4x3` | PLANO MEDIO — La Sombra en el Laboratorio, 35 mm | 3 | <!-- end list --> |
+| 116 | NARRADOR | `p190_4x3` | PLANO MEDIO — La Sombra en el Laboratorio, 35 mm | 10 | 1. Preparación del Conflicto: La llegada de la "Nave-Luna" biológica del Sínodo plantea un reto que no se resuelve con fuerza bruta, sino con adaptación. 2. |
+| 117 | NARRADOR | `p190_4x3` | PLANO MEDIO — La Sombra en el Laboratorio, 35 mm | 6 | Tono: Se mantiene el equilibrio entre la cotidianidad (arepas, empanadas) y la escala cósmica épica. |
+| 118 | NARRADOR | `p190_4x4` | PLANO MEDIO — La Sombra en el Laboratorio, 35 mm | 3 | Siguiente Paso: |
+| 119 | NARRADOR | `p190_4x4` | PLANO MEDIO — La Sombra en el Laboratorio, 35 mm | 3 | La Batalla de las Esporas. |
+| 120 | NARRADOR | `p190_4x4` | PLANO MEDIO — La Sombra en el Laboratorio, 35 mm | 4 | El Sínodo no dispara. Suelta una nube. |
+| 121 | NARRADOR | `p190_4x4` | PLANO MEDIO — La Sombra en el Laboratorio, 35 mm | 7 | Penumbra es "invadida" por organismos microscópicos que intentan comerse el Space-dark y asimilar a la población. |
+| 122 | NARRADOR | `p190_4x4` | PLANO MEDIO — La Sombra en el Laboratorio, 35 mm | 3 | Los escudos físicos fallan. |
+| 123 | NARRADOR | `p190_4x4` | PLANO MEDIO — La Sombra en el Laboratorio, 35 mm | 5 | Arturo tendrá que usar sus "químicos agrícolas" a gran escala. |
+| 124 | NARRADOR | `p190_4x5` | PLANO MEDIO — La Sombra en el Laboratorio, 35 mm | 8 | Y Miguel tendrá que enfrentarse psíquicamente a la "Mente Colmena" del Sínodo para proteger la mente de sus padres. |
 | 125 | NARRADOR | `negro` | PLANO GENERAL — fundido a negro, 24 mm | 3 | Continuará... |
