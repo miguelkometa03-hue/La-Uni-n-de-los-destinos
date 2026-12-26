@@ -1109,6 +1109,13 @@ function capaImagen(){
     t.src = cand[k];
   };
   probar(0);
+  // precarga de los siguientes planos para que no haya espera
+  window._pre = window._pre || {};
+  for (let d = 1; d <= 4; d++){
+    const j = idx + d; if (j >= planes.length) break;
+    const u = base + "plano-" + String(j + 1).padStart(3, "0") + ".webp";
+    if (!window._pre[u]){ const im = new Image(); im.src = u; window._pre[u] = im; }
+  }
 }
 function render(){
   const p = planes[idx];

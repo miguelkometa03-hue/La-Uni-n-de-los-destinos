@@ -4,7 +4,7 @@ Guardadas en Drive: LaUnion/subir/imagenes/cap-007/ (se suben a R2 con el cuader
 
 | Plano | Viñeta | Archivo |
 |---:|---|---|
-| 01 | sutura_hormigas | FALTA |
+| 01 | sutura_hormigas | plano-001.webp |
 | 02 | shim_fogata_boyscout | plano-002.webp |
 | 03 | grafica_temperaturas | plano-003.webp (alternativa: plano-003-alt.webp) |
 | 04 | miguel_madera_magica | plano-004.webp |
@@ -26,3 +26,9 @@ Guardadas en Drive: LaUnion/subir/imagenes/cap-007/ (se suben a R2 con el cuader
 | 20 | codigo_de_colores | plano-020.webp |
 
 Siguiente lote: desde el plano 21 (derrumbe_verde) hasta el 53.
+
+
+## Lote 2 (planos 21 a 40) y lote 3 (plano 1 y planos 41 a 53)
+Todos en R2 como imagenes/cap-007/plano-PPP.webp. Los planos 30-32 y 36-39 se asignaron por orden de subida: revisar.
+
+Lote 3 asignado por contenido: 41 tres columnas de humo, 42 vista aerea (humo disperso y aldea), 43 horizonte al atardecer, 44 Miguel mirando arriba, 45 Miguel puno al pecho, 46 Shimaitin atardecer, 47 los dos con piedras verdes frente a la cueva, 48 Miguel con la piedra tallada, 49 Miguel junto al fogon, 50 garras de Shimaitin, 51 Shimaitin junto al fuego, 52 Miguel pensando frente al fuego, 53 cueva oscura con brasas.
